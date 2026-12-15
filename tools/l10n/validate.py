@@ -73,6 +73,8 @@ def check_po(path: str, pot: Optional[str], rep: Report, component: str) -> dict
         rep.err(f"{path}: header must declare charset=UTF-8")
     seen = {}
     quests = component.startswith("quests")
+    # the Guidebook is prose, not printf input: a literal `%' there is not a conversion
+    docs = component.startswith("guidebook")
     for e in entries:
         where = f"{path}:{e.lineno}"
         if e.key in seen:
@@ -93,7 +95,7 @@ def check_po(path: str, pot: Optional[str], rep: Report, component: str) -> dict
             if not tr:
                 continue
             is_c = "c-format" in e.flags or (
-                "no-c-format" not in e.flags and not quests and c_format_specs(e.msgid))
+                "no-c-format" not in e.flags and not quests and not docs and c_format_specs(e.msgid))
             if is_c:
                 if re.search(r"%(?:\d+\$)?[-+ #0']*\d*(?:\.\d+)?[hlLzjt]*n", tr):
                     rep.err(f"{where}: %n is not allowed in a translation")

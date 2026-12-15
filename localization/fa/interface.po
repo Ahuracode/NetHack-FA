@@ -605,7 +605,7 @@ msgstr "دیوار آب"
 #. table
 #: src/botl.c:996 src/botl.c:1001
 msgid " the "
-msgstr ""
+msgstr " "
 
 #. table
 #: src/botl.c:1400
