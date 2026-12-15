@@ -20,7 +20,7 @@ New-Item -ItemType Directory -Force $Out | Out-Null
 $outAbs = (Resolve-Path $Out).Path
 $binAbs = (Resolve-Path $Bin).Path
 
-python tools/l10n/compile.py -o "$binAbs\nhl10n-fa.mo" tools/l10n/testdata/rtl-fa.po
+python tools/l10n/compile.py -o "$outAbs\selftest-fa.mo" tools/l10n/testdata/rtl-fa.po
 if ($LASTEXITCODE -ne 0) { throw "catalog compile failed" }
 
 Add-Type -ReferencedAssemblies System.Drawing, System.Windows.Forms -TypeDefinition @"
@@ -64,7 +64,7 @@ public static class NhW {
 "@
 
 $env:NETHACK_LANG = "fa"
-$env:NETHACK_L10N_CATALOG = "$binAbs\nhl10n-fa.mo"
+$env:NETHACK_L10N_CATALOG = "$outAbs\selftest-fa.mo"
 $env:NETHACKW_RTL_SELFTEST = $outAbs
 # a complete config file (NETHACKOPTIONS=@file replaces the default
 # .nethackrc); fonts as in upstream's sample nethackrc

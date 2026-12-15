@@ -6,6 +6,7 @@
 /* various code that was replicated in *main.c */
 
 #include "hack.h"
+#include "nhl10n_fa.h"
 
 #ifndef NO_SIGNAL
 #include <signal.h>
@@ -911,6 +912,30 @@ welcome(boolean new_game) /* false => restoring an old game */
             (currentgend && gu.urole.name.f) ? gu.urole.name.f
                                              : gu.urole.name.m);
 
+#ifdef NH_L10N
+    if (nhfa_on()) {
+        /* NetHack-FA: Persian puts the noun first and the adjectives
+           after it: «والکیری (انسان، زن، قانون‌مدار)» */
+        char adjs[BUFSZ];
+
+        adjs[0] = '\0';
+        Strcpy(adjs, NHL_(gu.urace.adj));
+        if (!gu.urole.name.f
+            && (new_game
+                ? (gu.urole.allow & ROLE_GENDMASK) == (ROLE_MALE | ROLE_FEMALE)
+                : currentgend != flags.initgend))
+            Sprintf(eos(adjs), "، %s", NHL_(genders[currentgend].adj));
+        if (new_game || u.ualignbase[A_ORIGINAL] != u.ualignbase[A_CURRENT]
+            || adrift)
+            Sprintf(eos(adjs), "، %s%s", adrift ? NHL_("adrift ") : "",
+                    NHL_(adrift ? align_str(u.ualign.type)
+                                : align_str(u.ualignbase[A_CURRENT])));
+        Sprintf(buf, "%s (%s)",
+                NHL_((currentgend && gu.urole.name.f) ? gu.urole.name.f
+                                                      : gu.urole.name.m),
+                adjs);
+    }
+#endif
     pline(new_game ? "%s %s, welcome to NetHack!  You are a%s."
                    : "%s %s, the%s, welcome back to NetHack!",
           Hello((struct monst *) 0), svp.plname, buf);

@@ -469,11 +469,59 @@ find(const char *key)
     return 0;
 }
 
+/* NetHack-FA debugging: with $NETHACK_L10N_MISSLOG set, every lookup of
+   English text that has no translation is appended to that file, so play
+   sessions show exactly which visible strings are still untranslated */
+static void
+misslog(const char *kind, const char *s)
+{
+    static int state = 0; /* 0 unknown, 1 on, -1 off */
+    static FILE *fp = 0;
+    const char *p;
+    int letters = 0;
+
+    if (state < 0 || cat.state != 1 || !s)
+        return;
+    if (!state) {
+        const char *path = nhl_getenv("NETHACK_L10N_MISSLOG");
+
+        fp = (path && *path) ? fopen(path, "a") : 0;
+        state = fp ? 1 : -1;
+        if (state < 0)
+            return;
+    }
+    for (p = s; *p && letters < 2; p++)
+        if ((*p >= 'a' && *p <= 'z') || (*p >= 'A' && *p <= 'Z'))
+            letters++;
+        else
+            letters = 0;
+    if (letters < 2)
+        return;
+    fprintf(fp, "%s\t", kind);
+    for (p = s; *p; p++)
+        if (*p == '\n')
+            fputs("\\n", fp);
+        else if (*p == '\t')
+            fputs("\\t", fp);
+        else
+            fputc(*p, fp);
+    fputc('\n', fp);
+    fflush(fp);
+}
+
+void
+nhl10n_misslog(const char *kind, const char *s)
+{
+    misslog(kind, s);
+}
+
 const char *
 nhl10n_gettext(const char *msgid)
 {
     const struct nhl_entry *e = find(msgid);
 
+    if (!e)
+        misslog("text", msgid);
     return e ? e->str : msgid;
 }
 
@@ -536,8 +584,10 @@ nhl10n_fmt(const char *fmt)
 {
     struct nhl_entry *e = (struct nhl_entry *) find(fmt);
 
-    if (!e)
+    if (!e) {
+        misslog("fmt", fmt);
         return fmt;
+    }
     if (e->fmt == FMT_UNKNOWN) {
         e->fmt = nhl10n_formats_compatible(fmt, e->str) ? FMT_OK : FMT_BAD;
         if (e->fmt == FMT_BAD)

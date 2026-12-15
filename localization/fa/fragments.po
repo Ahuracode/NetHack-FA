@@ -5319,7 +5319,7 @@ msgstr ""
 #: src/decl.c:43
 #, c-format
 msgid "That is a silly thing to %s."
-msgstr ""
+msgstr "این برای %s چیز احمقانه‌ای است."
 
 #. table: initializer()
 #: src/decl.c:44
@@ -5348,7 +5348,7 @@ msgstr ""
 #. table: initializer()
 #: src/decl.c:48
 msgid "Never mind."
-msgstr ""
+msgstr "بی‌خیال."
 
 #. table: initializer()
 #: src/decl.c:49
@@ -15482,7 +15482,7 @@ msgstr ""
 #. other-call: enlght_out()
 #: src/insight.c:426
 msgid "Miscellaneous:"
-msgstr ""
+msgstr "متفرقه:"
 
 #. fragment: Sprintf()
 #: src/insight.c:430
@@ -15537,7 +15537,7 @@ msgstr ""
 #. other-call: enlght_out()
 #: src/insight.c:482
 msgid "Background:"
-msgstr ""
+msgstr "پیشینه:"
 
 #. fragment: Snprintf()
 #: src/insight.c:503
@@ -15795,7 +15795,7 @@ msgstr ""
 #. other-call: enlght_out()
 #: src/insight.c:736
 msgid "Basics:"
-msgstr ""
+msgstr "پایه‌ها:"
 
 #. fragment: Sprintf()
 #: src/insight.c:742
@@ -15982,7 +15982,7 @@ msgstr ""
 #. other-call: enlght_out()
 #: src/insight.c:962
 msgid "Status:"
-msgstr ""
+msgstr "وضعیت:"
 
 #. fragment: Strcpy()
 #: src/insight.c:968
@@ -16485,7 +16485,7 @@ msgstr ""
 #. other-call: enlght_out()
 #: src/insight.c:1500
 msgid "Attributes:"
-msgstr ""
+msgstr "ویژگی‌ها:"
 
 #. table: initializer()
 #: src/insight.c:1503
@@ -18422,7 +18422,7 @@ msgstr ""
 #: src/invent.c:1919 src/invent.c:1975
 #, c-format
 msgid "What do you want to %s?"
-msgstr ""
+msgstr "چه چیزی را برای %s انتخاب می‌کنی؟"
 
 #. expression: <expr>()
 #: src/invent.c:2029
@@ -18807,7 +18807,7 @@ msgstr ""
 #. table: initializer()
 #: src/invent.c:4672 src/invent.c:4790
 msgid "Rings"
-msgstr ""
+msgstr "انگشترها"
 
 #. other-call: dispinv_with_action()
 #: src/invent.c:4691
@@ -18822,62 +18822,62 @@ msgstr ""
 #. table: initializer()
 #: src/invent.c:4790
 msgid "Weapons"
-msgstr ""
+msgstr "سلاح‌ها"
 
 #. table: initializer()
 #: src/invent.c:4790
 msgid "Armor"
-msgstr ""
+msgstr "زره‌ها"
 
 #. table: initializer()
 #: src/invent.c:4790
 msgid "Amulets"
-msgstr ""
+msgstr "گردن‌آویزها"
 
 #. table: initializer()
 #: src/invent.c:4790
 msgid "Tools"
-msgstr ""
+msgstr "ابزارها"
 
 #. table: initializer()
 #: src/invent.c:4791
 msgid "Comestibles"
-msgstr ""
+msgstr "خوراکی‌ها"
 
 #. table: initializer()
 #: src/invent.c:4791
 msgid "Potions"
-msgstr ""
+msgstr "معجون‌ها"
 
 #. table: initializer()
 #: src/invent.c:4791
 msgid "Scrolls"
-msgstr ""
+msgstr "طومارها"
 
 #. table: initializer()
 #: src/invent.c:4791
 msgid "Spellbooks"
-msgstr ""
+msgstr "کتاب‌های افسون"
 
 #. table: initializer()
 #: src/invent.c:4791
 msgid "Wands"
-msgstr ""
+msgstr "چوبدستی‌ها"
 
 #. table: initializer()
 #: src/invent.c:4791
 msgid "Coins"
-msgstr ""
+msgstr "سکه‌ها"
 
 #. table: initializer()
 #: src/invent.c:4792
 msgid "Gems/Stones"
-msgstr ""
+msgstr "جواهرها/سنگ‌ها"
 
 #. table: initializer()
 #: src/invent.c:4792
 msgid "Boulders/Statues"
-msgstr ""
+msgstr "تخته‌سنگ‌ها/مجسمه‌ها"
 
 #. table: initializer()
 #: src/invent.c:4792
@@ -18887,12 +18887,12 @@ msgstr ""
 #. table: initializer()
 #: src/invent.c:4792
 msgid "Chains"
-msgstr ""
+msgstr "زنجیرها"
 
 #. table: initializer()
 #: src/invent.c:4792
 msgid "Venoms"
-msgstr ""
+msgstr "زهرها"
 
 #. table: initializer()
 #: src/invent.c:4795
@@ -29517,42 +29517,42 @@ msgstr ""
 #. table: initializer()
 #: src/pager.c:2834
 msgid "About NetHack (version information)."
-msgstr ""
+msgstr "دربارهٔ NetHack (اطلاعات نسخه)."
 
 #. table: initializer()
 #: src/pager.c:2835
 msgid "Long description of the game and commands."
-msgstr ""
+msgstr "شرح مفصل بازی و فرمان‌ها."
 
 #. table: initializer()
 #: src/pager.c:2836
 msgid "List of game commands."
-msgstr ""
+msgstr "فهرست فرمان‌های بازی."
 
 #. table: initializer()
 #: src/pager.c:2837
 msgid "Concise history of NetHack."
-msgstr ""
+msgstr "تاریخچهٔ کوتاه NetHack."
 
 #. table: initializer()
 #: src/pager.c:2838
 msgid "Info on a character in the game display."
-msgstr ""
+msgstr "اطلاعات دربارهٔ یک نویسه در صفحهٔ بازی."
 
 #. table: initializer()
 #: src/pager.c:2839
 msgid "Info on what a given key does."
-msgstr ""
+msgstr "کار یک کلید مشخص."
 
 #. table: initializer()
 #: src/pager.c:2840
 msgid "List of game options."
-msgstr ""
+msgstr "فهرست گزینه‌های بازی."
 
 #. table: initializer()
 #: src/pager.c:2841
 msgid "Longer explanation of game options."
-msgstr ""
+msgstr "توضیح مفصل‌تر گزینه‌های بازی."
 
 #. table: initializer()
 #: src/pager.c:2842
@@ -29563,32 +29563,32 @@ msgstr ""
 #. table: initializer()
 #: src/pager.c:2843
 msgid "Full list of keyboard commands."
-msgstr ""
+msgstr "فهرست کامل فرمان‌های صفحه‌کلید."
 
 #. table: initializer()
 #: src/pager.c:2844
 msgid "List of extended commands."
-msgstr ""
+msgstr "فهرست فرمان‌های گسترده."
 
 #. table: initializer()
 #: src/pager.c:2845
 msgid "List menu control keys."
-msgstr ""
+msgstr "فهرست کلیدهای کنترل منو."
 
 #. table: initializer()
 #: src/pager.c:2846
 msgid "Description of NetHack's command line."
-msgstr ""
+msgstr "شرح خط فرمان NetHack."
 
 #. table: initializer()
 #: src/pager.c:2847
 msgid "The NetHack license."
-msgstr ""
+msgstr "مجوز NetHack."
 
 #. table: initializer()
 #: src/pager.c:2848
 msgid "Support information."
-msgstr ""
+msgstr "اطلاعات پشتیبانی."
 
 #. table: initializer()
 #: src/pager.c:2850
@@ -29599,7 +29599,7 @@ msgstr ""
 #. table: initializer()
 #: src/pager.c:2852
 msgid "List of wizard-mode commands."
-msgstr ""
+msgstr "فهرست فرمان‌های حالت wizard (اشکال‌زدایی)."
 
 #. expression: <expr>()
 #: src/pager.c:2923
@@ -32051,7 +32051,7 @@ msgstr ""
 #. expression: <expr>()
 #: src/pray.c:2234
 msgid "Force the gods to be pleased?"
-msgstr ""
+msgstr "خدایان را به خشنودی وادار کنی؟"
 
 #. expression: <expr>()
 #: src/pray.c:2261
@@ -32061,7 +32061,7 @@ msgstr ""
 #. expression: <expr>()
 #: src/pray.c:2262
 msgid "You finish your prayer."
-msgstr ""
+msgstr "دعایت را تمام می‌کنی."
 
 #. fragment: You()
 #: src/pray.c:2284
@@ -33564,7 +33564,7 @@ msgstr ""
 #. fragment: Strcpy()
 #: src/read.c:3380
 msgid "Create what kind of monster?"
-msgstr ""
+msgstr "چه نوع هیولایی ساخته شود؟"
 
 #. fragment: Strcat()
 #: src/read.c:3399
@@ -38732,7 +38732,7 @@ msgstr ""
 #. other-call: getdir()
 #: src/sounds.c:1292
 msgid "Talk to whom? (in what direction)"
-msgstr ""
+msgstr "با چه کسی حرف بزنی؟ (در کدام جهت)"
 
 #. table: initializer()
 #: src/sounds.c:1355
@@ -43906,17 +43906,17 @@ msgstr ""
 #. table: initializer()
 #: src/weapon.c:1219
 msgid "Fighting Skills"
-msgstr ""
+msgstr "مهارت‌های نبرد"
 
 #. table: initializer()
 #: src/weapon.c:1220
 msgid "Weapon Skills"
-msgstr ""
+msgstr "مهارت‌های سلاح"
 
 #. table: initializer()
 #: src/weapon.c:1221
 msgid "Spellcasting Skills"
-msgstr ""
+msgstr "مهارت‌های افسون‌خوانی"
 
 #. fragment: Sprintf()
 #: src/weapon.c:1364

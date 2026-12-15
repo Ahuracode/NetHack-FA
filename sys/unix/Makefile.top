@@ -303,6 +303,7 @@ dofiles:
 	$(MAKE) dofiles-$${target-nodlb}
 	cp src/$(GAME) $(INSTDIR)
 	cp util/recover $(INSTDIR)
+	if test "$(NH_L10N)" = 1; then python3 tools/l10n/compile.py -o $(INSTDIR)/nhl10n-fa.mo localization/fa/*.po; fi
 	-if test -n '$(SHELLDIR)'; then rm -f $(SHELLDIR)/$(GAME); fi
 	if test -n '$(SHELLDIR)'; then \
 		sed -e 's;/usr/games/lib/nethackdir;$(HACKDIR);' \

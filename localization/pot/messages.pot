@@ -23878,3 +23878,31 @@ msgstr ""
 #: src/zap.c:6362
 msgid "Nothing fitting that description exists in the game."
 msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You don't have anything to %s."
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You don't have anything else to %s."
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You kill %s!"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "Iron Balls"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "Characteristics:"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid ""
+"You already found a monster.  Use 'm' prefix to force another search."
+msgstr ""

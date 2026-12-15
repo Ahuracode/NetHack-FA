@@ -59,6 +59,7 @@ jobs:
           foreach ($f in "Vazirmatn-Regular.ttf","Vazirmatn-Medium.ttf","Vazirmatn-Bold.ttf","OFL.txt") {
             if (-not (Test-Path "binary/fonts/$f")) { throw "binary/fonts/$f missing" }
           }
+          if (-not (Test-Path "binary/nhl10n-fa.mo")) { throw "binary/nhl10n-fa.mo (Persian catalog) missing" }
           $z = Get-ChildItem package/*.zip | Where-Object { $_.Name -notlike "*debugsymbols*" } | Select-Object -First 1
           tar -tf $z.FullName | Select-String "fonts/"
 
@@ -140,3 +141,24 @@ jobs:
         run: |
           python3 tools/l10n/validate.py
           python3 tools/l10n/coverage.py --check documentation/COVERAGE.md
+
+  linux-tty:
+    # Unix tty build with the catalog layer; runs the l10n unit tests and a
+    # start-up smoke test with the shipped Persian catalog.
+    name: Linux tty (NH_L10N=1) + l10n tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Packages
+        run: sudo apt-get update -q && sudo apt-get install -y -q libncurses-dev gettext
+      - name: l10n unit tests
+        run: sh tools/l10n/run_tests.sh
+      - name: Build and install
+        run: |
+          sh sys/unix/setup.sh sys/unix/hints/linux.500
+          make fetch-lua
+          make -j4 NH_L10N=1 WANT_WIN_TTY=1 PREFIX=$HOME/nh HACKDIR=$HOME/nh/games/lib/nethackdir all
+          make NH_L10N=1 WANT_WIN_TTY=1 PREFIX=$HOME/nh HACKDIR=$HOME/nh/games/lib/nethackdir install
+          test -f $HOME/nh/games/lib/nethackdir/nhl10n-fa.mo
+      - name: Smoke test (Persian welcome)
+        run: python3 tools/l10n/smoke_tty.py --game $HOME/nh/games/lib/nethackdir/nethack --catalog $HOME/nh/games/lib/nethackdir/nhl10n-fa.mo --expect "خوش آمدی"

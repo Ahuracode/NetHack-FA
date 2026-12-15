@@ -11,6 +11,7 @@ Context-qualified entries are stored as "ctx\\x04msgid" (gettext convention).
 """
 from __future__ import annotations
 
+import glob
 import argparse
 import os
 import struct
@@ -61,7 +62,10 @@ def main(argv=None) -> int:
     header = (b"Content-Type: text/plain; charset=UTF-8\n"
               b"Content-Transfer-Encoding: 8bit\n")
     skipped = 0
+    paths = []
     for p in a.po:
+        paths.extend(sorted(glob.glob(p)) or [p])
+    for p in paths:
         _, entries, errors = read_po(p)
         if errors:
             for er in errors:

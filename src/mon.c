@@ -3503,8 +3503,9 @@ xkilled(
     if (!nomsg) {
         boolean namedpet = has_mgivenname(mtmp) && !Hallucination;
 
-        You("%s %s!",
-            nonliving(mtmp->data) ? "destroy" : "kill",
+        /* NetHack-FA: two whole formats instead of a verb argument, so
+           each can be translated (output is unchanged in English) */
+        You(nonliving(mtmp->data) ? "destroy %s!" : "kill %s!",
             !(wasinside || canspotmon(mtmp)) ? "it"
               : !mtmp->mtame ? mon_nam(mtmp)
                 : x_monnam(mtmp, namedpet ? ARTICLE_NONE : ARTICLE_THE,

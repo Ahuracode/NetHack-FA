@@ -204,6 +204,11 @@ vpline(const char *line, va_list the_args)
            unlike with the format, it is irrelevant whether the argument
            contains any percent signs */
         line = va_arg(the_args, const char *); /*VA_NEXT(line,const char *);*/
+#ifdef NH_L10N
+        /* NetHack-FA: a literal passed through "%s" (nomovemsg and the
+           like) is looked up as a whole message too */
+        line = nhl10n_gettext(line);
+#endif
         ln = (int) strlen(line);
     } else {
         /* perform printf() formatting */
@@ -236,6 +241,9 @@ vpline(const char *line, va_list the_args)
         line = pbuf;
     }
     msgtyp = MSGTYP_NORMAL;
+#ifdef NH_L10N
+    nhl10n_misslog("out", line); /* NetHack-FA debugging aid; no-op unless enabled */
+#endif
 
 #ifdef DUMPLOG_CORE
     /* We hook here early to have options-agnostic output.

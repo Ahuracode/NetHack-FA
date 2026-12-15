@@ -194,7 +194,7 @@ CFLAGS ?= -I../include
 # NetHack-FA: "make NH_L10N=1" compiles in the message catalog layer
 # (src/nhl10n.c); without it the build is identical to upstream.
 ifeq ($(NH_L10N),1)
-CFLAGS += -DNH_L10N
+CFLAGS += -DNH_L10N -DNH_L10N_DEFAULT_LANG=\"fa\"
 endif
 LINK ?= $(CC)
 

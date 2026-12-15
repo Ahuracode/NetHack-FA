@@ -4450,6 +4450,58 @@ tty_status_enablefield(
 
 DISABLE_WARNING_FORMAT_NONLITERAL
 
+/* NetHack-FA: display columns of a UTF-8 string (one per code point,
+   none for zero-width format/combining marks); plain strlen otherwise */
+#ifdef NH_L10N
+static int
+tty_u8_lead_len(unsigned char c)
+{
+    return (c < 0x80) ? 1 : ((c & 0xE0) == 0xC0) ? 2
+           : ((c & 0xF0) == 0xE0) ? 3 : ((c & 0xF8) == 0xF0) ? 4 : 1;
+}
+
+static int
+tty_u8_cpwidth(const unsigned char *p, int l)
+{
+    unsigned long cp;
+
+    if (l == 1)
+        return 1;
+    if (l == 2)
+        cp = ((unsigned long) (p[0] & 0x1F) << 6) | (p[1] & 0x3F);
+    else if (l == 3)
+        cp = ((unsigned long) (p[0] & 0x0F) << 12)
+             | ((unsigned long) (p[1] & 0x3F) << 6) | (p[2] & 0x3F);
+    else
+        return 1;
+    if ((cp >= 0x200B && cp <= 0x200F) || (cp >= 0x202A && cp <= 0x202E)
+        || (cp >= 0x2066 && cp <= 0x2069) || (cp >= 0x064B && cp <= 0x065F)
+        || cp == 0x0670 || cp == 0xFEFF)
+        return 0;
+    return 1;
+}
+
+static int
+tty_u8cols(const char *s)
+{
+    const unsigned char *p = (const unsigned char *) s;
+    int cols = 0, l, k;
+
+    while (*p) {
+        l = tty_u8_lead_len(*p);
+        for (k = 1; k < l; k++)
+            if (!p[k])
+                return cols + 1;
+        cols += tty_u8_cpwidth(p, l);
+        p += l;
+    }
+    return cols;
+}
+#define TTY_COLS(s) tty_u8cols(s)
+#else
+#define TTY_COLS(s) ((int) strlen(s))
+#endif
+
 void
 tty_status_update(
     int fldidx,
@@ -4514,7 +4566,7 @@ tty_status_update(
         tty_status[NOW][fldidx].idx = fldidx;
         tty_status[NOW][fldidx].color = (color & 0x00FF);
         tty_status[NOW][fldidx].attr = term_attr_fixup(attrmask);
-        tty_status[NOW][fldidx].lth = strlen(status_vals[fldidx]);
+        tty_status[NOW][fldidx].lth = TTY_COLS(status_vals[fldidx]);
         tty_status[NOW][fldidx].valid = TRUE;
         tty_status[NOW][fldidx].dirty = TRUE;
         tty_status[NOW][fldidx].sanitycheck = TRUE;
@@ -4818,6 +4870,32 @@ tty_putstatusfield(const char *text, int x, int y)
     if (x < ncols && y < nrows) {
         if (x != cw->curx || y != cw->cury)
             tty_curs(NHW_STATUS, x, y);
+#ifdef NH_L10N
+        /* NetHack-FA: whole UTF-8 sequences; the cursor moves by columns */
+        n = x;
+        while (*text) {
+            int l = tty_u8_lead_len((unsigned char) *text), w, k;
+
+            for (k = 1; k < l; k++)
+                if (!text[k])
+                    l = k;
+            w = tty_u8_cpwidth((const unsigned char *) text, l);
+            if (n + w > ncols || (w && n >= ncols))
+                break;
+            for (k = 0; k < l; k++)
+                (void) putchar(text[k]);
+            if (w) {
+                ttyDisplay->curx++;
+                cw->curx++;
+                if (n > 0)
+                    cw->data[y][n - 1] = (l == 1) ? *text : '?';
+                n++;
+            }
+            text += l;
+        }
+        nhUse(i);
+        nhUse(lth);
+#else
         for (i = 0; i < lth; ++i) {
             n = i + x;
             if (n < ncols && *text) {
@@ -4828,6 +4906,7 @@ tty_putstatusfield(const char *text, int x, int y)
                 text++;
             }
         }
+#endif
     }
 #if 0
     else {
@@ -4850,7 +4929,7 @@ set_condition_length(void)
         for (c = 0; c < SIZE(conditions); ++c) {
             mask = conditions[c].mask;
             if ((tty_condition_bits & mask) == mask)
-                lth += 1 + (int) strlen(conditions[c].text[cond_shrinklvl]);
+                lth += 1 + TTY_COLS(conditions[c].text[cond_shrinklvl]);
         }
     }
     tty_status[NOW][BL_CONDITION].lth = lth;
@@ -4864,7 +4943,7 @@ shrink_enc(int lvl)
         enc_shrinklvl = lvl;
         Sprintf(status_vals[BL_CAP], " %s", encvals[lvl][enclev]);
     }
-    tty_status[NOW][BL_CAP].lth = strlen(status_vals[BL_CAP]);
+    tty_status[NOW][BL_CAP].lth = TTY_COLS(status_vals[BL_CAP]);
 }
 
 static void
@@ -4879,7 +4958,7 @@ shrink_dlvl(int lvl)
         Strcpy(buf, (lvl == 0) ? "Dlvl" : "Dl");
         Strcat(buf, levval);
         Strcpy(status_vals[BL_LEVELDESC], buf);
-        tty_status[NOW][BL_LEVELDESC].lth = strlen(status_vals[BL_LEVELDESC]);
+        tty_status[NOW][BL_LEVELDESC].lth = TTY_COLS(status_vals[BL_LEVELDESC]);
     }
 }
 
@@ -5093,7 +5172,7 @@ render_status(void)
                                 bits = 0L; /* skip any remaining conditions */
                             }
                             tty_putstatusfield(condtext, x, y);
-                            x += (int) strlen(condtext);
+                            x += TTY_COLS(condtext);
                             if (iflags.hilite_delta) {
                                 if (coloridx != NO_COLOR)
                                     term_end_color();
@@ -5226,7 +5305,7 @@ render_status(void)
                             term_start_color(coloridx);
                     }
                     tty_putstatusfield(text, x, y);
-                    x += (int) strlen(text);
+                    x += TTY_COLS(text);
                     if (iflags.hilite_delta) {
                         if (coloridx != NO_COLOR)
                             term_end_color();

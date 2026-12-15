@@ -23939,3 +23939,32 @@ msgstr "می‌توانی آرزوی یک شیء را بکنی."
 #: src/zap.c:6362
 msgid "Nothing fitting that description exists in the game."
 msgstr "هیچ چیزی با آن توصیف در بازی وجود ندارد."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You don't have anything to %s."
+msgstr "چیزی برای %s نداری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You don't have anything else to %s."
+msgstr "چیز دیگری برای %s نداری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You kill %s!"
+msgstr "%s را می‌کشی!"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Iron Balls"
+msgstr "گوی‌های آهنی"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Characteristics:"
+msgstr "خصوصیات:"
+
+#. NetHack-FA: whole format added for composed text
+msgid ""
+"You already found a monster.  Use 'm' prefix to force another search."
+msgstr ""
+"قبلاً یک هیولا پیدا کرده‌ای.  برای جست‌وجوی دوباره از پیشوند 'm' استفاده کن."

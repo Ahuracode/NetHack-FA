@@ -7637,3 +7637,28 @@ msgstr ""
 msgctxt "Windows resource"
 msgid "Welcome to NetHack"
 msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " [%s or ?*]"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "Using the '#optionsfull' or 'm O' command to set options."
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "For what do you wish?"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "What do you want to write in the dust here?"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "What would you like to identify first?"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "Discoveries, by order of discovery within each class"
+msgstr ""

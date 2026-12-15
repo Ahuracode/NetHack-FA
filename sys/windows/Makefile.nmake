@@ -1369,7 +1369,7 @@ INCLUSIONS= /I$(R_INCL) /I$(R_MSWSYS) $(R_LUAINCL) $(R_SOUNDLIBINCL)
 
 # NetHack-FA: "nmake NH_L10N=1" compiles in the message catalog layer
 !IF "$(NH_L10N)" == "1"
-L10NDEF = -DNH_L10N
+L10NDEF = -DNH_L10N -DNH_L10N_DEFAULT_LANG=\"fa\"
 !ELSE
 L10NDEF =
 !ENDIF
@@ -1752,6 +1752,7 @@ binary.tag: 	$(DAT)data $(DAT)rumors $(DAT)oracles $(DLB) \
 	copy /Y ..\fonts\Vazirmatn-*.ttf $(GAMEDIR)fonts
 	copy /Y ..\fonts\OFL.txt $(GAMEDIR)fonts
 	copy /Y ..\fonts\README.md $(GAMEDIR)fonts
+	python ..\tools\l10n\compile.py -o $(GAMEDIR)nhl10n-fa.mo ..\localization\fa\*.po
 !ENDIF
 	-if not exist $(GAMEDIR)record. goto>$(GAMEDIR)record.
 ! IF ("$(USE_DLB)" == "Y")
@@ -2817,7 +2818,7 @@ FILESTOZIP = $(BinDir)nethackrc.template $(BinDir)Guidebook.txt $(BinDir)license
 DBGSYMS = NetHack.PDB NetHackW.PDB $(SFCTOOLPDBNAM)
 PDBTOZIP = $(BinDir)NetHack.PDB $(BinDir)NetHackW.PDB $(SFCTOOLPDBBIN)
 !IF "$(NH_L10N)" == "1"
-PKGFILES = $(PKGFILES) fonts
+PKGFILES = $(PKGFILES) fonts nhl10n-fa.mo
 !ENDIF
 MAINZIP = $(PkgDir)nethack-$(NHV)-win-$(TARGET_CPU).zip
 DBGSYMZIP = $(PkgDir)nethack-$(NHV)-win-$(TARGET_CPU)-debugsymbols.zip

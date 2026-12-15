@@ -7717,3 +7717,28 @@ msgstr "اینجا آرمیده است..."
 msgctxt "Windows resource"
 msgid "Welcome to NetHack"
 msgstr "به نت‌هک خوش آمدی"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " [%s or ?*]"
+msgstr " [%s یا ?*]"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Using the '#optionsfull' or 'm O' command to set options."
+msgstr "استفاده از فرمان '#optionsfull' یا 'm O' برای تنظیم گزینه‌ها."
+
+#. NetHack-FA: whole format added for composed text
+msgid "For what do you wish?"
+msgstr "چه آرزویی داری؟"
+
+#. NetHack-FA: whole format added for composed text
+msgid "What do you want to write in the dust here?"
+msgstr "می‌خواهی اینجا روی خاک چه بنویسی؟"
+
+#. NetHack-FA: whole format added for composed text
+msgid "What would you like to identify first?"
+msgstr "اول می‌خواهی چه چیزی را شناسایی کنی؟"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Discoveries, by order of discovery within each class"
+msgstr "کشفیات، به ترتیب کشف در هر دسته"
