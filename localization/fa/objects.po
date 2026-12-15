@@ -18,1904 +18,1904 @@ msgstr ""
 #: include/objects.h:73
 msgctxt "object name"
 msgid "generic "
-msgstr ""
+msgstr "عمومی "
 
 #: include/objects.h:78
 msgctxt "object name"
 msgid "strange object"
-msgstr ""
+msgstr "شیء عجیب"
 
 #: include/objects.h:141
 msgctxt "object name"
 msgid "arrow"
-msgstr ""
+msgstr "تیر"
 
 #: include/objects.h:144
 msgctxt "object name"
 msgid "elven arrow"
-msgstr ""
+msgstr "تیر اِلفی"
 
 #: include/objects.h:144
 msgctxt "object appearance"
 msgid "runed arrow"
-msgstr ""
+msgstr "تیر رون‌نگار"
 
 #: include/objects.h:147
 msgctxt "object name"
 msgid "orcish arrow"
-msgstr ""
+msgstr "تیر اورکی"
 
 #: include/objects.h:147
 msgctxt "object appearance"
 msgid "crude arrow"
-msgstr ""
+msgstr "تیر زمخت"
 
 #: include/objects.h:150
 msgctxt "object name"
 msgid "silver arrow"
-msgstr ""
+msgstr "تیر نقره‌ای"
 
 #: include/objects.h:153
 msgctxt "object name"
 msgid "ya"
-msgstr ""
+msgstr "یا"
 
 #: include/objects.h:153
 msgctxt "object appearance"
 msgid "bamboo arrow"
-msgstr ""
+msgstr "تیر بامبو"
 
 #: include/objects.h:155
 msgctxt "object name"
 msgid "crossbow bolt"
-msgstr ""
+msgstr "تیر کمان‌پولادی"
 
 #: include/objects.h:160
 msgctxt "object name"
 msgid "dart"
-msgstr ""
+msgstr "دارت"
 
 #: include/objects.h:163
 msgctxt "object name"
 msgid "shuriken"
-msgstr ""
+msgstr "شوریکن"
 
 #: include/objects.h:163
 msgctxt "object appearance"
 msgid "throwing star"
-msgstr ""
+msgstr "ستارهٔ پرتابی"
 
 #: include/objects.h:166
 msgctxt "object name"
 msgid "boomerang"
-msgstr ""
+msgstr "بومرنگ"
 
 #: include/objects.h:174
 msgctxt "object name"
 msgid "spear"
-msgstr ""
+msgstr "نیزه"
 
 #: include/objects.h:177
 msgctxt "object name"
 msgid "elven spear"
-msgstr ""
+msgstr "نیزهٔ اِلفی"
 
 #: include/objects.h:177
 msgctxt "object appearance"
 msgid "runed spear"
-msgstr ""
+msgstr "نیزهٔ رون‌نگار"
 
 #: include/objects.h:180
 msgctxt "object name"
 msgid "orcish spear"
-msgstr ""
+msgstr "نیزهٔ اورکی"
 
 #: include/objects.h:180
 msgctxt "object appearance"
 msgid "crude spear"
-msgstr ""
+msgstr "نیزهٔ زمخت"
 
 #: include/objects.h:183
 msgctxt "object name"
 msgid "dwarvish spear"
-msgstr ""
+msgstr "نیزهٔ کوتوله‌ای"
 
 #: include/objects.h:183
 msgctxt "object appearance"
 msgid "stout spear"
-msgstr ""
+msgstr "نیزهٔ تنومند"
 
 #: include/objects.h:186
 msgctxt "object name"
 msgid "silver spear"
-msgstr ""
+msgstr "نیزهٔ نقره‌ای"
 
 #: include/objects.h:189
 msgctxt "object name"
 msgid "javelin"
-msgstr ""
+msgstr "زوبین"
 
 #: include/objects.h:189
 msgctxt "object appearance"
 msgid "throwing spear"
-msgstr ""
+msgstr "نیزهٔ پرتابی"
 
 #: include/objects.h:194
 msgctxt "object name"
 msgid "trident"
-msgstr ""
+msgstr "سه‌شاخه"
 
 #: include/objects.h:200
 msgctxt "object name"
 msgid "dagger"
-msgstr ""
+msgstr "خنجر"
 
 #: include/objects.h:203
 msgctxt "object name"
 msgid "elven dagger"
-msgstr ""
+msgstr "خنجر اِلفی"
 
 #: include/objects.h:203
 msgctxt "object appearance"
 msgid "runed dagger"
-msgstr ""
+msgstr "خنجر رون‌نگار"
 
 #: include/objects.h:206
 msgctxt "object name"
 msgid "orcish dagger"
-msgstr ""
+msgstr "خنجر اورکی"
 
 #: include/objects.h:206
 msgctxt "object appearance"
 msgid "crude dagger"
-msgstr ""
+msgstr "خنجر زمخت"
 
 #: include/objects.h:209
 msgctxt "object name"
 msgid "silver dagger"
-msgstr ""
+msgstr "خنجر نقره‌ای"
 
 #: include/objects.h:212
 msgctxt "object name"
 msgid "athame"
-msgstr ""
+msgstr "آتامه"
 
 #: include/objects.h:215
 msgctxt "object name"
 msgid "scalpel"
-msgstr ""
+msgstr "چاقوی جراحی"
 
 #: include/objects.h:218
 msgctxt "object name"
 msgid "knife"
-msgstr ""
+msgstr "چاقو"
 
 #: include/objects.h:221
 msgctxt "object name"
 msgid "stiletto"
-msgstr ""
+msgstr "دشنه"
 
 #: include/objects.h:228
 msgctxt "object name"
 msgid "worm tooth"
-msgstr ""
+msgstr "دندان کرم"
 
 #: include/objects.h:231
 msgctxt "object name"
 msgid "crysknife"
-msgstr ""
+msgstr "کریس‌نایف"
 
 #: include/objects.h:236
 msgctxt "object name"
 msgid "axe"
-msgstr ""
+msgstr "تبر"
 
 #: include/objects.h:239
 msgctxt "object name"
 msgid "battle-axe"
-msgstr ""
+msgstr "تبر جنگی"
 
 #: include/objects.h:239
 msgctxt "object appearance"
 msgid "double-headed axe"
-msgstr ""
+msgstr "تبر دوسر"
 
 #: include/objects.h:244
 msgctxt "object name"
 msgid "short sword"
-msgstr ""
+msgstr "شمشیر کوتاه"
 
 #: include/objects.h:247
 msgctxt "object name"
 msgid "elven short sword"
-msgstr ""
+msgstr "شمشیر کوتاه اِلفی"
 
 #: include/objects.h:247
 msgctxt "object appearance"
 msgid "runed short sword"
-msgstr ""
+msgstr "شمشیر کوتاه رون‌نگار"
 
 #: include/objects.h:250
 msgctxt "object name"
 msgid "orcish short sword"
-msgstr ""
+msgstr "شمشیر کوتاه اورکی"
 
 #: include/objects.h:250
 msgctxt "object appearance"
 msgid "crude short sword"
-msgstr ""
+msgstr "شمشیر کوتاه زمخت"
 
 #: include/objects.h:253
 msgctxt "object name"
 msgid "dwarvish short sword"
-msgstr ""
+msgstr "شمشیر کوتاه کوتوله‌ای"
 
 #: include/objects.h:253
 msgctxt "object appearance"
 msgid "broad short sword"
-msgstr ""
+msgstr "شمشیر کوتاه پهن"
 
 #: include/objects.h:256
 msgctxt "object name"
 msgid "scimitar"
-msgstr ""
+msgstr "شمشیر خمیده"
 
 #: include/objects.h:256
 msgctxt "object appearance"
 msgid "curved sword"
-msgstr ""
+msgstr "شمشیر هلالی"
 
 #: include/objects.h:259
 msgctxt "object name"
 msgid "silver saber"
-msgstr ""
+msgstr "سابر نقره‌ای"
 
 #: include/objects.h:262
 msgctxt "object name"
 msgid "broadsword"
-msgstr ""
+msgstr "شمشیر پهن"
 
 #: include/objects.h:266
 msgctxt "object name"
 msgid "elven broadsword"
-msgstr ""
+msgstr "شمشیر پهن اِلفی"
 
 #: include/objects.h:266 include/objects.h:287
 msgctxt "object appearance"
 msgid "runed broadsword"
-msgstr ""
+msgstr "شمشیر پهن رون‌نگار"
 
 #: include/objects.h:270
 msgctxt "object name"
 msgid "long sword"
-msgstr ""
+msgstr "شمشیر بلند"
 
 #: include/objects.h:273
 msgctxt "object name"
 msgid "two-handed sword"
-msgstr ""
+msgstr "شمشیر دودستی"
 
 #: include/objects.h:278
 msgctxt "object name"
 msgid "katana"
-msgstr ""
+msgstr "کاتانا"
 
 #: include/objects.h:278
 msgctxt "object appearance"
 msgid "samurai sword"
-msgstr ""
+msgstr "شمشیر سامورایی"
 
 #: include/objects.h:282
 msgctxt "object name"
 msgid "tsurugi"
-msgstr ""
+msgstr "تسوروگی"
 
 #: include/objects.h:282
 msgctxt "object appearance"
 msgid "long samurai sword"
-msgstr ""
+msgstr "شمشیر سامورایی بلند"
 
 #: include/objects.h:287
 msgctxt "object name"
 msgid "runesword"
-msgstr ""
+msgstr "شمشیر رونی"
 
 #: include/objects.h:294
 msgctxt "object name"
 msgid "partisan"
-msgstr ""
+msgstr "پارتیزان"
 
 #: include/objects.h:294
 msgctxt "object appearance"
 msgid "vulgar polearm"
-msgstr ""
+msgstr "نیزه‌دار عامیانه"
 
 #: include/objects.h:298
 msgctxt "object name"
 msgid "ranseur"
-msgstr ""
+msgstr "رانسور"
 
 #: include/objects.h:298
 msgctxt "object appearance"
 msgid "hilted polearm"
-msgstr ""
+msgstr "نیزه‌دار دسته‌دار"
 
 #: include/objects.h:302
 msgctxt "object name"
 msgid "spetum"
-msgstr ""
+msgstr "اسپتوم"
 
 #: include/objects.h:302
 msgctxt "object appearance"
 msgid "forked polearm"
-msgstr ""
+msgstr "نیزه‌دار دوشاخه"
 
 #: include/objects.h:306
 msgctxt "object name"
 msgid "glaive"
-msgstr ""
+msgstr "گلِیو"
 
 #: include/objects.h:306
 msgctxt "object appearance"
 msgid "single-edged polearm"
-msgstr ""
+msgstr "نیزه‌دار یک‌لبه"
 
 #: include/objects.h:310
 msgctxt "object name"
 msgid "halberd"
-msgstr ""
+msgstr "هالبرد"
 
 #: include/objects.h:310
 msgctxt "object appearance"
 msgid "angled poleaxe"
-msgstr ""
+msgstr "تبرنیزهٔ زاویه‌دار"
 
 #: include/objects.h:314
 msgctxt "object name"
 msgid "bardiche"
-msgstr ""
+msgstr "باردیش"
 
 #: include/objects.h:314
 msgctxt "object appearance"
 msgid "long poleaxe"
-msgstr ""
+msgstr "تبرنیزهٔ بلند"
 
 #: include/objects.h:318
 msgctxt "object name"
 msgid "voulge"
-msgstr ""
+msgstr "وولژ"
 
 #: include/objects.h:318
 msgctxt "object appearance"
 msgid "pole cleaver"
-msgstr ""
+msgstr "ساطور دسته‌بلند"
 
 #: include/objects.h:323
 msgctxt "object name"
 msgid "fauchard"
-msgstr ""
+msgstr "فوشار"
 
 #: include/objects.h:323
 msgctxt "object appearance"
 msgid "pole sickle"
-msgstr ""
+msgstr "داس دسته‌بلند"
 
 #: include/objects.h:326
 msgctxt "object name"
 msgid "guisarme"
-msgstr ""
+msgstr "گیزارم"
 
 #: include/objects.h:326
 msgctxt "object appearance"
 msgid "pruning hook"
-msgstr ""
+msgstr "قلاب هرس"
 
 #: include/objects.h:330
 msgctxt "object name"
 msgid "bill-guisarme"
-msgstr ""
+msgstr "بیل‌گیزارم"
 
 #: include/objects.h:330
 msgctxt "object appearance"
 msgid "hooked polearm"
-msgstr ""
+msgstr "نیزه‌دار قلاب‌دار"
 
 #: include/objects.h:335
 msgctxt "object name"
 msgid "lucern hammer"
-msgstr ""
+msgstr "چکش لوسرن"
 
 #: include/objects.h:335
 msgctxt "object appearance"
 msgid "pronged polearm"
-msgstr ""
+msgstr "نیزه‌دار شاخک‌دار"
 
 #: include/objects.h:339
 msgctxt "object name"
 msgid "bec de corbin"
-msgstr ""
+msgstr "بک دو کوربن"
 
 #: include/objects.h:339
 msgctxt "object appearance"
 msgid "beaked polearm"
-msgstr ""
+msgstr "نیزه‌دار منقاری"
 
 #: include/objects.h:345
 msgctxt "object name"
 msgid "dwarvish mattock"
-msgstr ""
+msgstr "کلنگ کوتوله‌ای"
 
 #: include/objects.h:345
 msgctxt "object appearance"
 msgid "broad pick"
-msgstr ""
+msgstr "کلنگ پهن"
 
 #: include/objects.h:348
 msgctxt "object name"
 msgid "lance"
-msgstr ""
+msgstr "نیزهٔ سواره"
 
 #: include/objects.h:355
 msgctxt "object name"
 msgid "mace"
-msgstr ""
+msgstr "گرز"
 
 #: include/objects.h:359
 msgctxt "object name"
 msgid "silver mace"
-msgstr ""
+msgstr "گرز نقره‌ای"
 
 #: include/objects.h:363
 msgctxt "object name"
 msgid "morning star"
-msgstr ""
+msgstr "گرز ستاره‌ای"
 
 #: include/objects.h:367
 msgctxt "object name"
 msgid "war hammer"
-msgstr ""
+msgstr "پتک جنگی"
 
 #: include/objects.h:371
 msgctxt "object name"
 msgid "club"
-msgstr ""
+msgstr "چماق"
 
 #: include/objects.h:374
 msgctxt "object name"
 msgid "rubber hose"
-msgstr ""
+msgstr "شلنگ لاستیکی"
 
 #: include/objects.h:377
 msgctxt "object name"
 msgid "quarterstaff"
-msgstr ""
+msgstr "چوبدست بلند"
 
 #: include/objects.h:377
 msgctxt "object appearance"
 msgid "staff"
-msgstr ""
+msgstr "عصا"
 
 #: include/objects.h:381
 msgctxt "object name"
 msgid "aklys"
-msgstr ""
+msgstr "آکلیس"
 
 #: include/objects.h:381
 msgctxt "object appearance"
 msgid "thonged club"
-msgstr ""
+msgstr "چماق تسمه‌دار"
 
 #: include/objects.h:384
 msgctxt "object name"
 msgid "flail"
-msgstr ""
+msgstr "خرمن‌کوب"
 
 #: include/objects.h:390
 msgctxt "object name"
 msgid "bullwhip"
-msgstr ""
+msgstr "شلاق"
 
 #: include/objects.h:395
 msgctxt "object name"
 msgid "bow"
-msgstr ""
+msgstr "کمان"
 
 #: include/objects.h:397
 msgctxt "object name"
 msgid "elven bow"
-msgstr ""
+msgstr "کمان اِلفی"
 
 #: include/objects.h:397
 msgctxt "object appearance"
 msgid "runed bow"
-msgstr ""
+msgstr "کمان رون‌نگار"
 
 #: include/objects.h:399
 msgctxt "object name"
 msgid "orcish bow"
-msgstr ""
+msgstr "کمان اورکی"
 
 #: include/objects.h:399
 msgctxt "object appearance"
 msgid "crude bow"
-msgstr ""
+msgstr "کمان زمخت"
 
 #: include/objects.h:401
 msgctxt "object name"
 msgid "yumi"
-msgstr ""
+msgstr "یومی"
 
 #: include/objects.h:401
 msgctxt "object appearance"
 msgid "long bow"
-msgstr ""
+msgstr "کمان بلند"
 
 #: include/objects.h:403
 msgctxt "object name"
 msgid "sling"
-msgstr ""
+msgstr "فلاخن"
 
 #: include/objects.h:405
 msgctxt "object name"
 msgid "crossbow"
-msgstr ""
+msgstr "کمان‌پولادی"
 
 #: include/objects.h:445
 msgctxt "object name"
 msgid "elven leather helm"
-msgstr ""
+msgstr "کلاه‌خود چرمی اِلفی"
 
 #: include/objects.h:445
 msgctxt "object appearance"
 msgid "leather hat"
-msgstr ""
+msgstr "کلاه چرمی"
 
 #: include/objects.h:448
 msgctxt "object name"
 msgid "orcish helm"
-msgstr ""
+msgstr "کلاه‌خود اورکی"
 
 #: include/objects.h:448
 msgctxt "object appearance"
 msgid "iron skull cap"
-msgstr ""
+msgstr "کلاه آهنی"
 
 #: include/objects.h:451
 msgctxt "object name"
 msgid "dwarvish iron helm"
-msgstr ""
+msgstr "کلاه‌خود آهنی کوتوله‌ای"
 
 #: include/objects.h:451
 msgctxt "object appearance"
 msgid "hard hat"
-msgstr ""
+msgstr "کلاه ایمنی"
 
 #: include/objects.h:454
 msgctxt "object name"
 msgid "fedora"
-msgstr ""
+msgstr "کلاه شاپو"
 
 #: include/objects.h:457
 msgctxt "object name"
 msgid "cornuthaum"
-msgstr ""
+msgstr "کلاه جادوگری"
 
 #: include/objects.h:457 include/objects.h:462
 msgctxt "object appearance"
 msgid "conical hat"
-msgstr ""
+msgstr "کلاه مخروطی"
 
 #: include/objects.h:462
 msgctxt "object name"
 msgid "dunce cap"
-msgstr ""
+msgstr "کلاه کودنی"
 
 #: include/objects.h:467
 msgctxt "object name"
 msgid "dented pot"
-msgstr ""
+msgstr "دیگ قُر"
 
 #: include/objects.h:470
 msgctxt "object name"
 msgid "helm of brilliance"
-msgstr ""
+msgstr "کلاه‌خود هوشمندی"
 
 #: include/objects.h:470
 msgctxt "object appearance"
 msgid "crystal helmet"
-msgstr ""
+msgstr "کلاه‌خود بلورین"
 
 #: include/objects.h:476
 msgctxt "object name"
 msgid "helmet"
-msgstr ""
+msgstr "کلاه‌خود"
 
 #: include/objects.h:476
 msgctxt "object appearance"
 msgid "plumed helmet"
-msgstr ""
+msgstr "کلاه‌خود پردار"
 
 #: include/objects.h:479
 msgctxt "object name"
 msgid "helm of caution"
-msgstr ""
+msgstr "کلاه‌خود احتیاط"
 
 #: include/objects.h:479
 msgctxt "object appearance"
 msgid "etched helmet"
-msgstr ""
+msgstr "کلاه‌خود قلم‌زنی‌شده"
 
 #: include/objects.h:482
 msgctxt "object name"
 msgid "helm of opposite alignment"
-msgstr ""
+msgstr "کلاه‌خود گرایش وارونه"
 
 #: include/objects.h:482
 msgctxt "object appearance"
 msgid "crested helmet"
-msgstr ""
+msgstr "کلاه‌خود تاج‌دار"
 
 #: include/objects.h:485
 msgctxt "object name"
 msgid "helm of telepathy"
-msgstr ""
+msgstr "کلاه‌خود ذهن‌خوانی"
 
 #: include/objects.h:485
 msgctxt "object appearance"
 msgid "visored helmet"
-msgstr ""
+msgstr "کلاه‌خود نقاب‌دار"
 
 #: include/objects.h:502
 msgctxt "object name"
 msgid "gray dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای خاکستری"
 
 #: include/objects.h:505
 msgctxt "object name"
 msgid "gold dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای طلایی"
 
 #: include/objects.h:507
 msgctxt "object name"
 msgid "silver dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای نقره‌ای"
 
 #: include/objects.h:510
 msgctxt "object name"
 msgid "shimmering dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای درخشان"
 
 #: include/objects.h:513
 msgctxt "object name"
 msgid "red dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای سرخ"
 
 #: include/objects.h:515
 msgctxt "object name"
 msgid "white dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای سفید"
 
 #: include/objects.h:517
 msgctxt "object name"
 msgid "orange dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای نارنجی"
 
 #: include/objects.h:519
 msgctxt "object name"
 msgid "black dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای سیاه"
 
 #: include/objects.h:521
 msgctxt "object name"
 msgid "blue dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای آبی"
 
 #: include/objects.h:523
 msgctxt "object name"
 msgid "green dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای سبز"
 
 #: include/objects.h:525
 msgctxt "object name"
 msgid "yellow dragon scale mail"
-msgstr ""
+msgstr "زره فلس اژدهای زرد"
 
 #: include/objects.h:530
 msgctxt "object name"
 msgid "gray dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای خاکستری"
 
 #: include/objects.h:532
 msgctxt "object name"
 msgid "gold dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای طلایی"
 
 #: include/objects.h:534
 msgctxt "object name"
 msgid "silver dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای نقره‌ای"
 
 #: include/objects.h:537
 msgctxt "object name"
 msgid "shimmering dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای درخشان"
 
 #: include/objects.h:540
 msgctxt "object name"
 msgid "red dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای سرخ"
 
 #: include/objects.h:542
 msgctxt "object name"
 msgid "white dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای سفید"
 
 #: include/objects.h:544
 msgctxt "object name"
 msgid "orange dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای نارنجی"
 
 #: include/objects.h:546
 msgctxt "object name"
 msgid "black dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای سیاه"
 
 #: include/objects.h:548
 msgctxt "object name"
 msgid "blue dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای آبی"
 
 #: include/objects.h:550
 msgctxt "object name"
 msgid "green dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای سبز"
 
 #: include/objects.h:552
 msgctxt "object name"
 msgid "yellow dragon scales"
-msgstr ""
+msgstr "فلس‌های اژدهای زرد"
 
 #: include/objects.h:556
 msgctxt "object name"
 msgid "plate mail"
-msgstr ""
+msgstr "زره صفحه‌ای"
 
 #: include/objects.h:559
 msgctxt "object name"
 msgid "crystal plate mail"
-msgstr ""
+msgstr "زره صفحه‌ای بلورین"
 
 #: include/objects.h:562
 msgctxt "object name"
 msgid "bronze plate mail"
-msgstr ""
+msgstr "زره صفحه‌ای برنزی"
 
 #: include/objects.h:565
 msgctxt "object name"
 msgid "splint mail"
-msgstr ""
+msgstr "زره ترکه‌ای"
 
 #: include/objects.h:568
 msgctxt "object name"
 msgid "banded mail"
-msgstr ""
+msgstr "زره نواری"
 
 #: include/objects.h:571
 msgctxt "object name"
 msgid "dwarvish mithril-coat"
-msgstr ""
+msgstr "زره میتریل کوتوله‌ای"
 
 #: include/objects.h:574
 msgctxt "object name"
 msgid "elven mithril-coat"
-msgstr ""
+msgstr "زره میتریل اِلفی"
 
 #: include/objects.h:577
 msgctxt "object name"
 msgid "chain mail"
-msgstr ""
+msgstr "زره زنجیری"
 
 #: include/objects.h:580
 msgctxt "object name"
 msgid "orcish chain mail"
-msgstr ""
+msgstr "زره زنجیری اورکی"
 
 #: include/objects.h:580
 msgctxt "object appearance"
 msgid "crude chain mail"
-msgstr ""
+msgstr "زره زنجیری زمخت"
 
 #: include/objects.h:583
 msgctxt "object name"
 msgid "scale mail"
-msgstr ""
+msgstr "زره فلسی"
 
 #: include/objects.h:586
 msgctxt "object name"
 msgid "studded leather armor"
-msgstr ""
+msgstr "زره چرمی گل‌میخ‌دار"
 
 #: include/objects.h:589
 msgctxt "object name"
 msgid "ring mail"
-msgstr ""
+msgstr "زره حلقه‌ای"
 
 #: include/objects.h:592
 msgctxt "object name"
 msgid "orcish ring mail"
-msgstr ""
+msgstr "زره حلقه‌ای اورکی"
 
 #: include/objects.h:592
 msgctxt "object appearance"
 msgid "crude ring mail"
-msgstr ""
+msgstr "زره حلقه‌ای زمخت"
 
 #: include/objects.h:595
 msgctxt "object name"
 msgid "leather armor"
-msgstr ""
+msgstr "زره چرمی"
 
 #: include/objects.h:598
 msgctxt "object name"
 msgid "leather jacket"
-msgstr ""
+msgstr "کاپشن چرمی"
 
 #: include/objects.h:603
 msgctxt "object name"
 msgid "Hawaiian shirt"
-msgstr ""
+msgstr "پیراهن هاوایی"
 
 #: include/objects.h:606
 msgctxt "object name"
 msgid "T-shirt"
-msgstr ""
+msgstr "تی‌شرت"
 
 #: include/objects.h:611
 msgctxt "object name"
 msgid "mummy wrapping"
-msgstr ""
+msgstr "کفن مومیایی"
 
 #: include/objects.h:615
 msgctxt "object name"
 msgid "elven cloak"
-msgstr ""
+msgstr "شنل اِلفی"
 
 #: include/objects.h:615
 msgctxt "object appearance"
 msgid "faded pall"
-msgstr ""
+msgstr "ردای رنگ‌باخته"
 
 #: include/objects.h:617
 msgctxt "object name"
 msgid "orcish cloak"
-msgstr ""
+msgstr "شنل اورکی"
 
 #: include/objects.h:617
 msgctxt "object appearance"
 msgid "coarse mantelet"
-msgstr ""
+msgstr "ردای زبر"
 
 #: include/objects.h:620
 msgctxt "object name"
 msgid "dwarvish cloak"
-msgstr ""
+msgstr "شنل کوتوله‌ای"
 
 #: include/objects.h:620
 msgctxt "object appearance"
 msgid "hooded cloak"
-msgstr ""
+msgstr "شنل کلاه‌دار"
 
 #: include/objects.h:623
 msgctxt "object name"
 msgid "oilskin cloak"
-msgstr ""
+msgstr "شنل مشمعی"
 
 #: include/objects.h:623
 msgctxt "object appearance"
 msgid "slippery cloak"
-msgstr ""
+msgstr "شنل لیز"
 
 #: include/objects.h:626
 msgctxt "object name"
 msgid "robe"
-msgstr ""
+msgstr "ردا"
 
 #: include/objects.h:630
 msgctxt "object name"
 msgid "alchemy smock"
-msgstr ""
+msgstr "روپوش کیمیاگری"
 
 #: include/objects.h:630
 msgctxt "object appearance"
 msgid "apron"
-msgstr ""
+msgstr "پیش‌بند"
 
 #: include/objects.h:633
 msgctxt "object name"
 msgid "leather cloak"
-msgstr ""
+msgstr "شنل چرمی"
 
 #: include/objects.h:637
 msgctxt "object name"
 msgid "cloak of protection"
-msgstr ""
+msgstr "شنل محافظت"
 
 #: include/objects.h:637
 msgctxt "object appearance"
 msgid "tattered cape"
-msgstr ""
+msgstr "شنل ژنده"
 
 #: include/objects.h:641
 msgctxt "object name"
 msgid "cloak of invisibility"
-msgstr ""
+msgstr "شنل نامرئی‌کننده"
 
 #: include/objects.h:641
 msgctxt "object appearance"
 msgid "opera cloak"
-msgstr ""
+msgstr "شنل اپرا"
 
 #: include/objects.h:644
 msgctxt "object name"
 msgid "cloak of magic resistance"
-msgstr ""
+msgstr "شنل پایداری در برابر جادو"
 
 #: include/objects.h:644
 msgctxt "object appearance"
 msgid "ornamental cope"
-msgstr ""
+msgstr "ردای تزئینی"
 
 #: include/objects.h:648
 msgctxt "object name"
 msgid "cloak of displacement"
-msgstr ""
+msgstr "شنل جابه‌جایی"
 
 #: include/objects.h:648
 msgctxt "object appearance"
 msgid "piece of cloth"
-msgstr ""
+msgstr "تکه پارچه"
 
 #: include/objects.h:653
 msgctxt "object name"
 msgid "small shield"
-msgstr ""
+msgstr "سپر کوچک"
 
 #: include/objects.h:653 include/objects.h:656 include/objects.h:659
 msgctxt "object appearance"
 msgid "wooden shield"
-msgstr ""
+msgstr "سپر چوبی"
 
 #: include/objects.h:656
 msgctxt "object name"
 msgid "shield of drain resistance"
-msgstr ""
+msgstr "سپر پایداری در برابر مکش"
 
 #: include/objects.h:659
 msgctxt "object name"
 msgid "shield of shock resistance"
-msgstr ""
+msgstr "سپر پایداری در برابر برق"
 
 #: include/objects.h:662
 msgctxt "object name"
 msgid "elven shield"
-msgstr ""
+msgstr "سپر اِلفی"
 
 #: include/objects.h:662
 msgctxt "object appearance"
 msgid "blue and green shield"
-msgstr ""
+msgstr "سپر آبی و سبز"
 
 #: include/objects.h:665
 msgctxt "object name"
 msgid "Uruk-hai shield"
-msgstr ""
+msgstr "سپر اوروک‌های"
 
 #: include/objects.h:665
 msgctxt "object appearance"
 msgid "white-handed shield"
-msgstr ""
+msgstr "سپر دست‌سفید"
 
 #: include/objects.h:668
 msgctxt "object name"
 msgid "orcish shield"
-msgstr ""
+msgstr "سپر اورکی"
 
 #: include/objects.h:668
 msgctxt "object appearance"
 msgid "red-eyed shield"
-msgstr ""
+msgstr "سپر چشم‌سرخ"
 
 #: include/objects.h:671
 msgctxt "object name"
 msgid "large shield"
-msgstr ""
+msgstr "سپر بزرگ"
 
 #: include/objects.h:674
 msgctxt "object name"
 msgid "dwarvish roundshield"
-msgstr ""
+msgstr "سپر گرد کوتوله‌ای"
 
 #: include/objects.h:674
 msgctxt "object appearance"
 msgid "large round shield"
-msgstr ""
+msgstr "سپر گرد بزرگ"
 
 #: include/objects.h:677
 msgctxt "object name"
 msgid "shield of reflection"
-msgstr ""
+msgstr "سپر بازتاب"
 
 #: include/objects.h:677
 msgctxt "object appearance"
 msgid "polished silver shield"
-msgstr ""
+msgstr "سپر نقره‌ای صیقلی"
 
 #: include/objects.h:686
 msgctxt "object name"
 msgid "leather gloves"
-msgstr ""
+msgstr "دستکش چرمی"
 
 #: include/objects.h:686
 msgctxt "object appearance"
 msgid "old gloves"
-msgstr ""
+msgstr "دستکش کهنه"
 
 #: include/objects.h:689
 msgctxt "object name"
 msgid "gauntlets of fumbling"
-msgstr ""
+msgstr "دستکش‌های دست‌وپاچلفتگی"
 
 #: include/objects.h:689
 msgctxt "object appearance"
 msgid "padded gloves"
-msgstr ""
+msgstr "دستکش لایه‌دار"
 
 #: include/objects.h:692
 msgctxt "object name"
 msgid "gauntlets of power"
-msgstr ""
+msgstr "دستکش‌های قدرت"
 
 #: include/objects.h:692
 msgctxt "object appearance"
 msgid "riding gloves"
-msgstr ""
+msgstr "دستکش سواری"
 
 #: include/objects.h:695
 msgctxt "object name"
 msgid "gauntlets of dexterity"
-msgstr ""
+msgstr "دستکش‌های چابکی"
 
 #: include/objects.h:695
 msgctxt "object appearance"
 msgid "fencing gloves"
-msgstr ""
+msgstr "دستکش شمشیربازی"
 
 #: include/objects.h:700
 msgctxt "object name"
 msgid "low boots"
-msgstr ""
+msgstr "نیم‌چکمه"
 
 #: include/objects.h:700
 msgctxt "object appearance"
 msgid "walking shoes"
-msgstr ""
+msgstr "کفش پیاده‌روی"
 
 #: include/objects.h:702
 msgctxt "object name"
 msgid "iron shoes"
-msgstr ""
+msgstr "کفش آهنی"
 
 #: include/objects.h:702
 msgctxt "object appearance"
 msgid "hard shoes"
-msgstr ""
+msgstr "کفش سخت"
 
 #: include/objects.h:704
 msgctxt "object name"
 msgid "high boots"
-msgstr ""
+msgstr "چکمهٔ ساق‌بلند"
 
 #: include/objects.h:704
 msgctxt "object appearance"
 msgid "jackboots"
-msgstr ""
+msgstr "چکمهٔ نظامی"
 
 #: include/objects.h:707
 msgctxt "object name"
 msgid "speed boots"
-msgstr ""
+msgstr "چکمهٔ سرعت"
 
 #: include/objects.h:707
 msgctxt "object appearance"
 msgid "combat boots"
-msgstr ""
+msgstr "پوتین رزمی"
 
 #: include/objects.h:709
 msgctxt "object name"
 msgid "water walking boots"
-msgstr ""
+msgstr "چکمهٔ آب‌پیمایی"
 
 #: include/objects.h:709
 msgctxt "object appearance"
 msgid "jungle boots"
-msgstr ""
+msgstr "پوتین جنگلی"
 
 #: include/objects.h:712
 msgctxt "object name"
 msgid "jumping boots"
-msgstr ""
+msgstr "چکمهٔ پرش"
 
 #: include/objects.h:712
 msgctxt "object appearance"
 msgid "hiking boots"
-msgstr ""
+msgstr "کفش کوهنوردی"
 
 #: include/objects.h:715
 msgctxt "object name"
 msgid "elven boots"
-msgstr ""
+msgstr "چکمهٔ اِلفی"
 
 #: include/objects.h:715
 msgctxt "object appearance"
 msgid "mud boots"
-msgstr ""
+msgstr "چکمهٔ گِل"
 
 #: include/objects.h:718
 msgctxt "object name"
 msgid "kicking boots"
-msgstr ""
+msgstr "چکمهٔ لگد"
 
 #: include/objects.h:718
 msgctxt "object appearance"
 msgid "buckled boots"
-msgstr ""
+msgstr "چکمهٔ سگک‌دار"
 
 #: include/objects.h:722
 msgctxt "object name"
 msgid "fumble boots"
-msgstr ""
+msgstr "چکمهٔ سکندری"
 
 #: include/objects.h:722
 msgctxt "object appearance"
 msgid "riding boots"
-msgstr ""
+msgstr "چکمهٔ سواری"
 
 #: include/objects.h:725
 msgctxt "object name"
 msgid "levitation boots"
-msgstr ""
+msgstr "چکمهٔ معلق‌ماندن"
 
 #: include/objects.h:725
 msgctxt "object appearance"
 msgid "snow boots"
-msgstr ""
+msgstr "چکمهٔ برفی"
 
 #: include/objects.h:741
 msgctxt "object name"
 msgid "adornment"
-msgstr ""
+msgstr "آراستگی"
 
 #: include/objects.h:741
 msgctxt "object appearance"
 msgid "wooden"
-msgstr ""
+msgstr "چوبی"
 
 #: include/objects.h:743
 msgctxt "object name"
 msgid "gain strength"
-msgstr ""
+msgstr "افزایش قدرت"
 
 #: include/objects.h:743
 msgctxt "object appearance"
 msgid "granite"
-msgstr ""
+msgstr "گرانیتی"
 
 #: include/objects.h:746
 msgctxt "object name"
 msgid "gain constitution"
-msgstr ""
+msgstr "افزایش بنیه"
 
 #: include/objects.h:746
 msgctxt "object appearance"
 msgid "opal"
-msgstr ""
+msgstr "اوپال"
 
 #: include/objects.h:749
 msgctxt "object name"
 msgid "increase accuracy"
-msgstr ""
+msgstr "افزایش دقت"
 
 #: include/objects.h:749
 msgctxt "object appearance"
 msgid "clay"
-msgstr ""
+msgstr "گلی"
 
 #: include/objects.h:752
 msgctxt "object name"
 msgid "increase damage"
-msgstr ""
+msgstr "افزایش آسیب"
 
 #: include/objects.h:752
 msgctxt "object appearance"
 msgid "coral"
-msgstr ""
+msgstr "مرجانی"
 
 #: include/objects.h:755
 msgctxt "object name"
 msgid "protection"
-msgstr ""
+msgstr "محافظت"
 
 #: include/objects.h:755
 msgctxt "object appearance"
 msgid "black onyx"
-msgstr ""
+msgstr "عقیق سیاه"
 
 #: include/objects.h:762
 msgctxt "object name"
 msgid "regeneration"
-msgstr ""
+msgstr "بازسازی"
 
 #: include/objects.h:762
 msgctxt "object appearance"
 msgid "moonstone"
-msgstr ""
+msgstr "سنگ ماه"
 
 #: include/objects.h:765
 msgctxt "object name"
 msgid "searching"
-msgstr ""
+msgstr "جست‌وجو"
 
 #: include/objects.h:765
 msgctxt "object appearance"
 msgid "tiger eye"
-msgstr ""
+msgstr "چشم ببر"
 
 #: include/objects.h:768
 msgctxt "object name"
 msgid "stealth"
-msgstr ""
+msgstr "پنهان‌کاری"
 
 #: include/objects.h:768
 msgctxt "object appearance"
 msgid "jade"
-msgstr ""
+msgstr "یشم"
 
 #: include/objects.h:771
 msgctxt "object name"
 msgid "sustain ability"
-msgstr ""
+msgstr "حفظ توانایی"
 
 #: include/objects.h:771
 msgctxt "object appearance"
 msgid "bronze"
-msgstr ""
+msgstr "برنزی"
 
 #: include/objects.h:774 include/objects.h:1137
 msgctxt "object name"
 msgid "levitation"
-msgstr ""
+msgstr "معلق‌ماندن"
 
 #: include/objects.h:774
 msgctxt "object appearance"
 msgid "agate"
-msgstr ""
+msgstr "عقیق"
 
 #: include/objects.h:777
 msgctxt "object name"
 msgid "hunger"
-msgstr ""
+msgstr "گرسنگی"
 
 #: include/objects.h:777
 msgctxt "object appearance"
 msgid "topaz"
-msgstr ""
+msgstr "توپاز"
 
 #: include/objects.h:780
 msgctxt "object name"
 msgid "aggravate monster"
-msgstr ""
+msgstr "تحریک هیولا"
 
 #: include/objects.h:780
 msgctxt "object appearance"
 msgid "sapphire"
-msgstr ""
+msgstr "یاقوت کبود"
 
 #: include/objects.h:783
 msgctxt "object name"
 msgid "conflict"
-msgstr ""
+msgstr "ستیز"
 
 #: include/objects.h:783 include/objects.h:1125
 msgctxt "object appearance"
 msgid "ruby"
-msgstr ""
+msgstr "یاقوتی"
 
 #: include/objects.h:786
 msgctxt "object name"
 msgid "warning"
-msgstr ""
+msgstr "هشدار"
 
 #: include/objects.h:786
 msgctxt "object appearance"
 msgid "diamond"
-msgstr ""
+msgstr "الماس"
 
 #: include/objects.h:789
 msgctxt "object name"
 msgid "poison resistance"
-msgstr ""
+msgstr "پایداری در برابر زهر"
 
 #: include/objects.h:789
 msgctxt "object appearance"
 msgid "pearl"
-msgstr ""
+msgstr "مروارید"
 
 #: include/objects.h:792
 msgctxt "object name"
 msgid "fire resistance"
-msgstr ""
+msgstr "پایداری در برابر آتش"
 
 #: include/objects.h:792 include/objects.h:1486
 msgctxt "object appearance"
 msgid "iron"
-msgstr ""
+msgstr "آهنی"
 
 #: include/objects.h:795
 msgctxt "object name"
 msgid "cold resistance"
-msgstr ""
+msgstr "پایداری در برابر سرما"
 
 #: include/objects.h:795 include/objects.h:1470
 msgctxt "object appearance"
 msgid "brass"
-msgstr ""
+msgstr "برنجی"
 
 #: include/objects.h:798
 msgctxt "object name"
 msgid "shock resistance"
-msgstr ""
+msgstr "پایداری در برابر برق"
 
 #: include/objects.h:798 include/objects.h:1472
 msgctxt "object appearance"
 msgid "copper"
-msgstr ""
+msgstr "مسی"
 
 #: include/objects.h:801
 msgctxt "object name"
 msgid "free action"
-msgstr ""
+msgstr "آزادی عمل"
 
 #: include/objects.h:801
 msgctxt "object appearance"
 msgid "twisted"
-msgstr ""
+msgstr "پیچ‌خورده"
 
 #: include/objects.h:804
 msgctxt "object name"
 msgid "slow digestion"
-msgstr ""
+msgstr "گوارش کند"
 
 #: include/objects.h:804 include/objects.h:1489
 msgctxt "object appearance"
 msgid "steel"
-msgstr ""
+msgstr "فولادی"
 
 #: include/objects.h:807 include/objects.h:1207 include/objects.h:1478
 msgctxt "object name"
 msgid "teleportation"
-msgstr ""
+msgstr "انتقال آنی"
 
 #: include/objects.h:807 include/objects.h:1474
 msgctxt "object appearance"
 msgid "silver"
-msgstr ""
+msgstr "نقره‌ای"
 
 #: include/objects.h:810
 msgctxt "object name"
 msgid "teleport control"
-msgstr ""
+msgstr "مهار انتقال آنی"
 
 #: include/objects.h:810
 msgctxt "object appearance"
 msgid "gold"
-msgstr ""
+msgstr "طلایی"
 
 #: include/objects.h:813 include/objects.h:1163 include/objects.h:1474
 msgctxt "object name"
 msgid "polymorph"
-msgstr ""
+msgstr "دگرگونی"
 
 #: include/objects.h:813
 msgctxt "object appearance"
 msgid "ivory"
-msgstr ""
+msgstr "عاجی"
 
 #: include/objects.h:816
 msgctxt "object name"
 msgid "polymorph control"
-msgstr ""
+msgstr "مهار دگرگونی"
 
 #: include/objects.h:816 include/objects.h:1133
 msgctxt "object appearance"
 msgid "emerald"
-msgstr ""
+msgstr "زمردی"
 
 #: include/objects.h:819 include/objects.h:1141
 msgctxt "object name"
 msgid "invisibility"
-msgstr ""
+msgstr "نامرئی‌شدن"
 
 #: include/objects.h:819
 msgctxt "object appearance"
 msgid "wire"
-msgstr ""
+msgstr "سیمی"
 
 #: include/objects.h:822 include/objects.h:1143
 msgctxt "object name"
 msgid "see invisible"
-msgstr ""
+msgstr "دیدن نامرئی‌ها"
 
 #: include/objects.h:822
 msgctxt "object appearance"
 msgid "engagement"
-msgstr ""
+msgstr "نامزدی"
 
 #: include/objects.h:825
 msgctxt "object name"
 msgid "protection from shape changers"
-msgstr ""
+msgstr "محافظت در برابر تغییرشکل‌دهندگان"
 
 #: include/objects.h:825
 msgctxt "object appearance"
 msgid "shiny"
-msgstr ""
+msgstr "براق"
 
 #: include/objects.h:835
 msgctxt "object name"
 msgid "amulet of ESP"
-msgstr ""
+msgstr "گردن‌آویز ذهن‌خوانی"
 
 #: include/objects.h:835
 msgctxt "object appearance"
 msgid "circular"
-msgstr ""
+msgstr "دایره‌ای"
 
 #: include/objects.h:838
 msgctxt "object name"
 msgid "amulet of life saving"
-msgstr ""
+msgstr "گردن‌آویز نجات جان"
 
 #: include/objects.h:838
 msgctxt "object appearance"
 msgid "spherical"
-msgstr ""
+msgstr "کروی"
 
 #: include/objects.h:840
 msgctxt "object name"
 msgid "amulet of strangulation"
-msgstr ""
+msgstr "گردن‌آویز خفگی"
 
 #: include/objects.h:840
 msgctxt "object appearance"
 msgid "oval"
-msgstr ""
+msgstr "بیضی"
 
 #: include/objects.h:842
 msgctxt "object name"
 msgid "amulet of restful sleep"
-msgstr ""
+msgstr "گردن‌آویز خواب آرام"
 
 #: include/objects.h:842
 msgctxt "object appearance"
 msgid "triangular"
-msgstr ""
+msgstr "سه‌گوش"
 
 #: include/objects.h:844
 msgctxt "object name"
 msgid "amulet versus poison"
-msgstr ""
+msgstr "گردن‌آویز ضد زهر"
 
 #: include/objects.h:844
 msgctxt "object appearance"
 msgid "pyramidal"
-msgstr ""
+msgstr "هرمی"
 
 #: include/objects.h:846
 msgctxt "object name"
 msgid "amulet of change"
-msgstr ""
+msgstr "گردن‌آویز تغییر"
 
 #: include/objects.h:846
 msgctxt "object appearance"
 msgid "square"
-msgstr ""
+msgstr "مربعی"
 
 #: include/objects.h:848
 msgctxt "object name"
 msgid "amulet of unchanging"
-msgstr ""
+msgstr "گردن‌آویز تغییرناپذیری"
 
 #: include/objects.h:848
 msgctxt "object appearance"
 msgid "concave"
-msgstr ""
+msgstr "کاو"
 
 #: include/objects.h:850
 msgctxt "object name"
 msgid "amulet of reflection"
-msgstr ""
+msgstr "گردن‌آویز بازتاب"
 
 #: include/objects.h:850 include/objects.h:1491
 msgctxt "object appearance"
 msgid "hexagonal"
-msgstr ""
+msgstr "شش‌ضلعی"
 
 #: include/objects.h:852
 msgctxt "object name"
 msgid "amulet of magical breathing"
-msgstr ""
+msgstr "گردن‌آویز تنفس جادویی"
 
 #: include/objects.h:852
 msgctxt "object appearance"
 msgid "octagonal"
-msgstr ""
+msgstr "هشت‌ضلعی"
 
 #: include/objects.h:855
 msgctxt "object name"
 msgid "amulet of guarding"
-msgstr ""
+msgstr "گردن‌آویز نگهبانی"
 
 #: include/objects.h:855
 msgctxt "object appearance"
 msgid "perforated"
-msgstr ""
+msgstr "سوراخ‌دار"
 
 #: include/objects.h:859
 msgctxt "object name"
 msgid "amulet of flying"
-msgstr ""
+msgstr "گردن‌آویز پرواز"
 
 #: include/objects.h:859
 msgctxt "object appearance"
 msgid "cubical"
-msgstr ""
+msgstr "مکعبی"
 
 #: include/objects.h:865
 msgctxt "object name"
 msgid "cheap plastic imitation of the Amulet of Yendor"
-msgstr ""
+msgstr "بدل پلاستیکی ارزان گردن‌آویز یندور"
 
 #: include/objects.h:865 include/objects.h:870
 msgctxt "object appearance"
 msgid "Amulet of Yendor"
-msgstr ""
+msgstr "گردن‌آویز یندور"
 
 #: include/objects.h:870
 msgctxt "object name"
 msgid "Amulet of Yendor"
-msgstr ""
+msgstr "گردن‌آویز یندور"
 
 #: include/objects.h:899
 msgctxt "object name"
 msgid "large box"
-msgstr ""
+msgstr "جعبهٔ بزرگ"
 
 #: include/objects.h:901
 msgctxt "object name"
 msgid "chest"
-msgstr ""
+msgstr "صندوق"
 
 #: include/objects.h:903
 msgctxt "object name"
 msgid "ice box"
-msgstr ""
+msgstr "یخدان"
 
 #: include/objects.h:905
 msgctxt "object name"
 msgid "sack"
-msgstr ""
+msgstr "گونی"
 
 #: include/objects.h:905 include/objects.h:907 include/objects.h:909
 #: include/objects.h:911
 msgctxt "object appearance"
 msgid "bag"
-msgstr ""
+msgstr "کیسه"
 
 #: include/objects.h:907
 msgctxt "object name"
 msgid "oilskin sack"
-msgstr ""
+msgstr "گونی مشمعی"
 
 #: include/objects.h:909
 msgctxt "object name"
 msgid "bag of holding"
-msgstr ""
+msgstr "کیسهٔ بی‌انتها"
 
 #: include/objects.h:911
 msgctxt "object name"
 msgid "bag of tricks"
-msgstr ""
+msgstr "کیسهٔ ترفند"
 
 #: include/objects.h:916
 msgctxt "object name"
 msgid "skeleton key"
-msgstr ""
+msgstr "شاه‌کلید"
 
 #: include/objects.h:916
 msgctxt "object appearance"
 msgid "key"
-msgstr ""
+msgstr "کلید"
 
 #: include/objects.h:918
 msgctxt "object name"
 msgid "lock pick"
-msgstr ""
+msgstr "قفل‌بازکن"
 
 #: include/objects.h:920
 msgctxt "object name"
 msgid "credit card"
-msgstr ""
+msgstr "کارت اعتباری"
 
 #: include/objects.h:923
 msgctxt "object name"
 msgid "tallow candle"
-msgstr ""
+msgstr "شمع پیه‌ای"
 
 #: include/objects.h:923 include/objects.h:925
 msgctxt "object appearance"
 msgid "candle"
-msgstr ""
+msgstr "شمع"
 
 #: include/objects.h:925
 msgctxt "object name"
 msgid "wax candle"
-msgstr ""
+msgstr "شمع مومی"
 
 #: include/objects.h:927
 msgctxt "object name"
 msgid "brass lantern"
-msgstr ""
+msgstr "فانوس برنجی"
 
 #: include/objects.h:929
 msgctxt "object name"
 msgid "oil lamp"
-msgstr ""
+msgstr "چراغ روغنی"
 
 #: include/objects.h:929 include/objects.h:931
 msgctxt "object appearance"
 msgid "lamp"
-msgstr ""
+msgstr "چراغ"
 
 #: include/objects.h:931
 msgctxt "object name"
 msgid "magic lamp"
-msgstr ""
+msgstr "چراغ جادو"
 
 #: include/objects.h:934
 msgctxt "object name"
 msgid "expensive camera"
-msgstr ""
+msgstr "دوربین گران‌قیمت"
 
 #: include/objects.h:936
 msgctxt "object name"
 msgid "mirror"
-msgstr ""
+msgstr "آینه"
 
 #: include/objects.h:936
 msgctxt "object appearance"
 msgid "looking glass"
-msgstr ""
+msgstr "آینهٔ دستی"
 
 #: include/objects.h:938
 msgctxt "object name"
 msgid "crystal ball"
-msgstr ""
+msgstr "گوی بلورین"
 
 #: include/objects.h:938
 msgctxt "object appearance"
 msgid "glass orb"
-msgstr ""
+msgstr "گوی شیشه‌ای"
 
 #: include/objects.h:944
 msgctxt "object name"
 msgid "lenses"
-msgstr ""
+msgstr "عینک"
 
 #: include/objects.h:946
 msgctxt "object name"
 msgid "blindfold"
-msgstr ""
+msgstr "چشم‌بند"
 
 #: include/objects.h:948
 msgctxt "object name"
 msgid "towel"
-msgstr ""
+msgstr "حوله"
 
 #: include/objects.h:953
 msgctxt "object name"
 msgid "saddle"
-msgstr ""
+msgstr "زین"
 
 #: include/objects.h:955
 msgctxt "object name"
 msgid "leash"
-msgstr ""
+msgstr "قلاده"
 
 #: include/objects.h:957
 msgctxt "object name"
 msgid "stethoscope"
-msgstr ""
+msgstr "گوشی پزشکی"
 
 #: include/objects.h:959
 msgctxt "object name"
 msgid "tinning kit"
-msgstr ""
+msgstr "کیت کنسروسازی"
 
 #: include/objects.h:961
 msgctxt "object name"
 msgid "tin opener"
-msgstr ""
+msgstr "دربازکن قوطی"
 
 #: include/objects.h:963
 msgctxt "object name"
 msgid "can of grease"
-msgstr ""
+msgstr "قوطی گریس"
 
 #: include/objects.h:965
 msgctxt "object name"
 msgid "figurine"
-msgstr ""
+msgstr "پیکرک"
 
 #: include/objects.h:968
 msgctxt "object name"
 msgid "magic marker"
-msgstr ""
+msgstr "ماژیک جادویی"
 
 #: include/objects.h:971
 msgctxt "object name"
 msgid "land mine"
-msgstr ""
+msgstr "مین زمینی"
 
 #: include/objects.h:973
 msgctxt "object name"
 msgid "beartrap"
-msgstr ""
+msgstr "تلهٔ خرس"
 
 #: include/objects.h:977
 msgctxt "object name"
 msgid "tin whistle"
-msgstr ""
+msgstr "سوت حلبی"
 
 #: include/objects.h:977 include/objects.h:979
 msgctxt "object appearance"
 msgid "whistle"
-msgstr ""
+msgstr "سوت"
 
 #: include/objects.h:979
 msgctxt "object name"
 msgid "magic whistle"
-msgstr ""
+msgstr "سوت جادویی"
 
 #: include/objects.h:981
 msgctxt "object name"
 msgid "wooden flute"
-msgstr ""
+msgstr "نی چوبی"
 
 #: include/objects.h:981 include/objects.h:983
 msgctxt "object appearance"
 msgid "flute"
-msgstr ""
+msgstr "نی"
 
 #: include/objects.h:983
 msgctxt "object name"
 msgid "magic flute"
-msgstr ""
+msgstr "نی جادویی"
 
 #: include/objects.h:985
 msgctxt "object name"
 msgid "tooled horn"
-msgstr ""
+msgstr "شیپور منبت‌کاری‌شده"
 
 #: include/objects.h:985 include/objects.h:987 include/objects.h:989
 #: include/objects.h:991
 msgctxt "object appearance"
 msgid "horn"
-msgstr ""
+msgstr "شیپور"
 
 #: include/objects.h:987
 msgctxt "object name"
 msgid "frost horn"
-msgstr ""
+msgstr "شیپور یخ"
 
 #: include/objects.h:989
 msgctxt "object name"
 msgid "fire horn"
-msgstr ""
+msgstr "شیپور آتش"
 
 #: include/objects.h:991
 msgctxt "object name"
 msgid "horn of plenty"
-msgstr ""
+msgstr "شاخ فراوانی"
 
 #: include/objects.h:994
 msgctxt "object name"
 msgid "wooden harp"
-msgstr ""
+msgstr "چنگ چوبی"
 
 #: include/objects.h:994 include/objects.h:996
 msgctxt "object appearance"
 msgid "harp"
-msgstr ""
+msgstr "چنگ"
 
 #: include/objects.h:996
 msgctxt "object name"
 msgid "magic harp"
-msgstr ""
+msgstr "چنگ جادویی"
 
 #: include/objects.h:998
 msgctxt "object name"
 msgid "bell"
-msgstr ""
+msgstr "زنگ"
 
 #: include/objects.h:1000
 msgctxt "object name"
 msgid "bugle"
-msgstr ""
+msgstr "شیپور نظامی"
 
 #: include/objects.h:1002
 msgctxt "object name"
 msgid "leather drum"
-msgstr ""
+msgstr "طبل چرمی"
 
 #: include/objects.h:1002 include/objects.h:1004
 msgctxt "object appearance"
 msgid "drum"
-msgstr ""
+msgstr "طبل"
 
 #: include/objects.h:1004
 msgctxt "object name"
 msgid "drum of earthquake"
-msgstr ""
+msgstr "طبل زمین‌لرزه"
 
 #: include/objects.h:1007
 msgctxt "object name"
 msgid "pick-axe"
-msgstr ""
+msgstr "کلنگ"
 
 #: include/objects.h:1010
 msgctxt "object name"
 msgid "grappling hook"
-msgstr ""
+msgstr "قلاب طناب‌دار"
 
 #: include/objects.h:1013
 msgctxt "object name"
 msgid "unicorn horn"
-msgstr ""
+msgstr "شاخ تک‌شاخ"
 
 #: include/objects.h:1021
 msgctxt "object name"
 msgid "Candelabrum of Invocation"
-msgstr ""
+msgstr "شمعدان احضار"
 
 #: include/objects.h:1021
 msgctxt "object appearance"
 msgid "candelabrum"
-msgstr ""
+msgstr "شمعدان"
 
 #: include/objects.h:1025
 msgctxt "object name"
 msgid "Bell of Opening"
-msgstr ""
+msgstr "زنگ گشایش"
 
 #: include/objects.h:1025
 msgctxt "object appearance"
 msgid "silver bell"
-msgstr ""
+msgstr "زنگ نقره‌ای"
 
 #: include/objects.h:1048
 msgctxt "object name"
 msgid "tripe ration"
-msgstr ""
+msgstr "جیرهٔ سیرابی"
 
 # glossary
 #: include/objects.h:1050
@@ -1926,1202 +1926,1202 @@ msgstr "جسد"
 #: include/objects.h:1052
 msgctxt "object name"
 msgid "egg"
-msgstr ""
+msgstr "تخم"
 
 #: include/objects.h:1054
 msgctxt "object name"
 msgid "meatball"
-msgstr ""
+msgstr "کوفته‌قلقلی"
 
 #: include/objects.h:1056
 msgctxt "object name"
 msgid "meat stick"
-msgstr ""
+msgstr "سیخ گوشت"
 
 #: include/objects.h:1059
 msgctxt "object name"
 msgid "enormous meatball"
-msgstr ""
+msgstr "کوفتهٔ غول‌آسا"
 
 #: include/objects.h:1062
 msgctxt "object name"
 msgid "meat ring"
-msgstr ""
+msgstr "حلقهٔ گوشتی"
 
 #: include/objects.h:1067
 msgctxt "object name"
 msgid "glob of gray ooze"
-msgstr ""
+msgstr "لختهٔ لجن خاکستری"
 
 #: include/objects.h:1069
 msgctxt "object name"
 msgid "glob of brown pudding"
-msgstr ""
+msgstr "لختهٔ پودینگ قهوه‌ای"
 
 #: include/objects.h:1071
 msgctxt "object name"
 msgid "glob of green slime"
-msgstr ""
+msgstr "لختهٔ لجن سبز"
 
 #: include/objects.h:1073
 msgctxt "object name"
 msgid "glob of black pudding"
-msgstr ""
+msgstr "لختهٔ پودینگ سیاه"
 
 #: include/objects.h:1077
 msgctxt "object name"
 msgid "kelp frond"
-msgstr ""
+msgstr "برگ جلبک"
 
 #: include/objects.h:1078
 msgctxt "object name"
 msgid "eucalyptus leaf"
-msgstr ""
+msgstr "برگ اکالیپتوس"
 
 #: include/objects.h:1080
 msgctxt "object name"
 msgid "apple"
-msgstr ""
+msgstr "سیب"
 
 #: include/objects.h:1081
 msgctxt "object name"
 msgid "orange"
-msgstr ""
+msgstr "پرتقال"
 
 #: include/objects.h:1082
 msgctxt "object name"
 msgid "pear"
-msgstr ""
+msgstr "گلابی"
 
 #: include/objects.h:1084
 msgctxt "object name"
 msgid "melon"
-msgstr ""
+msgstr "خربزه"
 
 #: include/objects.h:1086
 msgctxt "object name"
 msgid "banana"
-msgstr ""
+msgstr "موز"
 
 #: include/objects.h:1087
 msgctxt "object name"
 msgid "carrot"
-msgstr ""
+msgstr "هویج"
 
 #: include/objects.h:1088
 msgctxt "object name"
 msgid "sprig of wolfsbane"
-msgstr ""
+msgstr "شاخهٔ گل‌گرگ"
 
 #: include/objects.h:1090
 msgctxt "object name"
 msgid "clove of garlic"
-msgstr ""
+msgstr "حبهٔ سیر"
 
 #: include/objects.h:1094
 msgctxt "object name"
 msgid "slime mold"
-msgstr ""
+msgstr "کپک لجنی"
 
 #: include/objects.h:1098
 msgctxt "object name"
 msgid "lump of royal jelly"
-msgstr ""
+msgstr "تکهٔ ژلهٔ شاهانه"
 
 #: include/objects.h:1100
 msgctxt "object name"
 msgid "cream pie"
-msgstr ""
+msgstr "پای خامه‌ای"
 
 #: include/objects.h:1101
 msgctxt "object name"
 msgid "candy bar"
-msgstr ""
+msgstr "شکلات تخته‌ای"
 
 #: include/objects.h:1103
 msgctxt "object name"
 msgid "fortune cookie"
-msgstr ""
+msgstr "کلوچهٔ فال"
 
 #: include/objects.h:1105
 msgctxt "object name"
 msgid "pancake"
-msgstr ""
+msgstr "پنکیک"
 
 #: include/objects.h:1106
 msgctxt "object name"
 msgid "lembas wafer"
-msgstr ""
+msgstr "نان لمباس"
 
 #: include/objects.h:1108
 msgctxt "object name"
 msgid "cram ration"
-msgstr ""
+msgstr "جیرهٔ کرام"
 
 #: include/objects.h:1110
 msgctxt "object name"
 msgid "food ration"
-msgstr ""
+msgstr "جیرهٔ غذا"
 
 #: include/objects.h:1112
 msgctxt "object name"
 msgid "K-ration"
-msgstr ""
+msgstr "جیرهٔ K"
 
 #: include/objects.h:1113
 msgctxt "object name"
 msgid "C-ration"
-msgstr ""
+msgstr "جیرهٔ C"
 
 #: include/objects.h:1117
 msgctxt "object name"
 msgid "tin"
-msgstr ""
+msgstr "قوطی کنسرو"
 
 #: include/objects.h:1125
 msgctxt "object name"
 msgid "gain ability"
-msgstr ""
+msgstr "افزایش توانایی"
 
 #: include/objects.h:1127
 msgctxt "object name"
 msgid "restore ability"
-msgstr ""
+msgstr "بازگرداندن توانایی"
 
 #: include/objects.h:1127
 msgctxt "object appearance"
 msgid "pink"
-msgstr ""
+msgstr "صورتی"
 
 #: include/objects.h:1129
 msgctxt "object name"
 msgid "confusion"
-msgstr ""
+msgstr "گیجی"
 
 #: include/objects.h:1129 include/objects.h:1533 include/objects.h:1567
 #: include/objects.h:1581
 msgctxt "object appearance"
 msgid "orange"
-msgstr ""
+msgstr "نارنجی"
 
 #: include/objects.h:1131
 msgctxt "object name"
 msgid "blindness"
-msgstr ""
+msgstr "کوری"
 
 #: include/objects.h:1131 include/objects.h:1543 include/objects.h:1555
 #: include/objects.h:1583
 msgctxt "object appearance"
 msgid "yellow"
-msgstr ""
+msgstr "زرد"
 
 #: include/objects.h:1133
 msgctxt "object name"
 msgid "paralysis"
-msgstr ""
+msgstr "فلج"
 
 #: include/objects.h:1135
 msgctxt "object name"
 msgid "speed"
-msgstr ""
+msgstr "سرعت"
 
 #: include/objects.h:1135
 msgctxt "object appearance"
 msgid "dark green"
-msgstr ""
+msgstr "سبز تیره"
 
 #: include/objects.h:1137
 msgctxt "object appearance"
 msgid "cyan"
-msgstr ""
+msgstr "فیروزه‌ای"
 
 #: include/objects.h:1139
 msgctxt "object name"
 msgid "hallucination"
-msgstr ""
+msgstr "توهم"
 
 #: include/objects.h:1139
 msgctxt "object appearance"
 msgid "sky blue"
-msgstr ""
+msgstr "آبی آسمانی"
 
 #: include/objects.h:1141
 msgctxt "object appearance"
 msgid "brilliant blue"
-msgstr ""
+msgstr "آبی درخشان"
 
 #: include/objects.h:1143
 msgctxt "object appearance"
 msgid "magenta"
-msgstr ""
+msgstr "سرخابی"
 
 #: include/objects.h:1145
 msgctxt "object name"
 msgid "healing"
-msgstr ""
+msgstr "شفا"
 
 #: include/objects.h:1145
 msgctxt "object appearance"
 msgid "purple-red"
-msgstr ""
+msgstr "ارغوانی"
 
 #: include/objects.h:1147
 msgctxt "object name"
 msgid "extra healing"
-msgstr ""
+msgstr "شفای بیشتر"
 
 #: include/objects.h:1147
 msgctxt "object appearance"
 msgid "puce"
-msgstr ""
+msgstr "بادمجانی"
 
 #: include/objects.h:1149
 msgctxt "object name"
 msgid "gain level"
-msgstr ""
+msgstr "ارتقای سطح"
 
 #: include/objects.h:1149
 msgctxt "object appearance"
 msgid "milky"
-msgstr ""
+msgstr "شیری"
 
 #: include/objects.h:1151 include/objects.h:1454
 msgctxt "object name"
 msgid "enlightenment"
-msgstr ""
+msgstr "روشن‌بینی"
 
 #: include/objects.h:1151
 msgctxt "object appearance"
 msgid "swirly"
-msgstr ""
+msgstr "گردابی"
 
 #: include/objects.h:1153
 msgctxt "object name"
 msgid "monster detection"
-msgstr ""
+msgstr "ردیابی هیولا"
 
 #: include/objects.h:1153
 msgctxt "object appearance"
 msgid "bubbly"
-msgstr ""
+msgstr "حباب‌دار"
 
 #: include/objects.h:1155
 msgctxt "object name"
 msgid "object detection"
-msgstr ""
+msgstr "ردیابی اشیا"
 
 #: include/objects.h:1155
 msgctxt "object appearance"
 msgid "smoky"
-msgstr ""
+msgstr "دودی"
 
 #: include/objects.h:1157
 msgctxt "object name"
 msgid "gain energy"
-msgstr ""
+msgstr "افزایش توان"
 
 #: include/objects.h:1157
 msgctxt "object appearance"
 msgid "cloudy"
-msgstr ""
+msgstr "ابری"
 
 #: include/objects.h:1159
 msgctxt "object name"
 msgid "sleeping"
-msgstr ""
+msgstr "خواب"
 
 #: include/objects.h:1159
 msgctxt "object appearance"
 msgid "effervescent"
-msgstr ""
+msgstr "جوشان"
 
 #: include/objects.h:1161
 msgctxt "object name"
 msgid "full healing"
-msgstr ""
+msgstr "شفای کامل"
 
 #: include/objects.h:1161 include/objects.h:1537 include/objects.h:1551
 #: include/objects.h:1565 include/objects.h:1585
 msgctxt "object appearance"
 msgid "black"
-msgstr ""
+msgstr "سیاه"
 
 #: include/objects.h:1163
 msgctxt "object appearance"
 msgid "golden"
-msgstr ""
+msgstr "زرین"
 
 #: include/objects.h:1165
 msgctxt "object name"
 msgid "booze"
-msgstr ""
+msgstr "مشروب"
 
 #: include/objects.h:1165
 msgctxt "object appearance"
 msgid "brown"
-msgstr ""
+msgstr "قهوه‌ای"
 
 #: include/objects.h:1167
 msgctxt "object name"
 msgid "sickness"
-msgstr ""
+msgstr "بیماری"
 
 #: include/objects.h:1167
 msgctxt "object appearance"
 msgid "fizzy"
-msgstr ""
+msgstr "گازدار"
 
 #: include/objects.h:1169
 msgctxt "object name"
 msgid "fruit juice"
-msgstr ""
+msgstr "آب‌میوه"
 
 #: include/objects.h:1169
 msgctxt "object appearance"
 msgid "dark"
-msgstr ""
+msgstr "تیره"
 
 #: include/objects.h:1171
 msgctxt "object name"
 msgid "acid"
-msgstr ""
+msgstr "اسید"
 
 #: include/objects.h:1171 include/objects.h:1526 include/objects.h:1529
 #: include/objects.h:1553 include/objects.h:1572
 msgctxt "object appearance"
 msgid "white"
-msgstr ""
+msgstr "سفید"
 
 #: include/objects.h:1173
 msgctxt "object name"
 msgid "oil"
-msgstr ""
+msgstr "روغن"
 
 #: include/objects.h:1173
 msgctxt "object appearance"
 msgid "murky"
-msgstr ""
+msgstr "گل‌آلود"
 
 #: include/objects.h:1177
 msgctxt "object name"
 msgid "water"
-msgstr ""
+msgstr "آب"
 
 #: include/objects.h:1177
 msgctxt "object appearance"
 msgid "clear"
-msgstr ""
+msgstr "زلال"
 
 #: include/objects.h:1187
 msgctxt "object name"
 msgid "enchant armor"
-msgstr ""
+msgstr "افسون زره"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1187
 msgctxt "scroll label"
 msgid "ZELGO MER"
-msgstr ""
+msgstr "زلگو مر"
 
 #: include/objects.h:1189
 msgctxt "object name"
 msgid "destroy armor"
-msgstr ""
+msgstr "نابودی زره"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1189
 msgctxt "scroll label"
 msgid "JUYED AWK YACC"
-msgstr ""
+msgstr "جوید آوک یَک"
 
 #: include/objects.h:1191
 msgctxt "object name"
 msgid "confuse monster"
-msgstr ""
+msgstr "گیج‌کردن هیولا"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1191
 msgctxt "scroll label"
 msgid "NR 9"
-msgstr ""
+msgstr "اِن‌آر ۹"
 
 #: include/objects.h:1193
 msgctxt "object name"
 msgid "scare monster"
-msgstr ""
+msgstr "ترساندن هیولا"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1193
 msgctxt "scroll label"
 msgid "XIXAXA XOXAXA XUXAXA"
-msgstr ""
+msgstr "زیزازا زوزازا زوزازا"
 
 #: include/objects.h:1195
 msgctxt "object name"
 msgid "remove curse"
-msgstr ""
+msgstr "رفع نفرین"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1195
 msgctxt "scroll label"
 msgid "PRATYAVAYAH"
-msgstr ""
+msgstr "پراتیاوایاه"
 
 #: include/objects.h:1197
 msgctxt "object name"
 msgid "enchant weapon"
-msgstr ""
+msgstr "افسون سلاح"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1197
 msgctxt "scroll label"
 msgid "DAIYEN FOOELS"
-msgstr ""
+msgstr "دایین فوئلز"
 
 #: include/objects.h:1199 include/objects.h:1456
 msgctxt "object name"
 msgid "create monster"
-msgstr ""
+msgstr "آفرینش هیولا"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1199
 msgctxt "scroll label"
 msgid "LEP GEX VEN ZEA"
-msgstr ""
+msgstr "لپ گکس ون زئا"
 
 #: include/objects.h:1201
 msgctxt "object name"
 msgid "taming"
-msgstr ""
+msgstr "رام‌کردن"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1201
 msgctxt "scroll label"
 msgid "PRIRUTSENIE"
-msgstr ""
+msgstr "پریروتسنیه"
 
 #: include/objects.h:1203
 msgctxt "object name"
 msgid "genocide"
-msgstr ""
+msgstr "نسل‌کشی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1203
 msgctxt "scroll label"
 msgid "ELBIB YLOH"
-msgstr ""
+msgstr "اِلبیب یلوه"
 
 #: include/objects.h:1205 include/objects.h:1449
 msgctxt "object name"
 msgid "light"
-msgstr ""
+msgstr "نور"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1205
 msgctxt "scroll label"
 msgid "VERR YED HORRE"
-msgstr ""
+msgstr "ور یِد هوره"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1207
 msgctxt "scroll label"
 msgid "VENZAR BORGAVVE"
-msgstr ""
+msgstr "ونزار بورگاوه"
 
 #: include/objects.h:1209
 msgctxt "object name"
 msgid "gold detection"
-msgstr ""
+msgstr "ردیابی طلا"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1209
 msgctxt "scroll label"
 msgid "THARR"
-msgstr ""
+msgstr "تار"
 
 #: include/objects.h:1211
 msgctxt "object name"
 msgid "food detection"
-msgstr ""
+msgstr "ردیابی غذا"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1211
 msgctxt "scroll label"
 msgid "YUM YUM"
-msgstr ""
+msgstr "ملچ ملوچ"
 
 #: include/objects.h:1213
 msgctxt "object name"
 msgid "identify"
-msgstr ""
+msgstr "شناسایی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1213
 msgctxt "scroll label"
 msgid "KERNOD WEL"
-msgstr ""
+msgstr "کرنود وِل"
 
 #: include/objects.h:1215
 msgctxt "object name"
 msgid "magic mapping"
-msgstr ""
+msgstr "نقشه‌برداری جادویی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1215
 msgctxt "scroll label"
 msgid "ELAM EBOW"
-msgstr ""
+msgstr "اِلام ایبو"
 
 #: include/objects.h:1217
 msgctxt "object name"
 msgid "amnesia"
-msgstr ""
+msgstr "فراموشی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1217
 msgctxt "scroll label"
 msgid "DUAM XNAHT"
-msgstr ""
+msgstr "دوآم زنات"
 
 #: include/objects.h:1219 include/objects.h:1491
 msgctxt "object name"
 msgid "fire"
-msgstr ""
+msgstr "آتش"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1219
 msgctxt "scroll label"
 msgid "ANDOVA BEGARIN"
-msgstr ""
+msgstr "آندووا بگارین"
 
 #: include/objects.h:1221
 msgctxt "object name"
 msgid "earth"
-msgstr ""
+msgstr "خاک"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1221
 msgctxt "scroll label"
 msgid "KIRJE"
-msgstr ""
+msgstr "کیریه"
 
 #: include/objects.h:1223
 msgctxt "object name"
 msgid "punishment"
-msgstr ""
+msgstr "مجازات"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1223
 msgctxt "scroll label"
 msgid "VE FORBRYDERNE"
-msgstr ""
+msgstr "وه فوربریدرنه"
 
 #: include/objects.h:1225
 msgctxt "object name"
 msgid "charging"
-msgstr ""
+msgstr "شارژ"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1225
 msgctxt "scroll label"
 msgid "HACKEM MUCHE"
-msgstr ""
+msgstr "هکم موخه"
 
 #: include/objects.h:1227
 msgctxt "object name"
 msgid "stinking cloud"
-msgstr ""
+msgstr "ابر بدبو"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1227
 msgctxt "scroll label"
 msgid "VELOX NEB"
-msgstr ""
+msgstr "ولوکس نب"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1237
 msgctxt "scroll label"
 msgid "FOOBIE BLETCH"
-msgstr ""
+msgstr "فوبی بلچ"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1238
 msgctxt "scroll label"
 msgid "TEMOV"
-msgstr ""
+msgstr "تموو"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1239
 msgctxt "scroll label"
 msgid "GARVEN DEH"
-msgstr ""
+msgstr "گاروِن دِه"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1240
 msgctxt "scroll label"
 msgid "READ ME"
-msgstr ""
+msgstr "مرا بخوان"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1241
 msgctxt "scroll label"
 msgid "ETAOIN SHRDLU"
-msgstr ""
+msgstr "اِتائوین شِردلو"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1242
 msgctxt "scroll label"
 msgid "LOREM IPSUM"
-msgstr ""
+msgstr "لورم ایپسوم"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1243
 msgctxt "scroll label"
 msgid "FNORD"
-msgstr ""
+msgstr "فنورد"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1244
 msgctxt "scroll label"
 msgid "KO BATE"
-msgstr ""
+msgstr "کو باته"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1245
 msgctxt "scroll label"
 msgid "ABRA KA DABRA"
-msgstr ""
+msgstr "اجی مجی لاترجی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1246
 msgctxt "scroll label"
 msgid "ASHPD SODALG"
-msgstr ""
+msgstr "اَشپد سودالگ"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1247
 msgctxt "scroll label"
 msgid "ZLORFIK"
-msgstr ""
+msgstr "زلورفیک"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1248
 msgctxt "scroll label"
 msgid "GNIK SISI VLE"
-msgstr ""
+msgstr "گنیک سیسی وله"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1249
 msgctxt "scroll label"
 msgid "HAPAX LEGOMENON"
-msgstr ""
+msgstr "هاپاکس لگومنون"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1250
 msgctxt "scroll label"
 msgid "EIRIS SAZUN IDISI"
-msgstr ""
+msgstr "ایریس سازون ایدیسی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1251
 msgctxt "scroll label"
 msgid "PHOL ENDE WODAN"
-msgstr ""
+msgstr "فول انده وودان"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1252
 msgctxt "scroll label"
 msgid "GHOTI"
-msgstr ""
+msgstr "گوتی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1254
 msgctxt "scroll label"
 msgid "MAPIRO MAHAMA DIROMAT"
-msgstr ""
+msgstr "ماپیرو ماهاما دیرومات"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1255
 msgctxt "scroll label"
 msgid "VAS CORP BET MANI"
-msgstr ""
+msgstr "واس کورپ بت مانی"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1256
 msgctxt "scroll label"
 msgid "XOR OTA"
-msgstr ""
+msgstr "زور اوتا"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1257
 msgctxt "scroll label"
 msgid "STRC PRST SKRZ KRK"
-msgstr ""
+msgstr "استرچ پرست اسکرز کرک"
 
 #: include/objects.h:1263
 msgctxt "object name"
 msgid "mail"
-msgstr ""
+msgstr "نامه"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1263
 msgctxt "scroll label"
 msgid "stamped"
-msgstr ""
+msgstr "تمبرخورده"
 
 #: include/objects.h:1265
 msgctxt "object name"
 msgid "blank paper"
-msgstr ""
+msgstr "کاغذ سفید"
 
 #. scroll labels are nonsense words; transliterate, do not translate
 #: include/objects.h:1265
 msgctxt "scroll label"
 msgid "unlabeled"
-msgstr ""
+msgstr "بی‌برچسب"
 
 #: include/objects.h:1433
 msgctxt "object name"
 msgid "novel"
-msgstr ""
+msgstr "رمان"
 
 #: include/objects.h:1433
 msgctxt "object appearance"
 msgid "paperback"
-msgstr ""
+msgstr "جلد شومیز"
 
 #: include/objects.h:1438
 msgctxt "object name"
 msgid "Book of the Dead"
-msgstr ""
+msgstr "کتاب مردگان"
 
 #: include/objects.h:1438
 msgctxt "object appearance"
 msgid "papyrus"
-msgstr ""
+msgstr "پاپیروس"
 
 #: include/objects.h:1449
 msgctxt "object appearance"
 msgid "glass"
-msgstr ""
+msgstr "شیشه‌ای"
 
 #: include/objects.h:1451
 msgctxt "object name"
 msgid "secret door detection"
-msgstr ""
+msgstr "ردیابی در مخفی"
 
 #: include/objects.h:1451
 msgctxt "object appearance"
 msgid "balsa"
-msgstr ""
+msgstr "بالسا"
 
 #: include/objects.h:1454
 msgctxt "object appearance"
 msgid "crystal"
-msgstr ""
+msgstr "بلورین"
 
 #: include/objects.h:1456
 msgctxt "object appearance"
 msgid "maple"
-msgstr ""
+msgstr "افرا"
 
 #: include/objects.h:1458
 msgctxt "object name"
 msgid "wishing"
-msgstr ""
+msgstr "آرزو"
 
 #: include/objects.h:1458
 msgctxt "object appearance"
 msgid "pine"
-msgstr ""
+msgstr "کاج"
 
 #: include/objects.h:1460
 msgctxt "object name"
 msgid "stasis"
-msgstr ""
+msgstr "ایستایی"
 
 #: include/objects.h:1460
 msgctxt "object appearance"
 msgid "redwood"
-msgstr ""
+msgstr "سرخ‌چوب"
 
 #: include/objects.h:1462
 msgctxt "object name"
 msgid "nothing"
-msgstr ""
+msgstr "هیچ"
 
 #: include/objects.h:1462
 msgctxt "object appearance"
 msgid "oak"
-msgstr ""
+msgstr "بلوط"
 
 #: include/objects.h:1464
 msgctxt "object name"
 msgid "striking"
-msgstr ""
+msgstr "ضربه"
 
 #: include/objects.h:1464
 msgctxt "object appearance"
 msgid "ebony"
-msgstr ""
+msgstr "آبنوس"
 
 #: include/objects.h:1466
 msgctxt "object name"
 msgid "make invisible"
-msgstr ""
+msgstr "نامرئی‌سازی"
 
 #: include/objects.h:1466
 msgctxt "object appearance"
 msgid "marble"
-msgstr ""
+msgstr "مرمرین"
 
 #: include/objects.h:1468
 msgctxt "object name"
 msgid "slow monster"
-msgstr ""
+msgstr "کندکردن هیولا"
 
 #: include/objects.h:1468
 msgctxt "object appearance"
 msgid "tin"
-msgstr ""
+msgstr "حلبی"
 
 #: include/objects.h:1470
 msgctxt "object name"
 msgid "speed monster"
-msgstr ""
+msgstr "تندکردن هیولا"
 
 #: include/objects.h:1472
 msgctxt "object name"
 msgid "undead turning"
-msgstr ""
+msgstr "راندن نامردگان"
 
 #: include/objects.h:1476
 msgctxt "object name"
 msgid "cancellation"
-msgstr ""
+msgstr "ابطال"
 
 #: include/objects.h:1476
 msgctxt "object appearance"
 msgid "platinum"
-msgstr ""
+msgstr "پلاتینی"
 
 #: include/objects.h:1478
 msgctxt "object appearance"
 msgid "iridium"
-msgstr ""
+msgstr "ایریدیومی"
 
 #: include/objects.h:1480
 msgctxt "object name"
 msgid "opening"
-msgstr ""
+msgstr "گشودن"
 
 #: include/objects.h:1480
 msgctxt "object appearance"
 msgid "zinc"
-msgstr ""
+msgstr "رویی"
 
 #: include/objects.h:1482
 msgctxt "object name"
 msgid "locking"
-msgstr ""
+msgstr "قفل‌کردن"
 
 #: include/objects.h:1482
 msgctxt "object appearance"
 msgid "aluminum"
-msgstr ""
+msgstr "آلومینیومی"
 
 #: include/objects.h:1484
 msgctxt "object name"
 msgid "probing"
-msgstr ""
+msgstr "کاوش"
 
 #: include/objects.h:1484
 msgctxt "object appearance"
 msgid "uranium"
-msgstr ""
+msgstr "اورانیومی"
 
 #: include/objects.h:1486
 msgctxt "object name"
 msgid "digging"
-msgstr ""
+msgstr "حفاری"
 
 #: include/objects.h:1489
 msgctxt "object name"
 msgid "magic missile"
-msgstr ""
+msgstr "موشک جادویی"
 
 #: include/objects.h:1493
 msgctxt "object name"
 msgid "cold"
-msgstr ""
+msgstr "سرما"
 
 #: include/objects.h:1493
 msgctxt "object appearance"
 msgid "short"
-msgstr ""
+msgstr "کوتاه"
 
 #: include/objects.h:1495
 msgctxt "object name"
 msgid "sleep"
-msgstr ""
+msgstr "خواب"
 
 #: include/objects.h:1495
 msgctxt "object appearance"
 msgid "runed"
-msgstr ""
+msgstr "رون‌نگار"
 
 #: include/objects.h:1497
 msgctxt "object name"
 msgid "death"
-msgstr ""
+msgstr "مرگ"
 
 #: include/objects.h:1497
 msgctxt "object appearance"
 msgid "long"
-msgstr ""
+msgstr "بلند"
 
 #: include/objects.h:1499
 msgctxt "object name"
 msgid "lightning"
-msgstr ""
+msgstr "آذرخش"
 
 #: include/objects.h:1499
 msgctxt "object appearance"
 msgid "curved"
-msgstr ""
+msgstr "خمیده"
 
 #: include/objects.h:1502
 msgctxt "object appearance"
 msgid "forked"
-msgstr ""
+msgstr "دوشاخه"
 
 #: include/objects.h:1503
 msgctxt "object appearance"
 msgid "spiked"
-msgstr ""
+msgstr "میخ‌دار"
 
 #: include/objects.h:1504
 msgctxt "object appearance"
 msgid "jeweled"
-msgstr ""
+msgstr "جواهرنشان"
 
 #: include/objects.h:1512
 msgctxt "object name"
 msgid "gold piece"
-msgstr ""
+msgstr "سکهٔ طلا"
 
 #: include/objects.h:1526
 msgctxt "object name"
 msgid "dilithium crystal"
-msgstr ""
+msgstr "بلور دیلیتیوم"
 
 #: include/objects.h:1529
 msgctxt "object name"
 msgid "diamond"
-msgstr ""
+msgstr "الماس"
 
 #: include/objects.h:1531
 msgctxt "object name"
 msgid "ruby"
-msgstr ""
+msgstr "یاقوت"
 
 #: include/objects.h:1531 include/objects.h:1557 include/objects.h:1561
 #: include/objects.h:1577
 msgctxt "object appearance"
 msgid "red"
-msgstr ""
+msgstr "سرخ"
 
 #: include/objects.h:1533
 msgctxt "object name"
 msgid "jacinth"
-msgstr ""
+msgstr "یاقوت زرد"
 
 #: include/objects.h:1535
 msgctxt "object name"
 msgid "sapphire"
-msgstr ""
+msgstr "یاقوت کبود"
 
 #: include/objects.h:1535 include/objects.h:1575
 msgctxt "object appearance"
 msgid "blue"
-msgstr ""
+msgstr "آبی"
 
 #: include/objects.h:1537
 msgctxt "object name"
 msgid "black opal"
-msgstr ""
+msgstr "اوپال سیاه"
 
 #: include/objects.h:1539
 msgctxt "object name"
 msgid "emerald"
-msgstr ""
+msgstr "زمرد"
 
 #: include/objects.h:1539 include/objects.h:1541 include/objects.h:1545
 #: include/objects.h:1569 include/objects.h:1587
 msgctxt "object appearance"
 msgid "green"
-msgstr ""
+msgstr "سبز"
 
 #: include/objects.h:1541
 msgctxt "object name"
 msgid "turquoise"
-msgstr ""
+msgstr "فیروزه"
 
 #: include/objects.h:1543
 msgctxt "object name"
 msgid "citrine"
-msgstr ""
+msgstr "سیترین"
 
 #: include/objects.h:1545
 msgctxt "object name"
 msgid "aquamarine"
-msgstr ""
+msgstr "زبرجد آبی"
 
 #: include/objects.h:1547
 msgctxt "object name"
 msgid "amber"
-msgstr ""
+msgstr "کهربا"
 
 #: include/objects.h:1547 include/objects.h:1549 include/objects.h:1579
 msgctxt "object appearance"
 msgid "yellowish brown"
-msgstr ""
+msgstr "قهوه‌ای مایل به زرد"
 
 #: include/objects.h:1549
 msgctxt "object name"
 msgid "topaz"
-msgstr ""
+msgstr "توپاز"
 
 #: include/objects.h:1551
 msgctxt "object name"
 msgid "jet"
-msgstr ""
+msgstr "شبق"
 
 #: include/objects.h:1553
 msgctxt "object name"
 msgid "opal"
-msgstr ""
+msgstr "اوپال"
 
 #: include/objects.h:1555
 msgctxt "object name"
 msgid "chrysoberyl"
-msgstr ""
+msgstr "کریزوبریل"
 
 #: include/objects.h:1557
 msgctxt "object name"
 msgid "garnet"
-msgstr ""
+msgstr "لعل"
 
 #: include/objects.h:1559
 msgctxt "object name"
 msgid "amethyst"
-msgstr ""
+msgstr "یاقوت ارغوانی"
 
 #: include/objects.h:1559 include/objects.h:1563 include/objects.h:1589
 msgctxt "object appearance"
 msgid "violet"
-msgstr ""
+msgstr "بنفش"
 
 #: include/objects.h:1561
 msgctxt "object name"
 msgid "jasper"
-msgstr ""
+msgstr "یشب"
 
 #: include/objects.h:1563
 msgctxt "object name"
 msgid "fluorite"
-msgstr ""
+msgstr "فلوئوریت"
 
 #: include/objects.h:1565
 msgctxt "object name"
 msgid "obsidian"
-msgstr ""
+msgstr "سنگ آتشفشانی"
 
 #: include/objects.h:1567
 msgctxt "object name"
 msgid "agate"
-msgstr ""
+msgstr "عقیق"
 
 #: include/objects.h:1569
 msgctxt "object name"
 msgid "jade"
-msgstr ""
+msgstr "یشم"
 
 #: include/objects.h:1572
 msgctxt "object name"
 msgid "worthless piece of white glass"
-msgstr ""
+msgstr "تکه شیشهٔ سفید بی‌ارزش"
 
 #: include/objects.h:1575
 msgctxt "object name"
 msgid "worthless piece of blue glass"
-msgstr ""
+msgstr "تکه شیشهٔ آبی بی‌ارزش"
 
 #: include/objects.h:1577
 msgctxt "object name"
 msgid "worthless piece of red glass"
-msgstr ""
+msgstr "تکه شیشهٔ سرخ بی‌ارزش"
 
 #: include/objects.h:1579
 msgctxt "object name"
 msgid "worthless piece of yellowish brown glass"
-msgstr ""
+msgstr "تکه شیشهٔ قهوه‌ای مایل به زرد بی‌ارزش"
 
 #: include/objects.h:1581
 msgctxt "object name"
 msgid "worthless piece of orange glass"
-msgstr ""
+msgstr "تکه شیشهٔ نارنجی بی‌ارزش"
 
 #: include/objects.h:1583
 msgctxt "object name"
 msgid "worthless piece of yellow glass"
-msgstr ""
+msgstr "تکه شیشهٔ زرد بی‌ارزش"
 
 #: include/objects.h:1585
 msgctxt "object name"
 msgid "worthless piece of black glass"
-msgstr ""
+msgstr "تکه شیشهٔ سیاه بی‌ارزش"
 
 #: include/objects.h:1587
 msgctxt "object name"
 msgid "worthless piece of green glass"
-msgstr ""
+msgstr "تکه شیشهٔ سبز بی‌ارزش"
 
 #: include/objects.h:1589
 msgctxt "object name"
 msgid "worthless piece of violet glass"
-msgstr ""
+msgstr "تکه شیشهٔ بنفش بی‌ارزش"
 
 #: include/objects.h:1598
 msgctxt "object name"
 msgid "luckstone"
-msgstr ""
+msgstr "سنگ بخت"
 
 #: include/objects.h:1598 include/objects.h:1600 include/objects.h:1602
 #: include/objects.h:1604
 msgctxt "object appearance"
 msgid "gray"
-msgstr ""
+msgstr "خاکستری"
 
 #: include/objects.h:1600
 msgctxt "object name"
 msgid "loadstone"
-msgstr ""
+msgstr "سنگ گران‌بار"
 
 #: include/objects.h:1602
 msgctxt "object name"
 msgid "touchstone"
-msgstr ""
+msgstr "سنگ محک"
 
 #: include/objects.h:1604
 msgctxt "object name"
 msgid "flint"
-msgstr ""
+msgstr "چخماق"
 
 #: include/objects.h:1606
 msgctxt "object name"
 msgid "rock"
-msgstr ""
+msgstr "سنگ"
 
 # glossary
 #: include/objects.h:1617
@@ -3132,199 +3132,199 @@ msgstr "تخته‌سنگ"
 #: include/objects.h:1620
 msgctxt "object name"
 msgid "statue"
-msgstr ""
+msgstr "تندیس"
 
 #: include/objects.h:1624
 msgctxt "object name"
 msgid "heavy iron ball"
-msgstr ""
+msgstr "گوی آهنی سنگین"
 
 #: include/objects.h:1629
 msgctxt "object name"
 msgid "iron chain"
-msgstr ""
+msgstr "زنجیر آهنی"
 
 #: include/objects.h:1637
 msgctxt "object name"
 msgid "splash of blinding venom"
-msgstr ""
+msgstr "پاشهٔ زهر کورکننده"
 
 #: include/objects.h:1637 include/objects.h:1640
 msgctxt "object appearance"
 msgid "splash of venom"
-msgstr ""
+msgstr "پاشهٔ زهر"
 
 #: include/objects.h:1640
 msgctxt "object name"
 msgid "splash of acid venom"
-msgstr ""
+msgstr "پاشهٔ زهر اسیدی"
 
 #: include/artilist.h:85
 msgctxt "artifact name"
 msgid "Excalibur"
-msgstr ""
+msgstr "اکسکالیبر"
 
 #: include/artilist.h:93
 msgctxt "artifact name"
 msgid "Stormbringer"
-msgstr ""
+msgstr "توفان‌آور"
 
 #: include/artilist.h:109
 msgctxt "artifact name"
 msgid "Mjollnir"
-msgstr ""
+msgstr "میولنیر"
 
 #: include/artilist.h:114
 msgctxt "artifact name"
 msgid "Cleaver"
-msgstr ""
+msgstr "ساطور"
 
 #: include/artilist.h:123
 msgctxt "artifact name"
 msgid "Grimtooth"
-msgstr ""
+msgstr "دندان‌شوم"
 
 #: include/artilist.h:134
 msgctxt "artifact name"
 msgid "Orcrist"
-msgstr ""
+msgstr "اورکریست"
 
 #: include/artilist.h:138
 msgctxt "artifact name"
 msgid "Sting"
-msgstr ""
+msgstr "نیش"
 
 #: include/artilist.h:145
 msgctxt "artifact name"
 msgid "Magicbane"
-msgstr ""
+msgstr "جادوشکن"
 
 #: include/artilist.h:149
 msgctxt "artifact name"
 msgid "Frost Brand"
-msgstr ""
+msgstr "تیغ یخ"
 
 #: include/artilist.h:153
 msgctxt "artifact name"
 msgid "Fire Brand"
-msgstr ""
+msgstr "تیغ آتش"
 
 #: include/artilist.h:157
 msgctxt "artifact name"
 msgid "Dragonbane"
-msgstr ""
+msgstr "اژدهاکُش"
 
 #: include/artilist.h:162
 msgctxt "artifact name"
 msgid "Demonbane"
-msgstr ""
+msgstr "دیوکُش"
 
 #: include/artilist.h:166
 msgctxt "artifact name"
 msgid "Werebane"
-msgstr ""
+msgstr "گرگینه‌کُش"
 
 #: include/artilist.h:170
 msgctxt "artifact name"
 msgid "Grayswandir"
-msgstr ""
+msgstr "گری‌سواندیر"
 
 #: include/artilist.h:174
 msgctxt "artifact name"
 msgid "Giantslayer"
-msgstr ""
+msgstr "غول‌کُش"
 
 #: include/artilist.h:178
 msgctxt "artifact name"
 msgid "Ogresmasher"
-msgstr ""
+msgstr "اوگرشکن"
 
 #: include/artilist.h:182
 msgctxt "artifact name"
 msgid "Trollsbane"
-msgstr ""
+msgstr "ترول‌کُش"
 
 #: include/artilist.h:191
 msgctxt "artifact name"
 msgid "Vorpal Blade"
-msgstr ""
+msgstr "تیغ وُرپال"
 
 #: include/artilist.h:203
 msgctxt "artifact name"
 msgid "Snickersnee"
-msgstr ""
+msgstr "اسنیکرسنی"
 
 #: include/artilist.h:209
 msgctxt "artifact name"
 msgid "Sunsword"
-msgstr ""
+msgstr "شمشیر خورشید"
 
 #: include/artilist.h:219
 msgctxt "artifact name"
 msgid "The Orb of Detection"
-msgstr ""
+msgstr "گوی ردیابی"
 
 #: include/artilist.h:225
 msgctxt "artifact name"
 msgid "The Heart of Ahriman"
-msgstr ""
+msgstr "دل اهریمن"
 
 #: include/artilist.h:232
 msgctxt "artifact name"
 msgid "The Sceptre of Might"
-msgstr ""
+msgstr "عصای شاهی توانمندی"
 
 #: include/artilist.h:241
 msgctxt "artifact name"
 msgid "The Palantir of Westernesse"
-msgstr ""
+msgstr "پالانتیر وسترنسه"
 
 #: include/artilist.h:248
 msgctxt "artifact name"
 msgid "The Staff of Aesculapius"
-msgstr ""
+msgstr "عصای اسکولاپیوس"
 
 #: include/artilist.h:255
 msgctxt "artifact name"
 msgid "The Magic Mirror of Merlin"
-msgstr ""
+msgstr "آینهٔ جادویی مرلین"
 
 #: include/artilist.h:260
 msgctxt "artifact name"
 msgid "The Eyes of the Overworld"
-msgstr ""
+msgstr "چشمان جهان برین"
 
 #: include/artilist.h:265
 msgctxt "artifact name"
 msgid "The Mitre of Holiness"
-msgstr ""
+msgstr "تاج قدیسی"
 
 #: include/artilist.h:271
 msgctxt "artifact name"
 msgid "The Longbow of Diana"
-msgstr ""
+msgstr "کمان بلند دیانا"
 
 #: include/artilist.h:279
 msgctxt "artifact name"
 msgid "The Master Key of Thievery"
-msgstr ""
+msgstr "شاه‌کلید دزدی"
 
 #: include/artilist.h:285
 msgctxt "artifact name"
 msgid "The Tsurugi of Muramasa"
-msgstr ""
+msgstr "تسوروگی موراماسا"
 
 #: include/artilist.h:291
 msgctxt "artifact name"
 msgid "The Platinum Yendorian Express Card"
-msgstr ""
+msgstr "کارت پلاتینی اکسپرس یندوری"
 
 #: include/artilist.h:297
 msgctxt "artifact name"
 msgid "The Orb of Fate"
-msgstr ""
+msgstr "گوی سرنوشت"
 
 #: include/artilist.h:303
 msgctxt "artifact name"
 msgid "The Eye of the Aethiopica"
-msgstr ""
+msgstr "چشم اتیوپیکا"
