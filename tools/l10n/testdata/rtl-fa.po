@@ -1,0 +1,63 @@
+# Test catalog for the Windows GUI RTL selftest (NETHACKW_RTL_SELFTEST, see
+# win/win32/mhselftest.c).  Real Persian translations of a handful of
+# strings: the welcome message, prompts, a menu, mixed Persian/Latin/number
+# lines and words with ZWNJ (U+200C).  Not part of the shipped catalog.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+
+#, c-format
+msgid "%s %s, welcome to NetHack!  You are a%s."
+msgstr "%s %s، به نت‌هک خوش آمدی! تو یک%s هستی."
+
+#, c-format
+msgid "You see here %d gold pieces and a scroll labeled %s."
+msgstr "اینجا %d سکهٔ طلا و طوماری با برچسب %s می‌بینی."
+
+#, c-format
+msgid "Press %s to continue, or %s for help."
+msgstr "برای ادامه %s را بزن، یا برای راهنما %s را."
+
+#, c-format
+msgid "Saved to %s."
+msgstr "در %s ذخیره شد."
+
+msgid "Do you want to keep the save file?"
+msgstr "آیا می‌خواهید فایل ذخیره را نگه دارید؟"
+
+msgid "Really attack the guard?"
+msgstr "واقعاً به نگهبان حمله می‌کنی؟"
+
+msgid "What do you want to name this dagger?"
+msgstr "می‌خواهید این خنجر را چه بنامید؟"
+
+msgid "--More--"
+msgstr "--بیشتر--"
+
+msgid "Weapons"
+msgstr "سلاح‌ها"
+
+msgid "What do you want to wield?"
+msgstr "چه چیزی را می‌خواهید به دست بگیرید؟"
+
+msgid "a +1 long sword (weapon in hand)"
+msgstr "یک شمشیر بلند +1 (در دست)"
+
+msgid "an uncursed dagger"
+msgstr "یک خنجر نفرین‌نشده"
+
+msgid "2 daggers (alternate weapon; not wielded)"
+msgstr "2 خنجر (سلاح جایگزین؛ در دست نیست)"
+
+msgid "NetHack-FA rendering test"
+msgstr "آزمون نمایش نت‌هک فارسی"
+
+msgid "This line is Persian; the next one stays English."
+msgstr "این سطر فارسی است؛ سطر بعدی انگلیسی می‌ماند."
+
+msgid "You have 3 lives and 1,250 gold coins on level 7."
+msgstr "تو در طبقهٔ 7 سه جان و 1,250 سکهٔ طلا داری."
+
+msgid "A long paragraph wraps on word boundaries and keeps its right-to-left order on every line of the text window, without reversing any word."
+msgstr "یک بند طولانی در مرز واژه‌ها شکسته می‌شود و در هر سطرِ پنجرهٔ متن، ترتیب راست‌به‌چپ خود را بی‌آنکه هیچ واژه‌ای وارونه شود نگه می‌دارد؛ نشانی NetHack-FA و عدد 2026 هم درست می‌مانند."

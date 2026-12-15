@@ -51,6 +51,30 @@ jobs:
           if (-not (Test-Path binary/NetHackW.exe)) { throw "NetHackW.exe missing" }
           if (Test-Path package) { Get-ChildItem package }
 
+      - name: Check fonts (l10n=on)
+        if: matrix.l10n == 'on'
+        shell: pwsh
+        run: |
+          Get-ChildItem binary/fonts
+          foreach ($f in "Vazirmatn-Regular.ttf","Vazirmatn-Medium.ttf","Vazirmatn-Bold.ttf","OFL.txt") {
+            if (-not (Test-Path "binary/fonts/$f")) { throw "binary/fonts/$f missing" }
+          }
+          $z = Get-ChildItem package/*.zip | Where-Object { $_.Name -notlike "*debugsymbols*" } | Select-Object -First 1
+          tar -tf $z.FullName | Select-String "fonts/"
+
+      - name: RTL rendering selftest with screenshots (l10n=on)
+        if: matrix.l10n == 'on'
+        shell: powershell
+        run: ./tools/ci/win-rtl-smoke.ps1 -Bin binary -Out rtl-shots
+
+      - name: Upload RTL screenshots
+        if: always() && matrix.l10n == 'on'
+        uses: actions/upload-artifact@v4
+        with:
+          name: rtl-screenshots
+          path: rtl-shots/
+          if-no-files-found: warn
+
       - name: Upload binaries
         uses: actions/upload-artifact@v4
         with:
@@ -60,6 +84,7 @@ jobs:
             binary/NetHack.exe
             binary/nhdat*
             binary/*.PDB
+            binary/fonts/
             package/*.zip
           if-no-files-found: error
 
