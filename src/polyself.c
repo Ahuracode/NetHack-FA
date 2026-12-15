@@ -20,6 +20,8 @@
  */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 staticfn void check_strangling(boolean);
 staticfn void polyman(const char *, const char *);
@@ -1968,6 +1970,21 @@ skinback(boolean silently)
     }
 }
 
+#ifdef NH_L10N
+/* NetHack-FA: body part words are translated at display time; the
+   English table lookup below is renamed mbodypart_en() */
+const char *
+mbodypart(struct monst *mon, int part)
+{
+    const char *s = mbodypart_en(mon, part), *t;
+
+    if (nhfa_on() && (t = nhl10n_pgettext_opt("body part", s)) != 0)
+        return t;
+    return s;
+}
+#define mbodypart mbodypart_en
+#endif
+
 const char *
 mbodypart(struct monst *mon, int part)
 {
@@ -2138,6 +2155,9 @@ mbodypart(struct monst *mon, int part)
         return humanoid_parts[part];
     return animal_parts[part];
 }
+#ifdef NH_L10N
+#undef mbodypart
+#endif
 
 const char *
 body_part(int part)

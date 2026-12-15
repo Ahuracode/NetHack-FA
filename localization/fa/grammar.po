@@ -26,7 +26,7 @@ msgctxt "noun phrase"
 msgid "a %s"
 msgstr "یک %s"
 
-#: src/nhl10n_fa.c:288 src/nhl10n_fa.c:1355
+#: src/nhl10n_fa.c:288 src/nhl10n_fa.c:1361
 #, c-format
 msgctxt "noun phrase"
 msgid "%s called %s"
@@ -858,7 +858,7 @@ msgctxt "tin"
 msgid "tin of pureed %s"
 msgstr "قوطی پورهٔ %s"
 
-#: src/nhl10n_fa.c:1233 src/nhl10n_fa.c:1380
+#: src/nhl10n_fa.c:1233 src/nhl10n_fa.c:1386
 #, c-format
 msgctxt "noun phrase"
 msgid "your %s"
@@ -906,13 +906,13 @@ msgctxt "monster phrase"
 msgid "%s the %s"
 msgstr "%s، %s"
 
-#: src/nhl10n_fa.c:1349
+#: src/nhl10n_fa.c:1355
 #, c-format
 msgctxt "monster phrase"
 msgid "%s's ghost"
 msgstr "شبح %s"
 
-#: src/nhl10n_fa.c:1412
+#: src/nhl10n_fa.c:1418
 msgctxt "monster phrase"
 msgid "itself"
 msgstr "خودش"
@@ -959,6 +959,28 @@ msgstr "مرتد"
 msgctxt "monster phrase"
 msgid "%s of %s"
 msgstr "%s %s"
+
+#: src/spell.c:396
+#, c-format
+msgctxt "noun phrase"
+msgid "\"%s\""
+msgstr "«%s»"
+
+#: src/spell.c:397
+#, c-format
+msgctxt "noun phrase"
+msgid "the \"%s\" spell"
+msgstr "افسون «%s»"
+
+#: src/spell.c:420
+msgctxt "spell"
+msgid "keener"
+msgstr "تیزتر شد"
+
+#: src/spell.c:421
+msgctxt "spell"
+msgid "restored"
+msgstr "بازیابی شد"
 
 #. adjective passed to Adjmonnam()/x_monnam(); follows the noun
 #: tools/l10n/grammar_terms.py
@@ -1374,6 +1396,12 @@ msgctxt "verb"
 msgid "rattles"
 msgstr "تلق‌تلق می‌کند"
 
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "slams"
+msgstr "محکم بسته می‌شود"
+
 #. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
 #: tools/l10n/grammar_terms.py
 msgctxt "verb"
@@ -1644,6 +1672,12 @@ msgctxt "verb"
 msgid "rattle"
 msgstr "تلق‌تلق می‌کنند"
 
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "slam"
+msgstr "محکم بسته می‌شوند"
+
 #. Japanese item name shown to Samurai (objnam.c)
 #: tools/l10n/grammar_terms.py
 msgctxt "object name"
@@ -1721,3 +1755,909 @@ msgstr "ساکی"
 msgctxt "object appearance"
 msgid "koto"
 msgstr "کوتو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "abdomen"
+msgstr "شکم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "addled"
+msgstr "گیج"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "anal fin"
+msgstr "باله مخرجی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "anterior segment"
+msgstr "بند جلویی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "appendage"
+msgstr "زائده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "arm"
+msgstr "بازو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "backbone"
+msgstr "ستون مهره"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "beam"
+msgstr "پرتو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "bill"
+msgstr "منقار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "blood"
+msgstr "خون"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "body"
+msgstr "بدن"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "book lung"
+msgstr "شش کتابی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "cap area"
+msgstr "ناحیهٔ کلاهک"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "caudal fin"
+msgstr "باله دمی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "center"
+msgstr "مرکز"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "central core"
+msgstr "هستهٔ مرکزی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "cephalothorax"
+msgstr "سرسینه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "cerebral area"
+msgstr "ناحیهٔ مغزی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "cilia"
+msgstr "مژک‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "claw tip"
+msgstr "نوک چنگال"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "claw"
+msgstr "چنگال"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "clawed"
+msgstr "چنگال‌دار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "clitellum"
+msgstr "کمربند"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "cornea"
+msgstr "قرنیه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "currents"
+msgstr "جریان‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "dark spot"
+msgstr "لکهٔ تیره"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "digestive tract"
+msgstr "لولهٔ گوارش"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "dorsal fin"
+msgstr "باله پشتی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "edge"
+msgstr "لبه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "equator"
+msgstr "استوا"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "eye"
+msgstr "چشم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "face"
+msgstr "صورت"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "feathers"
+msgstr "پرها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "fin"
+msgstr "باله"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "finger"
+msgstr "انگشت"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "fingertip"
+msgstr "سرانگشت"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "finned"
+msgstr "باله‌دار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "foot"
+msgstr "پا"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "foreclaw"
+msgstr "چنگال جلو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "forehoof"
+msgstr "سم جلو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "foreleg"
+msgstr "پای جلو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "forelimb"
+msgstr "اندام جلو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "forked tongue"
+msgstr "زبان دوشاخه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "front"
+msgstr "جلو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "fur"
+msgstr "خز"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "gill"
+msgstr "آبشش"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "gills"
+msgstr "آبشش‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "grasp"
+msgstr "چنگ"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "grasped"
+msgstr "چنگ‌زده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "hair"
+msgstr "مو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "hand"
+msgstr "دست"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "handed"
+msgstr "دست"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "head"
+msgstr "سر"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "hemolymph"
+msgstr "همولنف"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "hoof tip"
+msgstr "نوک سم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "hooved"
+msgstr "سم‌دار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "hypha"
+msgstr "ریسه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "interior"
+msgstr "درون"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "juices"
+msgstr "شیره‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "labrum"
+msgstr "لب‌بالایی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "large scale tip"
+msgstr "نوک فلس بزرگ"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "large scale"
+msgstr "فلس بزرگ"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "leading edge"
+msgstr "لبهٔ جلویی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "leg"
+msgstr "پا"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "length"
+msgstr "درازا"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "life force"
+msgstr "نیروی حیات"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "light headed"
+msgstr "سبک‌سر"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "light sensitive cell"
+msgstr "یاختهٔ حساس به نور"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "lower appendage"
+msgstr "زائدهٔ پایینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "lower current"
+msgstr "جریان پایینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "lower pseudopod"
+msgstr "پاکاذب پایینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "lower tentacle tip"
+msgstr "نوک شاخک پایینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "lower tentacle"
+msgstr "شاخک پایینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "lung"
+msgstr "شش"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "mane"
+msgstr "یال"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "middle"
+msgstr "میانه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "minor current"
+msgstr "جریان فرعی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "mycelium"
+msgstr "میسلیوم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "neck"
+msgstr "گردن"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "nose"
+msgstr "بینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "nostril"
+msgstr "سوراخ بینی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "olfactory nerve"
+msgstr "عصب بویایی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "optic nerve"
+msgstr "عصب بینایی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "over stretched"
+msgstr "بیش از حد کشیده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "palped"
+msgstr "پالپ‌دار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "paw"
+msgstr "پنجه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pawed"
+msgstr "پنجه‌دار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pectoral fin"
+msgstr "باله سینه‌ای"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pedipalp"
+msgstr "پدی‌پالپ"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "peduncle"
+msgstr "ساقه‌دم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pelvic axillary"
+msgstr "زیربغل لگنی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pelvic fin"
+msgstr "باله لگنی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "played out"
+msgstr "ازپاافتاده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "posterior segment"
+msgstr "بند پسین"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "posterior setae"
+msgstr "موهای پسین"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "posterior"
+msgstr "پسین"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "premaxillary"
+msgstr "پیش‌آرواره"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "prostomium"
+msgstr "پیش‌دهان"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pseudopod extension"
+msgstr "ادامهٔ پاکاذب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pseudopod extremity"
+msgstr "انتهای پاکاذب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pseudopod root"
+msgstr "ریشهٔ پاکاذب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "pseudopod"
+msgstr "پاکاذب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "ray"
+msgstr "پرتو"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rayed"
+msgstr "پرتودار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear claw tip"
+msgstr "نوک چنگال عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear claw"
+msgstr "چنگال عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear hoof tip"
+msgstr "نوک سم عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear hoof"
+msgstr "سم عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear leg"
+msgstr "پای عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear limb"
+msgstr "اندام عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear paw"
+msgstr "پنجهٔ عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear region"
+msgstr "ناحیهٔ عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rear scale"
+msgstr "فلس عقب"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "region"
+msgstr "ناحیه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "retina"
+msgstr "شبکیه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rhizome tip"
+msgstr "نوک ریزوم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rhizome"
+msgstr "ریزوم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "ripples"
+msgstr "موج‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "root"
+msgstr "ریشه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "rotational"
+msgstr "چرخشی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "scale gap"
+msgstr "شکاف فلس"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "scale gapped"
+msgstr "فلس‌شکاف"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "scales"
+msgstr "فلس‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "segment"
+msgstr "بند"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "segmented"
+msgstr "بندبند"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "sensor"
+msgstr "حسگر"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "setae"
+msgstr "موها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "skin"
+msgstr "پوست"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "spine"
+msgstr "ستون فقرات"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "spores"
+msgstr "هاگ‌ها"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "sporulated"
+msgstr "هاگ‌زده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "spun out"
+msgstr "سرگشته"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "stalk"
+msgstr "ساقه"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "stomach"
+msgstr "معده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "strand"
+msgstr "رشته"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "stranded"
+msgstr "رشته‌ای"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "surface"
+msgstr "سطح"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "swirl"
+msgstr "پیچش"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "swirled"
+msgstr "پیچیده"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "tarsus"
+msgstr "پنجه‌پا"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "tentacle tip"
+msgstr "نوک شاخک"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "tentacle"
+msgstr "شاخک"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "tentacled"
+msgstr "شاخک‌دار"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "toe"
+msgstr "انگشت پا"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "trunk"
+msgstr "خرطوم"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "vestigial limb"
+msgstr "اندام زائد"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "viscous"
+msgstr "چسبناک"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "visual area"
+msgstr "ناحیهٔ بینایی"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "wing tip"
+msgstr "نوک بال"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "wing"
+msgstr "بال"
+
+#. body part from mbodypart(); singular noun
+#: tools/l10n/grammar_terms.py
+msgctxt "body part"
+msgid "winged"
+msgstr "بالدار"

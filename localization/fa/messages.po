@@ -6581,7 +6581,7 @@ msgstr ""
 
 #. You()
 #. urgent_pline()
-#: src/end.c:195 src/mhitu.c:1753 src/polyself.c:1761 src/trap.c:3850
+#: src/end.c:195 src/mhitu.c:1753 src/polyself.c:1763 src/trap.c:3850
 msgid "You turn to stone..."
 msgstr ""
 
@@ -13588,500 +13588,500 @@ msgid "Alternatively, contact local support: %s"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:180
+#: src/polyself.c:182
 #, c-format
 msgid "Your %s %s your %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:191
+#: src/polyself.c:193
 msgid "You are no longer being strangled."
 msgstr ""
 
 #. urgent_pline()
-#: src/polyself.c:426
+#: src/polyself.c:428
 msgid "Your new form doesn't seem healthy enough to survive."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:455
+#: src/polyself.c:457
 msgid "Your body transforms, but there is still slime on you."
 msgstr ""
 
 #. You()
-#: src/polyself.c:484
+#: src/polyself.c:486
 msgid "You fail to transform!"
 msgstr ""
 
-#: src/polyself.c:567 src/read.c:3392
+#: src/polyself.c:569 src/read.c:3392
 msgid "I've never heard of such monsters."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:569
+#: src/polyself.c:571
 msgid "You can't polymorph into any of those."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:613
+#: src/polyself.c:615
 #, c-format
 msgid "You can't polymorph into %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:639
+#: src/polyself.c:641
 msgid "You merge with your scaly armor."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:648
+#: src/polyself.c:650
 #, c-format
 msgid "Your %s reverts to scales as you merge with them."
 msgstr ""
 
 #. You_feel()
-#: src/polyself.c:744
+#: src/polyself.c:746
 #, c-format
 msgid "You feel rather %s-ish."
 msgstr ""
 
 #. You_feel()
-#: src/polyself.c:744
+#: src/polyself.c:746
 #, c-format
 msgid "You dream that you feel rather %s-ish."
 msgstr ""
 
 #. You()
-#: src/polyself.c:840
+#: src/polyself.c:842
 msgid "You no longer feel sick."
 msgstr ""
 
-#: src/polyself.c:926
+#: src/polyself.c:928
 #, c-format
 msgid "%s can no longer contain you."
 msgstr ""
 
-#: src/polyself.c:949
+#: src/polyself.c:951
 #, c-format
 msgid "%s loses its grip on you."
 msgstr ""
 
-#: src/polyself.c:957
+#: src/polyself.c:959
 #, c-format
 msgid "%s touch %s."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:979
+#: src/polyself.c:981
 msgid "The rock seems to no longer trap you."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:981
+#: src/polyself.c:983
 msgid "The buried ball is no longer bound to you."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:987
+#: src/polyself.c:989
 #, c-format
 msgid "The %s now feels soothing."
 msgstr ""
 
 #. You()
-#: src/polyself.c:993
+#: src/polyself.c:995
 msgid "You slip out of the iron chain."
 msgstr ""
 
 #. You()
-#: src/polyself.c:996
+#: src/polyself.c:998
 msgid "You slip free of the buried ball and chain."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1005
+#: src/polyself.c:1007
 #, c-format
 msgid "You are no longer stuck in the %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1011
+#: src/polyself.c:1013
 msgid "You orient yourself on the web."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1171
+#: src/polyself.c:1173
 msgid "You break out of your armor!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1181
+#: src/polyself.c:1183
 #, c-format
 msgid "Your %s tears apart!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1185
+#: src/polyself.c:1187
 #, c-format
 msgid "The knot on your %s is pulled apart!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1189
+#: src/polyself.c:1191
 #, c-format
 msgid "The clasp on your %s breaks open!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1195
+#: src/polyself.c:1197
 msgid "Your shirt rips to shreds!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1202
+#: src/polyself.c:1204
 msgid "Your armor falls around you!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1214
+#: src/polyself.c:1216
 #, c-format
 msgid "Your %s falls, unsupported!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1216
+#: src/polyself.c:1218
 #, c-format
 msgid "You shrink out of your %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1222
+#: src/polyself.c:1224
 msgid "You seep right through your shirt!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1224
+#: src/polyself.c:1226
 msgid "You become much too small for your shirt!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1236
+#: src/polyself.c:1238
 #, c-format
 msgid "Your %s %s through %s."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1241 src/polyself.c:1267
+#: src/polyself.c:1243 src/polyself.c:1269
 #, c-format
 msgid "Your %s falls to the %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1253
+#: src/polyself.c:1255
 #, c-format
 msgid "You drop your gloves%s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1260
+#: src/polyself.c:1262
 msgid "You can no longer hold your shield!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1279
+#: src/polyself.c:1281
 msgid "Your boots fall away!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1281
+#: src/polyself.c:1283
 #, c-format
 msgid "Your boots %s off your feet!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1297
+#: src/polyself.c:1299
 #, c-format
 msgid "Your %s %s off!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1331
+#: src/polyself.c:1333
 #, c-format
 msgid "You find you must %s %s %s!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1400
+#: src/polyself.c:1402
 msgid "Your old form was not healthy enough to survive."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1413
+#: src/polyself.c:1415
 #, c-format
 msgid "You and %s return gently to the %s."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1426
+#: src/polyself.c:1428
 msgid "You can't breathe.  Sorry."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1430
+#: src/polyself.c:1432
 msgid "You don't have enough energy to breathe!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1485
+#: src/polyself.c:1487
 #, c-format
 msgid "The ball and chain are buried firmly in the %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1489
+#: src/polyself.c:1491
 msgid "You are not chained to anything!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1508
+#: src/polyself.c:1510
 #, c-format
 msgid "You must be on %s ground to spin a web."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1513
+#: src/polyself.c:1515
 #, c-format
 msgid "You release web fluid inside %s."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1541
+#: src/polyself.c:1543
 #, c-format
 msgid "The web %sis swept away!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1545
+#: src/polyself.c:1547
 #, c-format
 msgid "The web dissolves into %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1549
+#: src/polyself.c:1551
 msgid "You cannot spin webs while stuck in a trap."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1557
+#: src/polyself.c:1559
 msgid "You spin a web, covering up the pit."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1563
+#: src/polyself.c:1565
 msgid "The squeaky board is muffled."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1571
+#: src/polyself.c:1573
 msgid "Your webbing vanishes!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1574
+#: src/polyself.c:1576
 msgid "You make the web thicker."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1578
+#: src/polyself.c:1580
 #, c-format
 msgid "You web over the %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1584
+#: src/polyself.c:1586
 msgid "You spin a web, jamming the trigger."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1599
+#: src/polyself.c:1601
 msgid "You have triggered a trap!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1608
+#: src/polyself.c:1610
 #, c-format
 msgid "Your web fails to impede access to the %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1614
+#: src/polyself.c:1616
 msgid "You spin a web."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1628
+#: src/polyself.c:1630
 msgid "You lack the energy to send forth a call for help!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1634
+#: src/polyself.c:1636
 msgid "You call upon your brethren for help!"
 msgstr ""
 
-#: src/polyself.c:1637
+#: src/polyself.c:1639
 msgid "But none arrive."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1662
+#: src/polyself.c:1664
 msgid "You can't see anything to gaze at."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1665
+#: src/polyself.c:1667
 msgid "You can't gaze at anything you can see."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1669
+#: src/polyself.c:1671
 msgid "You lack the energy to use your special gaze!"
 msgstr ""
 
-#: src/polyself.c:1681
+#: src/polyself.c:1683
 #, c-format
 msgid "%s seems not to notice your gaze."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1683
+#: src/polyself.c:1685
 #, c-format
 msgid "You can't see where to gaze at %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1689
+#: src/polyself.c:1691
 #, c-format
 msgid "You avoid gazing at %s."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1709
+#: src/polyself.c:1711
 #, c-format
 msgid "Your gaze confuses %s!"
 msgstr ""
 
-#: src/polyself.c:1711
+#: src/polyself.c:1713
 #, c-format
 msgid "%s is getting more and more confused."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1717
+#: src/polyself.c:1719
 #, c-format
 msgid "You attack %s with a fiery gaze!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1719
+#: src/polyself.c:1721
 #, c-format
 msgid "The fire doesn't burn %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1739 src/uhitm.c:6041
+#: src/polyself.c:1741 src/uhitm.c:6041
 #, c-format
 msgid "You are frozen by %s gaze!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1749
+#: src/polyself.c:1751
 #, c-format
 msgid "You stiffen momentarily under %s gaze."
 msgstr ""
 
-#: src/polyself.c:1758
+#: src/polyself.c:1760
 #, c-format
 msgid "Gazing at the awake %s is not a very good idea."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1771
+#: src/polyself.c:1773
 msgid "You gaze at no place in particular."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1785
+#: src/polyself.c:1787
 #, c-format
 msgid "You can't hide while you're %s."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1803
+#: src/polyself.c:1805
 msgid "The fountain is not deep enough to hide in."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1805
+#: src/polyself.c:1807
 #, c-format
 msgid "There is no %s to hide in here."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1814
+#: src/polyself.c:1816
 msgid "There is nothing to hide under here."
 msgstr ""
 
-#: src/polyself.c:1835
+#: src/polyself.c:1837
 #, c-format
 msgid "Hiding under %s%s is a fatal mistake..."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1846
+#: src/polyself.c:1848
 msgid "There is nowhere to hide above you."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1852
+#: src/polyself.c:1854
 msgid "There is nowhere to hide beneath you."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1884
+#: src/polyself.c:1886
 #, c-format
 msgid "You transform into %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1900
+#: src/polyself.c:1902
 msgid "You concentrate but lack the energy to maintain doing so."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1906
+#: src/polyself.c:1908
 msgid "You concentrate."
 msgstr ""
 
-#: src/polyself.c:1907
+#: src/polyself.c:1909
 msgid "A wave of psychic energy pours out."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1928
+#: src/polyself.c:1930
 #, c-format
 msgid "You lock in on %s %s."
 msgstr ""
 
-#: src/polyself.c:1950
+#: src/polyself.c:1952
 #, c-format
 msgid "%s is no longer in your clutches."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1960
+#: src/polyself.c:1962
 msgid "Your skin returns to its original form."
 msgstr ""
 
-#: src/polyself.c:2185
+#: src/polyself.c:2205
 msgid "Strangely, you feel better than before."
 msgstr ""
 

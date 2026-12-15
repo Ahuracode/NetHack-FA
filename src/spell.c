@@ -3,6 +3,8 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 /* spellmenu arguments; 0..n-1 used as svs.spl_book[] index when swapping */
 #define SPELLMENU_DUMP (-3)
@@ -22,7 +24,7 @@
 #define incrnknow(spell, x) (svs.spl_book[spell].sp_know = KEEN + (x))
 
 #define spellev(spell) svs.spl_book[spell].sp_lev
-#define spellname(spell) OBJ_NAME(objects[spellid(spell)])
+#define spellname(spell) nhfa_spell(OBJ_NAME(objects[spellid(spell)]))
 #define spellet(spell) \
     ((char) ((spell < 26) ? ('a' + spell) : ('A' + spell - 26)))
 
@@ -387,6 +389,15 @@ learn(void)
         return 0;
     }
 
+#ifdef NH_L10N
+    if (nhfa_on()) /* NetHack-FA: «افسون "…"» */
+        (void) nhfa_fill(splname, sizeof splname,
+                         objects[booktype].oc_name_known
+                             ? NHL_P("noun phrase", "\"%s\"")
+                             : NHL_P("noun phrase", "the \"%s\" spell"),
+                         nhfa_spell(OBJ_NAME(objects[booktype])), 0, 0);
+    else
+#endif
     Sprintf(splname,
             objects[booktype].oc_name_known ? "\"%s\"" : "the \"%s\" spell",
             OBJ_NAME(objects[booktype]));
@@ -406,7 +417,8 @@ learn(void)
             book->spestudied = rn2(book->spestudied);
         } else {
             Your("knowledge of %s is %s.", splname,
-                 spellknow(i) ? "keener" : "restored");
+                 spellknow(i) ? NHL_P("spell", "keener")
+                              : NHL_P("spell", "restored"));
             incrnknow(i, 1);
             book->spestudied++;
             exercise(A_WIS, TRUE); /* extra study */
@@ -564,7 +576,7 @@ study_book(struct obj *spellbook)
                 break;
         if (spellid(i) == booktype && spellknow(i) > KEEN / 10) {
             You("know \"%s\" quite well already.",
-                OBJ_NAME(objects[booktype]));
+                nhfa_spell(OBJ_NAME(objects[booktype])));
             /* hero has just been told what spell this book is for; it may
                have been undiscovered if spell was learned via divine gift */
             makeknown(booktype);

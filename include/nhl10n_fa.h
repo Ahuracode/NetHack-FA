@@ -35,14 +35,17 @@ extern char *nhfa_x_monnam(struct monst *, int, const char *, int, boolean,
 extern const char *nhfa_rank(const char *);
 extern const char *nhfa_self(int);
 /* implemented next to the static data they need */
+extern const char *mbodypart_en(struct monst *, int); /* polyself.c */
 extern int nhfa_tin_variety(struct obj *);            /* eat.c */
 extern int nhfa_owner(struct obj *, char *, size_t);  /* shk.c */
 
 extern const char *nhfa_verb(const char *);
+extern const char *nhfa_spell(const char *);
 
 #else /* !NH_L10N */
 
 #define nhfa_verb(v) (v)
+#define nhfa_spell(s) (s)
 
 #endif /* NH_L10N */
 #endif /* NHL10N_FA_H */

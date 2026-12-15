@@ -324,7 +324,7 @@ msgstr ""
 #. fragment: Your()
 #: src/apply.c:500 src/attrib.c:195 src/eat.c:1952 src/insight.c:1912
 #: src/insight.c:1933 src/objnam.c:842 src/objnam.c:1171 src/objnam.c:1184
-#: src/spell.c:592 src/trap.c:687 src/uhitm.c:2895 src/uhitm.c:5787
+#: src/spell.c:604 src/trap.c:687 src/uhitm.c:2895 src/uhitm.c:5787
 msgid "very "
 msgstr ""
 
@@ -510,7 +510,7 @@ msgstr ""
 #. fragment: pline_The()
 #: src/apply.c:910 src/decl.c:50 src/iactions.c:63 src/mhitm.c:233
 #: src/mhitm.c:261 src/mondata.c:1102 src/muse.c:3126 src/muse.c:3138
-#: src/polyself.c:1509 src/shk.c:4145 src/shk.c:5872 src/trap.c:262
+#: src/polyself.c:1511 src/shk.c:4145 src/shk.c:5872 src/trap.c:262
 #: src/uhitm.c:1208 src/zap.c:5459
 msgid "the"
 msgstr ""
@@ -924,7 +924,7 @@ msgstr ""
 #: src/dungeon.c:3627 src/hack.c:1623 src/hack.c:1626 src/hack.c:2485
 #: src/insight.c:244 src/insight.c:998 src/invent.c:5503 src/mkobj.c:2987
 #: src/objnam.c:3826 src/pager.c:572 src/pager.c:606 src/pager.c:1194
-#: src/pickup.c:2058 src/polyself.c:987 src/sit.c:487 src/sit.c:541
+#: src/pickup.c:2058 src/polyself.c:989 src/sit.c:487 src/sit.c:541
 #: src/sit.c:544 src/sit.c:547 src/steed.c:735 src/trap.c:4049 src/trap.c:6873
 #: src/zap.c:5249 src/zap.c:5284
 msgid "lava"
@@ -1038,7 +1038,7 @@ msgstr ""
 #. table: initializer()
 #: src/apply.c:2452 src/apply.c:2455 src/apply.c:2484 src/do.c:718
 #: src/do.c:827 src/do.c:936 src/do.c:1027 src/mkobj.c:2927 src/mthrowu.c:807
-#: src/mthrowu.c:944 src/pickup.c:3816 src/polyself.c:1320 src/pray.c:794
+#: src/mthrowu.c:944 src/pickup.c:3816 src/polyself.c:1322 src/pray.c:794
 #: src/timeout.c:1114 src/timeout.c:1117 src/timeout.c:1153 src/weapon.c:771
 #: src/wield.c:825 src/zap.c:6407
 msgid "drop"
@@ -1376,7 +1376,7 @@ msgstr ""
 #. fragment: Strcpy()
 #: src/apply.c:3553 src/decl.c:95 src/dig.c:1461 src/display.c:1967
 #: src/eat.c:2505 src/objnam.c:927 src/objnam.c:3581 src/pager.c:789
-#: src/spell.c:1162 src/weapon.c:114
+#: src/spell.c:1174 src/weapon.c:114
 msgid "stone"
 msgstr ""
 
@@ -1857,7 +1857,7 @@ msgstr ""
 #: src/dbridge.c:747 src/dbridge.c:928 src/do_wear.c:3228 src/dokick.c:640
 #: src/dokick.c:771 src/dokick.c:1935 src/dokick.c:1938 src/dothrow.c:1804
 #: src/dothrow.c:2721 src/hack.c:538 src/hack.c:554 src/insight.c:1186
-#: src/mon.c:3324 src/mon.c:3612 src/mthrowu.c:184 src/polyself.c:1297
+#: src/mon.c:3324 src/mon.c:3612 src/mthrowu.c:184 src/polyself.c:1299
 #: src/read.c:2331 src/read.c:2404 src/steal.c:837 src/steed.c:596
 #: src/teleport.c:2141 src/trap.c:686 src/trap.c:1888 src/trap.c:3496
 #: src/trap.c:3509 src/trap.c:5079
@@ -1929,7 +1929,7 @@ msgstr ""
 
 #. fragment: You_cant()
 #. fragment: You()
-#: src/artifact.c:2533 src/spell.c:1318
+#: src/artifact.c:2533 src/spell.c:1330
 msgid " anymore"
 msgstr ""
 
@@ -2462,14 +2462,14 @@ msgstr ""
 #. fragment: You()
 #. table: initializer()
 #: src/ball.c:903 src/dokick.c:527 src/dothrow.c:1096 src/mhitu.c:1345
-#: src/polyself.c:1006 src/sp_lev.c:4340 src/trap.c:4047 src/trap.c:5569
+#: src/polyself.c:1008 src/sp_lev.c:4340 src/trap.c:4047 src/trap.c:5569
 msgid "web"
 msgstr ""
 
 #. fragment: pline()
 #. fragment: You()
 #. other-call: losehp()
-#: src/ball.c:913 src/polyself.c:1006 src/trap.c:1521 src/trap.c:5569
+#: src/ball.c:913 src/polyself.c:1008 src/trap.c:1521 src/trap.c:5569
 msgid "bear trap"
 msgstr ""
 
@@ -2722,8 +2722,8 @@ msgstr ""
 #. expression: <expr>()
 #. table: initializer()
 #. fragment: You()
-#: src/botl.c:519 src/do_wear.c:14 src/objnam.c:3546 src/polyself.c:1321
-#: src/polyself.c:1324 src/wield.c:188
+#: src/botl.c:519 src/do_wear.c:14 src/objnam.c:3546 src/polyself.c:1323
+#: src/polyself.c:1326 src/wield.c:188
 msgid "sword"
 msgstr ""
 
@@ -2769,7 +2769,7 @@ msgstr ""
 #. other-call: burn_dmg()
 #: src/botl.c:570 src/do_wear.c:12 src/mhitu.c:2027 src/mhitu.c:2058
 #: src/mhitu.c:2124 src/mkobj.c:3524 src/objnam.c:2865 src/objnam.c:3476
-#: src/objnam.c:3536 src/objnam.c:5728 src/spell.c:158 src/trap.c:146
+#: src/objnam.c:3536 src/objnam.c:5728 src/spell.c:160 src/trap.c:146
 #: src/worn.c:22
 msgid "gloves"
 msgstr ""
@@ -2930,7 +2930,7 @@ msgstr ""
 #. fragment: You()
 #: src/botl.c:735 src/do_wear.c:14 src/iactions.c:298 src/mhitu.c:153
 #: src/mkobj.c:3600 src/muse.c:2810 src/muse.c:2848 src/objnam.c:2695
-#: src/polyself.c:1326 src/wield.c:189 src/wield.c:726 src/worn.c:27
+#: src/polyself.c:1328 src/wield.c:189 src/wield.c:726 src/worn.c:27
 msgid "weapon"
 msgstr ""
 
@@ -3822,7 +3822,7 @@ msgid " interrupt: break out of NetHack (SIGINT)"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:3216 src/spell.c:846
+#: src/cmd.c:3216 src/spell.c:858
 msgid "escape"
 msgstr ""
 
@@ -4002,7 +4002,7 @@ msgstr ""
 #. table: initializer()
 #. expression: <expr>()
 #: src/cmd.c:4461 src/cmd.c:4466 src/dig.c:1591 src/do.c:1199 src/do.c:1327
-#: src/do.c:1764 src/do.c:1782 src/polyself.c:1609 src/sit.c:538
+#: src/do.c:1764 src/do.c:1782 src/polyself.c:1611 src/sit.c:538
 #: src/sp_lev.c:6389 src/stairs.c:198
 msgid "ladder"
 msgstr ""
@@ -4016,7 +4016,7 @@ msgstr ""
 #. fragment: You()
 #: src/cmd.c:4461 src/cmd.c:4466 src/dig.c:1591 src/dig.c:1826 src/do.c:1198
 #: src/do.c:1327 src/do.c:1764 src/do.c:1782 src/dungeon.c:1779
-#: src/polyself.c:1609 src/sit.c:536 src/stairs.c:198
+#: src/polyself.c:1611 src/sit.c:536 src/stairs.c:198
 msgid "stairs"
 msgstr ""
 
@@ -4187,7 +4187,7 @@ msgstr ""
 
 #. fragment: Sprintf()
 #. expression: <expr>()
-#: src/cmd.c:4607 src/iactions.c:52 src/spell.c:2105
+#: src/cmd.c:4607 src/iactions.c:52 src/spell.c:2117
 msgid "Name"
 msgstr ""
 
@@ -5796,7 +5796,7 @@ msgstr ""
 
 #. fragment: Tobjnam()
 #. fragment: Sprintf()
-#: src/detect.c:1226 src/polyself.c:1693
+#: src/detect.c:1226 src/polyself.c:1695
 msgid "confuse"
 msgstr ""
 
@@ -6061,9 +6061,9 @@ msgstr ""
 #: src/hack.c:3254 src/hack.c:3810 src/hack.c:3837 src/insight.c:997
 #: src/invent.c:5503 src/lock.c:443 src/mkobj.c:2987 src/mon.c:1092
 #: src/mthrowu.c:47 src/pager.c:577 src/pager.c:580 src/pager.c:585
-#: src/pager.c:603 src/pager.c:610 src/pickup.c:2058 src/polyself.c:1805
+#: src/pager.c:603 src/pager.c:610 src/pickup.c:2058 src/polyself.c:1807
 #: src/potion.c:720 src/read.c:1871 src/read.c:1891 src/sit.c:513
-#: src/spell.c:1159 src/steed.c:319 src/trap.c:4754 src/trap.c:4761
+#: src/spell.c:1171 src/steed.c:319 src/trap.c:4754 src/trap.c:4761
 #: src/trap.c:5026 src/trap.c:5038 src/trap.c:5159 src/zap.c:5249
 #: src/zap.c:5288
 msgid "water"
@@ -6465,7 +6465,7 @@ msgstr ""
 
 #. fragment: You()
 #. table: initializer()
-#: src/dig.c:2260 src/mondata.c:1375 src/spell.c:1158
+#: src/dig.c:2260 src/mondata.c:1375 src/spell.c:1170
 msgid "ooze"
 msgstr ""
 
@@ -6625,8 +6625,8 @@ msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/display.c:1977 src/polyself.c:2006 src/polyself.c:2008
-#: src/polyself.c:2009 src/potion.c:1667
+#: src/display.c:1977 src/polyself.c:2023 src/polyself.c:2025
+#: src/polyself.c:2026 src/potion.c:1667
 msgid "body"
 msgstr ""
 
@@ -7099,7 +7099,7 @@ msgstr ""
 #. table: initializer()
 #. expression: <expr>()
 #. fragment: urgent_pline()
-#: src/do.c:609 src/dungeon.c:710 src/dungeon.c:1762 src/spell.c:1163
+#: src/do.c:609 src/dungeon.c:710 src/dungeon.c:1762 src/spell.c:1175
 #: src/timeout.c:373
 msgid "air"
 msgstr ""
@@ -7118,21 +7118,21 @@ msgstr ""
 
 #. fragment: You()
 #. fragment: You_cant()
-#: src/do.c:1115 src/polyself.c:1789
+#: src/do.c:1115 src/polyself.c:1791
 msgid "being held"
 msgstr ""
 
 #. fragment: You()
 #. fragment: Snprintf()
 #. table: initializer()
-#: src/do.c:1116 src/insight.c:1110 src/polyself.c:1787 src/trap.c:4068
+#: src/do.c:1116 src/insight.c:1110 src/polyself.c:1789 src/trap.c:4068
 msgid "swallowed"
 msgstr ""
 
 #. fragment: You()
 #. fragment: Snprintf()
 #. table: initializer()
-#: src/do.c:1117 src/insight.c:1110 src/polyself.c:1788 src/trap.c:4068
+#: src/do.c:1117 src/insight.c:1110 src/polyself.c:1790 src/trap.c:4068
 msgid "engulfed"
 msgstr ""
 
@@ -7150,7 +7150,7 @@ msgstr ""
 #. fragment: You_cant()
 #. fragment: pline()
 #. fragment: You()
-#: src/do.c:1236 src/insight.c:3125 src/spell.c:1317
+#: src/do.c:1236 src/insight.c:3125 src/spell.c:1329
 msgid " yet"
 msgstr ""
 
@@ -7174,7 +7174,7 @@ msgstr ""
 #. fragment: pline()
 #. table: initializer()
 #. fragment: pline_mon()
-#: src/do.c:1279 src/hack.c:557 src/polyself.c:1579 src/sp_lev.c:4335
+#: src/do.c:1279 src/hack.c:557 src/polyself.c:1581 src/sp_lev.c:4335
 #: src/teleport.c:2027
 msgid "hole"
 msgstr ""
@@ -7184,7 +7184,7 @@ msgstr ""
 #. fragment: pline()
 #. table: initializer()
 #: src/do.c:1279 src/dothrow.c:626 src/hack.c:557 src/hack.c:3865
-#: src/polyself.c:1579 src/sp_lev.c:4336
+#: src/polyself.c:1581 src/sp_lev.c:4336
 msgid "trap door"
 msgstr ""
 
@@ -9136,7 +9136,7 @@ msgstr ""
 #. fragment: pline_mon()
 #. fragment: Strcpy()
 #. fragment: You_cant()
-#: src/dog.c:835 src/insight.c:250 src/polyself.c:1786
+#: src/dog.c:835 src/insight.c:250 src/polyself.c:1788
 msgid "trapped"
 msgstr ""
 
@@ -9373,7 +9373,7 @@ msgstr ""
 #. fragment: Your()
 #. fragment: vtense()
 #. fragment: pline_mon()
-#: src/dokick.c:719 src/polyself.c:1282 src/timeout.c:1273 src/worn.c:1308
+#: src/dokick.c:719 src/polyself.c:1284 src/timeout.c:1273 src/worn.c:1308
 msgid "slide"
 msgstr ""
 
@@ -9814,7 +9814,7 @@ msgstr ""
 #. fragment: Tobjnam()
 #. fragment: otense()
 #. fragment: You()
-#: src/dothrow.c:1770 src/polyself.c:1382 src/write.c:322
+#: src/dothrow.c:1770 src/polyself.c:1384 src/write.c:322
 msgid "fail"
 msgstr ""
 
@@ -10260,7 +10260,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/dungeon.c:1757 src/spell.c:1157
+#: src/dungeon.c:1757 src/spell.c:1169
 msgid "maw"
 msgstr ""
 
@@ -10282,7 +10282,7 @@ msgstr ""
 #. expression: <expr>()
 #. other-call: BSTRCMPI()
 #. table: initializer()
-#: src/dungeon.c:1762 src/mondata.c:1456 src/objnam.c:3916 src/spell.c:1160
+#: src/dungeon.c:1762 src/mondata.c:1456 src/objnam.c:3916 src/spell.c:1172
 msgid "cloud"
 msgstr ""
 
@@ -13374,7 +13374,7 @@ msgstr ""
 #. table: initializer()
 #. fragment: config_error_add()
 #. expression: <expr>()
-#: src/getpos.c:118 src/options.c:1208 src/polyself.c:1033 src/sp_lev.c:6381
+#: src/getpos.c:118 src/options.c:1208 src/polyself.c:1035 src/sp_lev.c:6381
 #: src/timeout.c:2008
 msgid "monster"
 msgstr ""
@@ -14365,8 +14365,8 @@ msgstr ""
 #. expression: <expr>()
 #. table: initializer()
 #. fragment: Sprintf()
-#: src/hack.c:2321 src/mhitu.c:153 src/options.c:157 src/polyself.c:1693
-#: src/spell.c:836 src/uhitm.c:2035 src/uhitm.c:5646
+#: src/hack.c:2321 src/mhitu.c:153 src/options.c:157 src/polyself.c:1695
+#: src/spell.c:848 src/uhitm.c:2035 src/uhitm.c:5646
 msgid "attack"
 msgstr ""
 
@@ -16028,7 +16028,7 @@ msgid "felt"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/insight.c:977 src/polyself.c:959
+#: src/insight.c:977 src/polyself.c:961
 #, c-format
 msgid "riding %s"
 msgstr ""
@@ -17098,7 +17098,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. fragment: pline()
-#: src/insight.c:1847 src/polyself.c:1062
+#: src/insight.c:1847 src/polyself.c:1064
 msgid "change shape"
 msgstr ""
 
@@ -17854,7 +17854,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/insight.c:2742 src/spell.c:1857
+#: src/insight.c:2742 src/spell.c:1869
 msgid "alphabetically"
 msgstr ""
 
@@ -18487,14 +18487,14 @@ msgstr ""
 
 #. fragment: Sprintf()
 #. fragment: You()
-#: src/invent.c:2669 src/spell.c:204
+#: src/invent.c:2669 src/spell.c:206
 msgid "first"
 msgstr ""
 
 #. fragment: Sprintf()
 #. table: initializer()
 #. fragment: You()
-#: src/invent.c:2669 src/nhlobj.c:633 src/nhlua.c:2502 src/spell.c:204
+#: src/invent.c:2669 src/nhlobj.c:633 src/nhlua.c:2502 src/spell.c:206
 msgid "next"
 msgstr ""
 
@@ -19644,7 +19644,7 @@ msgstr ""
 #. other-call: strsubst()
 #. fragment: Strcat()
 #. other-call: memset()
-#: src/makemon.c:2141 src/objnam.c:4326 src/polyself.c:802 src/read.c:3193
+#: src/makemon.c:2141 src/objnam.c:4326 src/polyself.c:804 src/read.c:3193
 msgid "male "
 msgstr ""
 
@@ -19652,7 +19652,7 @@ msgstr ""
 #. other-call: strsubst()
 #. fragment: Strcat()
 #. other-call: memset()
-#: src/makemon.c:2145 src/objnam.c:4322 src/polyself.c:802 src/read.c:3189
+#: src/makemon.c:2145 src/objnam.c:4322 src/polyself.c:804 src/read.c:3189
 msgid "female "
 msgstr ""
 
@@ -21810,7 +21810,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/mkobj.c:3508 src/mkobj.c:3590 src/polyself.c:2037 src/polyself.c:2091
+#: src/mkobj.c:3508 src/mkobj.c:3590 src/polyself.c:2054 src/polyself.c:2108
 msgid "skin"
 msgstr ""
 
@@ -22211,7 +22211,7 @@ msgstr ""
 #. other-call: locomotion()
 #. table: initializer()
 #. fragment: pline()
-#: src/mon.c:4792 src/options.c:7682 src/polyself.c:1048
+#: src/mon.c:4792 src/options.c:7682 src/polyself.c:1050
 msgid "hide"
 msgstr ""
 
@@ -22797,19 +22797,19 @@ msgstr ""
 #. fragment: Strcat()
 #. fragment: Sprintf()
 #. fragment: You()
-#: src/monmove.c:616 src/pager.c:510 src/pager.c:698 src/polyself.c:1929
+#: src/monmove.c:616 src/pager.c:510 src/pager.c:698 src/polyself.c:1931
 msgid "telepathy"
 msgstr ""
 
 #. fragment: pline()
 #. fragment: You()
-#: src/monmove.c:617 src/polyself.c:1930
+#: src/monmove.c:617 src/polyself.c:1932
 msgid "latent telepathy"
 msgstr ""
 
 #. fragment: pline()
 #. fragment: You()
-#: src/monmove.c:618 src/polyself.c:1931
+#: src/monmove.c:618 src/polyself.c:1933
 msgid "mind"
 msgstr ""
 
@@ -23305,7 +23305,7 @@ msgid "meteors"
 msgstr ""
 
 #. table: initializer()
-#: src/mthrowu.c:40 src/spell.c:1154
+#: src/mthrowu.c:40 src/spell.c:1166
 msgid "mist"
 msgstr ""
 
@@ -23455,7 +23455,7 @@ msgid "specularity"
 msgstr ""
 
 #. table: initializer()
-#: src/mthrowu.c:45 src/polyself.c:2016
+#: src/mthrowu.c:45 src/polyself.c:2033
 msgid "spores"
 msgstr ""
 
@@ -23739,8 +23739,8 @@ msgstr ""
 
 #. fragment: pline()
 #. table: initializer()
-#: src/muse.c:2829 src/muse.c:2862 src/objnam.c:2865 src/polyself.c:2030
-#: src/polyself.c:2046
+#: src/muse.c:2829 src/muse.c:2862 src/objnam.c:2865 src/polyself.c:2047
+#: src/polyself.c:2063
 msgid "scales"
 msgstr ""
 
@@ -25857,7 +25857,7 @@ msgid "djinni"
 msgstr ""
 
 #. table: initializer()
-#: src/objnam.c:2844 src/polyself.c:1976 src/polyself.c:1995
+#: src/objnam.c:2844 src/polyself.c:1993 src/polyself.c:2012
 msgid "foot"
 msgstr ""
 
@@ -25892,7 +25892,7 @@ msgid "knives"
 msgstr ""
 
 #. table: initializer()
-#: src/objnam.c:2848 src/polyself.c:2042
+#: src/objnam.c:2848 src/polyself.c:2059
 msgid "labrum"
 msgstr ""
 
@@ -26299,9 +26299,9 @@ msgid "mech"
 msgstr ""
 
 #. table: initializer()
-#: src/objnam.c:3355 src/polyself.c:1979 src/polyself.c:1986
-#: src/polyself.c:1993 src/polyself.c:1998 src/polyself.c:2005
-#: src/polyself.c:2031 src/polyself.c:2037 src/polyself.c:2047
+#: src/objnam.c:3355 src/polyself.c:1996 src/polyself.c:2003
+#: src/polyself.c:2010 src/polyself.c:2015 src/polyself.c:2022
+#: src/polyself.c:2048 src/polyself.c:2054 src/polyself.c:2064
 msgid "stomach"
 msgstr ""
 
@@ -27662,7 +27662,7 @@ msgstr ""
 #. fragment: Sprintf()
 #. expression: <expr>()
 #. fragment: pline()
-#: src/options.c:1052 src/polyself.c:2114 src/zap.c:4907
+#: src/options.c:1052 src/polyself.c:2131 src/zap.c:4907
 msgid "ray"
 msgstr ""
 
@@ -29194,7 +29194,7 @@ msgstr ""
 
 #. table: initializer()
 #. fragment: You()
-#: src/pager.c:617 src/polyself.c:1509
+#: src/pager.c:617 src/polyself.c:1511
 msgid "solid"
 msgstr ""
 
@@ -30168,1000 +30168,1000 @@ msgid "Fork to message handler failed."
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:34
+#: src/polyself.c:36
 msgid "No longer petrify-resistant, you"
 msgstr ""
 
 #. fragment: Your()
-#: src/polyself.c:181
+#: src/polyself.c:183
 msgid "still constricts"
 msgstr ""
 
 #. fragment: Your()
-#: src/polyself.c:181
+#: src/polyself.c:183
 msgid "begins constricting"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:243
+#: src/polyself.c:245
 msgid "self-genocide"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:428
+#: src/polyself.c:430
 msgid "unsuccessful polymorph"
 msgstr ""
 
 #. other-call: polyman()
-#: src/polyself.c:443
+#: src/polyself.c:445
 #, c-format
 msgid "You feel like a new %s!"
 msgstr ""
 
 #. other-call: losehp()
-#: src/polyself.c:492
+#: src/polyself.c:494
 msgid "system shock"
 msgstr ""
 
 #. other-call: strsubst()
-#: src/polyself.c:644
+#: src/polyself.c:646
 msgid " dragon "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/polyself.c:682
+#: src/polyself.c:684
 #, c-format
 msgid "Become %s?"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:798
+#: src/polyself.c:800
 msgid "new "
 msgstr ""
 
 #. fragment: You()
-#: src/polyself.c:805
+#: src/polyself.c:807
 msgid "turn into"
 msgstr ""
 
 #. fragment: You()
-#: src/polyself.c:805
+#: src/polyself.c:807
 msgid "feel like"
 msgstr ""
 
 #. other-call: make_stoned()
-#: src/polyself.c:810
+#: src/polyself.c:812
 msgid "You turn to stone!"
 msgstr ""
 
 #. other-call: make_stoned()
-#: src/polyself.c:835
+#: src/polyself.c:837
 msgid "You no longer seem to be petrifying."
 msgstr ""
 
 #. other-call: make_slimed()
-#: src/polyself.c:844
+#: src/polyself.c:846
 msgid "The slime burns away!"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:1032
+#: src/polyself.c:1034
 #, c-format
 msgid "Use the command #%s to %s."
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1038
+#: src/polyself.c:1040
 msgid "use your breath weapon"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1040
+#: src/polyself.c:1042
 msgid "spit venom"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1042
+#: src/polyself.c:1044
 msgid "remove an iron ball"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1044
+#: src/polyself.c:1046
 msgid "gaze at monsters"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1046
+#: src/polyself.c:1048
 msgid "hide or to spin a web"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1050
+#: src/polyself.c:1052
 msgid "spin a web"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1052
+#: src/polyself.c:1054
 msgid "summon help"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1054
+#: src/polyself.c:1056
 msgid "multiply in a fountain"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1056
+#: src/polyself.c:1058
 msgid "use your horn"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1058
+#: src/polyself.c:1060
 msgid "emit a mental blast"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1060 src/sounds.c:827
+#: src/polyself.c:1062 src/sounds.c:827
 msgid "shriek"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1067
+#: src/polyself.c:1069
 msgid "sit"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1068
+#: src/polyself.c:1070
 msgid "spawn in the water"
 msgstr ""
 
 #. fragment: pline()
-#: src/polyself.c:1068
+#: src/polyself.c:1070
 msgid "lay an egg"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/polyself.c:1235
+#: src/polyself.c:1237
 #, c-format
 msgid "horn%s"
 msgstr ""
 
 #. fragment: vtense()
-#: src/polyself.c:1236
+#: src/polyself.c:1238
 msgid "pierce"
 msgstr ""
 
 #. fragment: You()
 #. fragment: pline_mon()
-#: src/polyself.c:1253 src/worn.c:1274
+#: src/polyself.c:1255 src/worn.c:1274
 msgid " and weapon"
 msgstr ""
 
 #. fragment: Your()
 #. fragment: pline_mon()
-#: src/polyself.c:1282 src/worn.c:1308
+#: src/polyself.c:1284 src/worn.c:1308
 msgid "are pushed"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:1320 src/uhitm.c:4969
+#: src/polyself.c:1322 src/uhitm.c:4969
 msgid "release"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:1375
+#: src/polyself.c:1377
 msgid "killed while stuck in creature form"
 msgstr ""
 
 #. other-call: polyman()
-#: src/polyself.c:1395
+#: src/polyself.c:1397
 #, c-format
 msgid "You return to %s form!"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/polyself.c:1401
+#: src/polyself.c:1403
 #, c-format
 msgid "reverting to unhealthy %s form"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:1532
+#: src/polyself.c:1534
 msgid "ignites and "
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:1535
+#: src/polyself.c:1537
 msgid "fries and "
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:1538
+#: src/polyself.c:1540
 msgid "freezes, shatters and "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/polyself.c:1692
+#: src/polyself.c:1694
 #, c-format
 msgid "Really %s %s?"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:1745
+#: src/polyself.c:1747
 msgid "frozen by a monster's gaze"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/polyself.c:1764
+#: src/polyself.c:1766
 msgid "deliberately meeting Medusa's gaze"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1790
+#: src/polyself.c:1792
 msgid "holding someone"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1791
+#: src/polyself.c:1793
 msgid "holding that creature"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/polyself.c:1837
+#: src/polyself.c:1839
 #, c-format
 msgid "hiding under %s%s"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1975
+#: src/polyself.c:1992
 msgid "arm"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1975 src/polyself.c:1987 src/polyself.c:1994
-#: src/polyself.c:1999 src/polyself.c:2019 src/polyself.c:2026
-#: src/polyself.c:2038 src/polyself.c:2043
+#: src/polyself.c:1992 src/polyself.c:2004 src/polyself.c:2011
+#: src/polyself.c:2016 src/polyself.c:2036 src/polyself.c:2043
+#: src/polyself.c:2055 src/polyself.c:2060
 msgid "eye"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1975 src/polyself.c:1987 src/polyself.c:1994
-#: src/polyself.c:1999 src/polyself.c:2026 src/polyself.c:2038
+#: src/polyself.c:1992 src/polyself.c:2004 src/polyself.c:2011
+#: src/polyself.c:2016 src/polyself.c:2043 src/polyself.c:2055
 msgid "face"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1975
+#: src/polyself.c:1992
 msgid "finger"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1976
+#: src/polyself.c:1993
 msgid "fingertip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1976
+#: src/polyself.c:1993
 msgid "hand"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1976
+#: src/polyself.c:1993
 msgid "handed"
 msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/polyself.c:1977 src/polyself.c:1989 src/polyself.c:1996
-#: src/polyself.c:2001 src/polyself.c:2028 src/polyself.c:2045
-#: src/polyself.c:2119 src/potion.c:1667
+#: src/polyself.c:1994 src/polyself.c:2006 src/polyself.c:2013
+#: src/polyself.c:2018 src/polyself.c:2045 src/polyself.c:2062
+#: src/polyself.c:2136 src/potion.c:1667
 msgid "head"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1977 src/polyself.c:1996 src/polyself.c:2040
+#: src/polyself.c:1994 src/polyself.c:2013 src/polyself.c:2057
 msgid "leg"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1977 src/polyself.c:1990 src/polyself.c:1996
-#: src/polyself.c:2002 src/polyself.c:2029
+#: src/polyself.c:1994 src/polyself.c:2007 src/polyself.c:2013
+#: src/polyself.c:2019 src/polyself.c:2046
 msgid "light headed"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1977 src/polyself.c:1990 src/polyself.c:1996
-#: src/polyself.c:2002 src/polyself.c:2029
+#: src/polyself.c:1994 src/polyself.c:2007 src/polyself.c:2013
+#: src/polyself.c:2019 src/polyself.c:2046
 msgid "neck"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1978 src/polyself.c:1991 src/polyself.c:1997
+#: src/polyself.c:1995 src/polyself.c:2008 src/polyself.c:2014
 msgid "spine"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1978 src/polyself.c:1997
+#: src/polyself.c:1995 src/polyself.c:2014
 msgid "toe"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1978 src/polyself.c:2041
+#: src/polyself.c:1995 src/polyself.c:2058
 msgid "hair"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1978 src/polyself.c:1992 src/polyself.c:1997
-#: src/polyself.c:2004 src/polyself.c:2030 src/polyself.c:2036
-#: src/polyself.c:2046 src/sp_lev.c:3884
+#: src/polyself.c:1995 src/polyself.c:2009 src/polyself.c:2014
+#: src/polyself.c:2021 src/polyself.c:2047 src/polyself.c:2053
+#: src/polyself.c:2063 src/sp_lev.c:3884
 msgid "blood"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1979 src/polyself.c:1992 src/polyself.c:1998
-#: src/polyself.c:2004 src/polyself.c:2030
+#: src/polyself.c:1996 src/polyself.c:2009 src/polyself.c:2015
+#: src/polyself.c:2021 src/polyself.c:2047
 msgid "lung"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1979 src/polyself.c:1992 src/polyself.c:2004
+#: src/polyself.c:1996 src/polyself.c:2009 src/polyself.c:2021
 msgid "nose"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1980
+#: src/polyself.c:1997
 msgid "pseudopod"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1980
+#: src/polyself.c:1997
 msgid "dark spot"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1980 src/polyself.c:2012 src/polyself.c:2019
+#: src/polyself.c:1997 src/polyself.c:2029 src/polyself.c:2036
 msgid "front"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1981
+#: src/polyself.c:1998
 msgid "pseudopod extension"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1981 src/polyself.c:1984
+#: src/polyself.c:1998 src/polyself.c:2001
 msgid "pseudopod extremity"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1982
+#: src/polyself.c:1999
 msgid "pseudopod root"
 msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/polyself.c:1982 src/uhitm.c:5718
+#: src/polyself.c:1999 src/uhitm.c:5718
 msgid "grasp"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1982
+#: src/polyself.c:1999
 msgid "grasped"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1983
+#: src/polyself.c:2000
 msgid "cerebral area"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1983
+#: src/polyself.c:2000
 msgid "lower pseudopod"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1983
+#: src/polyself.c:2000
 msgid "viscous"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1984
+#: src/polyself.c:2001
 msgid "middle"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1984 src/polyself.c:1985
+#: src/polyself.c:2001 src/polyself.c:2002
 msgid "surface"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1985
+#: src/polyself.c:2002
 msgid "ripples"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1985 src/polyself.c:2017
+#: src/polyself.c:2002 src/polyself.c:2034
 msgid "juices"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1985
+#: src/polyself.c:2002
 msgid "sensor"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1987
+#: src/polyself.c:2004
 msgid "forelimb"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1988 src/polyself.c:1989
+#: src/polyself.c:2005 src/polyself.c:2006
 msgid "foreclaw"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1988
+#: src/polyself.c:2005
 msgid "claw tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1988
+#: src/polyself.c:2005
 msgid "rear claw"
 msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/polyself.c:1989 src/polyself.c:2086
+#: src/polyself.c:2006 src/polyself.c:2103
 msgid "clawed"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1990
+#: src/polyself.c:2007
 msgid "rear limb"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1991
+#: src/polyself.c:2008
 msgid "rear claw tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1991
+#: src/polyself.c:2008
 msgid "fur"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1994 src/polyself.c:1995
+#: src/polyself.c:2011 src/polyself.c:2012
 msgid "wing"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1995
+#: src/polyself.c:2012
 msgid "wing tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1995
+#: src/polyself.c:2012
 msgid "winged"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1997
+#: src/polyself.c:2014
 msgid "feathers"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1998
+#: src/polyself.c:2015
 msgid "bill"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:1999
+#: src/polyself.c:2016
 msgid "foreleg"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2000 src/polyself.c:2001
+#: src/polyself.c:2017 src/polyself.c:2018
 msgid "forehoof"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2000
+#: src/polyself.c:2017
 msgid "hoof tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2000
+#: src/polyself.c:2017
 msgid "rear hoof"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2001
+#: src/polyself.c:2018
 msgid "hooved"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2002
+#: src/polyself.c:2019
 msgid "rear leg"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2003
+#: src/polyself.c:2020
 msgid "backbone"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2003
+#: src/polyself.c:2020
 msgid "rear hoof tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2003
+#: src/polyself.c:2020
 msgid "mane"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2006
+#: src/polyself.c:2023
 msgid "appendage"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2006
+#: src/polyself.c:2023
 msgid "optic nerve"
 msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/polyself.c:2006 src/polyself.c:2007 src/polyself.c:2095
+#: src/polyself.c:2023 src/polyself.c:2024 src/polyself.c:2112
 msgid "tentacle"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2007
+#: src/polyself.c:2024
 msgid "tentacle tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2007
+#: src/polyself.c:2024
 msgid "lower appendage"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2008
+#: src/polyself.c:2025
 msgid "tentacled"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2008
+#: src/polyself.c:2025
 msgid "lower tentacle"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2009
+#: src/polyself.c:2026
 msgid "rotational"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2009
+#: src/polyself.c:2026
 msgid "equator"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2010
+#: src/polyself.c:2027
 msgid "lower tentacle tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2010
+#: src/polyself.c:2027
 msgid "cilia"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2010 src/polyself.c:2024
+#: src/polyself.c:2027 src/polyself.c:2041
 msgid "life force"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2011
+#: src/polyself.c:2028
 msgid "retina"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2011
+#: src/polyself.c:2028
 msgid "olfactory nerve"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2011 src/polyself.c:2018 src/polyself.c:2025
+#: src/polyself.c:2028 src/polyself.c:2035 src/polyself.c:2042
 msgid "interior"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2012
+#: src/polyself.c:2029
 msgid "mycelium"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2012
+#: src/polyself.c:2029
 msgid "visual area"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2013
+#: src/polyself.c:2030
 msgid "hypha"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2013 src/polyself.c:2016
+#: src/polyself.c:2030 src/polyself.c:2033
 msgid "root"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2014
+#: src/polyself.c:2031
 msgid "strand"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2014
+#: src/polyself.c:2031
 msgid "stranded"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2014
+#: src/polyself.c:2031
 msgid "cap area"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2015
+#: src/polyself.c:2032
 msgid "rhizome"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2015
+#: src/polyself.c:2032
 msgid "sporulated"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2015
+#: src/polyself.c:2032
 msgid "stalk"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2016
+#: src/polyself.c:2033
 msgid "rhizome tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2017 src/polyself.c:2047
+#: src/polyself.c:2034 src/polyself.c:2064
 msgid "gill"
 msgstr ""
 
 #. table: initializer()
 #. other-call: get_table_region()
-#: src/polyself.c:2019 src/sp_lev.c:5094 src/sp_lev.c:5414 src/sp_lev.c:5514
+#: src/polyself.c:2036 src/sp_lev.c:5094 src/sp_lev.c:5414 src/sp_lev.c:5514
 #: src/sp_lev.c:5573 src/sp_lev.c:6403
 msgid "region"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2020
+#: src/polyself.c:2037
 msgid "minor current"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2020 src/polyself.c:2022
+#: src/polyself.c:2037 src/polyself.c:2039
 msgid "lower current"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2021
+#: src/polyself.c:2038
 msgid "swirl"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2021
+#: src/polyself.c:2038
 msgid "swirled"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2021
+#: src/polyself.c:2038
 msgid "central core"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2022
+#: src/polyself.c:2039
 msgid "addled"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2022 src/polyself.c:2024 src/sp_lev.c:4041 src/sp_lev.c:4049
+#: src/polyself.c:2039 src/polyself.c:2041 src/sp_lev.c:4041 src/sp_lev.c:4049
 #: src/sp_lev.c:6084 src/sp_lev.c:6091
 msgid "center"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2023
+#: src/polyself.c:2040
 msgid "currents"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2023
+#: src/polyself.c:2040
 msgid "edge"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2024
+#: src/polyself.c:2041
 msgid "leading edge"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2026
+#: src/polyself.c:2043
 msgid "vestigial limb"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2026
+#: src/polyself.c:2043
 msgid "large scale"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2027
+#: src/polyself.c:2044
 msgid "large scale tip"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2027 src/polyself.c:2028
+#: src/polyself.c:2044 src/polyself.c:2045
 msgid "rear region"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2027
+#: src/polyself.c:2044
 msgid "scale gap"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2028
+#: src/polyself.c:2045
 msgid "scale gapped"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2029 src/polyself.c:2036
+#: src/polyself.c:2046 src/polyself.c:2053
 msgid "length"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2029
+#: src/polyself.c:2046
 msgid "rear scale"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2030
+#: src/polyself.c:2047
 msgid "forked tongue"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2032 src/polyself.c:2034
+#: src/polyself.c:2049 src/polyself.c:2051
 msgid "anterior segment"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2032
+#: src/polyself.c:2049
 msgid "light sensitive cell"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2033 src/polyself.c:2035
+#: src/polyself.c:2050 src/polyself.c:2052
 msgid "clitellum"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2033 src/polyself.c:2036
+#: src/polyself.c:2050 src/polyself.c:2053
 msgid "setae"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2033
+#: src/polyself.c:2050
 msgid "posterior segment"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2034
+#: src/polyself.c:2051
 msgid "segment"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2034
+#: src/polyself.c:2051
 msgid "segmented"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2035
+#: src/polyself.c:2052
 msgid "posterior"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2035
+#: src/polyself.c:2052
 msgid "over stretched"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2036
+#: src/polyself.c:2053
 msgid "posterior setae"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2037
+#: src/polyself.c:2054
 msgid "prostomium"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2038 src/polyself.c:2039
+#: src/polyself.c:2055 src/polyself.c:2056
 msgid "pedipalp"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2038
+#: src/polyself.c:2055
 msgid "tarsus"
 msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/polyself.c:2039 src/polyself.c:2041 src/polyself.c:2086
+#: src/polyself.c:2056 src/polyself.c:2058 src/polyself.c:2103
 msgid "claw"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2039
+#: src/polyself.c:2056
 msgid "palped"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2039 src/polyself.c:2040
+#: src/polyself.c:2056 src/polyself.c:2057
 msgid "cephalothorax"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2040
+#: src/polyself.c:2057
 msgid "spun out"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2040
+#: src/polyself.c:2057
 msgid "abdomen"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2041
+#: src/polyself.c:2058
 msgid "hemolymph"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2041
+#: src/polyself.c:2058
 msgid "book lung"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2042
+#: src/polyself.c:2059
 msgid "digestive tract"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2043
+#: src/polyself.c:2060
 msgid "fin"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2043
+#: src/polyself.c:2060
 msgid "premaxillary"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2043
+#: src/polyself.c:2060
 msgid "pelvic axillary"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2044
+#: src/polyself.c:2061
 msgid "pelvic fin"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2044
+#: src/polyself.c:2061
 msgid "anal fin"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2044
+#: src/polyself.c:2061
 msgid "pectoral fin"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2044
+#: src/polyself.c:2061
 msgid "finned"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2045
+#: src/polyself.c:2062
 msgid "peduncle"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2045
+#: src/polyself.c:2062
 msgid "played out"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2045
+#: src/polyself.c:2062
 msgid "gills"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2046
+#: src/polyself.c:2063
 msgid "dorsal fin"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2046
+#: src/polyself.c:2063
 msgid "caudal fin"
 msgstr ""
 
 #. table: initializer()
-#: src/polyself.c:2047
+#: src/polyself.c:2064
 msgid "nostril"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2059
+#: src/polyself.c:2076
 msgid "mystery part"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2067
+#: src/polyself.c:2084
 msgid "paw"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2069
+#: src/polyself.c:2086
 msgid "pawed"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2071
+#: src/polyself.c:2088
 msgid "rear paw"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2089
+#: src/polyself.c:2106
 msgid "trunk"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2097
+#: src/polyself.c:2114
 msgid "cornea"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2111
+#: src/polyself.c:2128
 msgid "rayed"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2116
+#: src/polyself.c:2133
 msgid "beam"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2280
+#: src/polyself.c:2300
 msgid "dead"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2282
+#: src/polyself.c:2302
 msgid "condemned"
 msgstr ""
 
 #. expression: <expr>()
-#: src/polyself.c:2283
+#: src/polyself.c:2303
 msgid "empty"
 msgstr ""
 
@@ -31848,7 +31848,7 @@ msgid "%s sword"
 msgstr ""
 
 #. fragment: Your()
-#: src/pray.c:1050 src/spell.c:409
+#: src/pray.c:1050
 msgid "restored"
 msgstr ""
 
@@ -33543,7 +33543,7 @@ msgstr ""
 
 #. fragment: pline()
 #. fragment: You()
-#: src/read.c:2893 src/spell.c:1564
+#: src/read.c:2893 src/spell.c:1576
 msgid "no longer"
 msgstr ""
 
@@ -39352,238 +39352,233 @@ msgid "gas_cloud"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:111
+#: src/spell.c:113
 msgid "radiates explosive energy"
 msgstr ""
 
 #. other-call: poison_strdmg()
-#: src/spell.c:166
+#: src/spell.c:168
 msgid "contact-poisoned spellbook"
 msgstr ""
 
 #. other-call: losehp()
-#: src/spell.c:177
+#: src/spell.c:179
 msgid "exploding rune"
 msgstr ""
 
 #. fragment: pline_The()
-#: src/spell.c:248
+#: src/spell.c:250
 msgid "Book seems to be ignoring you"
 msgstr ""
 
 #. fragment: pline_The()
-#: src/spell.c:249
+#: src/spell.c:251
 msgid "runes appear scrambled.  You can't read them"
 msgstr ""
 
 #. fragment: Tobjnam()
-#: src/spell.c:347
+#: src/spell.c:349
 msgid "slam"
 msgstr ""
 
 #. expression: <expr>()
-#: src/spell.c:373 src/spell.c:609 src/spell.c:625
+#: src/spell.c:375 src/spell.c:621 src/spell.c:637
 msgid "reading a book"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:391
+#: src/spell.c:402
 #, c-format
 msgid "the \"%s\" spell"
 msgstr ""
 
-#. fragment: Your()
-#: src/spell.c:409
-msgid "keener"
-msgstr ""
-
 #. other-call: objdescr_is()
-#: src/spell.c:476
+#: src/spell.c:488
 msgid "dull"
 msgstr ""
 
 #. fragment: You()
-#: src/spell.c:502
+#: src/spell.c:514
 msgid "read the novel"
 msgstr ""
 
 #. fragment: You()
-#: src/spell.c:503
+#: src/spell.c:515
 msgid "memorize the spell"
 msgstr ""
 
 #. other-call: read_tribute()
-#: src/spell.c:517
+#: src/spell.c:529
 msgid "books"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:591
+#: src/spell.c:603
 #, c-format
 msgid "This spellbook is %sdifficult to comprehend.  Continue?"
 msgstr ""
 
 #. fragment: You()
-#: src/spell.c:633
+#: src/spell.c:645
 msgid "recite"
 msgstr ""
 
 #. fragment: You()
-#: src/spell.c:633
+#: src/spell.c:645
 msgid "memorize"
 msgstr ""
 
 #. other-call: set_occupation()
-#: src/spell.c:639
+#: src/spell.c:651
 msgid "studying"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/spell.c:755
+#: src/spell.c:767
 #, c-format
 msgid "Cast which spell? [%s *?]"
 msgstr ""
 
 #. other-call: dospellmenu()
-#: src/spell.c:781
+#: src/spell.c:793
 msgid "Choose which spell to cast"
 msgstr ""
 
 #. expression: <expr>()
-#: src/spell.c:838
+#: src/spell.c:850
 msgid "healing"
 msgstr ""
 
 #. expression: <expr>()
-#: src/spell.c:840
+#: src/spell.c:852
 msgid "divination"
 msgstr ""
 
 #. expression: <expr>()
-#: src/spell.c:842
+#: src/spell.c:854
 msgid "enchantment"
 msgstr ""
 
 #. expression: <expr>()
-#: src/spell.c:844
+#: src/spell.c:856
 msgid "clerical"
 msgstr ""
 
 #. expression: <expr>()
-#: src/spell.c:848
+#: src/spell.c:860
 msgid "matter"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1155
+#: src/spell.c:1167
 msgid "maelstrom"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1156
+#: src/spell.c:1168
 msgid "folds"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1161
+#: src/spell.c:1173
 msgid "vegetation"
 msgstr ""
 
 #. other-call: check_capacity()
-#: src/spell.c:1280
+#: src/spell.c:1292
 msgid "Your concentration falters while carrying so much stuff."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:1430 src/spell.c:1504
+#: src/spell.c:1442 src/spell.c:1516
 #, c-format
 msgid "zapped %sself with a spell"
 msgstr ""
 
 #. fragment: You()
-#: src/spell.c:1564
+#: src/spell.c:1576
 msgid "not"
 msgstr ""
 
 #. other-call: make_slimed()
-#: src/spell.c:1566
+#: src/spell.c:1578
 msgid "The slime disappears!"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1856
+#: src/spell.c:1868
 msgid "by casting letter"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1858
+#: src/spell.c:1870
 msgid "by level, low to high"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1859
+#: src/spell.c:1871
 msgid "by level, high to low"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1860
+#: src/spell.c:1872
 msgid "by skill group, alphabetized within each group"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1861
+#: src/spell.c:1873
 msgid "by skill group, low to high level within group"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1862
+#: src/spell.c:1874
 msgid "by skill group, high to low level within group"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1863
+#: src/spell.c:1875
 msgid "maintain current ordering"
 msgstr ""
 
 #. table: initializer()
-#: src/spell.c:1865
+#: src/spell.c:1877
 msgid "reassign casting letters to retain current order"
 msgstr ""
 
 #. other-call: dospellmenu()
-#: src/spell.c:2030
+#: src/spell.c:2042
 msgid "Currently known spells"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:2036
+#: src/spell.c:2048
 #, c-format
 msgid "Reordering spells; swap '%c' with"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:2103
+#: src/spell.c:2115
 #, c-format
 msgid "%s%-20s Level %-12s Fail Retention"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:2106
+#: src/spell.c:2118
 msgid "Category"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:2110
+#: src/spell.c:2122
 msgid "Name\tLevel\tCategory\tFail\tRetention"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/spell.c:2115 src/timeout.c:2120
+#: src/spell.c:2127 src/timeout.c:2120
 msgid "turns"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/spell.c:2307
+#: src/spell.c:2319
 msgid "(gone)"
 msgstr ""
 

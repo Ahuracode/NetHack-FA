@@ -1339,14 +1339,14 @@ nhfa_x_monnam(
     if (do_hallu) {
         char rnamecode;
         char *rname = rndmonnam(&rnamecode);
-
-        const char *t = 0;
+        const char *hn = 0;
 
         /* bogusmon() leaves its prefix code just before the name; the
            catalog key is the line of dat/bogusmon.txt with that code */
         if (rnamecode && rname[-1] == rnamecode)
-            t = nhl10n_pgettext_opt("hallucinatory monster name", rname - 1);
-        Strcpy(nm, t ? t : nhfa_name(rname));
+            hn = nhl10n_pgettext_opt("hallucinatory monster name",
+                                     rname - 1);
+        Strcpy(nm, hn ? hn : nhfa_name(rname));
         name_at_start = bogon_is_pname(rnamecode);
     } else if (do_name && has_mgivenname(mtmp)) {
         char *name = MGIVENNAME(mtmp);
@@ -1416,6 +1416,18 @@ nhfa_self(int pronoun)
 {
     (void) pronoun; /* Persian has no gender here */
     return NHL_P("monster phrase", "itself");
+}
+
+/* spell name for menus and messages */
+const char *
+nhfa_spell(const char *en)
+{
+    const char *t;
+
+    if (!en || !*en || !nhfa_on())
+        return en;
+    t = nhl10n_pgettext_opt("spell name", en);
+    return t ? t : en;
 }
 
 /* conjugated English verb from otense()/vtense() ("glows") */

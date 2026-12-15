@@ -4509,7 +4509,7 @@ msgid "Report now?"
 msgstr ""
 
 #. getlin() prompt
-#: src/polyself.c:519
+#: src/polyself.c:521
 msgid "Become what kind of monster? [type the name]"
 msgstr ""
 

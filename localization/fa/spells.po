@@ -16,860 +16,861 @@ msgstr ""
 "X-NetHack-Component: spells\n"
 
 #. You_feel()
-#: src/spell.c:138
+#: src/spell.c:140
 msgid "You feel a wrenching sensation."
-msgstr ""
+msgstr "احساس می‌کنی چیزی تو را به‌زور می‌کشد."
 
 #. You_feel()
-#: src/spell.c:138
+#: src/spell.c:140
 msgid "You dream that you feel a wrenching sensation."
-msgstr ""
+msgstr "خواب می‌بینی که چیزی تو را به‌زور می‌کشد."
 
 #. You_feel()
-#: src/spell.c:142
+#: src/spell.c:144
 msgid "You feel threatened."
-msgstr ""
+msgstr "احساس خطر می‌کنی."
 
 #. You_feel()
-#: src/spell.c:142
+#: src/spell.c:144
 msgid "You dream that you feel threatened."
-msgstr ""
+msgstr "خواب می‌بینی که در خطری."
 
-#: src/spell.c:152
+#: src/spell.c:154
 msgid "These runes were just too much to comprehend."
-msgstr ""
+msgstr "این رون‌ها برای فهم تو بیش از حد دشوار بودند."
 
 #. pline_The()
-#: src/spell.c:156
+#: src/spell.c:158
 msgid "The book was coated with contact poison!"
-msgstr ""
+msgstr "کتاب به زهر تماسی آغشته بود!"
 
 #. pline_The()
-#: src/spell.c:172
-#, c-format
-msgid "The book %s, but you are unharmed!"
-msgstr ""
-
 #: src/spell.c:174
 #, c-format
+msgid "The book %s, but you are unharmed!"
+msgstr "کتاب %s، اما آسیبی نمی‌بینی!"
+
+#: src/spell.c:176
+#, c-format
 msgid "As you read the book, it %s in your %s!"
-msgstr ""
+msgstr "همین که کتاب را می‌خوانی، در %2$s تو %1$s!"
 
-#: src/spell.c:196
-msgid "Being confused you have difficulties in controlling your actions."
-msgstr ""
-
-#. You()
 #: src/spell.c:198
-msgid "You accidentally tear the spellbook to pieces."
-msgstr ""
+msgid "Being confused you have difficulties in controlling your actions."
+msgstr "چون گیجی، در مهار کارهایت مشکل داری."
 
 #. You()
-#: src/spell.c:203
+#: src/spell.c:200
+msgid "You accidentally tear the spellbook to pieces."
+msgstr "ناخواسته کتاب افسون را تکه‌تکه می‌کنی."
+
+#. You()
+#: src/spell.c:205
 #, c-format
 msgid "You find yourself reading the %s line over and over again."
-msgstr ""
+msgstr "می‌بینی که سطر %s را بارها و بارها می‌خوانی."
 
 #. You()
-#: src/spell.c:236
+#: src/spell.c:238
 msgid "You turn the pages of the Book of the Dead..."
-msgstr ""
+msgstr "برگ‌های کتاب مردگان را ورق می‌زنی..."
 
-#: src/spell.c:254
+#: src/spell.c:256
 #, c-format
 msgid "A chill runs down your %s."
-msgstr ""
+msgstr "لرزه‌ای سرد از %s تو می‌گذرد."
 
 #. You_hear()
-#: src/spell.c:257
+#: src/spell.c:259
 msgid "You hear a faint chime..."
-msgstr ""
+msgstr "صدای زنگ ضعیفی می‌شنوی..."
 
 #. You_hear()
-#: src/spell.c:257
+#: src/spell.c:259
 msgid "You barely hear a faint chime..."
-msgstr ""
+msgstr "به‌زحمت صدای زنگ ضعیفی می‌شنوی..."
 
 #. You_hear()
-#: src/spell.c:257
+#: src/spell.c:259
 msgid "You dream that you hear a faint chime..."
-msgstr ""
+msgstr "خواب می‌بینی که صدای زنگ ضعیفی می‌شنوی..."
 
-#: src/spell.c:260
+#: src/spell.c:262
 msgid "Vlad's doppelganger is amused."
-msgstr ""
+msgstr "همزاد ولاد سرگرم شده است."
 
 #. pline_The()
-#: src/spell.c:282
+#: src/spell.c:284
 msgid "The invocation fails!"
-msgstr ""
+msgstr "احضار شکست می‌خورد!"
 
-#: src/spell.c:285
+#: src/spell.c:287
 msgid "At least one of your relics is cursed..."
-msgstr ""
+msgstr "دست‌کم یکی از یادگارهایت نفرین‌شده است..."
 
 #. You()
-#: src/spell.c:299
+#: src/spell.c:301
 #, c-format
 msgid "You have a feeling that %s is amiss..."
-msgstr ""
+msgstr "حس می‌کنی %s ایرادی دارد..."
 
 #. You()
-#: src/spell.c:309
+#: src/spell.c:311
 msgid "You raised the dead!"
-msgstr ""
+msgstr "مردگان را برخیزاندی!"
 
 #. Your()
-#: src/spell.c:329
+#: src/spell.c:331
 msgid "Your ancestors are annoyed with you!"
-msgstr ""
+msgstr "نیاکانت از تو آزرده‌اند!"
 
 #. pline_The()
-#: src/spell.c:332
+#: src/spell.c:334
 msgid "The headstones in the cemetery begin to move!"
-msgstr ""
+msgstr "سنگ‌قبرهای گورستان به حرکت درمی‌آیند!"
 
-#: src/spell.c:335
+#: src/spell.c:337
 msgid "Oh my!  Your name appears in the book!"
-msgstr ""
+msgstr "وای!  نام تو در کتاب نوشته شده است!"
 
-#: src/spell.c:347
+#: src/spell.c:349
 #, c-format
 msgid "%s shut!"
-msgstr ""
+msgstr "%s!"
 
-#: src/spell.c:402
+#: src/spell.c:413
 msgid "This spellbook is too faint to be read any more."
-msgstr ""
+msgstr "نوشته‌های این کتاب افسون آن‌قدر کم‌رنگ شده که دیگر خواندنی نیست."
 
 #. Your()
-#: src/spell.c:408
+#: src/spell.c:419
 #, c-format
 msgid "Your knowledge of %s is %s."
-msgstr ""
+msgstr "دانش تو از %s %s."
 
-#: src/spell.c:420
+#: src/spell.c:432
 msgid "This spellbook is too faint to read even once."
 msgstr ""
+"نوشته‌های این کتاب افسون حتی برای یک بار خواندن هم بیش از حد کم‌رنگ است."
 
 #. You()
-#: src/spell.c:432
+#: src/spell.c:444
 #, c-format
 msgid "You learn %s."
-msgstr ""
+msgstr "%s را یاد می‌گیری."
 
 #. You()
-#: src/spell.c:434
+#: src/spell.c:446
 #, c-format
 msgid "You add %s to your repertoire, as '%c'."
-msgstr ""
+msgstr "%s را با کلید '%c' به افسون‌هایت می‌افزایی."
 
-#: src/spell.c:488
+#: src/spell.c:500
 #, c-format
 msgid "This book is so dull that you can't keep your %s open."
-msgstr ""
+msgstr "این کتاب آن‌قدر کسل‌کننده است که نمی‌توانی %s را باز نگه داری."
 
 #. You()
-#: src/spell.c:501
+#: src/spell.c:513
 #, c-format
 msgid "You continue your efforts to %s."
-msgstr ""
+msgstr "به تلاشت برای %s ادامه می‌دهی."
 
-#: src/spell.c:507
+#: src/spell.c:519
 msgid "This spellbook is all blank."
-msgstr ""
+msgstr "این کتاب افسون سراسر سفید است."
 
 #. You()
-#: src/spell.c:566
+#: src/spell.c:578
 #, c-format
 msgid "You know \"%s\" quite well already."
-msgstr ""
+msgstr "«%s» را از پیش به‌خوبی می‌دانی."
 
 #. y_n() prompt
-#: src/spell.c:571
+#: src/spell.c:583
 msgid "Refresh your memory anyway?"
-msgstr ""
+msgstr "با این حال حافظه‌ات را تازه کنی؟"
 
 #. pline_The()
-#: src/spell.c:614
+#: src/spell.c:626
 msgid "The spellbook crumbles to dust!"
-msgstr ""
+msgstr "کتاب افسون خرد و خاک می‌شود!"
 
 #. You()
-#: src/spell.c:632
+#: src/spell.c:644
 #, c-format
 msgid "You begin to %s the runes."
-msgstr ""
+msgstr "شروع به %s رون‌ها می‌کنی."
 
 #. You()
-#: src/spell.c:691
+#: src/spell.c:703
 msgid "You are too impaired to cast a spell."
-msgstr ""
+msgstr "حالت آن‌قدر خراب است که نمی‌توانی افسون بخوانی."
 
 #. You()
-#: src/spell.c:694
+#: src/spell.c:706
 msgid "You are unable to chant the incantation."
-msgstr ""
+msgstr "نمی‌توانی ورد را بخوانی."
 
 #. Your()
-#: src/spell.c:704
+#: src/spell.c:716
 msgid "Your arms are not free to cast!"
-msgstr ""
+msgstr "بازوهایت برای افسون‌خواندن آزاد نیستند!"
 
 #. You()
-#: src/spell.c:723 src/spell.c:2028
+#: src/spell.c:735 src/spell.c:2040
 msgid "You don't know any spells right now."
-msgstr ""
+msgstr "فعلاً هیچ افسونی بلد نیستی."
 
-#: src/spell.c:761
+#: src/spell.c:773
 msgid "That's enough tries."
-msgstr ""
+msgstr "دیگر بس است."
 
 #. You()
-#: src/spell.c:774
+#: src/spell.c:786
 msgid "You don't know that spell."
-msgstr ""
+msgstr "آن افسون را بلد نیستی."
 
 #. end_menu() menu
-#: src/spell.c:806
+#: src/spell.c:818
 msgid "Cast which spell?"
-msgstr ""
+msgstr "کدام افسون را می‌خوانی؟"
 
-#: src/spell.c:1051
+#: src/spell.c:1063
 #, c-format
 msgid "You shock %s%s"
-msgstr ""
+msgstr "%s را دچار شوک برق می‌کنی%s"
 
-#: src/spell.c:1059
+#: src/spell.c:1071
 #, c-format
 msgid "%s resists."
-msgstr ""
+msgstr "%s مقاومت می‌کند."
 
 #. pline_The()
-#: src/spell.c:1148
+#: src/spell.c:1160
 #, c-format
 msgid "The %s haze around you becomes more dense."
-msgstr ""
+msgstr "مه %s پیرامونت غلیظ‌تر می‌شود."
 
 #. pline_The()
-#: src/spell.c:1164
+#: src/spell.c:1176
 #, c-format
 msgid "The %s around you begins to shimmer with %s haze."
-msgstr ""
+msgstr "%s پیرامونت با مه %s به سوسو می‌افتد."
 
 #. Your()
-#: src/spell.c:1175
+#: src/spell.c:1187
 msgid "Your skin feels warm for a moment."
-msgstr ""
+msgstr "پوستت لحظه‌ای گرم می‌شود."
 
 #. Your()
-#: src/spell.c:1252
-msgid "Your knowledge of this spell is twisted."
-msgstr ""
-
-#: src/spell.c:1253
-msgid "It invokes nightmarish images in your mind..."
-msgstr ""
-
-#. You()
-#: src/spell.c:1262
-msgid "You strain to recall the spell."
-msgstr ""
-
-#. You()
 #: src/spell.c:1264
-msgid "You have difficulty remembering the spell."
-msgstr ""
+msgid "Your knowledge of this spell is twisted."
+msgstr "دانشت از این افسون آشفته شده است."
 
-#. Your()
-#: src/spell.c:1266
-msgid "Your knowledge of this spell is growing faint."
-msgstr ""
-
-#. Your()
-#: src/spell.c:1268
-msgid "Your recall of this spell is gradually fading."
-msgstr ""
+#: src/spell.c:1265
+msgid "It invokes nightmarish images in your mind..."
+msgstr "تصویرهایی کابوس‌وار در ذهنت زنده می‌کند..."
 
 #. You()
-#: src/spell.c:1272
-msgid "You are too hungry to cast that spell."
-msgstr ""
+#: src/spell.c:1274
+msgid "You strain to recall the spell."
+msgstr "به ذهنت فشار می‌آوری تا افسون را به یاد آوری."
 
 #. You()
 #: src/spell.c:1276
-msgid "You lack the strength to cast spells."
-msgstr ""
-
-#. You_feel()
-#: src/spell.c:1291
-msgid "You feel the amulet draining your energy away."
-msgstr ""
-
-#. You_feel()
-#: src/spell.c:1291
-msgid "You dream that you feel the amulet draining your energy away."
-msgstr ""
-
-#. You()
-#: src/spell.c:1315
-#, c-format
-msgid "You don't have enough energy to cast that spell%s."
-msgstr ""
-
-#. You()
-#: src/spell.c:1373
-msgid "You fail to cast the spell correctly."
-msgstr ""
-
-#. pline_The()
-#: src/spell.c:1498
-msgid "The magical energy is released!"
-msgstr ""
-
-#. You()
-#: src/spell.c:1564
-#, c-format
-msgid "You are %s ill."
-msgstr ""
-
-#. You()
-#: src/spell.c:1579
-#, c-format
-msgid "You sense a pointy hat on top of your %s."
-msgstr ""
-
-#: src/spell.c:1661
-msgid "You're joking!  In this weather?"
-msgstr ""
-
-#. You()
-#: src/spell.c:1664
-msgid "You had better wait for the sun to come out."
-msgstr ""
-
-#: src/spell.c:1668
-msgid "Where do you want to cast the spell?"
-msgstr ""
-
-#. getpos() prompt
-#: src/spell.c:1673
-msgid "the desired position"
-msgstr ""
-
-#. pline_The()
-#: src/spell.c:1679
-msgid "The spell dissipates over the distance!"
-msgstr ""
-
-#. pline_The()
-#: src/spell.c:1682
-msgid "The spell is cut short!"
-msgstr ""
+msgid "You have difficulty remembering the spell."
+msgstr "در به یاد آوردن افسون مشکل داری."
 
 #. Your()
-#: src/spell.c:1690
+#: src/spell.c:1278
+msgid "Your knowledge of this spell is growing faint."
+msgstr "دانشت از این افسون رو به کم‌رنگی است."
+
+#. Your()
+#: src/spell.c:1280
+msgid "Your recall of this spell is gradually fading."
+msgstr "یادت از این افسون کم‌کم محو می‌شود."
+
+#. You()
+#: src/spell.c:1284
+msgid "You are too hungry to cast that spell."
+msgstr "گرسنه‌تر از آنی که آن افسون را بخوانی."
+
+#. You()
+#: src/spell.c:1288
+msgid "You lack the strength to cast spells."
+msgstr "توان افسون‌خواندن نداری."
+
+#. You_feel()
+#: src/spell.c:1303
+msgid "You feel the amulet draining your energy away."
+msgstr "حس می‌کنی گردن‌آویز توانت را می‌مکد."
+
+#. You_feel()
+#: src/spell.c:1303
+msgid "You dream that you feel the amulet draining your energy away."
+msgstr "خواب می‌بینی که گردن‌آویز توانت را می‌مکد."
+
+#. You()
+#: src/spell.c:1327
+#, c-format
+msgid "You don't have enough energy to cast that spell%s."
+msgstr "توان کافی برای خواندن آن افسون نداری%s."
+
+#. You()
+#: src/spell.c:1385
+msgid "You fail to cast the spell correctly."
+msgstr "نمی‌توانی افسون را درست بخوانی."
+
+#. pline_The()
+#: src/spell.c:1510
+msgid "The magical energy is released!"
+msgstr "نیروی جادویی آزاد می‌شود!"
+
+#. You()
+#: src/spell.c:1576
+#, c-format
+msgid "You are %s ill."
+msgstr "%s بیماری."
+
+#. You()
+#: src/spell.c:1591
+#, c-format
+msgid "You sense a pointy hat on top of your %s."
+msgstr "کلاهی نوک‌تیز روی %s خود حس می‌کنی."
+
+#: src/spell.c:1673
+msgid "You're joking!  In this weather?"
+msgstr "شوخی می‌کنی!  در این هوا؟"
+
+#. You()
+#: src/spell.c:1676
+msgid "You had better wait for the sun to come out."
+msgstr "بهتر است صبر کنی تا خورشید بیرون بیاید."
+
+#: src/spell.c:1680
+msgid "Where do you want to cast the spell?"
+msgstr "افسون را کجا می‌خواهی بخوانی؟"
+
+#. getpos() prompt
+#: src/spell.c:1685
+msgid "the desired position"
+msgstr "مکان دلخواه"
+
+#. pline_The()
+#: src/spell.c:1691
+msgid "The spell dissipates over the distance!"
+msgstr "افسون در این فاصله پراکنده می‌شود!"
+
+#. pline_The()
+#: src/spell.c:1694
+msgid "The spell is cut short!"
+msgstr "افسون نیمه‌کاره می‌ماند!"
+
+#. Your()
+#: src/spell.c:1702
 msgid "Your mind fails to lock onto that location!"
-msgstr ""
+msgstr "ذهنت نمی‌تواند روی آن مکان قفل شود!"
 
 #. end_menu() menu
-#: src/spell.c:2003
+#: src/spell.c:2015
 msgid "View known spells list sorted"
-msgstr ""
+msgstr "فهرست افسون‌های شناخته‌شده را مرتب‌شده ببین"
 
-#: src/spell.c:2063
+#: src/spell.c:2075
 msgid "You didn't know any spells."
-msgstr ""
+msgstr "هیچ افسونی بلد نبودی."
 
-#: src/spell.c:2066
+#: src/spell.c:2078
 msgid "Spells:"
-msgstr ""
+msgstr "افسون‌ها:"
 
 #. add_menu() menu
-#: src/spell.c:2142
+#: src/spell.c:2154
 msgid "[sort spells]"
-msgstr ""
+msgstr "[مرتب‌کردن افسون‌ها]"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1293
 msgctxt "spell name"
 msgid "dig"
-msgstr ""
+msgstr "حفاری"
 
 #: include/objects.h:1293
 msgctxt "spellbook appearance"
 msgid "parchment"
-msgstr ""
+msgstr "پوستی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1297
 msgctxt "spell name"
 msgid "magic missile"
-msgstr ""
+msgstr "موشک جادویی"
 
 #: include/objects.h:1297
 msgctxt "spellbook appearance"
 msgid "vellum"
-msgstr ""
+msgstr "پوست‌آهویی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1300
 msgctxt "spell name"
 msgid "fireball"
-msgstr ""
+msgstr "گلولهٔ آتشین"
 
 #: include/objects.h:1300
 msgctxt "spellbook appearance"
 msgid "ragged"
-msgstr ""
+msgstr "ژنده"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1302
 msgctxt "spell name"
 msgid "cone of cold"
-msgstr ""
+msgstr "مخروط سرما"
 
 #: include/objects.h:1302
 msgctxt "spellbook appearance"
 msgid "dog eared"
-msgstr ""
+msgstr "گوشه‌تاخورده"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1304
 msgctxt "spell name"
 msgid "sleep"
-msgstr ""
+msgstr "خواب"
 
 #: include/objects.h:1304
 msgctxt "spellbook appearance"
 msgid "mottled"
-msgstr ""
+msgstr "خال‌خالی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1306
 msgctxt "spell name"
 msgid "finger of death"
-msgstr ""
+msgstr "انگشت مرگ"
 
 #: include/objects.h:1306
 msgctxt "spellbook appearance"
 msgid "stained"
-msgstr ""
+msgstr "لکه‌دار"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1308
 msgctxt "spell name"
 msgid "light"
-msgstr ""
+msgstr "نور"
 
 #: include/objects.h:1308
 msgctxt "spellbook appearance"
 msgid "cloth"
-msgstr ""
+msgstr "پارچه‌ای"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1310
 msgctxt "spell name"
 msgid "detect monsters"
-msgstr ""
+msgstr "ردیابی هیولاها"
 
 #: include/objects.h:1310
 msgctxt "spellbook appearance"
 msgid "leathery"
-msgstr ""
+msgstr "چرم‌مانند"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1313
 msgctxt "spell name"
 msgid "healing"
-msgstr ""
+msgstr "شفا"
 
 #: include/objects.h:1313
 msgctxt "spellbook appearance"
 msgid "white"
-msgstr ""
+msgstr "سفید"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1316
 msgctxt "spell name"
 msgid "knock"
-msgstr ""
+msgstr "گشایش"
 
 #: include/objects.h:1316
 msgctxt "spellbook appearance"
 msgid "pink"
-msgstr ""
+msgstr "صورتی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1319
 msgctxt "spell name"
 msgid "force bolt"
-msgstr ""
+msgstr "تیر نیرو"
 
 #: include/objects.h:1319
 msgctxt "spellbook appearance"
 msgid "red"
-msgstr ""
+msgstr "سرخ"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1322
 msgctxt "spell name"
 msgid "confuse monster"
-msgstr ""
+msgstr "گیج‌کردن هیولا"
 
 #: include/objects.h:1322
 msgctxt "spellbook appearance"
 msgid "orange"
-msgstr ""
+msgstr "نارنجی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1325
 msgctxt "spell name"
 msgid "cure blindness"
-msgstr ""
+msgstr "درمان کوری"
 
 #: include/objects.h:1325
 msgctxt "spellbook appearance"
 msgid "yellow"
-msgstr ""
+msgstr "زرد"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1328
 msgctxt "spell name"
 msgid "drain life"
-msgstr ""
+msgstr "مکش حیات"
 
 #: include/objects.h:1328
 msgctxt "spellbook appearance"
 msgid "velvet"
-msgstr ""
+msgstr "مخملی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1331
 msgctxt "spell name"
 msgid "slow monster"
-msgstr ""
+msgstr "کندکردن هیولا"
 
 #: include/objects.h:1331
 msgctxt "spellbook appearance"
 msgid "light green"
-msgstr ""
+msgstr "سبز روشن"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1334
 msgctxt "spell name"
 msgid "wizard lock"
-msgstr ""
+msgstr "قفل جادویی"
 
 #: include/objects.h:1334
 msgctxt "spellbook appearance"
 msgid "dark green"
-msgstr ""
+msgstr "سبز تیره"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1337
 msgctxt "spell name"
 msgid "create monster"
-msgstr ""
+msgstr "آفرینش هیولا"
 
 #: include/objects.h:1337
 msgctxt "spellbook appearance"
 msgid "turquoise"
-msgstr ""
+msgstr "فیروزه‌ای"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1340
 msgctxt "spell name"
 msgid "detect food"
-msgstr ""
+msgstr "ردیابی غذا"
 
 #: include/objects.h:1340
 msgctxt "spellbook appearance"
 msgid "cyan"
-msgstr ""
+msgstr "سبزآبی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1343
 msgctxt "spell name"
 msgid "cause fear"
-msgstr ""
+msgstr "ترس‌افکنی"
 
 #: include/objects.h:1343
 msgctxt "spellbook appearance"
 msgid "light blue"
-msgstr ""
+msgstr "آبی روشن"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1346
 msgctxt "spell name"
 msgid "clairvoyance"
-msgstr ""
+msgstr "غیب‌بینی"
 
 #: include/objects.h:1346
 msgctxt "spellbook appearance"
 msgid "dark blue"
-msgstr ""
+msgstr "آبی تیره"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1349
 msgctxt "spell name"
 msgid "cure sickness"
-msgstr ""
+msgstr "درمان بیماری"
 
 #: include/objects.h:1349
 msgctxt "spellbook appearance"
 msgid "indigo"
-msgstr ""
+msgstr "نیلی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1352
 msgctxt "spell name"
 msgid "charm monster"
-msgstr ""
+msgstr "فریفتن هیولا"
 
 #: include/objects.h:1352
 msgctxt "spellbook appearance"
 msgid "magenta"
-msgstr ""
+msgstr "سرخابی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1355
 msgctxt "spell name"
 msgid "haste self"
-msgstr ""
+msgstr "شتاب‌بخشی به خود"
 
 #: include/objects.h:1355
 msgctxt "spellbook appearance"
 msgid "purple"
-msgstr ""
+msgstr "ارغوانی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1358
 msgctxt "spell name"
 msgid "detect unseen"
-msgstr ""
+msgstr "ردیابی نادیدنی‌ها"
 
 #: include/objects.h:1358
 msgctxt "spellbook appearance"
 msgid "violet"
-msgstr ""
+msgstr "بنفش"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1361
 msgctxt "spell name"
 msgid "levitation"
-msgstr ""
+msgstr "معلق‌ماندن"
 
 #: include/objects.h:1361
 msgctxt "spellbook appearance"
 msgid "tan"
-msgstr ""
+msgstr "خرمایی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1364
 msgctxt "spell name"
 msgid "extra healing"
-msgstr ""
+msgstr "شفای بیشتر"
 
 #: include/objects.h:1364
 msgctxt "spellbook appearance"
 msgid "plaid"
-msgstr ""
+msgstr "چهارخانه"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1367
 msgctxt "spell name"
 msgid "restore ability"
-msgstr ""
+msgstr "بازگرداندن توانایی"
 
 #: include/objects.h:1367
 msgctxt "spellbook appearance"
 msgid "light brown"
-msgstr ""
+msgstr "قهوه‌ای روشن"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1370
 msgctxt "spell name"
 msgid "invisibility"
-msgstr ""
+msgstr "نامرئی‌شدن"
 
 #: include/objects.h:1370
 msgctxt "spellbook appearance"
 msgid "dark brown"
-msgstr ""
+msgstr "قهوه‌ای تیره"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1373
 msgctxt "spell name"
 msgid "detect treasure"
-msgstr ""
+msgstr "ردیابی گنج"
 
 #: include/objects.h:1373
 msgctxt "spellbook appearance"
 msgid "gray"
-msgstr ""
+msgstr "خاکستری"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1376
 msgctxt "spell name"
 msgid "remove curse"
-msgstr ""
+msgstr "رفع نفرین"
 
 #: include/objects.h:1376
 msgctxt "spellbook appearance"
 msgid "wrinkled"
-msgstr ""
+msgstr "چروکیده"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1379
 msgctxt "spell name"
 msgid "magic mapping"
-msgstr ""
+msgstr "نقشه‌برداری جادویی"
 
 #: include/objects.h:1379
 msgctxt "spellbook appearance"
 msgid "dusty"
-msgstr ""
+msgstr "خاک‌گرفته"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1382
 msgctxt "spell name"
 msgid "identify"
-msgstr ""
+msgstr "شناسایی"
 
 #: include/objects.h:1382
 msgctxt "spellbook appearance"
 msgid "bronze"
-msgstr ""
+msgstr "برنزی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1385
 msgctxt "spell name"
 msgid "turn undead"
-msgstr ""
+msgstr "راندن نامردگان"
 
 #: include/objects.h:1385
 msgctxt "spellbook appearance"
 msgid "copper"
-msgstr ""
+msgstr "مسی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1388
 msgctxt "spell name"
 msgid "polymorph"
-msgstr ""
+msgstr "دگرگونی"
 
 #: include/objects.h:1388
 msgctxt "spellbook appearance"
 msgid "silver"
-msgstr ""
+msgstr "نقره‌ای"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1391
 msgctxt "spell name"
 msgid "teleport away"
-msgstr ""
+msgstr "دورفرستی"
 
 #: include/objects.h:1391
 msgctxt "spellbook appearance"
 msgid "gold"
-msgstr ""
+msgstr "طلایی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1394
 msgctxt "spell name"
 msgid "create familiar"
-msgstr ""
+msgstr "آفرینش همدم"
 
 #: include/objects.h:1394
 msgctxt "spellbook appearance"
 msgid "glittering"
-msgstr ""
+msgstr "پرزرق‌وبرق"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1397
 msgctxt "spell name"
 msgid "cancellation"
-msgstr ""
+msgstr "ابطال"
 
 #: include/objects.h:1397
 msgctxt "spellbook appearance"
 msgid "shining"
-msgstr ""
+msgstr "درخشان"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1400
 msgctxt "spell name"
 msgid "protection"
-msgstr ""
+msgstr "محافظت"
 
 #: include/objects.h:1400
 msgctxt "spellbook appearance"
 msgid "dull"
-msgstr ""
+msgstr "مات"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1403
 msgctxt "spell name"
 msgid "jumping"
-msgstr ""
+msgstr "پرش"
 
 #: include/objects.h:1403
 msgctxt "spellbook appearance"
 msgid "thin"
-msgstr ""
+msgstr "نازک"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1406
 msgctxt "spell name"
 msgid "stone to flesh"
-msgstr ""
+msgstr "سنگ به گوشت"
 
 #: include/objects.h:1406
 msgctxt "spellbook appearance"
 msgid "thick"
-msgstr ""
+msgstr "ضخیم"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1409
 msgctxt "spell name"
 msgid "chain lightning"
-msgstr ""
+msgstr "آذرخش زنجیره‌ای"
 
 #: include/objects.h:1409
 msgctxt "spellbook appearance"
 msgid "checkered"
-msgstr ""
+msgstr "شطرنجی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1416
 msgctxt "spell name"
 msgid "flame sphere"
-msgstr ""
+msgstr "گوی شعله"
 
 #: include/objects.h:1416
 msgctxt "spellbook appearance"
 msgid "canvas"
-msgstr ""
+msgstr "کرباسی"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1419
 msgctxt "spell name"
 msgid "freeze sphere"
-msgstr ""
+msgstr "گوی یخ"
 
 #: include/objects.h:1419
 msgctxt "spellbook appearance"
 msgid "hardcover"
-msgstr ""
+msgstr "جلدسخت"
 
 #. also forms the spellbook name: "spellbook of <name>"
 #: include/objects.h:1425
 msgctxt "spell name"
 msgid "blank paper"
-msgstr ""
+msgstr "کاغذ سفید"
 
 #: include/objects.h:1425
 msgctxt "spellbook appearance"
 msgid "plain"
-msgstr ""
+msgstr "ساده"
