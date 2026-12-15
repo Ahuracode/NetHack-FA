@@ -225,7 +225,14 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
         if (!data->window_text)
             break;
 
+#ifdef NH_L10N
+        /* NetHack-FA: whole UTF-8 line (the buffer was sized for it); a
+           BUFSZ copy could cut a long line inside a character */
+        nhUse(wbuf);
+        _tcscat(data->window_text, msg_data->text);
+#else
         _tcscat(data->window_text, NH_A2W(msg_data->text, wbuf, BUFSZ));
+#endif
         _tcscat(data->window_text, TEXT("\r\n"));
         break;
     }

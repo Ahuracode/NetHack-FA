@@ -99,6 +99,34 @@ std::map<FmtKey, IDWriteTextFormat *> g_formats;
 
 /* ---------------- UTF-8 -> UTF-16 ---------------- */
 
+/* number of well-formed multi-byte UTF-8 sequences in s */
+int
+utf8_sequences(const char *s, int len)
+{
+    int i = 0, n = 0;
+
+    while (i < len) {
+        unsigned char c = (unsigned char) s[i];
+        int need = (c >= 0xF0 && c < 0xF5) ? 4 : (c >= 0xE0) ? 3
+                   : (c >= 0xC2) ? 2 : 1;
+        if (c < 0xC2 || c >= 0xF5 || i + need > len) {
+            i++;
+            continue;
+        }
+        int k;
+        for (k = 1; k < need; k++)
+            if ((((unsigned char) s[i + k]) & 0xC0) != 0x80)
+                break;
+        if (k == need) {
+            n++;
+            i += need;
+        } else {
+            i++;
+        }
+    }
+    return n;
+}
+
 std::wstring
 to_wide(const char *s, int len)
 {
@@ -111,11 +139,36 @@ to_wide(const char *s, int len)
         len = (int) strlen(s);
     if (!len)
         return w;
+    /* an incomplete sequence at the very end (a character being typed)
+       is not shown */
+    {
+        int i = len, back = 0;
+        while (i > 0 && back < 3 && (((unsigned char) s[i - 1]) & 0xC0) == 0x80)
+            i--, back++;
+        if (i > 0) {
+            unsigned char c = (unsigned char) s[i - 1];
+            int need = (c >= 0xF0) ? 4 : (c >= 0xE0) ? 3 : (c >= 0xC0) ? 2 : 1;
+            if (c >= 0xC0 && len - (i - 1) < need)
+                len = i - 1;
+        }
+        if (!len)
+            return w;
+    }
     n = MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, s, len, NULL, 0);
     if (n > 0) {
         w.resize(n);
         MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, s, len, &w[0], n);
         return w;
+    }
+    /* mostly UTF-8 with a damaged sequence: decode it as UTF-8 anyway
+       (U+FFFD for the bad bytes) rather than as a legacy code page */
+    if (utf8_sequences(s, len) > 0) {
+        n = MultiByteToWideChar(CP_UTF8, 0, s, len, NULL, 0);
+        if (n > 0) {
+            w.resize(n);
+            MultiByteToWideChar(CP_UTF8, 0, s, len, &w[0], n);
+            return w;
+        }
     }
     /* not UTF-8 (legacy symbol bytes): show them in the ANSI code page */
     n = MultiByteToWideChar(CP_ACP, 0, s, len, NULL, 0);

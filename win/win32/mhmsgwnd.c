@@ -288,7 +288,10 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
                     MAXWINDOWTEXT
                         - strlen(data->window_text[MSG_LINES - 1].text));
 #ifdef NH_L10N
-            nhw_utf8_fix_end(data->window_text[MSG_LINES - 1].text);
+            /* only a cut at the buffer limit is repaired: getlin appends
+               typed characters byte by byte and removes them by count */
+            if (strlen(data->window_text[MSG_LINES - 1].text) >= MAXWINDOWTEXT)
+                nhw_utf8_fix_end(data->window_text[MSG_LINES - 1].text);
 #endif
         } else if (msg_data->append < 0) {
             /* remove that many chars */
