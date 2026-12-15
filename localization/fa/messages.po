@@ -21866,28 +21866,28 @@ msgstr ""
 #: src/uhitm.c:5753
 #, c-format
 msgid "You grab %s!"
-msgstr ""
+msgstr "تو %s را می‌قاپی!"
 
 #. Your()
 #: src/uhitm.c:5778
 #, c-format
 msgid "Your attempt to surround %s is harmless."
-msgstr ""
+msgstr "تلاش تو برای محاصره کردن %s بی‌خطر است."
 
 #. You()
 #: src/uhitm.c:5909
 msgid "You are splashed!"
-msgstr ""
+msgstr "چیزی روی تو پاشیده شد!"
 
 #. You()
 #: src/uhitm.c:5911
 #, c-format
 msgid "You are splashed by %s %s!"
-msgstr ""
+msgstr "%s %s روی تو پاشیده شد!"
 
 #: src/uhitm.c:5985
 msgid "A hail of magic missiles narrowly misses you!"
-msgstr ""
+msgstr "یک تگرگ از موشک‌های جادویی به فاصله کمی از تو عبور می‌کند!"
 
 #. You()
 #: src/uhitm.c:5987
@@ -23156,143 +23156,144 @@ msgstr "طومار اکنون بی‌فایده است و ناپدید می‌ش
 #: src/write.c:322
 #, c-format
 msgid "You %s to write that."
-msgstr ""
+msgstr "تو %s که آن را بنویسی."
 
 #. You()
 #: src/write.c:326
 msgid ""
 "You write in your best handwriting:  \"My Diary\", but it quickly fades."
 msgstr ""
+"با بهترین دستخط خود می‌نویسی: «دفتر خاطرات من»، اما به سرعت محو می‌شود."
 
 #. You()
 #: src/write.c:334
 #, c-format
 msgid "You write \"%s\" and the scroll disappears."
-msgstr ""
+msgstr "تو «%s» را می‌نویسی و طومار ناپدید می‌شود."
 
 #. You()
 #: src/write.c:348
 msgid "You fail to write the scroll correctly and it disappears."
-msgstr ""
+msgstr "در نوشتن درست طومار ناکام می‌شوی و ناپدید می‌شود."
 
 #. pline_The()
 #: src/write.c:360
 #, c-format
 msgid "The spellbook warps strangely, then turns %s."
-msgstr ""
+msgstr "کتاب افسون به طرز عجیبی کج‌وجور می‌شود، سپس به رنگ %s درمی‌آید."
 
 #. You()
 #: src/zap.c:227
 #, c-format
 msgid "You disrupt %s!"
-msgstr ""
+msgstr "تو نظم %s را بر هم می‌زنی!"
 
 #: src/zap.c:228
 msgid "A huge hole opens up..."
-msgstr ""
+msgstr "یک حفره بزرگ باز می‌شود..."
 
 #: src/zap.c:359
 #, c-format
 msgid "%s turns transparent!"
-msgstr ""
+msgstr "%s شفاف می‌شود!"
 
 #: src/zap.c:406
 #, c-format
 msgid "%s is knocked back!"
-msgstr ""
+msgstr "%s به عقب پرتاب می‌شود!"
 
 #: src/zap.c:425
 #, c-format
 msgid "%s falls to the %s."
-msgstr ""
+msgstr "%s به روی %s می‌افتد."
 
 #: src/zap.c:428
 #, c-format
 msgid "%s falls off."
-msgstr ""
+msgstr "%s سقوط می‌کند."
 
 #: src/zap.c:458
 #, c-format
 msgid "%s looks%s better."
-msgstr ""
+msgstr "%s %s بهتر به نظر می‌رسد."
 
 #: src/zap.c:541
 #, c-format
 msgid "%s suddenly seems weaker!"
-msgstr ""
+msgstr "%s ناگهان ضعیف‌تر به نظر می‌رسد!"
 
 #. You_feel()
 #: src/zap.c:589
 msgid "You feel a sudden rush of air!"
-msgstr ""
+msgstr "حس می‌کنی جریان هوای ناگهانی وزید!"
 
 #. You_feel()
 #: src/zap.c:589
 msgid "You dream that you feel a sudden rush of air!"
-msgstr ""
+msgstr "خواب می‌بینی که حس می‌کنی جریان هوای ناگهانی وزید!"
 
 #. You()
 #: src/zap.c:607
 #, c-format
 msgid "You are released %s."
-msgstr ""
+msgstr "تو %s آزاد می‌شوی."
 
 #: src/zap.c:637
 #, c-format
 msgid "%s is not carrying anything%s."
-msgstr ""
+msgstr "%s هیچ چیزی با خود حمل نمی‌کند%s."
 
 #: src/zap.c:970
 #, c-format
 msgid "%s twitches feebly."
-msgstr ""
+msgstr "%s ضعیف تکان می‌خورد."
 
 #: src/zap.c:1048
 #, c-format
 msgid "%s glows iridescently."
-msgstr ""
+msgstr "%s با درخشش رنگین‌کمانی می‌درخشد."
 
 #: src/zap.c:1053
 msgid "A corpse is resuscitated."
-msgstr ""
+msgstr "یک جسد دوباره زنده می‌شود."
 
 #: src/zap.c:1074
 #, c-format
 msgid "%s is suddenly drawn into its former body!"
-msgstr ""
+msgstr "%s ناگهان به درون بدن قبلی‌اش کشیده می‌شود!"
 
 #: src/zap.c:1207
 #, c-format
 msgid "%s%s suddenly %s%s%s!"
-msgstr ""
+msgstr "%s%s ناگهان %s%s%s!"
 
 #. You_feel()
 #: src/zap.c:1230
 #, c-format
 msgid "You feel frightened and %sstunned."
-msgstr ""
+msgstr "احساس ترس و %sمنگ بودن می‌کنی."
 
 #. You_feel()
 #: src/zap.c:1230
 #, c-format
 msgid "You dream that you feel frightened and %sstunned."
-msgstr ""
+msgstr "خواب می‌بینی که احساس ترس و %sمنگ بودن می‌کنی."
 
 #. You()
 #: src/zap.c:1233
 msgid "You shudder in dread."
-msgstr ""
+msgstr "از ترس به خود می‌لرزی."
 
 #: src/zap.c:1630
 #, c-format
 msgid "Some %sobjects meld, and %s arises from the pile!"
-msgstr ""
+msgstr "برخی اشیای %s با هم ادغام می‌شوند و %s از میان توده برمی‌خیزد!"
 
 #. Norep()
 #: src/zap.c:1984
 #, c-format
 msgid "%s is furious!"
-msgstr ""
+msgstr "%s خشمگین است!"
 
 #. pline_The()
 #: src/zap.c:2048
@@ -23303,12 +23304,12 @@ msgstr ""
 #. Norep()
 #: src/zap.c:2106
 msgid "You smell the odor of meat."
-msgstr ""
+msgstr "بوی گوشت به مشامت می‌رسد."
 
 #. Norep()
 #: src/zap.c:2108
 msgid "You smell a delicious smell."
-msgstr ""
+msgstr "بوی لذیذی به مشامت می‌رسد."
 
 #: src/zap.c:2233
 #, c-format

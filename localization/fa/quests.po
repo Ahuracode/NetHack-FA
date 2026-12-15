@@ -4286,12 +4286,15 @@ msgstr ""
 msgid ""
 "[You are %os keeper now.  Return through the portal and find the Amulet.]"
 msgstr ""
+"[تو اکنون نگهبان %os هستی. از طریق دروازه بازگرد و طلسم را پیدا کن.]"
 
 #: dat/quest.lua:2854
 msgid ""
 "Again you materialize near %ls abode.  You have a nagging feeling\n"
 "that this may be the last time you come here."
 msgstr ""
+"دوباره در نزدیکی اقامتگاه %ls ظاهر می‌شوی. حس عجیبی داری که شاید این آخرین "
+"باری باشد که به اینجا می‌آیی."
 
 #: dat/quest.lua:2858
 msgid ""
@@ -4387,7 +4390,7 @@ msgstr ""
 
 #: dat/quest.lua:2931
 msgid "[You have arrived at %ls tower but something is very wrong.]"
-msgstr ""
+msgstr "[تو به برج %ls رسیده‌ای اما چیزی بسیار اشتباه است.]"
 
 #: dat/quest.lua:2933
 msgid ""
@@ -4422,6 +4425,7 @@ msgstr "هاله %o در حاشیه ادراک تو می‌لرزد."
 #: dat/quest.lua:2954
 msgid "[You feel %os power and know you should return %oh to %l.]"
 msgstr ""
+"[تو %os توان را حس می‌کنی و می‌دانی که باید %oh را به %l بازگردانی.]"
 
 #: dat/quest.lua:2956
 msgid ""
