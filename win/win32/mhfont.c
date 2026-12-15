@@ -190,6 +190,22 @@ mswin_get_font(int win_type, int attr, HDC hdc, BOOL replace)
         break;
     }
 
+#ifdef NH_L10N
+    /* NetHack-FA: right-to-left interface: message, menu and status
+       windows use Vazirmatn unless the player chose a face other than
+       the ones in upstream's sample nethackrc; Unicode charset */
+    {
+        const char *face = nhw_default_face(win_type);
+
+        if (face
+            && (!*lgfnt.lfFaceName || !stricmp(lgfnt.lfFaceName, "Arial")
+                || !stricmp(lgfnt.lfFaceName, "Courier New"))) {
+            NH_A2W(face, lgfnt.lfFaceName, LF_FACESIZE);
+            lgfnt.lfPitchAndFamily = DEFAULT_PITCH;
+        }
+        lgfnt.lfCharSet = DEFAULT_CHARSET;
+    }
+#endif
     fnt = CreateFontIndirect(&lgfnt);
 
     /* add font to the table */

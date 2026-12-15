@@ -283,6 +283,10 @@ MenuWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
     switch (message) {
     case WM_INITDIALOG: {
 
+#ifdef NH_L10N
+        /* NetHack-FA: DirectWrite text view instead of the ANSI edit */
+        control = nhw_replace_with_textview(hWnd, IDC_MENU_TEXT);
+#endif
         HDC hdc = GetDC(control);
         data = (PNHMenuWindow) malloc(sizeof(NHMenuWindow));
         if (data) {
@@ -581,7 +585,7 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
         cached_font * font = mswin_get_font(NHW_MENU, ATR_NONE, hdc, FALSE);
         saveFont = SelectObject(hdc, font->hFont);
         SetRect(&text_rt, 0, 0, 0, 0);
-        DrawTextA(hdc, msg_data->text, strlen(msg_data->text), &text_rt,
+        nhw_DrawTextA(hdc, msg_data->text, strlen(msg_data->text), &text_rt,
                  DT_CALCRECT | DT_TOP | DT_LEFT | DT_NOPREFIX
                      | DT_SINGLELINE);
         data->menui.text.text_box_size.cx =
@@ -648,6 +652,10 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
             data->menui.menu.items[new_item].color = msg_data->color;
             strncpy(data->menui.menu.items[new_item].str, msg_data->str,
                     NHMENU_STR_SIZE);
+#ifdef NH_L10N
+            data->menui.menu.items[new_item].str[NHMENU_STR_SIZE - 1] = '\0';
+            nhw_utf8_fix_end(data->menui.menu.items[new_item].str);
+#endif
             /* prevent & being interpreted as a mnemonic start */
             strNsubst(data->menui.menu.items[new_item].str, "&", "&&", 0);
             data->menui.menu.items[new_item].presel = msg_data->presel;
@@ -668,7 +676,7 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
                 SetRect(&drawRect, 0, 0, 1, 1);
                 if (p != NULL)
                     *p = '\0'; /* for time being, view tab field as zstring */
-                DrawText(hDC, NH_A2W(p1, wbuf, BUFSZ), strlen(p1), &drawRect,
+                nhw_DrawText(hDC, NH_A2W(p1, wbuf, BUFSZ), strlen(p1), &drawRect,
                          DT_CALCRECT | DT_LEFT | DT_VCENTER | DT_EXPANDTABS
                              | DT_SINGLELINE);
                 data->menui.menu.tab_stop_size[column] =
@@ -711,6 +719,9 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
         if (msg_data->text) {
             strncpy(data->menui.menu.prompt, msg_data->text,
                     sizeof(data->menui.menu.prompt) - 1);
+#ifdef NH_L10N
+            nhw_utf8_fix_end(data->menui.menu.prompt);
+#endif
         } else {
             ZeroMemory(data->menui.menu.prompt, sizeof(data->menui.menu.prompt));
         }
@@ -918,6 +929,21 @@ SetMenuListType(HWND hWnd, int how)
     lvcol.cx = monitorInfo.width;
     lvcol.pszText = NH_A2W(data->menui.menu.prompt, wbuf, BUFSZ);
     ListView_InsertColumn(control, 0, &lvcol);
+#ifdef NH_L10N
+    /* NetHack-FA: the header (menu prompt) is drawn by us with
+       DirectWrite (see NHMenuListWndProc WM_DRAWITEM) */
+    {
+        HWND hdr = ListView_GetHeader(control);
+        HDITEM hdi;
+
+        if (hdr) {
+            ZeroMemory(&hdi, sizeof hdi);
+            hdi.mask = HDI_FORMAT;
+            hdi.fmt = HDF_OWNERDRAW;
+            Header_SetItem(hdr, 0, &hdi);
+        }
+    }
+#endif
 
     /* add items to the list view */
     for (i = 0; i < data->menui.menu.size; i++) {
@@ -1031,6 +1057,9 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
     double monitorScale = win10_monitor_scale(hWnd);
     int tileXScaled = (int) (TILE_X * monitorScale);
     int tileYScaled = (int) (TILE_Y * monitorScale);
+#ifdef NH_L10N
+    LONG mir_l, mir_r;
+#endif
 
     UNREFERENCED_PARAMETER(wParam);
 
@@ -1061,6 +1090,20 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
     GetTextMetrics(lpdis->hDC, &tm);
     spacing = tm.tmAveCharWidth;
 
+#ifdef NH_L10N
+    /* NetHack-FA: in a right-to-left interface the row is laid out as in
+       upstream and every element is then mirrored inside the column:
+       check box and item letter on the right, text columns running
+       leftwards.  Bitmaps (tiles) are placed, never flipped. */
+    mir_l = lpdis->rcItem.left;
+    mir_r = lpdis->rcItem.left
+            + ListView_GetColumnWidth(lpdis->hwndItem, 0);
+#define MIRX(xx, ww) (nhw_rtl() ? (mir_l + mir_r - (xx) - (ww)) : (xx))
+#define MIRRECT(r) nhw_mirror_rect((r), mir_l, mir_r)
+#else
+#define MIRX(xx, ww) xx
+#endif
+
     /* set initial offset */
     x = lpdis->rcItem.left + 1;
 
@@ -1085,8 +1128,9 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
 
             y = (lpdis->rcItem.bottom + lpdis->rcItem.top - tileYScaled) / 2;
             bmpSaved = SelectBitmap(data->bmpDC, bmpCheck);
-            StretchBlt(lpdis->hDC, x, y, tileXScaled, tileYScaled,
-                data->bmpDC, 0, 0,  CHECK_WIDTH, CHECK_HEIGHT, SRCCOPY);
+            StretchBlt(lpdis->hDC, MIRX(x, tileXScaled), y, tileXScaled,
+                tileYScaled, data->bmpDC, 0, 0,  CHECK_WIDTH, CHECK_HEIGHT,
+                SRCCOPY);
             SelectObject(data->bmpDC, bmpSaved);
         }
 
@@ -1097,7 +1141,10 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
             buf[1] = '\x0';
             SetRect(&drawRect, x, lpdis->rcItem.top, lpdis->rcItem.right,
                     lpdis->rcItem.bottom);
-            DrawText(lpdis->hDC, NH_A2W(buf, wbuf, 2), 1, &drawRect,
+#ifdef NH_L10N
+            MIRRECT(&drawRect);
+#endif
+            nhw_DrawText(lpdis->hDC, NH_A2W(buf, wbuf, 2), 1, &drawRect,
                      DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_NOPREFIX);
         }
         x += tm.tmAveCharWidth + tm.tmOverhang + spacing;
@@ -1125,14 +1172,16 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
 
             if (GetNHApp()->bmpMapTiles == GetNHApp()->bmpTiles) {
                 /* using original nethack tiles - apply image transparently */
-                (*GetNHApp()->lpfnTransparentBlt)(lpdis->hDC, x, y,
+                (*GetNHApp()->lpfnTransparentBlt)(lpdis->hDC,
+                                          MIRX(x, tileXScaled), y,
                                           tileXScaled, tileYScaled,
                                           tileDC, t_x, t_y, TILE_X, TILE_Y,
                                           TILE_BK_COLOR);
             } else {
                 /* using custom tiles - simple blt */
-                StretchBlt(lpdis->hDC, x, y, tileXScaled, tileYScaled,
-                    tileDC, t_x, t_y, GetNHApp()->mapTile_X, GetNHApp()->mapTile_Y, SRCCOPY);
+                StretchBlt(lpdis->hDC, MIRX(x, tileXScaled), y, tileXScaled,
+                    tileYScaled, tileDC, t_x, t_y, GetNHApp()->mapTile_X,
+                    GetNHApp()->mapTile_Y, SRCCOPY);
             }
             SelectObject(tileDC, saveBmp);
             x += tileXScaled;
@@ -1153,7 +1202,10 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
             SetRect(&drawRect, x, lpdis->rcItem.top,
                     min(x + tm.tmAveCharWidth, lpdis->rcItem.right),
                     lpdis->rcItem.bottom);
-            DrawText(lpdis->hDC, NH_A2W(sel_ind, wbuf, BUFSZ), 1, &drawRect,
+#ifdef NH_L10N
+            MIRRECT(&drawRect);
+#endif
+            nhw_DrawText(lpdis->hDC, NH_A2W(sel_ind, wbuf, BUFSZ), 1, &drawRect,
                      DT_CENTER | DT_VCENTER | DT_SINGLELINE);
             x += tm.tmAveCharWidth;
         }
@@ -1173,10 +1225,20 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
             lpdis->rcItem.bottom);
     for (;;) {
         TCHAR wbuf2[BUFSZ];
+#ifdef NH_L10N
+        RECT colRect = drawRect;
+
+        MIRRECT(&colRect);
+#endif
         if (p != NULL)
             *p = '\0'; /* for time being, view tab field as zstring */
+#ifdef NH_L10N
+        nhw_DrawText(lpdis->hDC, NH_A2W(p1, wbuf2, BUFSZ), strlen(p1),
+                     &colRect, DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+#else
         DrawText(lpdis->hDC, NH_A2W(p1, wbuf2, BUFSZ), strlen(p1), &drawRect,
                  DT_LEFT | DT_VCENTER | DT_SINGLELINE);
+#endif
         if (p != NULL)
             *p = '\t';
         else /* last string so, */
@@ -1217,7 +1279,7 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
             /* calculate text rectangle */
             SetRect(&drawRect, client_rt.left, lpdis->rcItem.top,
                     client_rt.right, lpdis->rcItem.bottom);
-            DrawText(lpdis->hDC, wbuf, _tcslen(wbuf), &drawRect,
+            nhw_DrawText(lpdis->hDC, wbuf, _tcslen(wbuf), &drawRect,
                      DT_CALCRECT | DT_RIGHT | DT_VCENTER | DT_SINGLELINE
                          | DT_NOPREFIX);
 
@@ -1228,12 +1290,15 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
             drawRect.right = client_rt.right - 1;
             drawRect.top = lpdis->rcItem.top;
             drawRect.bottom = lpdis->rcItem.bottom;
+#ifdef NH_L10N
+            nhw_mirror_rect(&drawRect, client_rt.left, client_rt.right);
+#endif
             FillRect(lpdis->hDC, &drawRect,
                      menu_bg_brush ? menu_bg_brush
                                    : SYSCLR_TO_BRUSH(DEFAULT_COLOR_BG_MENU));
 
             /* draw text */
-            DrawText(lpdis->hDC, wbuf, _tcslen(wbuf), &drawRect,
+            nhw_DrawText(lpdis->hDC, wbuf, _tcslen(wbuf), &drawRect,
                      DT_RIGHT | DT_VCENTER | DT_SINGLELINE | DT_NOPREFIX);
         }
     }
@@ -1253,6 +1318,10 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
     SelectObject(lpdis->hDC, saveFont);
     DeleteDC(tileDC);
     return TRUE;
+#undef MIRX
+#ifdef NH_L10N
+#undef MIRRECT
+#endif
 }
 /*-----------------------------------------------------------------------------*/
 BOOL
@@ -1665,7 +1734,40 @@ NHMenuListWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
             bUpdateFocusItem = TRUE;
         break;
 
+#ifdef NH_L10N
+    case WM_DRAWITEM: {
+        /* NetHack-FA: owner-drawn column header = menu prompt */
+        LPDRAWITEMSTRUCT dis = (LPDRAWITEMSTRUCT) lParam;
+        PNHMenuWindow mdata =
+            (PNHMenuWindow) GetWindowLongPtr(hWndParent, GWLP_USERDATA);
+
+        if (dis && dis->CtlType == ODT_HEADER && mdata) {
+            RECT cr, tr;
+            HGDIOBJ of;
+            HFONT hf = (HFONT) SendMessage(hWnd, WM_GETFONT, 0, 0);
+
+            GetClientRect(hWnd, &cr);
+            tr = dis->rcItem;
+            tr.right = min(tr.right, cr.right);
+            FillRect(dis->hDC, &dis->rcItem, GetSysColorBrush(COLOR_BTNFACE));
+            InflateRect(&tr, -4, 0);
+            of = SelectObject(dis->hDC, hf ? hf : GetStockObject(DEFAULT_GUI_FONT));
+            SetTextColor(dis->hDC, GetSysColor(COLOR_BTNTEXT));
+            SetBkMode(dis->hDC, TRANSPARENT);
+            nhw_DrawText(dis->hDC, mdata->menui.menu.prompt, -1, &tr,
+                         DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_NOPREFIX
+                             | DT_END_ELLIPSIS);
+            SelectObject(dis->hDC, of);
+            return TRUE;
+        }
+    } break;
+#endif
+
     case WM_CHAR: /* filter keyboard input for the control */
+#ifdef NH_L10N
+        /* NetHack-FA: menu letters typed on a Persian layout */
+        wParam = nhw_kbd_fix_char(wParam, lParam);
+#endif
         if (wParam > 0 && wParam < 256
             && onListChar(GetParent(hWnd), hWnd, (char) wParam) == -2) {
             return 0;
@@ -1772,6 +1874,9 @@ NHMenuTextWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
         break;
 
     case WM_CHAR:
+#ifdef NH_L10N
+        wParam = nhw_kbd_fix_char(wParam, lParam);
+#endif
         switch(wParam) {
         case MENU_FIRST_PAGE:
             SendMessage(hWnd, EM_SCROLL, SB_TOP, 0);

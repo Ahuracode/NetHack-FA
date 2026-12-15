@@ -88,7 +88,13 @@ NHTextWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
         SetWindowLongPtr(hWnd, GWLP_USERDATA, (LONG_PTR)data);
         windowdata[NHW_TEXT].address = (genericptr_t) data; // for cleanup at the end
 
+#ifdef NH_L10N
+        /* NetHack-FA: DirectWrite text view (UTF-8, per-line direction)
+           instead of the ANSI edit control */
+        HWND control = nhw_replace_with_textview(hWnd, IDC_TEXT_CONTROL);
+#else
         HWND control = GetDlgItem(hWnd, IDC_TEXT_CONTROL);
+#endif
         HDC hdc = GetDC(control);
         cached_font * font = mswin_get_font(NHW_TEXT, ATR_NONE, hdc, FALSE);
         /* set text control font */
@@ -330,6 +336,9 @@ NHEditHookWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
         break;
 
     case WM_CHAR:
+#ifdef NH_L10N
+        wParam = nhw_kbd_fix_char(wParam, lParam);
+#endif
         switch(wParam) {
         case MENU_FIRST_PAGE:
             SendMessage(hWnd, EM_SCROLL, SB_TOP, 0);

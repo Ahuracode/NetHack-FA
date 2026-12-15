@@ -380,6 +380,68 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
                 if (status_string->space_in_front)
                     rt.left += fnt->width;
 
+#ifdef NH_L10N
+                /* NetHack-FA: fields are UTF-8, measured and drawn with
+                   DirectWrite; in a right-to-left interface the fields run
+                   from the right edge leftwards (the field rectangle is
+                   mirrored), each field keeps its own text direction */
+                {
+                    RECT fr;
+
+                    SelectObject(hdc, fnt->hFont);
+                    nhw_GetTextExtentU8(hdc, str, vlen, &sz);
+                    SetRect(&fr, rt.left, rt.top, rt.left + sz.cx,
+                            rt.top + sz.cy);
+                    nhw_mirror_rect(&fr, 0, width);
+                    nhUse(useUnicode);
+                    nhUse(wbuf);
+
+                    if (status_string->draw_bar && iflags.wc2_hitpointbar) {
+                        COLORREF bar_color =
+                            nhcolor_to_RGB(status_string->bar_color);
+                        HBRUSH back_brush = CreateSolidBrush(bar_color);
+                        int bar_percent = status_string->bar_percent;
+
+                        SetBkMode(hdc, OPAQUE);
+                        SetBkColor(hdc, status_bg_color);
+                        SetTextColor(hdc, status_fg_color);
+                        nhw_DrawText(hdc, str, vlen, &fr,
+                                     DT_LEFT | DT_SINGLELINE | DT_NOPREFIX);
+                        if (bar_percent > 0) {
+                            RECT barrect = fr;
+                            int bw = (int) ((bar_percent * sz.cx) / 100);
+                            int saved = SaveDC(hdc);
+
+                            /* the bar grows from the field's start edge */
+                            if (nhw_rtl())
+                                barrect.left = fr.right - bw;
+                            else
+                                barrect.right = fr.left + bw;
+                            FillRect(hdc, &barrect, back_brush);
+                            IntersectClipRect(hdc, barrect.left, barrect.top,
+                                              barrect.right, barrect.bottom);
+                            SetBkMode(hdc, TRANSPARENT);
+                            SetTextColor(hdc, nBg);
+                            nhw_DrawText(hdc, str, vlen, &fr,
+                                         DT_LEFT | DT_SINGLELINE
+                                             | DT_NOPREFIX);
+                            RestoreDC(hdc, saved);
+                        }
+                        DeleteObject(back_brush);
+                    } else {
+                        if (atr & HL_INVERSE) {
+                            COLORREF tmp = nFg;
+                            nFg = nBg;
+                            nBg = tmp;
+                        }
+                        SetBkMode(hdc, OPAQUE);
+                        SetBkColor(hdc, nBg);
+                        SetTextColor(hdc, nFg);
+                        nhw_DrawText(hdc, str, vlen, &fr,
+                                     DT_LEFT | DT_SINGLELINE | DT_NOPREFIX);
+                    }
+                }
+#else
                 sz.cy = -1;
 
                 if (status_string->draw_bar && iflags.wc2_hitpointbar) {
@@ -462,6 +524,7 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
                         DrawTextA(hdc, str, vlen, &rt, DT_LEFT);
                     }
                 }
+#endif /* NH_L10N */
                 assert(sz.cy >= 0);
 
                 rt.left += sz.cx;

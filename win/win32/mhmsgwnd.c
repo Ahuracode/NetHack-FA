@@ -40,8 +40,20 @@ typedef struct mswin_nethack_message_window {
     int yMax;   /* maximum vertical scrolling position */
     int xPage;  /* page size of horizontal scroll bar */
 } NHMessageWindow, *PNHMessageWindow;
+#ifdef NH_L10N
+/* NetHack-FA: the indent goes to the start edge, which is the right one in
+   a right-to-left interface */
+#define LINE_PADDING_LEFT(data) \
+    (nhw_rtl() ? 0 : data->xChar * (2 - data->xPos))
+#define LINE_PADDING_RIGHT(data) \
+    (nhw_rtl() ? data->xChar * (2 - data->xPos) : 0)
+#undef MORE
+#define MORE msg_more_str()
+static const char *msg_more_str(void);
+#else
 #define LINE_PADDING_LEFT(data)  (data->xChar * (2 - data->xPos))
 #define LINE_PADDING_RIGHT(data)  (0)
+#endif
 
 static TCHAR szMessageWindowClass[] = TEXT("MSNHMessageWndClass");
 LRESULT CALLBACK NHMessageWndProc(HWND, UINT, WPARAM, LPARAM);
@@ -275,6 +287,9 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
             strncat(data->window_text[MSG_LINES - 1].text, msg_data->text,
                     MAXWINDOWTEXT
                         - strlen(data->window_text[MSG_LINES - 1].text));
+#ifdef NH_L10N
+            nhw_utf8_fix_end(data->window_text[MSG_LINES - 1].text);
+#endif
         } else if (msg_data->append < 0) {
             /* remove that many chars */
             int len = strlen(data->window_text[MSG_LINES - 1].text);
@@ -288,6 +303,9 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
                 strncat(data->window_text[MSG_LINES - 1].text, msg_data->text,
                         MAXWINDOWTEXT
                             - strlen(data->window_text[MSG_LINES - 1].text));
+#ifdef NH_L10N
+                nhw_utf8_fix_end(data->window_text[MSG_LINES - 1].text);
+#endif
             } else {
                 /* check for "--more--" */
                 if (!data->nevermore && more_prompt_check(hWnd)) {
@@ -307,6 +325,9 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
                         data->window_text[MSG_LINES - 1].text, MORE,
                         MAXWINDOWTEXT
                             - strlen(data->window_text[MSG_LINES - 1].text));
+#ifdef NH_L10N
+                    nhw_utf8_fix_end(data->window_text[MSG_LINES - 1].text);
+#endif
                     InvalidateRect(hWnd, NULL, TRUE);
 
                     /* get the input */
@@ -350,6 +371,10 @@ onMSNHCommand(HWND hWnd, WPARAM wParam, LPARAM lParam)
                 data->window_text[MSG_LINES - 1].attr = msg_data->attr;
                 strncpy(data->window_text[MSG_LINES - 1].text, msg_data->text,
                         MAXWINDOWTEXT);
+#ifdef NH_L10N
+                data->window_text[MSG_LINES - 1].text[MAXWINDOWTEXT] = '\0';
+                nhw_utf8_fix_end(data->window_text[MSG_LINES - 1].text);
+#endif
 
                 data->lines_not_seen++;
                 data->lines_last_turn++;
@@ -652,7 +677,7 @@ onPaint(HWND hWnd)
             setMsgTextColor(hdc, i < (MSG_LINES - data->lines_last_turn));
 #ifdef MSG_WRAP_TEXT
             /* Find out how large the bounding rectangle of the text is */
-            DrawText(hdc, wbuf, wlen, &draw_rt,
+            nhw_DrawText(hdc, wbuf, wlen, &draw_rt,
                      DT_NOPREFIX | DT_WORDBREAK | DT_CALCRECT);
             /* move that rectangle up, so that the bottom remains at the same
              * height */
@@ -660,8 +685,21 @@ onPaint(HWND hWnd)
             draw_rt.bottom = y;
 
             /* Now really draw it */
-            DrawText(hdc, wbuf, wlen, &draw_rt, DT_NOPREFIX | DT_WORDBREAK);
+            nhw_DrawText(hdc, wbuf, wlen, &draw_rt, DT_NOPREFIX | DT_WORDBREAK);
 
+#ifdef NH_L10N
+            /* NetHack-FA: the caret goes to the logical end of the text,
+               which DirectWrite hit-testing finds after bidi reordering
+               (the left end of a right-to-left last line) */
+            if (i == MSG_LINES - 1) {
+                POINT cpt;
+
+                if (nhdw_caret_pos(hdc, wbuf, (int) wlen, &draw_rt,
+                                   nhw_dt_flags(DT_NOPREFIX | DT_WORDBREAK),
+                                   &cpt))
+                    SetCaretPos(cpt.x, cpt.y);
+            }
+#else
             /* Find out the cursor (caret) position */
             if (i == MSG_LINES - 1) {
                 int nnum, numfit;
@@ -701,6 +739,7 @@ onPaint(HWND hWnd)
                 SetCaretPos(draw_rt.left + size.cx,
                             draw_rt.bottom - data->yChar);
             }
+#endif /* NH_L10N */
 #else
             DrawText(hdc, wbuf, wlen, &draw_rt, DT_NOPREFIX);
             SetCaretPos(draw_rt.left + size.cx, draw_rt.bottom - data->yChar);
@@ -826,7 +865,7 @@ can_append_text(HWND hWnd, int attr, const char *text)
     draw_rt.left += LINE_PADDING_LEFT(data);
     draw_rt.right -= LINE_PADDING_RIGHT(data);
     draw_rt.bottom = draw_rt.top; /* we only need width for the DrawText */
-    DrawText(hdc, tmptext, strlen(tmptext), &draw_rt,
+    nhw_DrawText(hdc, tmptext, strlen(tmptext), &draw_rt,
              DT_NOPREFIX | DT_WORDBREAK | DT_CALCRECT);
 
     /* we will check against 1.5 of the font size in order to determine
@@ -883,7 +922,7 @@ more_prompt_check(HWND hWnd)
             strcat(tmptext, MORE);
 
         remaining_height -=
-            DrawText(hdc, tmptext, strlen(tmptext), &draw_rt,
+            nhw_DrawText(hdc, tmptext, strlen(tmptext), &draw_rt,
                      DT_NOPREFIX | DT_WORDBREAK | DT_CALCRECT);
         if (remaining_height <= 0)
             break;
@@ -895,3 +934,16 @@ more_prompt_check(HWND hWnd)
     return (remaining_height
             <= 0); /* TRUE if lines_not_seen take more that window height */
 }
+
+#ifdef NH_L10N
+/* "--More--", translated, as a left-to-right isolate so it stays intact
+   at the logical end of a right-to-left line */
+static const char *
+msg_more_str(void)
+{
+    static char buf[64];
+
+    return nhl10n_isolate(buf, sizeof buf, nhl10n_gettext("--More--"),
+                          NHL_ISO_AUTO);
+}
+#endif

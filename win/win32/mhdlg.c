@@ -26,6 +26,9 @@ struct getlin_data {
 };
 
 INT_PTR CALLBACK GetlinDlgProc(HWND, UINT, WPARAM, LPARAM);
+#ifdef NH_L10N
+static HFONT getlin_font = NULL;
+#endif
 
 int
 mswin_getlin_window(const char *question, char *result, size_t result_size)
@@ -48,8 +51,16 @@ mswin_getlin_window(const char *question, char *result, size_t result_size)
     data.result_size = result_size;
 
     /* create modal dialog window */
+#ifdef NH_L10N
+    /* NetHack-FA: Unicode dialog (Persian input), mirrored when the
+       interface is right-to-left */
+    ret = nhw_DialogBoxParamU(GetNHApp()->hApp, MAKEINTRESOURCE(IDD_GETLIN),
+                              GetNHApp()->hMainWnd, GetlinDlgProc,
+                              (LPARAM) &data);
+#else
     ret = DialogBoxParam(GetNHApp()->hApp, MAKEINTRESOURCE(IDD_GETLIN),
                          GetNHApp()->hMainWnd, GetlinDlgProc, (LPARAM) &data);
+#endif
     if (ret == -1)
         panic("Cannot create getlin window");
 
@@ -75,7 +86,28 @@ GetlinDlgProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
     switch (message) {
     case WM_INITDIALOG:
         data = (struct getlin_data *) lParam;
+#ifdef NH_L10N
+        NH_A2W(data->question, wbuf, sizeof(wbuf));
+        nhw_SetWindowTextU8(hWnd, data->question);
+        /* Vazirmatn for the input field, same size as the dialog font */
+        if (nhw_rtl() && nhdw_fonts_loaded()) {
+            HFONT df = (HFONT) SendMessage(hWnd, WM_GETFONT, 0, 0);
+            LOGFONTW lf;
+
+            if (df && GetObjectW(df, sizeof lf, &lf)) {
+                lstrcpyW(lf.lfFaceName, L"Vazirmatn");
+                lf.lfCharSet = DEFAULT_CHARSET;
+                if (getlin_font)
+                    DeleteObject(getlin_font);
+                getlin_font = CreateFontIndirectW(&lf);
+                if (getlin_font)
+                    SendDlgItemMessage(hWnd, IDC_GETLIN_EDIT, WM_SETFONT,
+                                       (WPARAM) getlin_font, FALSE);
+            }
+        }
+#else
         SetWindowText(hWnd, NH_A2W(data->question, wbuf, sizeof(wbuf)));
+#endif
         SetWindowLongPtr(hWnd, GWLP_USERDATA, (LONG_PTR) data);
 
         /* center dialog in the main window */
@@ -145,9 +177,17 @@ GetlinDlgProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
         case IDOK:
             data =
                 (struct getlin_data *) GetWindowLongPtr(hWnd, GWLP_USERDATA);
+#ifdef NH_L10N
+            /* NetHack-FA: Unicode edit field -> UTF-8, cut on a character
+               boundary to fit the caller's buffer */
+            nhUse(wbuf2);
+            nhw_GetWindowTextU8(GetDlgItem(hWnd, IDC_GETLIN_EDIT),
+                                data->result, (int) data->result_size);
+#else
             SendDlgItemMessage(hWnd, IDC_GETLIN_EDIT, WM_GETTEXT,
                                (WPARAM) sizeof(wbuf2), (LPARAM) wbuf2);
             NH_W2A(wbuf2, data->result, data->result_size);
+#endif
 
         FALLTHROUGH;
         /* FALLTHRU */
@@ -1034,7 +1074,10 @@ plselDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
     FillRect(lpdis->hDC, &lpdis->rcItem, brush);
     RECT rect = lpdis->rcItem;
     rect.left += 5;
-    DrawTextA(lpdis->hDC, string, strlen(string), &rect,
+#ifdef NH_L10N
+    nhw_mirror_rect(&rect, lpdis->rcItem.left, lpdis->rcItem.right);
+#endif
+    nhw_DrawTextA(lpdis->hDC, string, strlen(string), &rect,
         DT_LEFT | DT_SINGLELINE | DT_VCENTER);
 
     if (data->focus == control) {
