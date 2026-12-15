@@ -34,7 +34,7 @@ jobs:
           copy /Y dat\license binary\license
           copy /Y sys\windows\Makefile.nmake src\Makefile
 
-      - name: Build (nmake package, Release: DEBUGINFO=N -> /MT /O2, PDBs still emitted)
+      - name: "Build (nmake package, Release: DEBUGINFO=N -> /MT /O2, PDBs still emitted)"
         shell: cmd
         working-directory: src
         run: |
