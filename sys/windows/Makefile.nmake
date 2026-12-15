@@ -914,6 +914,10 @@ GUIOBJ	= $(OGUI)mhaskyn.o $(OGUI)mhdlg.o \
 	$(OGUI)mhfont.o $(OGUI)mhinput.o $(OGUI)mhmain.o $(OGUI)mhmap.o \
 	$(OGUI)mhmenu.o $(OGUI)mhmsgwnd.o $(OGUI)mhrip.o $(OGUI)mhsplash.o \
 	$(OGUI)mhstatus.o $(OGUI)mhtext.o $(OGUI)mswproc.o $(OGUI)NetHackW.o
+!IF "$(NH_L10N)" == "1"
+# NetHack-FA: UTF-8/RTL text rendering (DirectWrite) for the GUI
+GUIOBJ	= $(GUIOBJ) $(OGUI)mhdwrite.o $(OGUI)mhrtl.o $(OGUI)mhselftest.o
+!ENDIF
 
 COREOBJGUI = \
 	$(OGUI)allmain.o  $(OGUI)alloc.o    $(OGUI)apply.o    $(OGUI)artifact.o \
@@ -1370,7 +1374,7 @@ L10NDEF = -DNH_L10N
 L10NDEF =
 !ENDIF
 CFLAGS   = $(ctmpflags) $(INCLUSIONS) $(DLBDEF) $(SOUNDLIBDEFS) $(L10NDEF)
-CPPFLAGS = $(cpptmpflags) $(INCLUSIONS) $(DLBDEF) $(SOUNDLIBDEFS)
+CPPFLAGS = $(cpptmpflags) $(INCLUSIONS) $(DLBDEF) $(SOUNDLIBDEFS) $(L10NDEF)
 LFLAGS   = $(lflags) $(conlibs) $(MACHINE)
 
 #==========================================
@@ -1743,6 +1747,12 @@ binary.tag: 	$(DAT)data $(DAT)rumors $(DAT)oracles $(DLB) \
 	@if exist $(GAMEDIR)NetHack.PDB echo NOTE: You may want to remove $(U_GAMEDIR)/NetHack.PDB to conserve space
 	@if exist $(GAMEDIR)NetHackW.PDB echo NOTE: You may want to remove $(U_GAMEDIR)/NetHackW.PDB to conserve space
 	-if exist $(MSWSYS)nethackrc.template copy $(MSWSYS)nethackrc.template   $(R_GAMEDIR)
+!IF "$(NH_L10N)" == "1"
+	if not exist $(GAMEDIR)fonts mkdir $(GAMEDIR)fonts
+	copy /Y ..\fonts\Vazirmatn-*.ttf $(GAMEDIR)fonts
+	copy /Y ..\fonts\OFL.txt $(GAMEDIR)fonts
+	copy /Y ..\fonts\README.md $(GAMEDIR)fonts
+!ENDIF
 	-if not exist $(GAMEDIR)record. goto>$(GAMEDIR)record.
 ! IF ("$(USE_DLB)" == "Y")
 	copy /Y nhdat$(NHV) $(GAMEDIR)
@@ -2427,6 +2437,12 @@ $(OGUI)mhtext.o: $(MSWIN)mhtext.c $(MSWIN)$(@B).h $(MSWIN)mhmsg.h $(MSWIN)mhfont
 		$(WINDHDR) $(HACK_H)
 $(OGUI)mswproc.o: $(MSWIN)mswproc.c $(ALL_GUIHDR) $(MSWIN)resource.h $(WINDHDR) $(HACK_H)
 $(OGUI)NetHackW.o: $(MSWIN)NetHackW.c $(ALL_GUIHDR) $(MSWIN)resource.h $(WINDHDR) $(HACK_H)
+!IF "$(NH_L10N)" == "1"
+$(OGUI)mhdwrite.o: $(MSWIN)mhdwrite.cpp $(MSWIN)mhdwrite.h
+	$(Q)$(CC) $(CPPFLAGS:/std:clatest=) $(GUIDEF) $(CROSSCOMPILE) $(CROSSCOMPILE_TARGET) /EHsc -Fo$@ $(MSWIN)mhdwrite.cpp
+$(OGUI)mhrtl.o: $(MSWIN)mhrtl.c $(MSWIN)mhrtl.h $(MSWIN)mhdwrite.h $(ALL_GUIHDR) $(WINDHDR) $(HACK_H)
+$(OGUI)mhselftest.o: $(MSWIN)mhselftest.c $(MSWIN)mhrtl.h $(ALL_GUIHDR) $(WINDHDR) $(HACK_H)
+!ENDIF
 
 #===================================================================
 # sys/share dependencies
@@ -2800,6 +2816,9 @@ FILESTOZIP = $(BinDir)nethackrc.template $(BinDir)Guidebook.txt $(BinDir)license
 
 DBGSYMS = NetHack.PDB NetHackW.PDB $(SFCTOOLPDBNAM)
 PDBTOZIP = $(BinDir)NetHack.PDB $(BinDir)NetHackW.PDB $(SFCTOOLPDBBIN)
+!IF "$(NH_L10N)" == "1"
+PKGFILES = $(PKGFILES) fonts
+!ENDIF
 MAINZIP = $(PkgDir)nethack-$(NHV)-win-$(TARGET_CPU).zip
 DBGSYMZIP = $(PkgDir)nethack-$(NHV)-win-$(TARGET_CPU)-debugsymbols.zip
 
