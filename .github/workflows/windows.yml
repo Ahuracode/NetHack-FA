@@ -11,8 +11,14 @@ permissions:
 
 jobs:
   windows-x64:
-    name: Windows x64 Release (NetHackW.exe, nmake)
+    # Official method: sys/windows/build-nmake.txt (Makefile.nmake, which
+    # fetches Lua 5.4.8 and pdcursesmod itself when INTERNET_AVAILABLE=Y).
+    name: Windows x64 Release (NetHackW.exe) l10n=${{ matrix.l10n }}
     runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        l10n: [ off, on ]
     steps:
       - uses: actions/checkout@v4
 
@@ -21,39 +27,44 @@ jobs:
         with:
           arch: x64
 
-      - name: Prepare tree (equivalent of sys\windows\nhsetup.bat, without its pause)
+      - name: Prepare tree (what sys\windows\nhsetup.bat does, minus its pause)
         shell: cmd
         run: |
           if not exist binary mkdir binary
           copy /Y dat\license binary\license
           copy /Y sys\windows\Makefile.nmake src\Makefile
 
-      - name: Build (nmake package; fetches Lua 5.4.8 + pdcursesmod per build-nmake.txt)
+      - name: Build (nmake package)
         shell: cmd
         working-directory: src
-        run: nmake TARGET_CPU=x64 INTERNET_AVAILABLE=Y GIT_AVAILABLE=N package
-
-      - name: List outputs
-        if: always()
-        shell: cmd
         run: |
-          dir binary
-          if exist package dir package
+          if "${{ matrix.l10n }}"=="on" (
+            nmake TARGET_CPU=x64 INTERNET_AVAILABLE=Y GIT_AVAILABLE=N NH_L10N=1 package
+          ) else (
+            nmake TARGET_CPU=x64 INTERNET_AVAILABLE=Y GIT_AVAILABLE=N package
+          )
+
+      - name: Check outputs
+        shell: pwsh
+        run: |
+          Get-ChildItem binary
+          if (-not (Test-Path binary/NetHackW.exe)) { throw "NetHackW.exe missing" }
+          if (Test-Path package) { Get-ChildItem package }
 
       - name: Upload binaries
         uses: actions/upload-artifact@v4
         with:
-          name: nethack-fa-win-x64
+          name: nethack-fa-win-x64-l10n-${{ matrix.l10n }}
           path: |
             binary/NetHackW.exe
             binary/NetHack.exe
             binary/nhdat*
             binary/*.PDB
             package/*.zip
-          if-no-files-found: warn
+          if-no-files-found: error
 
   linux-tty:
-    name: Linux tty build + sanity
+    name: Linux tty build + sanity l10n=${{ matrix.l10n }}
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -65,33 +76,42 @@ jobs:
       - name: Install deps
         run: |
           sudo apt-get -qq -y update
-          sudo apt-get -qq -y install libncurses-dev python3
+          sudo apt-get -qq -y install libncurses-dev gettext
 
-      - name: Configure (hints/linux.500)
+      - name: Configure (hints/linux.500) and fetch Lua
         run: |
           cd sys/unix && sh setup.sh hints/linux.500 && cd ../..
           make fetch-lua
 
-      - name: Build
+      - name: Build and install
         run: |
-          if [ "${{ matrix.l10n }}" = "on" ]; then
-            make WANT_WIN_TTY=1 NH_L10N=1 all
-          else
-            make WANT_WIN_TTY=1 all
-          fi
-
-      - name: Install to temp prefix
-        run: make PREFIX=$HOME/nh WANT_WIN_TTY=1 install
+          L=""; [ "${{ matrix.l10n }}" = "on" ] && L="NH_L10N=1"
+          make WANT_WIN_TTY=1 $L all
+          make WANT_WIN_TTY=1 $L install
 
       - name: Sanity
         run: |
-          GAME=$(ls $HOME/nh/games/nethack 2>/dev/null || find $HOME/nh -name nethack -type f | head -1)
-          echo "game: $GAME"
+          GAME=$HOME/nh/install/games/lib/nethackdir/nethack
           $GAME --version
-          $GAME --showpaths || true
+          python3 tools/l10n/smoke_tty.py --game $GAME \
+            --expect "welcome to NetHack" --expect-not "Do not know what to do"
 
-      - name: L10n tools
+      - name: Catalog smoke tests (l10n=on)
+        if: matrix.l10n == 'on'
+        run: |
+          GAME=$HOME/nh/install/games/lib/nethackdir/nethack
+          python3 tools/l10n/compile.py -o /tmp/ok.mo tools/l10n/testdata/smoke-fa.po
+          python3 tools/l10n/compile.py --keep-invalid -o /tmp/bad.mo tools/l10n/testdata/smoke-bad-fa.po
+          python3 tools/l10n/smoke_tty.py --game $GAME --catalog /tmp/ok.mo \
+            --expect "به نت‌هک خوش آمدی" --expect-not "welcome to NetHack"
+          python3 tools/l10n/smoke_tty.py --game $GAME --catalog /tmp/bad.mo \
+            --expect "welcome to NetHack" --expect-not "خوش آمدی"
+
+      - name: Catalog layer unit tests
+        run: sh tools/l10n/run_tests.sh
+
+      - name: L10n tools (validate + coverage)
         if: hashFiles('tools/l10n/validate.py') != ''
         run: |
-          python3 tools/l10n/validate.py localization/fa
-          python3 tools/l10n/coverage.py --stdout
+          python3 tools/l10n/validate.py
+          python3 tools/l10n/coverage.py --check documentation/COVERAGE.md

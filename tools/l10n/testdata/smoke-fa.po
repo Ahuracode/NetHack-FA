@@ -1,0 +1,9 @@
+# Test catalog used by CI smoke tests only (not a real translation file).
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+
+#, c-format
+msgid "%s %s, welcome to NetHack!  You are a%s."
+msgstr "%s %s، به نت‌هک خوش آمدی! تو یک%s هستی."

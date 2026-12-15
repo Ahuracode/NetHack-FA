@@ -1,0 +1,10 @@
+# Deliberately broken catalog: the translation consumes an int where the
+# original consumes a string.  The runtime must ignore it (no crash) and
+# show the English message.  Test data only.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa\n"
+
+msgid "%s %s, welcome to NetHack!  You are a%s."
+msgstr "%d %s، به نت‌هک خوش آمدی! تو یک%s هستی."

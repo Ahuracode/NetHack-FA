@@ -1,0 +1,62 @@
+/* NetHack-FA 5.0.0	nhl10n.h	message catalog (localization) layer */
+/* Copyright (c) NetHack-FA contributors, 2026.                         */
+/* NetHack may be freely redistributed.  See license for details.       */
+
+#ifndef NHL10N_H
+#define NHL10N_H
+
+/*
+ * Gettext-style message catalog lookup for NetHack-FA.
+ *
+ * The layer is compiled in only when NH_L10N is defined.  Without it every
+ * macro below is the identity and no code is generated, so an untranslated
+ * build is byte-for-byte the upstream message path.
+ *
+ * With NH_L10N defined, a catalog is loaded lazily on first lookup:
+ *   - language:  $NETHACK_LANG, else NH_L10N_DEFAULT_LANG if defined;
+ *                "en", "C" or empty disables translation;
+ *   - catalog:   $NETHACK_L10N_CATALOG if set (full path), else the file
+ *                "nhl10n-<lang>.mo" looked up in the data directory.
+ * The catalog is a standard GNU .mo file (msgfmt, or tools/l10n/compile.py).
+ *
+ * msgid conventions: the msgid is the original English string; for printf
+ * style messages it is the complete format string as vpline() receives it
+ * (so You("feel %s.") is looked up as "You feel %s.").  Context-qualified
+ * entries use the gettext convention "context\004msgid".
+ *
+ * Safety: catalog strings that are not valid UTF-8 are ignored at load
+ * time, and a translation used as a printf format (nhl10n_fmt) is used only
+ * if its conversion specifications consume exactly the same argument types
+ * as the original; otherwise the English format is used.  A bad
+ * translation therefore can never crash vsnprintf().
+ */
+
+#ifdef NH_L10N
+
+extern const char *nhl10n_gettext(const char *msgid);
+extern const char *nhl10n_pgettext(const char *ctx, const char *msgid);
+extern const char *nhl10n_fmt(const char *fmt);
+extern int nhl10n_load_file(const char *path);
+extern void nhl10n_unload(void);
+extern const char *nhl10n_lang(void);
+extern void nhl10n_stats(long *loaded, long *rejected_utf8,
+                         long *rejected_format);
+extern int nhl10n_formats_compatible(const char *orig, const char *trans);
+extern int nhl10n_utf8_valid(const char *s, unsigned long len);
+
+#define NHL_(s) nhl10n_gettext(s)
+#define NHL_P(ctx, s) nhl10n_pgettext((ctx), (s))
+#define NHL_FMT(s) nhl10n_fmt(s)
+
+#else /* !NH_L10N */
+
+#define NHL_(s) (s)
+#define NHL_P(ctx, s) (s)
+#define NHL_FMT(s) (s)
+
+#endif /* NH_L10N */
+
+/* marks a string for extraction without translating it at that point */
+#define NHL_N(s) (s)
+
+#endif /* NHL10N_H */

@@ -883,7 +883,7 @@ COREOBJTTY = \
 	$(OTTY)utf8map.o  $(OTTY)vault.o    $(OTTY)vision.o   $(OTTY)weapon.o \
 	$(OTTY)were.o     $(OTTY)wield.o    $(OTTY)windows.o  $(OTTY)wizard.o \
 	$(OTTY)wizcmds.o  $(OTTY)worm.o     $(OTTY)worn.o     $(OTTY)write.o \
-	$(OTTY)zap.o
+	$(OTTY)zap.o      $(OTTY)nhl10n.o
 
 OBJSTTY = $(MDLIBTTY) $(COREOBJTTY) $(REGEXTTY) $(RANDOMTTY)
 
@@ -946,7 +946,7 @@ COREOBJGUI = \
 	$(OGUI)utf8map.o  $(OGUI)vault.o    $(OGUI)vision.o   $(OGUI)weapon.o \
 	$(OGUI)were.o     $(OGUI)wield.o    $(OGUI)windows.o  $(OGUI)wizard.o \
 	$(OGUI)wizcmds.o  $(OGUI)worm.o     $(OGUI)worn.o     $(OGUI)write.o \
-	$(OGUI)zap.o
+	$(OGUI)zap.o      $(OGUI)nhl10n.o
 
 OBJSGUI   = $(MDLIBGUI) $(COREOBJGUI) $(REGEXGUI) $(RANDOMGUI)
 
@@ -1363,7 +1363,13 @@ INCLUSIONS= /I$(R_INCL) /I$(R_MSWSYS) $(R_LUAINCL) $(R_SOUNDLIBINCL)
 # Util and console builds
 #==========================================
 
-CFLAGS   = $(ctmpflags) $(INCLUSIONS) $(DLBDEF) $(SOUNDLIBDEFS)
+# NetHack-FA: "nmake NH_L10N=1" compiles in the message catalog layer
+!IF "$(NH_L10N)" == "1"
+L10NDEF = -DNH_L10N
+!ELSE
+L10NDEF =
+!ENDIF
+CFLAGS   = $(ctmpflags) $(INCLUSIONS) $(DLBDEF) $(SOUNDLIBDEFS) $(L10NDEF)
 CPPFLAGS = $(cpptmpflags) $(INCLUSIONS) $(DLBDEF) $(SOUNDLIBDEFS)
 LFLAGS   = $(lflags) $(conlibs) $(MACHINE)
 
@@ -3304,6 +3310,7 @@ $(OTTY)nhlobj.o: nhlobj.c $(HACK_H) $(INCL)sp_lev.h
 $(OTTY)nhlsel.o: nhlsel.c $(HACK_H) $(INCL)sp_lev.h
 $(OTTY)nhlua.o: nhlua.c $(HACK_H) $(INCL)dlb.h
 	$(Q)$(CC) $(CFLAGS) $(TTYDEF) -wd4324 $(CROSSCOMPILE) $(CROSSCOMPILE_TARGET) -Fo$@ $(@B).c
+$(OTTY)nhl10n.o: nhl10n.c $(HACK_H) $(INCL)nhl10n.h
 $(OTTY)nhmd4.o: nhmd4.c $(HACK_H) $(INCL)nhmd4.h
 $(OTTY)o_init.o: o_init.c $(HACK_H)
 $(OTTY)objects.o: objects.c $(CONFIG_H) $(INCL)defsym.h \
@@ -3684,6 +3691,7 @@ $(OGUI)music.o: music.c $(HACK_H)
 $(OGUI)nhlobj.o: nhlobj.c $(HACK_H) $(INCL)sp_lev.h
 $(OGUI)nhlsel.o: nhlsel.c $(HACK_H) $(INCL)sp_lev.h
 $(OGUI)nhlua.o: nhlua.c $(HACK_H) $(INCL)dlb.h
+$(OGUI)nhl10n.o: nhl10n.c $(HACK_H) $(INCL)nhl10n.h
 $(OGUI)nhmd4.o: nhmd4.c $(HACK_H) $(INCL)nhmd4.h
 $(OGUI)o_init.o: o_init.c $(HACK_H)
 $(OGUI)objects.o: objects.c $(CONFIG_H) $(INCL)defsym.h \

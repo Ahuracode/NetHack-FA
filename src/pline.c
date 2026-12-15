@@ -4,6 +4,7 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
 
 #define BIGBUFSZ (5 * BUFSZ) /* big enough to format a 4*BUFSZ string (from
                               * config file parsing) with modest decoration;
@@ -165,6 +166,12 @@ vpline(const char *line, va_list the_args)
 
     if (!line || !*line)
         return;
+#ifdef NH_L10N
+    /* NetHack-FA: look up the complete format string in the message
+       catalog; a translation is used only if it consumes the same printf
+       arguments (see nhl10n.c), otherwise the English format stays */
+    line = nhl10n_fmt(line);
+#endif
 #ifdef HANGUPHANDLING
     if (program_state.done_hup)
         return;

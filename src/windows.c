@@ -3,6 +3,7 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
 #include "dlb.h"
 #ifdef TTY_GRAPHICS
 #include "wintty.h"
@@ -1872,6 +1873,9 @@ getlin(const char *query, char *bufp)
     boolean got_cmdq = FALSE;
     struct _cmd_queue *cmdq = NULL;
 
+#ifdef NH_L10N
+    query = nhl10n_gettext(query); /* NetHack-FA: catalog lookup */
+#endif
     while ((cmdq = cmdq_pop()) != 0) {
         if (cmdq->typ == CMDQ_KEY) {
             got_cmdq = TRUE;

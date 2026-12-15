@@ -4,6 +4,7 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
 #include "func_tab.h"
 
 #ifdef UNIX
@@ -5483,6 +5484,9 @@ yn_function(
 #endif
 
     iflags.last_msg = PLNMSG_UNKNOWN; /* most recent pline is clobbered */
+#ifdef NH_L10N
+    query = nhl10n_gettext(query); /* NetHack-FA: catalog lookup */
+#endif
 
     /* maximum acceptable length is QBUFSZ-1 */
     if (strlen(query) >= QBUFSZ) {
