@@ -343,21 +343,27 @@ nhw_selftest_maybe_run(void)
     st_logf("ui face: %s; language: %s; rtl: %d; catalog entries: %ld",
             nhdw_ui_face(), nhl10n_lang(), nhw_rtl(), loaded);
 
-    /* 01: message window (the welcome line is already there) */
-    pline("You see here %d gold pieces and a scroll labeled %s.", 42,
-          "READ ME");
-    pline("Press %s to continue, or %s for help.",
-          nhl10n_isolate(iso1, sizeof iso1, "Enter", NHL_ISO_LTR),
-          nhl10n_isolate(iso2, sizeof iso2, "?", NHL_ISO_LTR));
-    pline("Saved to %s.",
-          nhl10n_isolate(iso3, sizeof iso3,
-                         "C:\\Games\\NetHack\\save\\agent.sav", NHL_ISO_LTR));
-    pline("Do you want to keep the save file?");
+    /* 01: message window (the welcome line is already there).  Each
+       message starts a new "turn" so no --More-- interrupts the test. */
     /* over-long message: vpline() must cut it on a character boundary */
     buf[0] = '\0';
     for (k = 0; k < 40; k++)
         Strcat(buf, "\xD8\xB3\xD9\x84\xD8\xA7\xD9\x85 "); /* "سلام " */
+    clear_nhwindow(WIN_MESSAGE);
     pline("%s%s", buf, buf);
+    clear_nhwindow(WIN_MESSAGE);
+    pline("You see here %d gold pieces and a scroll labeled %s.", 42,
+          "READ ME");
+    clear_nhwindow(WIN_MESSAGE);
+    pline("Press %s to continue, or %s for help.",
+          nhl10n_isolate(iso1, sizeof iso1, "Enter", NHL_ISO_LTR),
+          nhl10n_isolate(iso2, sizeof iso2, "?", NHL_ISO_LTR));
+    clear_nhwindow(WIN_MESSAGE);
+    pline("Saved to %s.",
+          nhl10n_isolate(iso3, sizeof iso3,
+                         "C:\\Games\\NetHack\\save\\agent.sav", NHL_ISO_LTR));
+    clear_nhwindow(WIN_MESSAGE);
+    pline("Do you want to keep the save file?");
     settle_and_shoot("01-messages");
 
     /* 02: menu */

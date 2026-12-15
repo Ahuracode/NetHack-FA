@@ -1096,16 +1096,16 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
        check box and item letter on the right, text columns running
        leftwards.  Bitmaps (tiles) are placed, never flipped. */
     {
-        /* mirror inside the menu's width (or the visible width if that
-           is larger), not inside the list column, which can be wider */
+        /* mirror inside the visible width of the list, not inside the
+           list column, which can be much wider; a row wider than the
+           window is cut at its end (left side) */
         RECT lcr;
         LONG colw = ListView_GetColumnWidth(lpdis->hwndItem, 0);
 
         GetClientRect(lpdis->hwndItem, &lcr);
         mir_l = lpdis->rcItem.left;
-        mir_r = lpdis->rcItem.left
-                + min(colw, max(lcr.right - lcr.left,
-                                (LONG) data->menui.menu.menu_cx));
+        mir_r = lpdis->rcItem.left + min(colw, lcr.right - lcr.left);
+        nhUse(data->menui.menu.menu_cx);
     }
 #define MIRX(xx, ww) (nhw_rtl() ? (mir_l + mir_r - (xx) - (ww)) : (xx))
 #define MIRRECT(r) nhw_mirror_rect((r), mir_l, mir_r)

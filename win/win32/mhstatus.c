@@ -402,8 +402,19 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
        right-to-left interface gets the line right-aligned and Persian
        fields in right-to-left order, while Latin fields keep their order */
     if (data->status_lines != NULL) {
+        /* the status window may extend past the main window's client
+           area; right-align to what is visible */
+        int visw = width;
+        RECT pr, sr;
+        HWND parent = GetParent(hWnd);
+
+        if (parent && GetClientRect(parent, &pr) && GetWindowRect(hWnd, &sr)) {
+            MapWindowPoints(HWND_DESKTOP, parent, (LPPOINT) &sr, 2);
+            if (pr.right - sr.left < visw && pr.right - sr.left > 0)
+                visw = pr.right - sr.left;
+        }
         data->has_blink_fields = FALSE;
-        status_paint_lines(data, hdc, width);
+        status_paint_lines(data, hdc, visw);
         nhUse(&sz);
         nhUse(wbuf);
     }

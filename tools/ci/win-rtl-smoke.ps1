@@ -13,6 +13,8 @@ param(
     [int]$TimeoutSec = 180
 )
 $ErrorActionPreference = "Stop"
+Add-Type -AssemblyName System.Windows.Forms
+Add-Type -AssemblyName System.Drawing
 
 New-Item -ItemType Directory -Force $Out | Out-Null
 $outAbs = (Resolve-Path $Out).Path
@@ -69,7 +71,9 @@ $env:NETHACKW_RTL_SELFTEST = $outAbs
 $rc = "$outAbs\selftest.nethackrc"
 @(
   "OPTIONS=name:Agent,role:Valkyrie,race:human,gender:female,align:neutral",
-  "OPTIONS=!legacy,!splash_screen,!tips,pettype:none,!autopickup",
+  "OPTIONS=!legacy,!splash_screen,!tips,!tutorial,pettype:none,!autopickup",
+  "OPTIONS=hilite_status:hitpoints/100%/gray&normal",
+  "OPTIONS=hilite_status:hitpoints/<100%/green&normal",
   "OPTIONS=time,showexp,hitpointbar,statushilites",
   "OPTIONS=map_mode:tiles,scroll_margin:10",
   "OPTIONS=font_message:Arial,font_size_message:14,align_message:top",

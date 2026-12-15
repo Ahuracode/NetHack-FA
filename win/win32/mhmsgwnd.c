@@ -683,6 +683,13 @@ onPaint(HWND hWnd)
              * height */
             draw_rt.top = y - (draw_rt.bottom - draw_rt.top);
             draw_rt.bottom = y;
+#ifdef NH_L10N
+            /* NetHack-FA: DT_CALCRECT narrowed the rectangle to the text
+               width; keep the full line width so the start edge (right in
+               a right-to-left interface) is the window's */
+            draw_rt.left = LINE_PADDING_LEFT(data);
+            draw_rt.right = client_rt.right - LINE_PADDING_RIGHT(data);
+#endif
 
             /* Now really draw it */
             nhw_DrawText(hdc, wbuf, wlen, &draw_rt, DT_NOPREFIX | DT_WORDBREAK);
