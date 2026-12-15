@@ -1508,8 +1508,7 @@ drain_weapon_skill(int n) /* number of skills to drain */
 
     for (skill = 0; skill < P_NUM_SKILLS; skill++)
         if (tmpskills[skill]) {
-            You("forget %syour training in %s.",
-                P_SKILL(skill) >= P_BASIC ? "some of " : "", P_NAME(skill));
+            You(P_SKILL(skill) >= P_BASIC ? "forget some of your training in %s." : "forget your training in %s.", P_NAME(skill));
         }
 }
 

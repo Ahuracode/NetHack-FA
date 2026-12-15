@@ -1642,8 +1642,7 @@ meatobj(struct monst *mtmp) /* for gelatinous cubes */
         if (cansee(mtmp->mx, mtmp->my) && flags.verbose && buf[0])
             pline1(buf);
         else if (flags.verbose)
-            You_hear("%s slurping sound%s.",
-                     (ecount == 1) ? "a" : "several", plur(ecount));
+            You_hear((ecount == 1) ? "a slurping sound%s." : "several slurping sound%s.", plur(ecount));
     }
     return (count > 0 || ecount > 0) ? 1 : 0;
 }
@@ -5744,8 +5743,7 @@ angry_guards(boolean silent)
                 pline_The("%s %s angry!", buf, vtense(buf, "get"));
             } else if (sct) { /* seen/sensed non-adjacent guard(s) */
                 Sprintf(buf, "guard%s", plur(sct));
-                pline("%s %s %s approaching!",
-                      (sct == 1) ? "An angry" : "Angry",
+                pline((sct == 1) ? "An angry %s %s approaching!" : "Angry %s %s approaching!",
                       buf, vtense(buf, "are"));
             } else {
                 Strcpy(buf, (ct == 1) ? "a guard's" : "guards'");

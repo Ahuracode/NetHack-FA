@@ -51,7 +51,7 @@ ldrname(void)
 {
     int i = gu.urole.ldrnum;
 
-    Sprintf(gn.nambuf, "%s%s", type_is_pname(&mons[i]) ? "" : "the ",
+    Sprintf(gn.nambuf,type_is_pname(&mons[i]) ? "%s" : "the %s",
             mons[i].pmnames[NEUTRAL]);
     return gn.nambuf;
 }
@@ -125,7 +125,7 @@ neminame(void)
 {
     int i = gu.urole.neminum;
 
-    Sprintf(gn.nambuf, "%s%s", type_is_pname(&mons[i]) ? "" : "the ",
+    Sprintf(gn.nambuf,type_is_pname(&mons[i]) ? "%s" : "the %s",
             mons[i].pmnames[NEUTRAL]);
     return gn.nambuf;
 }

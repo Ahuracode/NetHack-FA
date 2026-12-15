@@ -290,7 +290,7 @@ dog_eat(struct monst *mtmp,
                       devour ? "devours" : "eats", obj_name);
         } else if (seeobj) {
             obj_name = distant_name(obj, doname);
-            pline("It %s %s.", devour ? "devours" : "eats", obj_name);
+            pline(devour ? "It devours %s." : "It eats %s.", obj_name);
         }
     }
     if (obj->unpaid) {
@@ -1528,8 +1528,7 @@ quickmimic(struct monst *mtmp)
             m_unleash(mtmp, FALSE);
         }
         if (glyph_at(mtmp->mx, mtmp->my) != prev_glyph)
-            You("%s %s %s where %s was!",
-                seeloc ? "see" : "sense that",
+            You(seeloc ? "see %s %s where %s was!" : "sense that %s %s where %s was!",
                 (what != something) ? an(what) : what,
                 seeloc ? "appear" : "has appeared", buf);
         else

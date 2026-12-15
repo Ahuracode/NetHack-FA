@@ -283,8 +283,7 @@ its_dead(coordxy rx, coordxy ry, int *resp)
 
         mptr = &mons[statue->corpsenm];
         if (Blind) { /* ignore statue->dknown; it'll always be set */
-            Sprintf(buf, "%s %s",
-                    u_at(rx, ry) ? "This" : "That",
+            Sprintf(buf,u_at(rx, ry) ? "This %s" : "That %s",
                     humanoid(mptr) ? "person" : "creature");
             what = buf;
         } else {
@@ -432,8 +431,7 @@ use_stethoscope(struct obj *obj)
                 break;
             }
             seemimic(mtmp);
-            pline("%s %s %s really %s.",
-                  use_plural ? "Those" : "That", what,
+            pline(use_plural ? "Those %s %s really %s." : "That %s %s really %s.", what,
                   use_plural ? "are" : "is", mnm);
         } else if (flags.verbose && !canspotmon(mtmp)) {
             There("is %s there.", mnm);
@@ -497,7 +495,7 @@ use_magic_whistle(struct obj *obj)
     if (!can_blow(&gy.youmonst)) {
         You("are incapable of using the whistle.");
     } else if (obj->cursed && !rn2(2)) {
-        You("produce a %shigh-%s.", Underwater ? "very " : "",
+        You(Underwater ? "produce a very high-%s." : "produce a high-%s.",
             Deaf ? "frequency vibration" : "pitched humming noise");
         wake_nearby(TRUE);
         if (!rn2(2) && !noteleport_level(&gy.youmonst))
@@ -848,10 +846,10 @@ use_leash_core(struct obj *obj, struct monst *mtmp, coord *cc, int spotmon)
                 Sprintf(lmonbuf, "%s tail", s_suffix(lmonnam));
                 lmonnam = lmonbuf;
             }
-            pline("The leash won't fit onto %s%s.", spotmon ? "your " : "",
+            pline(spotmon ? "The leash won't fit onto your %s." : "The leash won't fit onto %s.",
                   lmonnam);
         } else {
-            You("slip the leash around %s%s.", spotmon ? "your " : "",
+            You(spotmon ? "slip the leash around your %s." : "slip the leash around %s.",
                 l_monnam(mtmp));
             mtmp->mleashed = 1;
             obj->leashmon = (int) mtmp->m_id;
@@ -869,8 +867,7 @@ use_leash_core(struct obj *obj, struct monst *mtmp, coord *cc, int spotmon)
             mtmp->mleashed = 0;
             obj->leashmon = 0;
             update_inventory();
-            You("remove the leash from %s%s.",
-                spotmon ? "your " : "", l_monnam(mtmp));
+            You(spotmon ? "remove the leash from your %s." : "remove the leash from %s.", l_monnam(mtmp));
         }
     }
 }
@@ -1350,7 +1347,7 @@ use_candelabrum(struct obj *obj)
         There("%s only %d %s in %s.", vtense(s, "are"), obj->spe, s,
               the(xname(obj)));
         if (!Blind)
-            pline("%s lit.  %s dimly.", obj->spe == 1 ? "It is" : "They are",
+            pline(obj->spe == 1 ? "It is lit.  %s dimly." : "They are lit.  %s dimly.",
                   Tobjnam(obj, "shine"));
     } else {
         pline("%s's %s burn%s", The(xname(obj)), s,
@@ -1445,8 +1442,7 @@ use_candle(struct obj **optr)
                                = shop_keeper(*in_rooms(u.ux, u.uy, SHOPBASE));
 
             SetVoice(shkp, 0, 80, 0);
-            verbalize("You %s %s, you bought %s!",
-                      otmp->lamplit ? "burn" : "use",
+            verbalize(otmp->lamplit ? "You burn %s, you bought %s!" : "You use %s, you bought %s!",
                       (obj->quan > 1L) ? "them" : "it",
                       (obj->quan > 1L) ? "them" : "it");
         }
@@ -2705,8 +2701,7 @@ use_stone(struct obj *tstone)
         else if (Hallucination)
             pline("Oh, wow, look at the pretty shards.");
         else
-            pline("A sharp crack shatters %s%s.",
-                  (obj->quan > 1L) ? "one of " : "", the(xname(obj)));
+            pline((obj->quan > 1L) ? "A sharp crack shatters one of %s." : "A sharp crack shatters %s.", the(xname(obj)));
         useup(obj);
         return ECMD_TIME;
     }
@@ -3158,8 +3153,7 @@ use_whip(struct obj *obj)
 
             You("wrap your bullwhip around %s.", yname(otmp));
             if (gotit && mwelded(otmp)) {
-                pline("%s welded to %s %s%c",
-                      (otmp->quan == 1L) ? "It is" : "They are", mhis(mtmp),
+                pline((otmp->quan == 1L) ? "It is welded to %s %s%c" : "They are welded to %s %s%c", mhis(mtmp),
                       mon_hand, !otmp->bknown ? '!' : '.');
                 set_bknown(otmp, 1);
                 gotit = FALSE; /* can't pull it free */
@@ -3580,8 +3574,7 @@ use_cream_pie(struct obj *obj)
         u.ucreamed += blindinc;
         make_blinded(BlindedTimeout + (long) blindinc, FALSE);
         if (!Blind || (Blind && wasblind))
-            pline("There's %ssticky goop all over your %s.",
-                  wascreamed ? "more " : "", body_part(FACE));
+            pline(wascreamed ? "There's more sticky goop all over your %s." : "There's sticky goop all over your %s.", body_part(FACE));
         else /* Blind  && !wasblind */
             You_cant("see through all the sticky goop on your %s.",
                      body_part(FACE));
@@ -4502,8 +4495,7 @@ flip_through_book(struct obj *obj)
         };
         int findx = min(obj->spestudied, MAX_SPELL_STUDY);
 
-        pline("The%s ink in this spellbook is %s.",
-              objects[obj->otyp].oc_magic ? " magical" : "",
+        pline(objects[obj->otyp].oc_magic ? "The magical ink in this spellbook is %s." : "The ink in this spellbook is %s.",
               fadeness[findx]);
     }
 

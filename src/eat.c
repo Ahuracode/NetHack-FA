@@ -555,9 +555,7 @@ done_eating(boolean message)
             pline1(gn.nomovemsg);
         gn.nomovemsg = 0;
     } else if (message) {
-        You("finish %s %s.",
-            (gy.youmonst.data == &mons[PM_FIRE_ELEMENTAL]) ? "consuming"
-            : "eating",
+        You((gy.youmonst.data == &mons[PM_FIRE_ELEMENTAL]) ? "finish consuming %s." : "finish eating %s.",
             food_xname(piece, TRUE));
     }
 
@@ -1650,8 +1648,7 @@ consume_tin(const char *mesg)
 
     } else { /* spinach... */
         if (tin->cursed) {
-            pline("It contains some decaying%s%s substance.",
-                  Blind ? "" : " ", Blind ? "" : hcolor(NH_GREEN));
+            pline(Blind ? "It contains some decaying%s substance." : "It contains some decaying %s substance.", Blind ? "" : hcolor(NH_GREEN));
         } else {
             pline("It contains spinach.");
             observe_object(tin);
@@ -1816,8 +1813,7 @@ Hear_again(void)
 staticfn int
 rottenfood(struct obj *obj)
 {
-    pline("Blecch!  %s %s!",
-          is_rottable(obj) ? "Rotten" : "Awful", foodword(obj));
+    pline(is_rottable(obj) ? "Blecch!  Rotten %s!" : "Blecch!  Awful %s!", foodword(obj));
     if (!rn2(4)) {
         if (Hallucination)
             You_feel("rather trippy.");
@@ -2173,8 +2169,7 @@ fprefx(struct obj *otmp)
     default:
         if (otmp->otyp == SLIME_MOLD && !otmp->cursed
             && otmp->spe == svc.context.current_fruit) {
-            pline("My, this is a %s %s!",
-                  Hallucination ? "primo" : "yummy",
+            pline(Hallucination ? "My, this is a primo %s!" : "My, this is a yummy %s!",
                   singular(otmp, xname));
         } else if (otmp->otyp == APPLE && otmp->cursed && !Sleep_resistance) {
             ; /* skip core joke; feedback deferred til fpostfx() */
@@ -3039,8 +3034,7 @@ doeat(void)
                 return ECMD_TIME;
             }
         } else {
-            You("%s %s.",
-                (svc.context.victual.reqtime == 1) ? "eat" : "begin eating",
+            You((svc.context.victual.reqtime == 1) ? "eat %s." : "begin eating %s.",
                 doname(otmp));
         }
     }

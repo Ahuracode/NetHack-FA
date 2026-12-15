@@ -657,8 +657,7 @@ fall_through(
         && (ftflags & TOOKPLUNGE) && td && t) {
         if (Flying)
             controlled_flight = TRUE;
-        You("%s down %s!",
-            Flying ? "swoop" : "deliberately drop",
+        You(Flying ? "swoop down %s!" : "deliberately drop down %s!",
             (t->ttyp == TRAPDOOR)
                 ? "through the trap door"
                 : "into the gaping hole");
@@ -682,8 +681,7 @@ fall_through(
         }
         dist = depth(&dtmp) - depth(&u.uz);
         if (dist > 1)
-            You("%s down a %s%sshaft!",
-                controlled_flight ? "fly" : "fall",
+            You(controlled_flight ? "fly down a %s%sshaft!" : "fall down a %s%sshaft!",
                 dist > 3 ? "very " : "",
                 dist > 2 ? "deep " : "");
     }
@@ -1429,8 +1427,7 @@ trapeffect_sqky_board(
             if (IndexOk(trap->tnote, tsnds)) {
                 Soundeffect(tsnds[trap->tnote], 50);
             }
-            pline("A board beneath you %s%s%s.",
-                  Deaf ? "vibrates" : "squeaks ",
+            pline(Deaf ? "A board beneath you vibrates%s%s." : "A board beneath you squeaks %s%s.",
                   Deaf ? "" : trapnote(trap, FALSE),
                   Deaf ? "" : " loudly");
             wake_nearby(FALSE);
@@ -1909,7 +1906,7 @@ trapeffect_pit(
                                        SUPPRESS_SADDLE, FALSE)),
                       conj_pit ? "steps" : "lands", predicament);
             } else
-                You("%s %s!", conj_pit ? "step" : "land", predicament);
+                You(conj_pit ? "step %s!" : "land %s!", predicament);
         }
         /* FIXME:
          * if hero gets killed here, setting u.utrap in advance will
@@ -2548,15 +2545,12 @@ trapeffect_landmine(
             if (!already_seen && rn2(3))
                 return Trap_Effect_Finished;
             feeltrap(trap);
-            pline("%s %s in a pile of soil below you.",
-                  already_seen ? "There is" : "You discover",
+            pline(already_seen ? "There is %s in a pile of soil below you." : "You discover %s in a pile of soil below you.",
                   trap->madeby_u ? "the trigger of your mine" : "a trigger");
             if (already_seen && rn2(3))
                 return Trap_Effect_Finished;
             Soundeffect(se_kaablamm_of_mine, 80);
-            pline("KAABLAMM!!!  %s %s%s off!",
-                  forcebungle ? "Your inept attempt sets"
-                  : "The air currents set",
+            pline(forcebungle ? "KAABLAMM!!!  Your inept attempt sets %s%s off!" : "KAABLAMM!!!  The air currents set %s%s off!",
                   already_seen ? a_your[trap->madeby_u] : "",
                   already_seen ? " land mine" : "it");
         } else {
@@ -2621,9 +2615,7 @@ trapeffect_landmine(
             }
         } else if (in_sight) {
             newsym(mtmp->mx, mtmp->my);
-            pline_mon(mtmp,
-                  "%s%s triggers %s land mine!",
-                  !Deaf ? "KAABLAMM!!!  " : "", Monnam(mtmp),
+            pline_mon(mtmp,!Deaf ? "KAABLAMM!!!  %s triggers %s land mine!" : "%s triggers %s land mine!", Monnam(mtmp),
                   a_your[trap->madeby_u]);
         }
         if (!in_sight && !Deaf)
@@ -2686,8 +2678,7 @@ trapeffect_rolling_boulder_trap(
 
             newsym(mtmp->mx, mtmp->my);
             if (in_sight)
-                pline_mon(mtmp, "%s%s triggers %s.",
-                      !Deaf ? "Click!  " : "", Monnam(mtmp),
+                pline_mon(mtmp,!Deaf ? "Click!  %s triggers %s." : "%s triggers %s.", Monnam(mtmp),
                       trap->tseen ? "a rolling boulder trap" : something);
             if (launch_obj(BOULDER, trap->launch.x, trap->launch.y,
                            trap->launch2.x, trap->launch2.y, style)) {
@@ -4588,7 +4579,7 @@ lava_damage(struct obj *obj, coordxy x, coordxy y)
                when former contents of a burned container get here via
                flooreffects() */
             if (obj == gt.thrownobj || obj == gk.kickedobj)
-                pline("%s %s up!", is_plural(obj) ? "They" : "It",
+                pline(is_plural(obj) ? "They %s up!" : "It %s up!",
                       otense(obj, "burn"));
             else
                 You_see("%s hit lava and burn up!", doname(obj));
@@ -5065,7 +5056,7 @@ drown(void)
     }
 
     if (!u.uinwater) {
-        You("%s into the %s%c", is_solid ? "plunge" : "fall",
+        You(is_solid ? "plunge into the %s%c" : "fall into the %s%c",
             waterbody_name(u.ux, u.uy),
             (Amphibious || Swimming || Breathless) ? '.' : '!');
         if (!Swimming && !is_solid)
@@ -5087,7 +5078,7 @@ drown(void)
         return FALSE;
 
     if ((i = number_leashed()) > 0) {
-        pline_The("leash%s slip%s loose.", (i > 1) ? "es" : "",
+        pline_The((i > 1) ? "leashes slip%s loose." : "leash slip%s loose.",
                   (i > 1) ? "" : "s");
         unleash_all();
     }
@@ -5903,8 +5894,7 @@ untrap(
         useplural = ((ttmp && boxcnt > 0) || boxcnt > 1);
         /* note: boxcnt and useplural will always be 0 for !here case */
         if (ttmp || boxcnt)
-            There("%s %s %s but you can't reach %s%s.",
-                  useplural ? "are" : "is", the_trap, here ? "here" : "there",
+            There(useplural ? "are %s %s but you can't reach %s%s." : "is %s %s but you can't reach %s%s.", the_trap, here ? "here" : "there",
                   useplural ? "them" : "it",
                   u.usteed ? " while mounted" : "");
         trap_skipped = (ttmp != 0);

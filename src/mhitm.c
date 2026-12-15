@@ -31,8 +31,7 @@ noises(struct monst *magr, struct attack *mattk)
     if (!Deaf && (farq != gf.far_noise || svm.moves - gn.noisetime > 10)) {
         gf.far_noise = farq;
         gn.noisetime = svm.moves;
-        You_hear("%s%s.",
-                 (mattk->aatyp == AT_EXPL) ? "an explosion" : "some noises",
+        You_hear((mattk->aatyp == AT_EXPL) ? "an explosion%s." : "some noises%s.",
                  farq ? " in the distance" : "");
     }
 }
@@ -81,10 +80,10 @@ missmm(
     pre_mm_attack(magr, mdef);
 
     if (gv.vis) {
-        pline("%s %s %s.", Monnam(magr),
-              (magr->mcan || !could_seduce(magr, mdef, mattk)) ? "misses"
-                  : "pretends to be friendly to",
-              mon_nam_too(mdef, magr));
+        pline((magr->mcan || !could_seduce(magr, mdef, mattk))
+                  ? "%s misses %s."
+                  : "%s pretends to be friendly to %s.",
+              Monnam(magr), mon_nam_too(mdef, magr));
     } else {
         noises(magr, mattk);
     }
@@ -662,6 +661,9 @@ hitmm(
 
     if (gv.vis) {
         char buf[BUFSZ], magr_name[BUFSZ];
+        /* NetHack-FA: whole formats ("%s bites %s.") so each attack verb
+           is translatable; English output is unchanged */
+        const char *hfmt = "%s hits %s.";
 
         Strcpy(magr_name, Monnam(magr));
         if (compat) {
@@ -673,35 +675,35 @@ hitmm(
             buf[0] = '\0';
             switch (mattk->aatyp) {
             case AT_BITE:
-                Snprintf(buf, sizeof buf, "%s bites", magr_name);
+                Snprintf(buf, sizeof buf, "%s", magr_name), hfmt = "%s bites %s.";
                 break;
             case AT_STNG:
-                Snprintf(buf, sizeof buf, "%s stings", magr_name);
+                Snprintf(buf, sizeof buf, "%s", magr_name), hfmt = "%s stings %s.";
                 break;
             case AT_BUTT:
-                Snprintf(buf, sizeof buf, "%s butts", magr_name);
+                Snprintf(buf, sizeof buf, "%s", magr_name), hfmt = "%s butts %s.";
                 break;
             case AT_TUCH:
-                Snprintf(buf, sizeof buf, "%s touches", magr_name);
+                Snprintf(buf, sizeof buf, "%s", magr_name), hfmt = "%s touches %s.";
                 break;
             case AT_TENT:
-                Snprintf(buf, sizeof buf, "%s tentacles suck",
-                         s_suffix(magr_name));
+                Snprintf(buf, sizeof buf, "%s",
+                         s_suffix(magr_name)), hfmt = "%s tentacles suck %s.";
                 break;
             case AT_HUGS:
                 if (magr != u.ustuck) {
-                    Snprintf(buf, sizeof buf, "%s squeezes", magr_name);
+                    Snprintf(buf, sizeof buf, "%s", magr_name), hfmt = "%s squeezes %s.";
                     break;
                 }
                 FALLTHROUGH;
                 /*FALLTHRU*/
             default:
                 if (!weaponhit || !mwep || !mwep->oartifact)
-                    Snprintf(buf, sizeof buf, "%s hits", magr_name);
+                    Snprintf(buf, sizeof buf, "%s", magr_name), hfmt = "%s hits %s.";
                 break;
             }
             if (*buf)
-                pline("%s %s.", buf, mon_nam_too(mdef, magr));
+                pline(hfmt, buf, mon_nam_too(mdef, magr));
 
             if (mon_hates_silver(mdef) && silverhit) {
                 char *mdef_name = mon_nam_too(mdef, magr);

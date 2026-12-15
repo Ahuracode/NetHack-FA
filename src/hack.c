@@ -191,8 +191,7 @@ dopush(
         if (!u.usteed) {
             easypush = throws_rocks(gy.youmonst.data);
             if (givemesg)
-                pline("With %s effort you move %s.",
-                      easypush ? "little" : "great", what);
+                pline(easypush ? "With little effort you move %s." : "With great effort you move %s.", what);
             if (!easypush)
                 exercise(A_STR, TRUE);
         } else {
@@ -276,8 +275,7 @@ cannot_push(struct obj *otmp, coordxy sx, coordxy sy)
                           && autopick_testobj(otmp, TRUE));
 
         if (u.usteed && P_SKILL(P_RIDING) < P_BASIC) {
-            You("aren't skilled enough to %s %s from %s.",
-                willpickup ? "pick up" : "push aside",
+            You(willpickup ? "aren't skilled enough to pick up %s from %s." : "aren't skilled enough to push aside %s from %s.",
                 the(xname(otmp)), y_monnam(u.usteed));
         } else {
             /*
@@ -286,9 +284,7 @@ cannot_push(struct obj *otmp, coordxy sx, coordxy sy)
              * can't pick up: you maneuver over it (possibly followed
              *     by feedback from failed auto-pickup attempt)
              */
-            pline("However, you %s%s.",
-                  willpickup ? "easily pick it up"
-                             : "maneuver over it",
+            pline(willpickup ? "However, you easily pick it up%s." : "However, you maneuver over it%s.",
                   (canpickup && !willpickup)
                              ? " and could pick it up"
                              : "");
@@ -472,8 +468,7 @@ moverock_core(coordxy sx, coordxy sy)
 
                     Strcpy(you_or_steed,
                            u.usteed ? y_monnam(u.usteed) : "you");
-                    pline("%s%s cannot move %s.",
-                          deliver_part1 ? "Perhaps that's why " : "",
+                    pline(deliver_part1 ? "Perhaps that's why %s cannot move %s." : "%s cannot move %s.",
                           deliver_part1 ? you_or_steed
                                         : upstart(you_or_steed),
                           deliver_part1 ? "it" : the(xname(otmp)));
@@ -701,8 +696,7 @@ still_chewing(coordxy x, coordxy y)
         return 1;
     } else if ((svc.context.digging.effort += (30 + u.udaminc)) <= 100) {
         if (flags.verbose)
-            You("%s chewing on the %s.",
-                svc.context.digging.chew ? "continue" : "begin",
+            You(svc.context.digging.chew ? "continue chewing on the %s." : "begin chewing on the %s.",
                 boulder
                     ? "boulder"
                     : IS_TREE(lev->typ)
@@ -1715,7 +1709,7 @@ notice_mon(struct monst *mtmp)
         if (spot && !mtmp->mspotted && !DEADMONSTER(mtmp)) {
             mtmp->mspotted = TRUE;
             set_msg_xy(mtmp->mx, mtmp->my);
-            You("%s %s.", canseemon(mtmp) ? "see" : "notice",
+            You(canseemon(mtmp) ? "see %s." : "notice %s.",
                 x_monnam(mtmp,
                      mtmp->mtame ? ARTICLE_YOUR
                      : (!has_mgivenname(mtmp)
@@ -2163,7 +2157,7 @@ domove_swap_with_pet(
         newsym(x, y);
         newsym(u.ux0, u.uy0);
 
-        You("%s %s.", mtmp->mpeaceful ? "swap places with" : "frighten",
+        You(mtmp->mpeaceful ? "swap places with %s." : "frighten %s.",
             x_monnam(mtmp,
                      mtmp->mtame ? ARTICLE_YOUR
                      : (!has_mgivenname(mtmp)
@@ -3668,7 +3662,7 @@ check_special_room(boolean newlev)
             pline("Welcome to David's treasure zoo!");
             break;
         case SWAMP:
-            pline("It %s rather %s down here.", Blind ? "feels" : "looks",
+            pline(Blind ? "It feels rather %s down here." : "It looks rather %s down here.",
                   Blind ? "humid" : "muddy");
             break;
         case COURT:

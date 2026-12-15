@@ -742,11 +742,9 @@ namefloorobj(void)
               The(buf), use_plural ? "decide" : "decides",
               unames[rn2_on_display_rng(SIZE(unames))]);
     } else if (call_ok(obj) == GETOBJ_EXCLUDE) {
-        pline("%s %s can't be assigned a type name.",
-              use_plural ? "Those" : "That", buf);
+        pline(use_plural ? "Those %s can't be assigned a type name." : "That %s can't be assigned a type name.", buf);
     } else if (!obj->dknown) {
-        You("don't know %s %s well enough to name %s.",
-            use_plural ? "those" : "that", buf, use_plural ? "them" : "it");
+        You(use_plural ? "don't know those %s well enough to name %s." : "don't know that %s well enough to name %s.", buf, use_plural ? "them" : "it");
     } else {
         docall(obj);
     }

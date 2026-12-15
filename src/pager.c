@@ -144,7 +144,7 @@ monhealthdescr(struct monst *mon, boolean addspace, char *outbuf)
     if (mon->mhp >= mhp_max)
         Strcpy(outbuf, "uninjured");
     else if (mon->mhp <= 1 || pct < 5)
-        Sprintf(outbuf, "%s%s", (mon->mhp > 0) ? "nearly " : "",
+        Sprintf(outbuf,(mon->mhp > 0) ? "nearly %s" : "%s",
                 !nonliving(mon->data) ? "deceased" : "defunct");
     else
         Sprintf(outbuf, "%swounded",
@@ -2067,8 +2067,7 @@ look_all(
     if (count)
         display_nhwindow(win, TRUE);
     else
-        pline("No %s are currently shown %s.",
-              do_mons ? "monsters" : "objects",
+        pline(do_mons ? "No monsters are currently shown %s." : "No objects are currently shown %s.",
               nearby ? "nearby" : "on the map");
     destroy_nhwindow(win);
 }
@@ -2109,8 +2108,7 @@ look_traps(boolean nearby)
                 cmode = (iflags.getpos_coords != GPCOORDS_NONE)
                            ? iflags.getpos_coords : GPCOORDS_MAP;
                 if (count == 1) {
-                    Sprintf(outbuf, "%sseen or remembered traps%s:",
-                            nearby ? "nearby " : "",
+                    Sprintf(outbuf,nearby ? "nearby seen or remembered traps%s:" : "seen or remembered traps%s:",
                             nearby ? "" : " on this level");
                     putstr(win, 0, upstart(outbuf));
                     /* hack alert! Qt watches a text window for any line
@@ -2198,8 +2196,7 @@ look_engrs(boolean nearby)
                 cmode = (iflags.getpos_coords != GPCOORDS_NONE)
                            ? iflags.getpos_coords : GPCOORDS_MAP;
                 if (count == 1) {
-                    Sprintf(outbuf, "%sseen or remembered engravings%s:",
-                            nearby ? "nearby " : "",
+                    Sprintf(outbuf,nearby ? "nearby seen or remembered engravings%s:" : "seen or remembered engravings%s:",
                             nearby ? "" : " on this level");
                     putstr(win, 0, upstart(outbuf));
                     /* hack alert! Qt watches a text window for any line

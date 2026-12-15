@@ -1725,7 +1725,7 @@ getobj_hands_txt(const char *action, char *qbuf)
     } else if (!strcmp(action, "write with")) {
         Sprintf(qbuf, "your %s", body_part(FINGERTIP));
     } else if (!strcmp(action, "wield")) {
-        Sprintf(qbuf, "your %s %s%s", uarmg ? "gloved" : "bare",
+        Sprintf(qbuf,uarmg ? "your gloved %s%s" : "your bare %s%s",
                 makeplural(body_part(HAND)),
                 !uwep ? " (wielded)" : "");
     } else if (!strcmp(action, "ready")) {
@@ -1917,7 +1917,7 @@ getobj(
                          : "don't have anything to %s.", NHL_(word));
         else
 #endif
-        You("don't have anything %sto %s.", inaccess ? "else " : "", word);
+        You(inaccess ? "don't have anything else to %s." : "don't have anything to %s.", word);
         return (struct obj *) 0;
     }
     for (;;) {
@@ -2134,7 +2134,7 @@ silly_thing(const char *word,
             || (otmp->otyp == FAKE_AMULET_OF_YENDOR && !otmp->known)))
         pline_The("Amulet doesn't like being called names.");
     else
-        pline(silly_thing_to, word);
+        pline(silly_thing_to, NHL_(word));
 }
 
 RESTORE_WARNING_FORMAT_NONLITERAL
@@ -3315,8 +3315,7 @@ display_pickinv(
 
                 /* like doname() below, makeplural() returns an obuf[] */
                 formattedobj = makeplural(body_part(HAND));
-                Sprintf(barehands, "%s %s (no weapon)",
-                        uarmg ? "gloved" : "bare", formattedobj);
+                Sprintf(barehands,uarmg ? "gloved %s (no weapon)" : "bare %s (no weapon)", formattedobj);
                 add_menu(win, &nul_glyphinfo, &any, ilet, 0,
                          ATR_NONE, clr, barehands, MENU_ITEMFLAGS_NONE);
             } else {
@@ -4076,8 +4075,7 @@ dfeature_at(coordxy x, coordxy y, char *buf)
     else if (IS_SINK(ltyp))
         cmap = S_sink; /* "sink" */
     else if (IS_ALTAR(ltyp)) {
-        Sprintf(altbuf, "%saltar to %s (%s)",
-                (lev->altarmask & AM_SANCTUM) ? "high " : "",
+        Sprintf(altbuf,(lev->altarmask & AM_SANCTUM) ? "high altar to %s (%s)" : "altar to %s (%s)",
                 a_gname(),
                 align_str(Amask2align(lev->altarmask & ~AM_SHRINE)));
         dfeature = altbuf;
@@ -4143,7 +4141,7 @@ look_here(
         Sprintf(fbuf, "Contents of %s %s", s_suffix(mon_nam(mtmp)),
                 mbodypart(mtmp, STOMACH));
         /* Skip "Contents of " by using fbuf index 12 */
-        You("%s to %s what is lying in %s.", Blind ? "try" : "look around",
+        You(Blind ? "try to %s what is lying in %s." : "look around to %s what is lying in %s.",
             verb, &fbuf[12]);
         otmp = mtmp->minvent;
         if (otmp) {
@@ -4158,7 +4156,7 @@ look_here(
             Strcat(fbuf, ":");
             (void) display_minventory(mtmp, MINV_ALL | PICK_NONE, fbuf);
         } else {
-            You("%s no objects here.", verb);
+            You(Blind ? "feel no objects here." : "see no objects here.");
         }
         return (!!Blind ? ECMD_TIME : ECMD_OK);
     }
@@ -4246,7 +4244,7 @@ look_here(
             pline1(fbuf);
         read_engr_at(u.ux, u.uy); /* Eric Backus */
         if (!skip_objects && (Blind || !dfeature))
-            You("%s no objects here.", verb);
+            You(Blind ? "feel no objects here." : "see no objects here.");
         return (!!Blind ? ECMD_TIME : ECMD_OK);
     }
     /* we know there is something here */
@@ -4281,7 +4279,7 @@ look_here(
         if (dfeature && !skip_dfeature)
             pline1(fbuf);
         read_engr_at(u.ux, u.uy); /* Eric Backus */
-        You("%s here %s.", verb, doname_with_price(otmp));
+        You(Blind ? "feel here %s." : "see here %s.", doname_with_price(otmp));
         iflags.last_msg = PLNMSG_ONE_ITEM_HERE;
         if (otmp->otyp == CORPSE)
             feel_cockatrice(otmp, FALSE);
@@ -4294,8 +4292,7 @@ look_here(
             putstr(tmpwin, 0, fbuf);
             putstr(tmpwin, 0, "");
         }
-        Sprintf(buf, "%s that %s here:",
-                picked_some ? "Other things" : "Things",
+        Sprintf(buf,picked_some ? "Other things that %s here:" : "Things that %s here:",
                 Blind ? "you feel" : "are");
         putstr(tmpwin, 0, buf);
         for (; otmp; otmp = otmp->nexthere) {
@@ -5507,7 +5504,7 @@ display_binventory(coordxy x, coordxy y, boolean as_if_seen)
         if (!obj->nexthere) {
             boolean more_than_1 = is_plural(obj);
 
-            There("%s %s under the %s here.", more_than_1 ? "are" : "is",
+            There(more_than_1 ? "are %s under the %s here." : "is %s under the %s here.",
                   doname(obj), seen_liquid);
             n2 = 1;
             /* "pair of boots" is singular but "beneath it" sounds strange */

@@ -469,9 +469,7 @@ make_glib(int xtime)
 void
 self_invis_message(void)
 {
-    pline("%s %s.",
-          Hallucination ? "Far out, man!  You"
-                        : "Gee!  All of a sudden, you",
+    pline(Hallucination ? "Far out, man!  You %s." : "Gee!  All of a sudden, you %s.",
           See_invisible ? "can see right through yourself"
                         : "can't see yourself");
 }
@@ -769,8 +767,7 @@ staticfn void
 peffect_booze(struct obj *otmp)
 {
     gp.potion_unkn++;
-    pline("Ooph!  This tastes like %s%s!",
-          otmp->odiluted ? "watered down " : "",
+    pline(otmp->odiluted ? "Ooph!  This tastes like watered down %s!" : "Ooph!  This tastes like %s!",
           Hallucination ? "dandelion wine" : "liquid fire");
     if (!otmp->blessed) {
         /* booze hits harder if drinking on an empty stomach */
@@ -977,8 +974,7 @@ peffect_sickness(struct obj *otmp)
             char contaminant[BUFSZ];
             int typ = rn2(A_MAX);
 
-            Sprintf(contaminant, "%s%s",
-                    (Poison_resistance) ? "mildly " : "",
+            Sprintf(contaminant,(Poison_resistance) ? "mildly %s" : "%s",
                     (otmp->fromsink) ? "contaminated tap water"
                     : "contaminated potion");
             if (!Fixed_abil) {

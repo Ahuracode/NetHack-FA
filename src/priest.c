@@ -562,8 +562,7 @@ intemple(int roomno)
                    != 0) {
             int ngen = svm.mvitals[PM_GHOST].born;
             if (canspotmon(mtmp))
-                pline("A%s ghost appears next to you%c",
-                      ngen < 5 ? "n enormous" : "",
+                pline(ngen < 5 ? "An enormous ghost appears next to you%c" : "A ghost appears next to you%c",
                       ngen < 10 ? '!' : '.');
             else
                 You("sense a presence close by!");

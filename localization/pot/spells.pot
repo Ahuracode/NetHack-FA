@@ -414,7 +414,7 @@ msgid "Spells:"
 msgstr ""
 
 #. add_menu() menu
-#: src/spell.c:2148
+#: src/spell.c:2147
 msgid "[sort spells]"
 msgstr ""
 

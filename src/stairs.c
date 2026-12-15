@@ -213,8 +213,7 @@ stairs_description(
            as having been traversed because the hero obviously started
            the game by coming down them, but the remote side varies
            depending on whether the Amulet is being carried */
-        Sprintf(outbuf, "%s%s %s %s",
-                !u.uhave.amulet ? "" : "branch ",
+        Sprintf(outbuf,!u.uhave.amulet ? "%s %s %s" : "branch %s %s %s",
                 stairs, updown,
                 !u.uhave.amulet ? "out of the dungeon"
                 /* minimize our expectations about what comes next */

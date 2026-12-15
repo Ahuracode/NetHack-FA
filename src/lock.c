@@ -231,7 +231,7 @@ forcelock(void)
             /* for a +0 weapon, probability that it survives an unsuccessful
              * attempt to force the lock is (.992)^50 = .67
              */
-            pline("%sour %s broke!", (uwep->quan > 1L) ? "One of y" : "Y",
+            pline((uwep->quan > 1L) ? "One of your %s broke!" : "Your %s broke!",
                   xname(uwep));
             useup(uwep);
             You("give up your attempt to force the lock.");
@@ -406,7 +406,7 @@ pick_lock(
         You_cant("hold %s -- you have no hands!", doname(pick));
         return PICKLOCK_DID_NOTHING;
     } else if (u.uswallow) {
-        You_cant("%sunlock %s.", (picktyp == CREDIT_CARD) ? "" : "lock or ",
+        You_cant((picktyp == CREDIT_CARD) ? "unlock %s." : "lock or unlock %s.",
                  mon_nam(u.ustuck));
         return PICKLOCK_DID_NOTHING;
     }
@@ -616,8 +616,7 @@ pick_lock(
                 return PICKLOCK_LEARNED_SOMETHING;
             }
 
-            Sprintf(qbuf, "%s it%s%s?",
-                    (door->doormask & D_LOCKED) ? "Unlock" : "Lock",
+            Sprintf(qbuf,(door->doormask & D_LOCKED) ? "Unlock it%s%s?" : "Lock it%s%s?",
                     autounlock ? " with " : "",
                     autounlock ? yname(pick) : "");
             c = ynq(qbuf);
@@ -1278,7 +1277,7 @@ chest_shatter_msg(struct obj *otmp)
     long save_HBlinded, save_BBlinded;
 
     if (otmp->oclass == POTION_CLASS) {
-        You("%s %s shatter!", Blind ? "hear" : "see", an(bottlename()));
+        You(Blind ? "hear %s shatter!" : "see %s shatter!", an(bottlename()));
         if (!breathless(gy.youmonst.data) || haseyes(gy.youmonst.data))
             potionbreathe(otmp);
         return;

@@ -32,3 +32,113 @@ msgstr "اول می‌خواهی چه چیزی را شناسایی کنی؟"
 
 msgid "Discoveries, by order of discovery within each class"
 msgstr "کشفیات، به ترتیب کشف در هر دسته"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "What do you want to %s?"
+msgstr "چه چیزی را برای %s انتخاب می‌کنی؟"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s bites!"
+msgstr "%s گاز می‌گیرد!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s bites again!"
+msgstr "%s دوباره گاز می‌گیرد!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s kicks!"
+msgstr "%s لگد می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s kicks."
+msgstr "%s لگد می‌زند."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s kicks again!"
+msgstr "%s دوباره لگد می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s kicks again."
+msgstr "%s دوباره لگد می‌زند."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s stings!"
+msgstr "%s نیش می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s stings again!"
+msgstr "%s دوباره نیش می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s butts!"
+msgstr "%s شاخ می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s butts again!"
+msgstr "%s دوباره شاخ می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s touches you!"
+msgstr "%s تو را لمس می‌کند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s touches you again!"
+msgstr "%s دوباره تو را لمس می‌کند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s tentacles suck your brain!"
+msgstr "شاخک‌های %s مغزت را می‌مکند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s tentacles suck your brain again!"
+msgstr "شاخک‌های %s دوباره مغزت را می‌مکند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s explodes again!"
+msgstr "%s دوباره منفجر می‌شود!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s hits!"
+msgstr "%s ضربه می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s hits again!"
+msgstr "%s دوباره ضربه می‌زند!"
+
+#. NetHack-FA: whole format added for composed text
+msgctxt "god voice"
+msgid "booms out"
+msgstr "طنین می‌اندازد"
+
+#. NetHack-FA: whole format added for composed text
+msgctxt "god voice"
+msgid "thunders"
+msgstr "می‌غرد"
+
+#. NetHack-FA: whole format added for composed text
+msgctxt "god voice"
+msgid "rings out"
+msgstr "می‌پیچد"
+
+#. NetHack-FA: whole format added for composed text
+msgctxt "god voice"
+msgid "booms"
+msgstr "می‌غرد"

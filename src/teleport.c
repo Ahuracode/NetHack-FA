@@ -878,7 +878,10 @@ scrolltele(struct obj *scroll)
             Strcpy(whobuf, "you");
             if (u.usteed)
                 Sprintf(eos(whobuf), " and %s", mon_nam(u.usteed));
-            pline("Where do %s want to be teleported?", whobuf);
+            if (!u.usteed) /* NetHack-FA: whole sentence when alone */
+                pline("Where do you want to be teleported?");
+            else
+                pline("Where do %s want to be teleported?", whobuf);
             if (scroll)
                 learnscroll(scroll);
             cc.x = u.ux;

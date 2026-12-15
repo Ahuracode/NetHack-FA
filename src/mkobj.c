@@ -3264,8 +3264,7 @@ insane_obj_bits(struct obj *obj, struct monst *mon)
     if (o_in_use || o_bypass || o_nomerge || o_boulder) {
         char infobuf[QBUFSZ];
 
-        Sprintf(infobuf, "flagged%s%s%s%s",
-                o_in_use ? " in_use" : "",
+        Sprintf(infobuf,o_in_use ? "flagged in_use%s%s%s" : "flagged%s%s%s",
                 o_bypass ? " bypass" : "",
                 o_nomerge ? " nomerge" : "",
                 o_boulder ? " nxtbldr" : "");
@@ -3837,8 +3836,7 @@ pudding_merge_message(struct obj *otmp, struct obj *otmp2)
             boolean adj = ((otmp->ox != u.ux || otmp->oy != u.uy)
                            && (otmp2->ox != u.ux || otmp2->oy != u.uy));
 
-            pline("The %s%s coalesce%s.",
-                  (onfloor && adj) ? "adjacent " : "",
+            pline((onfloor && adj) ? "The adjacent %s coalesce%s." : "The %s coalesce%s.",
                   makeplural(obj_typename(otmp->otyp)),
                   inpack ? " inside your pack" : "");
         }

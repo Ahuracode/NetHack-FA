@@ -910,8 +910,7 @@ drop_ball(coordxy x, coordxy y)
                 pline("%s%s!", pullmsg, "bear trap");
                 set_wounded_legs(side, rn1(1000, 500));
                 if (!u.usteed) {
-                    Your("%s %s is severely damaged.",
-                         (side == LEFT_SIDE) ? "left" : "right",
+                    Your((side == LEFT_SIDE) ? "left %s is severely damaged." : "right %s is severely damaged.",
                          body_part(LEG));
                     losehp(Maybe_Half_Phys(2),
                            "leg damage from being pulled out of a bear trap",

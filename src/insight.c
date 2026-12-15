@@ -214,7 +214,7 @@ enlght_halfdmg(int category, int final)
         category_name = "unknown";
         break;
     }
-    Sprintf(buf, " %s %s damage", (final || wizard) ? "half" : "reduced",
+    Sprintf(buf,(final || wizard) ? " half %s damage" : " reduced %s damage",
             category_name);
     enl_msg(You_, "take", "took", buf, from_what(category));
 }
@@ -745,7 +745,7 @@ basics_enlightenment(int mode UNUSED, int final)
 
     /* low max energy is feasible, so handle couple of extra special cases */
     if (pwmax == 0 || (pw == pwmax && pwmax == 2)) /* both: not "all 2" */
-        Sprintf(buf, "%s %s", !pwmax ? "no" : "both", Power);
+        Sprintf(buf,!pwmax ? "no %s" : "both %s", Power);
     else if (pw == pwmax && pwmax > 2)
         Sprintf(buf, "all %d %s", pwmax, Power);
     else
@@ -783,7 +783,7 @@ basics_enlightenment(int mode UNUSED, int final)
         if (!umoney) {
             Sprintf(buf,!final ? " Your wallet is empty" : " Your wallet was empty");
         } else {
-            Sprintf(buf, " Your wallet contain%s %ld %s", !final ? "s" : "ed",
+            Sprintf(buf,!final ? " Your wallet contains %ld %s" : " Your wallet contained %ld %s",
                     umoney, currency(umoney));
         }
         /* terminate the wallet line if appropriate, otherwise add an
@@ -1088,7 +1088,7 @@ status_enlightenment(int mode, int final)
 
         (void) trap_predicament(predicament, final, wizard);
         if (u.usteed) { /* not `Riding' here */
-            Sprintf(buf, "%s%s ", anchored ? "you and " : "", steedname);
+            Sprintf(buf,anchored ? "you and %s " : "%s ", steedname);
             *buf = highc(*buf);
             enl_msg(buf, (anchored ? "are " : "is "),
                     (anchored ? "were " : "was "), predicament, "");
@@ -1696,8 +1696,7 @@ attributes_enlightenment(
             boolean trapped = (save_BLev & I_SPECIAL) != 0L,
                     terrain = (save_BLev & FROMOUTSIDE) != 0L;
 
-            Sprintf(buf, "%s%s%s",
-                    trapped ? " if not trapped" : "",
+            Sprintf(buf,trapped ? " if not trapped%s%s" : "%s%s",
                     (trapped && terrain) ? " and" : "",
                     terrain ? if_surroundings_permitted : "");
             enl_msg(You_, "would levitate", "would have levitated", buf, "");
@@ -1740,8 +1739,7 @@ attributes_enlightenment(
         if (has_lid && !u.uinwater) {
             you_can("cling to the ceiling", "");
         } else {
-            Sprintf(buf, " to the ceiling if %s%s%s",
-                    !has_lid ? "there was one" : "",
+            Sprintf(buf,!has_lid ? " to the ceiling if there was one%s%s" : " to the ceiling if %s%s",
                     (!has_lid && u.uinwater) ? " and " : "",
                     u.uinwater ? (Underwater ? "you weren't underwater"
                                   : "you weren't in the water") : "");
@@ -1940,7 +1938,7 @@ attributes_enlightenment(
         if (!final) {
 #if 0
             /* "can [not] safely pray" vs "could [not] have safely prayed" */
-            Sprintf(buf, "%s%ssafely pray%s", can_pray(FALSE) ? "" : "not ",
+            Sprintf(buf,can_pray(FALSE) ? "%ssafely pray%s" : "not %ssafely pray%s",
                     final ? "have " : "", final ? "ed" : "");
 #else
             Sprintf(buf,can_pray(FALSE) ? "safely pray" : "not safely pray");
@@ -2068,7 +2066,7 @@ youhiding(boolean via_enlghtmt, /* enlightenment line vs topl message */
         you_are(buf, "");
     } else {
         /* for dohide(), when player uses '#monster' command */
-        You("are %s %s.", msgflag ? "already" : "now", buf);
+        You(msgflag ? "are already %s." : "are now %s.", buf);
     }
 }
 
@@ -2880,8 +2878,7 @@ list_vanquished(char defquery, boolean ask)
                     prev_mlet = mlet;
                 }
                 if (UniqCritterIndx(i)) {
-                    Sprintf(buf, "%s%s",
-                            !type_is_pname(&mons[i]) ? "the " : "",
+                    Sprintf(buf,!type_is_pname(&mons[i]) ? "the %s" : "%s",
                             mons[i].pmnames[NEUTRAL]);
                     if (nkilled > 1)
                         Sprintf(eos(buf), " (%s)",
@@ -3027,8 +3024,7 @@ list_genocided(char defquery, boolean ask)
 
     /* genocided or extinct species list */
     if (ngone > 0) {
-        Sprintf(buf, "Do you want a list of %sspecies%s%s?",
-                (nextinct && !ngenocided) ? "extinct " : "",
+        Sprintf(buf,(nextinct && !ngenocided) ? "Do you want a list of extinct species%s%s?" : "Do you want a list of species%s%s?",
                 (ngenocided) ? " genocided" : "",
                 (nextinct && ngenocided) ? " and extinct" : "");
         c = ask ? yn_function(buf, (ngone > 1) ? "ynaq" : "ynq\033a",
@@ -3064,8 +3060,7 @@ list_genocided(char defquery, boolean ask)
             }
 
             klwin = create_nhwindow(NHW_MENU);
-            Sprintf(buf, "%s%s species:",
-                    (ngenocided) ? "Genocided" : "Extinct",
+            Sprintf(buf,(ngenocided) ? "Genocided%s species:" : "Extinct%s species:",
                     (nextinct && ngenocided) ? " or extinct" : "");
             putstr(klwin, 0, buf);
             if (!dumping)

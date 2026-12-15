@@ -67,12 +67,12 @@ msgstr "ناخواسته کتاب افسون را تکه‌تکه می‌کنی.
 #. You()
 #: src/spell.c:205
 msgid "You find yourself reading the next line over and over again."
-msgstr ""
+msgstr "می‌بینی که سطر بعدی را بارها و بارها می‌خوانی."
 
 #. You()
 #: src/spell.c:205
 msgid "You find yourself reading the first line over and over again."
-msgstr ""
+msgstr "می‌بینی که سطر اول را بارها و بارها می‌خوانی."
 
 #. You()
 #: src/spell.c:237
@@ -82,12 +82,12 @@ msgstr "برگ‌های کتاب مردگان را ورق می‌زنی..."
 #. pline_The()
 #: src/spell.c:248
 msgid "The Book seems to be ignoring you!"
-msgstr ""
+msgstr "به نظر می‌رسد کتاب تو را نادیده می‌گیرد!"
 
 #. pline_The()
 #: src/spell.c:248
 msgid "The runes appear scrambled.  You can't read them!"
-msgstr ""
+msgstr "رون‌ها درهم به نظر می‌رسند.  نمی‌توانی آن‌ها را بخوانی!"
 
 #: src/spell.c:253
 #, c-format
@@ -187,12 +187,12 @@ msgstr "این کتاب آن‌قدر کسل‌کننده است که نمی‌�
 #. You()
 #: src/spell.c:510
 msgid "You continue your efforts to read the novel."
-msgstr ""
+msgstr "به تلاشت برای خواندن رمان ادامه می‌دهی."
 
 #. You()
 #: src/spell.c:510
 msgid "You continue your efforts to memorize the spell."
-msgstr ""
+msgstr "به تلاشت برای به خاطر سپردن افسون ادامه می‌دهی."
 
 #: src/spell.c:514
 msgid "This spellbook is all blank."
@@ -217,12 +217,12 @@ msgstr "کتاب افسون خرد و خاک می‌شود!"
 #. You()
 #: src/spell.c:639
 msgid "You begin to recite the runes."
-msgstr ""
+msgstr "شروع به خواندن رون‌ها می‌کنی."
 
 #. You()
 #: src/spell.c:639
 msgid "You begin to memorize the runes."
-msgstr ""
+msgstr "شروع به به خاطر سپردن رون‌ها می‌کنی."
 
 #. You()
 #: src/spell.c:697
@@ -353,12 +353,12 @@ msgstr "نیروی جادویی آزاد می‌شود!"
 #. You()
 #: src/spell.c:1570
 msgid "You are no longer ill."
-msgstr ""
+msgstr "دیگر بیمار نیستی."
 
 #. You()
 #: src/spell.c:1570
 msgid "You are not ill."
-msgstr ""
+msgstr "بیمار نیستی."
 
 #. You()
 #: src/spell.c:1585
@@ -413,7 +413,7 @@ msgid "Spells:"
 msgstr "افسون‌ها:"
 
 #. add_menu() menu
-#: src/spell.c:2148
+#: src/spell.c:2147
 msgid "[sort spells]"
 msgstr "[مرتب‌کردن افسون‌ها]"
 

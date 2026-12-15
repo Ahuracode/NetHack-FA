@@ -835,10 +835,10 @@ extcmd_via_menu(void)
             }
             prevaccelerator = accelerator;
             if (!acount || one_per_line) {
-                Sprintf(prompt, "%s%s [%s]", wastoolong ? "or " : "",
+                Sprintf(prompt,wastoolong ? "or %s [%s]" : "%s [%s]",
                         choices[i]->ef_txt, choices[i]->ef_desc);
             } else if (acount == 1) {
-                Sprintf(prompt, "%s%s or %s", wastoolong ? "or " : "",
+                Sprintf(prompt,wastoolong ? "or %s or %s" : "%s or %s",
                         choices[i - 1]->ef_txt, choices[i]->ef_txt);
             } else {
                 Strcat(prompt, " or ");
@@ -1294,8 +1294,7 @@ lookaround_known_room(coordxy x, coordxy y)
             an(selection_size_description(sel, qbuf)),
             rmno >= 0 ? "room" : "area");
     } else if (u_have_seen_bounds_selection(sel)) {
-        You("guess %s to be %s %s.",
-            u_at(x, y) ? "this" : "that",
+        You(u_at(x, y) ? "guess this to be %s %s." : "guess that to be %s %s.",
             an(selection_size_description(sel, qbuf)),
             rmno >= 0 ? "room" : "area");
     } else {
@@ -3299,8 +3298,7 @@ all_options_autocomplete(strbuf_t *sbuf)
 
     for (efp = extcmdlist; efp->ef_txt; efp++)
         if ((efp->flags & AUTOCOMP_ADJ) != 0) {
-            Sprintf(buf, "AUTOCOMPLETE=%s%s\n",
-                    (efp->flags & AUTOCOMPLETE) ? "" : "!",
+            Sprintf(buf,(efp->flags & AUTOCOMPLETE) ? "AUTOCOMPLETE=%s\n" : "AUTOCOMPLETE=!%s\n",
                     efp->ef_txt);
             strbuf_append(sbuf, buf);
         }
@@ -4260,8 +4258,7 @@ help_dir(
         }
     }
 
-    Sprintf(buf, "Valid direction keys%s%s%s are:",
-            prefixhandling ? " to " : "", prefixhandling ? dothat : "",
+    Sprintf(buf,prefixhandling ? "Valid direction keys to %s%s are:" : "Valid direction keys%s%s are:", prefixhandling ? dothat : "",
             NODIAG(u.umonnum) ? " in your current form" : "");
     putstr(win, 0, buf);
     show_direction_keys(win, !prefixhandling ? '.' : ' ', NODIAG(u.umonnum));
@@ -4598,8 +4595,7 @@ there_cmd_menu_next2u(
         Sprintf(buf, "Swap places with %s", mon_nam(mtmp));
         mcmd_addmenu(win, MCMD_MOVE_DIR, buf), ++K;
 
-        Sprintf(buf, "%s %s",
-                !has_mgivenname(mtmp) ? "Name" : "Rename",
+        Sprintf(buf,!has_mgivenname(mtmp) ? "Name %s" : "Rename %s",
                 mon_nam(mtmp));
         mcmd_addmenu(win, MCMD_NAME, buf), ++K;
     }

@@ -3,6 +3,7 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
 
 staticfn int prayer_done(void);
 staticfn void maybe_turn_mon_iter(struct monst *);
@@ -1418,7 +1419,8 @@ godvoice(aligntyp g_align, const char *words)
         words = "";
 
     pline_The("voice of %s %s: %s%s%s", align_gname(g_align),
-              ROLL_FROM(godvoices), quot, words, quot);
+              NHL_P("god voice", ROLL_FROM(godvoices)), quot,
+              NHL_(words), quot);
 }
 
 staticfn void
@@ -2421,8 +2423,7 @@ doturn(void)
     /* [What about needing free hands (does #turn involve any gesturing)?] */
     if (!can_chant(&gy.youmonst)) {
         /* "evilness": "demons and undead" is too verbose and too precise */
-        You("are %s upon %s to turn aside evilness.",
-            Strangled ? "not able to call" : "incapable of calling", Gname);
+        You(Strangled ? "are not able to call upon %s to turn aside evilness." : "are incapable of calling upon %s to turn aside evilness.", Gname);
         /* violates agnosticism due to intent; conduct tracking is not
            supposed to affect play but we make an exception here:  use a
            move if this is the first time agnostic conduct has been broken */
@@ -2648,9 +2649,7 @@ altar_wrath(coordxy x, coordxy y)
         (void) adjattrib(A_WIS, -1, FALSE);
         u.ualign.record--;
     } else {
-        pline("%s %s%s:",
-              !Deaf ? "A voice (could it be"
-                    : "Despite your deafness, you seem to hear",
+        pline(!Deaf ? "A voice (could it be %s%s:" : "Despite your deafness, you seem to hear %s%s:",
               align_gname(altaralign),
               !Deaf ? "?) whispers" : " say");
         SetVoice((struct monst *) 0, 0, 80, voice_deity);

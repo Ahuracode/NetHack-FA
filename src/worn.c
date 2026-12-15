@@ -439,8 +439,7 @@ check_wornmask_slots(void)
         const char *why = NULL;
 
         if (!uwep || !uswapwep) {
-            Sprintf(whybuf, "without %s%s%s",
-                    !uwep ? "uwep" : "",
+            Sprintf(whybuf,!uwep ? "without uwep%s%s" : "without %s%s",
                     (!uwep && !uswapwep) ? " and without " : "",
                     !uswapwep ? "uswapwep" : "");
             why = whybuf;

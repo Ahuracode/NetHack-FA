@@ -218,10 +218,7 @@ void
 cant_reach_floor(coordxy x, coordxy y, boolean up,
                  boolean check_pit, boolean wand_engraving)
 {
-    pline("%s can't reach the %s.",
-          wand_engraving
-              ? "The wand does nothing more, and the tip of the wand"
-              : "You",
+    pline(wand_engraving ? "The wand does nothing more, and the tip of the wand can't reach the %s." : "You can't reach the %s.",
           up  ? ceiling(x, y)
               : (check_pit && can_reach_floor(FALSE)) ? "bottom of the pit"
                                                       : surface(x, y));
@@ -343,8 +340,7 @@ read_engr_at(coordxy x, coordxy y)
         case BURN:
             if (!Blind || can_reach_floor(TRUE)) {
                 sensed = 1;
-                pline("Some text has been %s into the %s here.",
-                      is_ice(x, y) ? "melted" : "burned", eloc);
+                pline(is_ice(x, y) ? "Some text has been melted into the %s here." : "Some text has been burned into the %s here.", eloc);
             }
             break;
         case MARK:
@@ -393,7 +389,7 @@ read_engr_at(coordxy x, coordxy y)
                      && strchr(".!?", et[elen - 1]))) {
                 endpunct = ".";
             }
-            You("%s: \"%s\"%s", (Blind) ? "feel the words" : "read", et,
+            You((Blind) ? "feel the words: \"%s\"%s" : "read: \"%s\"%s", et,
                 endpunct);
             Strcpy(ep->engr_txt[remembered_text], ep->engr_txt[actual_text]);
             ep->eread = 1;

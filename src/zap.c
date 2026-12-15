@@ -3046,7 +3046,7 @@ lightdamage(
         how = (obj->oclass == SPBOOK_CLASS) ? "spell of light"
               : (!obj->oartifact) ? ansimpleoname(obj)
                 : bare_artifactname(obj);
-        Sprintf(buf, "%s %sself with %s", ordinary ? "zapped" : "blasted",
+        Sprintf(buf,ordinary ? "zapped %sself with %s" : "blasted %sself with %s",
                 uhim(), how);
         /* might rehumanize(); could be fatal, but only for Unchanging */
         losehp(Maybe_Half_Phys(dmg), buf, NO_KILLER_PREFIX);
@@ -3366,8 +3366,7 @@ zap_updown(struct obj *obj) /* wand or spell, nonnull */
                 if (is_pool(u.ux, u.uy) || is_ice(u.ux, u.uy))
                     pline1(nothing_happens);
                 else
-                    pline("Blood %ss %s your %s.",
-                          is_lava(u.ux, u.uy) ? "boil" : "pool",
+                    pline(is_lava(u.ux, u.uy) ? "Blood boils %s your %s." : "Blood pools %s your %s.",
                           Levitation ? "beneath" : "at",
                           makeplural(body_part(FOOT)));
             }
@@ -5400,8 +5399,7 @@ zap_over_floor(
            (except on rogue level) */
         newsym(x, y);
         if (see_it)
-            pline("%s %s reveals a secret door.",
-                  yourzap ? "Your" : "The", zapverb);
+            pline(yourzap ? "Your %s reveals a secret door." : "The %s reveals a secret door.", zapverb);
         else if (Is_rogue_level(&u.uz))
             draft_message(FALSE); /* "You feel a draft." (open doorway) */
     }
@@ -5454,7 +5452,7 @@ zap_over_floor(
                 if (exploding_wand_typ)
                     pline_The("door remains intact.");
                 else
-                    pline_The("door absorbs %s %s!", yourzap ? "your" : "the",
+                    pline_The(yourzap ? "door absorbs your %s!" : "door absorbs the %s!",
                               zapverb);
             } else
                 You_feel("vibrations.");

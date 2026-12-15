@@ -370,8 +370,7 @@ itemactions(struct obj *otmp)
         ia_addmenu(win, IA_APPLY_OBJ, 'a', buf);
     } else if (otmp->oclass == POTION_CLASS) {
         /* FIXME? this should probably be moved to 'D' rather than be 'a' */
-        Sprintf(buf, "Dip something into %s potion%s",
-                is_plural(otmp) ? "one of these" : "this", plur(otmp->quan));
+        Sprintf(buf,is_plural(otmp) ? "Dip something into one of these potion%s" : "Dip something into this potion%s", plur(otmp->quan));
         ia_addmenu(win, IA_DIP_OBJ, 'a', buf);
     } else if (otmp->otyp == EXPENSIVE_CAMERA)
         ia_addmenu(win, IA_APPLY_OBJ, 'a', "Take a photograph");
@@ -417,8 +416,7 @@ itemactions(struct obj *otmp)
 
     /* e: eat item */
     if (otmp->otyp == TIN) {
-        Sprintf(buf, "Open %s%s and eat the contents",
-                (otmp->quan > 1L) ? "one of these tins" : "this tin",
+        Sprintf(buf,(otmp->quan > 1L) ? "Open one of these tins%s and eat the contents" : "Open this tin%s and eat the contents",
                 (otmp->otyp == TIN && uwep && uwep->otyp == TIN_OPENER)
                 ? " with your tin opener" : "");
         ia_addmenu(win, IA_EAT_OBJ, 'e', buf);
@@ -450,7 +448,7 @@ itemactions(struct obj *otmp)
         boolean shoot = ammo_and_launcher(otmp, uwep);
 
         /* FIXME: see the multi-shot FIXME about "one of" for 't: throw' */
-        Sprintf(buf, "%s %s", shoot ? "Shoot" : "Throw",
+        Sprintf(buf,shoot ? "Shoot %s" : "Throw %s",
                 (otmp->quan > 1L) ? "one of these" : "this");
         if (shoot) {
             assert(uwep != NULL);
@@ -531,8 +529,7 @@ itemactions(struct obj *otmp)
     /* Q: quiver throwable item */
     if ((otmp->oclass == GEM_CLASS || otmp->oclass == WEAPON_CLASS)
         && otmp != uquiver) {
-        Sprintf(buf, "Quiver this %s for easy %s with \'f\'ire",
-                (otmp->quan > 1L) ? "stack" : "item",
+        Sprintf(buf,(otmp->quan > 1L) ? "Quiver this stack for easy %s with \'f\'ire" : "Quiver this item for easy %s with \'f\'ire",
                 ammo_and_launcher(otmp, uwep) ? "shooting" : "throwing");
         ia_addmenu(win, IA_QUIVER_OBJ, 'Q', buf);
     }
@@ -569,7 +566,7 @@ itemactions(struct obj *otmp)
          *  volley count and that could randomly yield 1 here and 2..N
          *  while throwing or vice versa.
          */
-        Sprintf(buf, "%s %s%s", shoot ? "Shoot" : "Throw",
+        Sprintf(buf,shoot ? "Shoot %s%s" : "Throw %s%s",
                 (otmp->quan == 1L) ? "this item"
                 : (otmp->otyp == GOLD_PIECE) ? "them"
                   : "one of these",
@@ -615,8 +612,7 @@ itemactions(struct obj *otmp)
         /* originally this was using "hold this item in your hands" but
            there's no concept of "holding an item", plus it unwields
            whatever item you already have wielded so use "wield this item" */
-        Sprintf(buf, "Wield this %s in your %s",
-                (otmp->quan > 1L) ? "stack" : "item",
+        Sprintf(buf,(otmp->quan > 1L) ? "Wield this stack in your %s" : "Wield this item in your %s",
                 /* only two-handed weapons and unicorn horns care about
                    pluralizing "hand" and they won't reach here, but plural
                    sounds better when poly'd into something with "claw" */

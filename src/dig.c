@@ -327,8 +327,7 @@ dig(void)
         }
         if (IS_OBSTRUCTED(lev->typ) && !may_dig(dpx, dpy)
             && dig_typ(uwep, dpx, dpy) == DIGTYP_ROCK) {
-            pline("This %s is too hard to %s.",
-                  is_db_wall(dpx, dpy) ? "drawbridge" : "wall", verb);
+            pline(is_db_wall(dpx, dpy) ? "This drawbridge is too hard to %s." : "This wall is too hard to %s.", verb);
             return 0;
         }
     }
@@ -549,8 +548,7 @@ dig(void)
 
         if (IS_WALL(lev->typ) || dig_target == DIGTYP_DOOR) {
             if (*in_rooms(dpx, dpy, SHOPBASE)) {
-                pline("This %s seems too hard to %s.",
-                      IS_DOOR(lev->typ) ? "door" : "wall", verb);
+                pline(IS_DOOR(lev->typ) ? "This door seems too hard to %s." : "This wall seems too hard to %s.", verb);
                 return 0;
             }
         } else if (dig_target == DIGTYP_UNDIGGABLE
@@ -1300,7 +1298,7 @@ use_pick_axe2(struct obj *obj)
                 if (!svc.context.digging.quiet)
                     You("start %s.", d_action[dig_target]);
             } else {
-                You("%s %s.", svc.context.digging.chew ? "begin" : "continue",
+                You(svc.context.digging.chew ? "begin %s." : "continue %s.",
                     d_action[dig_target]);
                 svc.context.digging.chew = FALSE;
             }
@@ -1582,8 +1580,7 @@ zap_dig(void)
                 int dmg;
                 if (On_stairs(u.ux, u.uy)) {
                     stairway *stway = stairway_at(u.ux, u.uy);
-                    pline_The("beam bounces off the %s and hits the %s.",
-                              stway->isladder ? "ladder" : "stairs",
+                    pline_The(stway->isladder ? "beam bounces off the ladder and hits the %s." : "beam bounces off the stairs and hits the %s.",
                               ceiling(u.ux, u.uy));
                 }
                 You("loosen a rock from the %s.", ceiling(u.ux, u.uy));
@@ -2152,7 +2149,7 @@ rot_corpse(anything *arg, long timeout)
         if (flags.verbose) {
             char *cname = corpse_xname(obj, (const char *) 0, CXN_NO_PFX);
 
-            Your("%s%s %s away%c", obj == uwep ? "wielded " : "", cname,
+            Your(obj == uwep ? "wielded %s %s away%c" : "%s %s away%c", cname,
                  otense(obj, "rot"), obj == uwep ? '!' : '.');
         }
         if (obj->owornmask) {

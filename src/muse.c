@@ -2578,8 +2578,7 @@ use_misc(struct monst *mtmp)
             urgent_pline("%s wraps around %s you're wielding!", The_whip,
                          the_weapon);
             if (welded(obj)) {
-                pline("%s welded to your %s%c",
-                      !is_plural(obj) ? "It is" : "They are", hand_buf,
+                pline(!is_plural(obj) ? "It is welded to your %s%c" : "They are welded to your %s%c", hand_buf,
                       !obj->bknown ? '!' : '.');
                 /* obj->bknown = 1; */ /* welded() takes care of this */
                 where_to = 0;

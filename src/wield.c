@@ -427,8 +427,7 @@ dowield(void)
         } else {
             boolean use_plural = (is_plural(uquiver) || pair_of(uquiver));
 
-            Sprintf(qbuf, "You have %s readied.  Wield %s instead?",
-                    !use_plural ? "that" : "those",
+            Sprintf(qbuf,!use_plural ? "You have that readied.  Wield %s instead?" : "You have those readied.  Wield %s instead?",
                     !use_plural ? "it" : "them");
         }
         /* require confirmation to wield the quivered weapon */
@@ -593,8 +592,7 @@ doquiver_core(const char *verb) /* "ready" or "fire" */
         } else {
             boolean use_plural = (is_plural(uwep) || pair_of(uwep));
 
-            Sprintf(qbuf, "You are wielding %s.  Ready %s instead?",
-                    !use_plural ? "that" : "those",
+            Sprintf(qbuf,!use_plural ? "You are wielding that.  Ready %s instead?" : "You are wielding those.  Ready %s instead?",
                     !use_plural ? "it" : "them");
         }
         /* require confirmation to ready the main weapon */
@@ -611,9 +609,7 @@ doquiver_core(const char *verb) /* "ready" or "fire" */
     } else if (newquiver == uswapwep) {
         if (uswapwep->quan > 1L && inv_cnt(FALSE) < invlet_basic
             && splittable(uswapwep)) {
-            Sprintf(qbuf, "%s %ld %s.  Ready %ld of them?",
-                    u.twoweap ? "You are dual wielding"
-                              : "Your alternate weapon is",
+            Sprintf(qbuf,u.twoweap ? "You are dual wielding %ld %s.  Ready %ld of them?" : "Your alternate weapon is %ld %s.  Ready %ld of them?",
                     uswapwep->quan, simpleonames(uswapwep),
                     uswapwep->quan - 1L);
             switch (ynq(qbuf)) {
@@ -631,8 +627,7 @@ doquiver_core(const char *verb) /* "ready" or "fire" */
         } else {
             boolean use_plural = (is_plural(uswapwep) || pair_of(uswapwep));
 
-            Sprintf(qbuf, "%s your %s weapon.  Ready %s instead?",
-                    !use_plural ? "That is" : "Those are",
+            Sprintf(qbuf,!use_plural ? "That is your %s weapon.  Ready %s instead?" : "Those are your %s weapon.  Ready %s instead?",
                     u.twoweap ? "second" : "alternate",
                     !use_plural ? "it" : "them");
         }

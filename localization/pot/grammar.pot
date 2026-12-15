@@ -48,12 +48,12 @@ msgctxt "status"
 msgid "Lawful"
 msgstr ""
 
-#: src/do_name.c:1190 src/priest.c:327
+#: src/do_name.c:1188 src/priest.c:327
 msgctxt "monster phrase"
 msgid "high priest"
 msgstr ""
 
-#: src/nhl10n_fa.c:275 src/nhl10n_fa.c:1062 src/objnam.c:2198
+#: src/nhl10n_fa.c:275 src/nhl10n_fa.c:1062 src/objnam.c:2197
 #, c-format
 msgctxt "noun phrase"
 msgid "a %s"
@@ -950,13 +950,13 @@ msgctxt "monster phrase"
 msgid "itself"
 msgstr ""
 
-#: src/objnam.c:2474
+#: src/objnam.c:2473
 #, c-format
 msgctxt "noun phrase"
 msgid "%s and its contents"
 msgstr ""
 
-#: src/objnam.c:2475
+#: src/objnam.c:2474
 #, c-format
 msgctxt "noun phrase"
 msgid "the contents of %s"

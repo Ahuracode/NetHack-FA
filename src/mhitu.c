@@ -74,7 +74,14 @@ hitmsg(struct monst *mtmp, struct attack *mattk)
                  && gh.hitmsg_prev != NULL
                  && mattk == gh.hitmsg_prev + 1
                  && mattk->aatyp == gh.hitmsg_prev->aatyp) ? " again" : "";
-        pline_mon(mtmp, "%s %s%s%s", Monst_name, verb, again, punct);
+        {
+            /* NetHack-FA: one whole format per verb ("%s bites again!") so
+               each is translatable; English output is unchanged */
+            char hfmt[BUFSZ];
+
+            Snprintf(hfmt, sizeof hfmt, "%%s %s%s%s", verb, again, punct);
+            pline_mon(mtmp, hfmt, Monst_name);
+        }
     }
     gh.hitmsg_mid = mtmp->m_id;
     gh.hitmsg_prev = mattk;
@@ -93,8 +100,9 @@ missmu(struct monst *mtmp, boolean nearmiss, struct attack *mattk)
     if (could_seduce(mtmp, &gy.youmonst, mattk) && !mtmp->mcan)
         pline_mon(mtmp, "%s pretends to be friendly.", Monnam(mtmp));
     else
-        pline_mon(mtmp, "%s %smisses!", Monnam(mtmp),
-                  (nearmiss && flags.verbose) ? "just " : "");
+        pline_mon(mtmp, (nearmiss && flags.verbose) ? "%s just misses!"
+                                                     : "%s misses!",
+                  Monnam(mtmp));
 
     stop_occupation();
 }

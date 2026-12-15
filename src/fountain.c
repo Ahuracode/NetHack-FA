@@ -561,7 +561,7 @@ wash_hands(void)
     int res = ER_NOTHING;
     boolean was_glib = !!Glib;
 
-    You("wash your %s%s in the %s.", uarmg ? "gloved " : "", hands,
+    You(uarmg ? "wash your gloved %s in the %s." : "wash your %s in the %s.", hands,
         hliquid("water"));
     if (Glib) {
         make_glib(0);
@@ -812,7 +812,7 @@ sink_backs_up(coordxy x, coordxy y)
         Strcpy(buf, "You hear a sloshing sound"); /* Deaf-aware */
     else
         Sprintf(buf, "Something splashes you in the %s", body_part(FACE));
-    pline("%s%s.", !Deaf ? "Flupp!  " : "", buf);
+    pline(!Deaf ? "Flupp!  %s." : "%s.", buf);
 
     if (!(levl[x][y].looted & S_LRING)) { /* once per sink */
         if (!Blind)

@@ -216,12 +216,10 @@ dowrite(struct obj *pen)
         boolean fanfic = !rn2(3), tearup = !rn2(3);
 
         if (!fanfic) {
-            You("%s to write the Great Yendorian Novel, but %s inspiration.",
-                !tearup ? "prepare" : "try",
+            You(!tearup ? "prepare to write the Great Yendorian Novel, but %s inspiration." : "try to write the Great Yendorian Novel, but %s inspiration.",
                 !Hallucination ? "lack" : "have too much");
         } else {
-            You("%sproduce really %s fan-fiction.",
-                !tearup ? "start to " : "",
+            You(!tearup ? "start to produce really %s fan-fiction." : "produce really %s fan-fiction.",
                 !Hallucination ? "lame" : "awesome");
         }
         if (!tearup) {
@@ -413,7 +411,7 @@ new_book_description(int booktype, char *outbuf)
         if (!strcmpi(descr, *comp_p))
             break;
 
-    Sprintf(outbuf, "%s%s", *comp_p ? "into " : "", descr);
+    Sprintf(outbuf,*comp_p ? "into %s" : "%s", descr);
     return outbuf;
 }
 

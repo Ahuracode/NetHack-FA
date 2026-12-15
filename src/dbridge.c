@@ -568,8 +568,7 @@ do_entity(struct entity *etmp)
 
     if (automiss(etmp) && e_survives_at(etmp, oldx, oldy)) {
         if (e_inview && (at_portcullis || IS_DRAWBRIDGE(crm->typ)))
-            pline_The("%s passes through %s!",
-                      at_portcullis ? "portcullis" : "drawbridge",
+            pline_The(at_portcullis ? "portcullis passes through %s!" : "drawbridge passes through %s!",
                       e_nam(etmp));
         if (is_u(etmp))
             spoteffects(FALSE);

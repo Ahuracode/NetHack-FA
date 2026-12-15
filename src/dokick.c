@@ -329,8 +329,7 @@ ghitm(struct monst *mtmp, struct obj *gold)
                 robbed -= value;
                 if (robbed < 0L)
                     robbed = 0L;
-                pline_The("amount %scovers %s recent losses.",
-                          !robbed ? "" : "partially ", mhis(mtmp));
+                pline_The(!robbed ? "amount covers %s recent losses." : "amount partially covers %s recent losses.", mhis(mtmp));
                 ESHK(mtmp)->robbed = robbed;
                 if (!robbed)
                     make_happy_shk(mtmp, FALSE);
@@ -1598,11 +1597,10 @@ impact_drop(
             pline("From the impact, %sother %s.",
                   dct == oct ? "the " : dct == 1L ? "an" : "", what);
         else if (oct == dct)
-            pline("%s adjacent %s %s.", dct == 1L ? "The" : "All the", what,
+            pline(dct == 1L ? "The adjacent %s %s." : "All the adjacent %s %s.", what,
                   gg.gate_str);
         else
-            pline("%s adjacent %s %s.",
-                  dct == 1L ? "One of the" : "Some of the",
+            pline(dct == 1L ? "One of the adjacent %s %s." : "Some of the adjacent %s %s.",
                   dct == 1L ? "objects falls" : what, gg.gate_str);
     }
 

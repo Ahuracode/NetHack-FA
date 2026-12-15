@@ -588,7 +588,7 @@ do_improvisation(struct obj *instr)
     case MAGIC_FLUTE: /* Make monster fall asleep */
         consume_obj_charge(instr, TRUE);
 
-        You("%sproduce %s%s music.", !Deaf ? "" : "seem to ",
+        You(!Deaf ? "produce %s%s music." : "seem to produce %s%s music.",
             Hallucination ? "piped" : "soft",
             same_old_song ? ", familiar" : "");
         Hero_playnotes(obj_to_instr(&itmp), improvisation, 50);
@@ -646,8 +646,7 @@ do_improvisation(struct obj *instr)
         break;
     case BUGLE: /* Awaken & attract soldiers */
         if (!Deaf)
-            You("extract a loud%s noise from %s.",
-                same_old_song ? ", familiar" : "", yname(instr));
+            You(same_old_song ? "extract a loud, familiar noise from %s." : "extract a loud noise from %s.", yname(instr));
         else
             You("blow into the bugle.");
         Hero_playnotes(obj_to_instr(&itmp), improvisation, 80);

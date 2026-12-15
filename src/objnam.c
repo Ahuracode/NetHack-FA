@@ -1650,8 +1650,7 @@ doname_base(
                 hand_s = strcpy(handsbuf, obufp = makeplural(hand_s));
                 releaseobuf(obufp);
             } else { /* "right hand" or "left hand" */
-                Sprintf(handsbuf, "%s %s",
-                        URIGHTY ? "right" : "left", hand_s);
+                Sprintf(handsbuf,URIGHTY ? "right %s" : "left %s", hand_s);
                 hand_s = handsbuf;
             }
             /* note: Sting's glow message, if added, will insert text

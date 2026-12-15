@@ -1726,8 +1726,7 @@ lift_object(
            [this was using simpleonames(obj) for shortest description, but
            that's suboptimal for loadstones because it omits user-assigned
            type name which is something of interest for gray stones] */
-        You("are carrying too much stuff to pick up %s %s.",
-            (obj->quan == 1L) ? "another" : "more", xname(obj));
+        You((obj->quan == 1L) ? "are carrying too much stuff to pick up another %s." : "are carrying too much stuff to pick up more %s.", xname(obj));
         return -1;
     }
 
@@ -2321,8 +2320,7 @@ doloot_core(void)
         if (!looted_mon) {
             if (!underfoot && container_at(cc.x, cc.y, FALSE)) {
                 if (mtmp) {
-                    You_cant("loot anything %sthere with %s in the way.",
-                             prev_inquiry ? "else " : "", mon_nam(mtmp));
+                    You_cant(prev_inquiry ? "loot anything else there with %s in the way." : "loot anything there with %s in the way.", mon_nam(mtmp));
                     return (timepassed ? ECMD_TIME : ECMD_OK);
                 } else {
                     You("have to be at a container to loot it.");
@@ -2567,8 +2565,7 @@ in_container(struct obj *obj)
         pline("That would be an interesting topological exercise.");
         return 0;
     } else if (obj->owornmask & (W_ARMOR | W_ACCESSORY)) {
-        Norep("You cannot %s %s you are wearing.",
-              Icebox ? "refrigerate" : "stash", something);
+        Norep(Icebox ? "You cannot refrigerate %s you are wearing." : "You cannot stash %s you are wearing.", something);
         return 0;
     } else if ((obj->otyp == LOADSTONE) && obj->cursed) {
         set_bknown(obj, 1);
@@ -2805,7 +2802,7 @@ mbag_item_gone(boolean held, struct obj *item, boolean silent)
         if (item->dknown)
             pline("%s %s vanished!", Doname2(item), otense(item, "have"));
         else
-            You("%s %s disappear!", Blind ? "notice" : "see", doname(item));
+            You(Blind ? "notice %s disappear!" : "see %s disappear!", doname(item));
     }
 
     if (*u.ushops && (shkp = shop_keeper(*u.ushops)) != 0) {
@@ -3151,7 +3148,7 @@ use_container(
     }
 
     if ((loot_in || stash_one) && !inokay) {
-        You("don't have anything%s to %s.", gi.invent ? " else" : "",
+        You(gi.invent ? "don't have anything else to %s." : "don't have anything to %s.",
             stash_one ? "stash" : "put in");
         loot_in = stash_one = FALSE;
     }
@@ -3741,12 +3738,10 @@ tipcontainer(struct obj *box) /* or bag */
          * "ObjK drops to the floor.", "ObjL drops to the floor.", &c.
          */
         if (targetbox)
-            pline("%s into %s.",
-                  box->cobj->nobj ? "Objects tumble" : "An object tumbles",
+            pline(box->cobj->nobj ? "Objects tumble into %s." : "An object tumbles into %s.",
                   the(xname(targetbox)));
         else
-            pline("%s out%c",
-              box->cobj->nobj ? "Objects spill" : "An object spills",
+            pline(box->cobj->nobj ? "Objects spill out%c" : "An object spills out%c",
               terse ? ':' : '.');
 
         for (otmp = box->cobj; otmp; otmp = nobj) {
@@ -3917,7 +3912,7 @@ tipcontainer_gettarget(
         exclude_it = !hands_available || (otmp->olocked && otmp->lknown);
         any = cg.zeroany;
         any.a_obj = !exclude_it ? otmp : 0;
-        Sprintf(buf, "%s%s", !exclude_it ? "" : "    ", doname(otmp));
+        Sprintf(buf,!exclude_it ? "%s" : "    %s", doname(otmp));
         add_menu(win, &nul_glyphinfo, &any, !exclude_it ? otmp->invlet : 0, 0,
                  ATR_NONE, clr, buf, MENU_ITEMFLAGS_NONE);
     }

@@ -5577,7 +5577,7 @@ handler_menustyle(void)
     destroy_nhwindow(tmpwin);
     chngd = (flags.menu_style != old_menu_style);
     if (chngd || flags.verbose)
-        pline("'menustyle' %s \"%s\".", chngd ? "changed to" : "is still",
+        pline(chngd ? "'menustyle' changed to \"%s\"." : "'menustyle' is still \"%s\".",
               menutype[(int) flags.menu_style][0]);
     return optn_ok;
 }
@@ -5977,7 +5977,7 @@ handler_paranoid_confirmation(void)
                 cmdnm = cmdname_from_func(do_reqmenu, cbuf, TRUE);
                 if (!cmdnm)
                     cmdnm = "reqmenu";
-                Sprintf(mbuf, "'%s%.31s'", (*cmdnm != '#') ? "#" : "", cmdnm);
+                Sprintf(mbuf,(*cmdnm != '#') ? "'#%.31s'" : "'%.31s'", cmdnm);
             }
             explain = strsubst(strcpy(ebuf, explain), "'m'", mbuf);
         }
@@ -6057,8 +6057,7 @@ handler_perminv_mode(void)
     if (n >= 0) { /* not ESC */
         buf[0] = '\0';
         (void) optfn_perminv_mode(opt_perm_invent, get_val, FALSE, buf, NULL);
-        pline("'perminv_mode' %s '%s' (%s).",
-              (new_pi != old_pi) ? "changed to" : "is still",
+        pline((new_pi != old_pi) ? "'perminv_mode' changed to '%s' (%s)." : "'perminv_mode' is still '%s' (%s).",
               perminv_modes[new_pi][0], buf);
         if (new_pi != InvOptNone && !old_perm_invent)
             iflags.perm_invent = can_set_perm_invent();
@@ -8655,7 +8654,7 @@ doset_simple_menu(void)
             toggled_help = TRUE;
         } else if (allopt[k].opttyp == BoolOpt) {
             /* boolean option */
-            Sprintf(buf, "%s%s", *allopt[k].addr ? "!" : "", allopt[k].name);
+            Sprintf(buf,*allopt[k].addr ? "!%s" : "%s", allopt[k].name);
             (void) parseoptions(buf, FALSE, FALSE);
         } else {
             /* compound option */
@@ -8921,7 +8920,7 @@ doset(void) /* changing options via menu by Per Liboriussen */
             assert(IndexOk(opt_indx, allopt));
             if (allopt[opt_indx].opttyp == BoolOpt) {
                 /* boolean option */
-                Sprintf(buf, "%s%s", *allopt[opt_indx].addr ? "!" : "",
+                Sprintf(buf,*allopt[opt_indx].addr ? "!%s" : "%s",
                         allopt[opt_indx].name);
                 (void) parseoptions(buf, FALSE, FALSE);
             } else {
@@ -9284,7 +9283,7 @@ toggle_bool_option(const char *p)
             && allopt[i].addr != 0) {
             char buf[BUFSZ];
 
-            Sprintf(buf, "%s%s", *allopt[i].addr ? "!" : "", allopt[i].name);
+            Sprintf(buf,*allopt[i].addr ? "!%s" : "%s", allopt[i].name);
             if (parseoptions(buf, FALSE, FALSE))
                 ret = ECMD_OK;
 
@@ -9695,7 +9694,7 @@ all_options_strbuf(strbuf_t *sbuf)
             if (!bool_p || bool_p == &flags.female)
                 break; /* obsolete */
             if (*bool_p != allopt[i].initval) {
-                Sprintf(tmp, "OPTIONS=%s%s\n", *bool_p ? "" : "!", name);
+                Sprintf(tmp,*bool_p ? "OPTIONS=%s\n" : "OPTIONS=!%s\n", name);
                 strbuf_append(sbuf, tmp);
             }
             break;

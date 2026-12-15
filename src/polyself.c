@@ -804,7 +804,7 @@ polymon(int mntmp)
                        ? "" : flags.female ? "female " : "male ");
     }
     Strcat(buf, pmname(&mons[mntmp], flags.female ? FEMALE : MALE));
-    You("%s %s!", (u.umonnum != mntmp) ? "turn into" : "feel like", an(buf));
+    You((u.umonnum != mntmp) ? "turn into %s!" : "feel like %s!", an(buf));
 
     if (Stoned && poly_when_stoned(&mons[mntmp])) {
         /* poly_when_stoned already checked stone golem genocide */
@@ -1686,8 +1686,7 @@ dogaze(void)
                 You("avoid gazing at %s.", y_monnam(mtmp));
             } else {
                 if (flags.confirm && mtmp->mpeaceful && !Confusion) {
-                    Sprintf(qbuf, "Really %s %s?",
-                            (adtyp == AD_CONF) ? "confuse" : "attack",
+                    Sprintf(qbuf,(adtyp == AD_CONF) ? "Really confuse %s?" : "Really attack %s?",
                             mon_nam(mtmp));
                     if (y_n(qbuf) != 'y')
                         continue;

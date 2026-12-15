@@ -384,13 +384,12 @@ doread(void)
         /* can't read shirt worn under suit (under cloak is ok though) */
         if ((otyp == T_SHIRT || otyp == HAWAIIAN_SHIRT) && uarm
             && scroll == uarmu) {
-            pline("%s shirt is obscured by %s%s.",
-                  scroll->unpaid ? "That" : "Your", shk_your(buf, uarm),
+            pline(scroll->unpaid ? "That shirt is obscured by %s%s." : "Your shirt is obscured by %s%s.", shk_your(buf, uarm),
                   suit_simple_name(uarm));
             return ECMD_OK;
         }
         if (otyp == HAWAIIAN_SHIRT) {
-            pline("%s features %s.", flags.verbose ? "The design" : "It",
+            pline(flags.verbose ? "The design features %s." : "It features %s.",
                   hawaiian_design(scroll, buf));
             return ECMD_TIME;
         }
@@ -434,8 +433,7 @@ doread(void)
                      simpleonames(scroll));
             return ECMD_OK;
         }
-        pline("%s on the %s.  It reads:  %s.",
-              !Blind ? "There is writing" : "You feel lettering",
+        pline(!Blind ? "There is writing on the %s.  It reads:  %s." : "You feel lettering on the %s.  It reads:  %s.",
               simpleonames(scroll), cap_text);
         if (!u.uconduct.literate++)
             livelog_printf(LL_CONDUCT, "became literate by reading %s",
@@ -1478,8 +1476,7 @@ seffect_scare_monster(struct obj **sobjp)
         } else {
             Soundeffect(se_maniacal_laughter, 50);
         }
-        You_hear("%s %s.", (confused || scursed) ? "sad wailing"
-                 : "maniacal laughter",
+        You_hear((confused || scursed) ? "sad wailing %s." : "maniacal laughter %s.",
                  !ct ? "in the distance" : "close by");
     }
 }
@@ -1708,8 +1705,7 @@ seffect_taming(struct obj **sobjp)
     if (!results) {
         pline(!candidates ? "Nothing interesting happens." : "Nothing interesting seems to happen.");
     } else {
-        pline_The("neighborhood %s %sfriendlier.",
-                  vis_results ? "is" : "seems",
+        pline_The(vis_results ? "neighborhood is %sfriendlier." : "neighborhood seems %sfriendlier.",
                   (results < 0) ? "un" : "");
         if (vis_results > 0)
             gk.known = TRUE;
@@ -2795,8 +2791,7 @@ do_class_genocide(void)
                         if (i == PM_HIGH_CLERIC)
                             uniq = FALSE;
 
-                        You("aren't permitted to genocide %s%s.",
-                            (uniq && !named) ? "the " : "",
+                        You((uniq && !named) ? "aren't permitted to genocide the %s." : "aren't permitted to genocide %s.",
                             (uniq || named) ? mons[i].pmnames[NEUTRAL] : nam);
                     }
                 }
@@ -3000,7 +2995,7 @@ do_genocide(
             /* accumulated 'cnt' doesn't take groups into account;
                assume bringing in new mon(s) didn't remove any old ones */
             cnt = monster_census(FALSE) - census;
-            pline("Sent in %s%s.", (cnt > 1) ? "some " : "",
+            pline((cnt > 1) ? "Sent in some %s." : "Sent in %s.",
                   (cnt > 1) ? makeplural(buf) : an(buf));
         } else
             pline1(nothing_happens);

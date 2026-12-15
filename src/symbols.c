@@ -760,8 +760,7 @@ savedsym_strbuf(strbuf_t *sbuf)
     char buf[BUFSZ];
 
     while (tmp) {
-        Sprintf(buf, "%sSYMBOLS=%s:%s\n",
-                (tmp->which_set == ROGUESET) ? "ROGUE" : "",
+        Sprintf(buf,(tmp->which_set == ROGUESET) ? "ROGUESYMBOLS=%s:%s\n" : "SYMBOLS=%s:%s\n",
                 tmp->name, tmp->val);
         strbuf_append(sbuf, buf);
         tmp = tmp->next;

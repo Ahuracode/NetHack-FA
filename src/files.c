@@ -1701,7 +1701,7 @@ docompress_file(const char *filename, boolean uncomp)
         nh_terminate(EXIT_FAILURE);
     } else if (f == -1) {
         perror((char *) 0);
-        pline("Fork to %scompress %s failed.", uncomp ? "un" : "", filename);
+        pline(uncomp ? "Fork to uncompress %s failed." : "Fork to compress %s failed.", filename);
         free((genericptr_t) cfn);
         return;
     }

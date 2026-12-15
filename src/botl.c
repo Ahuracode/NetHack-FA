@@ -1504,7 +1504,7 @@ opt_next_cond(int indx, char *outbuf)
 
     if ((condtests[indx].opt == opt_in && condtests[indx].enabled)
         || (condtests[indx].opt == opt_out && !condtests[indx].enabled)) {
-        Sprintf(outbuf, "%scond_%s", condtests[indx].enabled ? "" : "!",
+        Sprintf(outbuf,condtests[indx].enabled ? "cond_%s" : "!cond_%s",
                 condtests[indx].useroption);
     }
     return TRUE;
@@ -3850,8 +3850,7 @@ status_hilite_menu_choose_updownboth(
 
     if (ltok) {
         if (str)
-            Sprintf(buf, "%s than %s",
-                    (fld == BL_AC) ? "Better (lower)" : "Less", str);
+            Sprintf(buf,(fld == BL_AC) ? "Better (lower) than %s" : "Less than %s", str);
         else
             Sprintf(buf, "Value goes down");
         any = cg.zeroany;
@@ -3889,8 +3888,7 @@ status_hilite_menu_choose_updownboth(
         }
 
         if (str)
-            Sprintf(buf, "%s than %s",
-                    (fld == BL_AC) ? "Worse (higher)" : "More", str);
+            Sprintf(buf,(fld == BL_AC) ? "Worse (higher) than %s" : "More than %s", str);
         else
             Sprintf(buf, "Value goes up");
         any = cg.zeroany;
@@ -3973,8 +3971,7 @@ status_hilite_menu_add(int origfld)
 
         lt_gt_eq = NO_LTEQGT; /* not set up yet */
         inbuf[0] = '\0';
-        Sprintf(buf, "Enter %svalue for %s threshold:",
-                percent ? "percentage " : "",
+        Sprintf(buf,percent ? "Enter percentage value for %s threshold:" : "Enter value for %s threshold:",
                 initblstats[fld].fldname);
         getlin(buf, inbuf);
         if (inbuf[0] == '\0' || inbuf[0] == '\033')
@@ -4150,11 +4147,10 @@ status_hilite_menu_add(int origfld)
     } else if (behavior == BL_TH_TEXTMATCH) {
         char qry_buf[BUFSZ];
 
-        Sprintf(qry_buf, "%s %s text value to match:",
-                (fld == BL_CAP
+        Sprintf(qry_buf,(fld == BL_CAP
                  || fld == BL_ALIGN
                  || fld == BL_HUNGER
-                 || fld == BL_TITLE) ? "Choose" : "Enter",
+                 || fld == BL_TITLE) ? "Choose %s text value to match:" : "Enter %s text value to match:",
                 initblstats[fld].fldname);
         if (fld == BL_CAP) {
             int rv = query_arrayvalue(qry_buf,

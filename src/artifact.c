@@ -1500,8 +1500,7 @@ artifact_hit(
     }
     if (attacks(AD_COLD, otmp)) {
         if (realizes_damage)
-            pline_The("ice-cold blade %s %s%c",
-                      !gs.spec_dbon_applies ? "hits" : "freezes", hittee,
+            pline_The(!gs.spec_dbon_applies ? "ice-cold blade hits %s%c" : "ice-cold blade freezes %s%c", hittee,
                       !gs.spec_dbon_applies ? '.' : '!');
         if (!rn2(4)) {
             int itemdmg = destroy_items(mdef, AD_COLD, *dmgptr);
@@ -1512,8 +1511,7 @@ artifact_hit(
     }
     if (attacks(AD_ELEC, otmp)) {
         if (realizes_damage)
-            pline_The("massive hammer hits%s %s%c",
-                      !gs.spec_dbon_applies ? "" : "!  Lightning strikes",
+            pline_The(!gs.spec_dbon_applies ? "massive hammer hits %s%c" : "massive hammer hits!  Lightning strikes %s%c",
                       hittee, !gs.spec_dbon_applies ? '.' : '!');
         if (gs.spec_dbon_applies)
             wake_nearto(mdef->mx, mdef->my, 4 * 4);
@@ -1526,10 +1524,7 @@ artifact_hit(
     }
     if (attacks(AD_MAGM, otmp)) {
         if (realizes_damage)
-            pline_The("imaginary widget hits%s %s%c",
-                      !gs.spec_dbon_applies
-                          ? ""
-                          : "!  A hail of magic missiles strikes",
+            pline_The(!gs.spec_dbon_applies ? "imaginary widget hits %s%c" : "imaginary widget hits!  A hail of magic missiles strikes %s%c",
                       hittee, !gs.spec_dbon_applies ? '.' : '!');
         return realizes_damage;
     }
@@ -1694,10 +1689,7 @@ artifact_hit(
             int oldhpmax = u.uhpmax;
 
             if (Blind) {
-                You_feel("an %s drain your %s!",
-                         is_art(otmp, ART_STORMBRINGER)
-                            ? "unholy blade"
-                            : "object",
+                You_feel(is_art(otmp, ART_STORMBRINGER) ? "an unholy blade drain your %s!" : "an object drain your %s!",
                          life);
             } else {
                 /* call distant_name() for possible side-effects even if

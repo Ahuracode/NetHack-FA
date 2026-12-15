@@ -191,8 +191,7 @@ flooreffects(
         if (((mtmp = m_at(x, y)) && mtmp->mtrapped)
             || (u.utrap && u_at(x,y))) {
             if (*verb && (cansee(x, y) || distu(x, y) == 0))
-                pline("%s boulder %s into the pit%s.",
-                      Blind ? "A" : "The",
+                pline(Blind ? "A boulder %s into the pit%s." : "The boulder %s into the pit%s.",
                       vtense((const char *) 0, verb),
                       mtmp ? "" : " with you");
             if (mtmp) {
@@ -241,8 +240,7 @@ flooreffects(
                 Soundeffect(se_crashing_boulder, 100);
                 You_hear("a CRASH! beneath you.");
             } else if (!Blind && cansee(x, y)) {
-                pline_The("boulder %s%s.",
-                          (ttyp == TRAPDOOR && !tseen) ? "triggers and " : "",
+                pline_The((ttyp == TRAPDOOR && !tseen) ? "boulder triggers and %s." : "boulder %s.",
                           (ttyp == TRAPDOOR) ? "plugs a trap door"
                           : (ttyp == HOLE) ? "plugs a hole"
                             : "fills a pit");
@@ -1750,8 +1748,7 @@ goto_level(
                fly up the stairs; fly up along the ladder */
             great_effort = (Punished && !Levitation);
             if (flags.verbose || great_effort)
-                pline("%s %s up%s the %s.",
-                      great_effort ? "With great effort, you" : "You",
+                pline(great_effort ? "With great effort, you %s up%s the %s." : "You %s up%s the %s.",
                       u_locomotion("climb"),
                       (Flying && ga.at_ladder) ? " along" : "",
                       ga.at_ladder ? "ladder" : "stairs");
@@ -2452,7 +2449,9 @@ heal_legs(
                 legs = makeplural(legs);
             /* this used to say "somewhat better" but that was
                misleading since legs are being fully healed */
-            Your("%s %s better.", legs, vtense(legs, "feel"));
+            Your(strcmp(vtense(legs, "feel"), "feel") ? "%s feels better."
+                                                     : "%s feel better.",
+                 legs);
         }
 
         HWounded_legs = EWounded_legs = 0L;

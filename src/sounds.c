@@ -757,13 +757,11 @@ domonnoise(struct monst *mtmp)
 
         if (mtmp->mtame) {
             if (kindred) {
-                Sprintf(verbuf, "Good %s to you Master%s",
-                        isnight ? "evening" : "day",
+                Sprintf(verbuf,isnight ? "Good evening to you Master%s" : "Good day to you Master%s",
                         isnight ? "!" : ".  Why do we not rest?");
                 verbl_msg = verbuf;
             } else {
-                Sprintf(verbuf, "%s%s",
-                        nightchild ? "Child of the night, " : "",
+                Sprintf(verbuf,nightchild ? "Child of the night, %s" : "%s",
                         midnight()
                          ? "I can stand this craving no longer!"
                          : isnight
@@ -1397,8 +1395,7 @@ dochat(void)
                     ? "falls on deaf ears"
                     : "is inaudible";
 
-        pline("Any response%s%s %s.",
-              canspotmon(mtmp) ? " from " : "",
+        pline(canspotmon(mtmp) ? "Any response from %s %s." : "Any response%s %s.",
               canspotmon(mtmp) ? mon_nam(mtmp) : "",
               xresponse);
         return ECMD_OK;

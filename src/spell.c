@@ -2106,8 +2106,7 @@ dospellmenu(
      * need to be subtracted.
      */
     if (!iflags.menu_tab_sep) {
-        Sprintf(buf, "%s%-20s Level %-12s Fail Retention",
-                splaction == SPELLMENU_DUMP ? "" : "    ",
+        Sprintf(buf,splaction == SPELLMENU_DUMP ? "%-20s Level %-12s Fail Retention" : "    %-20s Level %-12s Fail Retention",
                 "Name",
                 "Category");
         fmt = "%-20s  %2d   %-12s %3d%% %9s";

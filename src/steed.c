@@ -331,8 +331,7 @@ mount_steed(
         return (FALSE);
     }
     if (!force && uarm && is_metallic(uarm) && greatest_erosion(uarm)) {
-        Your("%s armor is too stiff to be able to mount %s.",
-             uarm->oeroded ? "rusty" : "corroded", mon_nam(mtmp));
+        Your(uarm->oeroded ? "rusty armor is too stiff to be able to mount %s." : "corroded armor is too stiff to be able to mount %s.", mon_nam(mtmp));
         return (FALSE);
     }
     if (!force

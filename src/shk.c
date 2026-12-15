@@ -744,7 +744,7 @@ deserted_shop(/*const*/ char *enterstring)
     if (Blind && !(Blind_telepat || Detect_monsters))
         ++n; /* force feedback to be less specific */
 
-    pline("This shop %s %s.", (m < n) ? "seems to be" : "is",
+    pline((m < n) ? "This shop seems to be %s." : "This shop is %s.",
           !n ? "deserted" : "untended");
 }
 
@@ -1914,8 +1914,7 @@ dopay(void)
             }
             pline("But since %s shop has been robbed recently,",
                   noit_mhis(shkp));
-            pline("you %scompensate %s for %s losses.",
-                  (umoney < ltmp) ? "partially " : "", shkname(shkp),
+            pline((umoney < ltmp) ? "you partially compensate %s for %s losses." : "you compensate %s for %s losses.", shkname(shkp),
                   noit_mhis(shkp));
             pay(umoney < ltmp ? umoney : ltmp, shkp);
             make_happy_shk(shkp, FALSE);
@@ -1969,8 +1968,7 @@ dopay(void)
         }
         pline1(sbuf);
         if (umoney + eshkp->credit < dtmp) {
-            pline("But you don't%s have enough gold%s.",
-                  stashed_gold ? " seem to" : "",
+            pline(stashed_gold ? "But you don't seem to have enough gold%s." : "But you don't have enough gold%s.",
                   eshkp->credit ? " or credit" : "");
             return ECMD_TIME;
         } else {
@@ -2060,8 +2058,7 @@ pay_billed_items(
 
     umoney = money_cnt(gi.invent);
     if (!umoney && !eshkp->credit) {
-        You("%shave no gold or credit%s.",
-            stashed_gold ? "seem to " : "", *paid_p ? " left" : "");
+        You(stashed_gold ? "seem to have no gold or credit%s." : "have no gold or credit%s.", *paid_p ? " left" : "");
         return TRUE;
     }
     bp = eshkp->bill_p;
@@ -2072,8 +2069,7 @@ pay_billed_items(
                         we can deduce that it is ibill[0] */
                      || ibill[0].usedup == UndisclosedContainer);
     if ((umoney + eshkp->credit) < cheapest_item(ibillct, ibill)) {
-        You("don't have enough gold to buy%s the item%s %s.",
-            more_than_one ? " any of" : "", plur(more_than_one ? 2 : 1),
+        You(more_than_one ? "don't have enough gold to buy any of the item%s %s." : "don't have enough gold to buy the item%s %s.", plur(more_than_one ? 2 : 1),
             (ebillct > 1) ? "you've picked" : "on your bill");
         if (stashed_gold)
             pline("Maybe you have some gold stashed away?");
@@ -2437,8 +2433,7 @@ reject_purchase(
             Sprintf(which,(intact_quan > 1L) ? "these" : "this one");
 
         SetVoice(shkp, 0, 80, 0);
-        verbalize("%s for the other %s before buying %s.",
-                  ANGRY(shkp) ? "Pay" : "Please pay",
+        verbalize(ANGRY(shkp) ? "Pay for the other %s before buying %s." : "Please pay for the other %s before buying %s.",
                   simpleonames(obj), /* short name suffices */
                   which);
     } else {
@@ -2471,8 +2466,7 @@ insufficient_funds(
     }
     if (cost && umoney + ecredit < cost) {
         stashed_gold = hidden_gold(TRUE);
-        You("don't%s have gold%s enough to pay for %s.",
-            (stashed_gold > 0L) ? " seem to" : "",
+        You((stashed_gold > 0L) ? "don't seem to have gold%s enough to pay for %s." : "don't have gold%s enough to pay for %s.",
             (ecredit > 0L) ? " or credit" : "",
             paydoname(item));
         return TRUE;
@@ -3900,8 +3894,7 @@ donate_gold(
             Your("debt is paid off.");
         }
         if (eshkp->credit == delta)
-            You("have %sestablished %ld %s credit.",
-                !selling ? "re-" : "", delta, currency(delta));
+            You(!selling ? "have re-established %ld %s credit." : "have established %ld %s credit.", delta, currency(delta));
         else
             pline("%ld %s added%s to your credit; total is now %ld %s.",
                   delta, currency(delta), !selling ? " back" : "",

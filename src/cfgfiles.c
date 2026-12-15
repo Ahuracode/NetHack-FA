@@ -1557,7 +1557,7 @@ config_erradd(const char *buf)
     if (!program_state.config_error_ready) {
         /* either very early, where pline() will use raw_print(), or
            player gave bad value when prompted by interactive 'O' command */
-        pline("%s%s%s", !iflags.window_inited ? "config_error_add: " : "",
+        pline(!iflags.window_inited ? "config_error_add: %s%s" : "%s%s",
               buf, punct);
         wait_synch();
         return;
@@ -1584,7 +1584,7 @@ config_erradd(const char *buf)
     } else
         lineno[0] = '\0';
 
-    pline("%s %s%s%s", config_error_data->secure ? "Error:" : " *",
+    pline(config_error_data->secure ? "Error: %s%s%s" : " * %s%s%s",
           lineno, buf, punct);
 }
 

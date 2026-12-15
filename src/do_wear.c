@@ -130,7 +130,7 @@ toggle_stealth(
         } else {
             boolean riding = (u.usteed != NULL);
 
-            You("%s%s are noisy.", riding ? "and " : "sure",
+            You(riding ? "and %s are noisy." : "sure%s are noisy.",
                 riding ? x_monnam(u.usteed, ARTICLE_YOUR, (char *) NULL,
                                   (SUPPRESS_SADDLE | SUPPRESS_HALLUCINATION),
                                   FALSE)
@@ -623,7 +623,7 @@ wielding_corpse(
         /* "removing" ought to be "taking off" but that makes the
            tombstone text more likely to be truncated */
         if (how)
-            Sprintf(hbuf, "%s %s", voluntary ? "removing" : "losing",
+            Sprintf(hbuf,voluntary ? "removing %s" : "losing %s",
                     is_gloves(how) ? gloves_simple_name(how)
                     : strsubst(simpleonames(how), "set of ", ""));
         else
@@ -1702,8 +1702,7 @@ stop_donning(
        by unmul() since the on or off action isn't completing */
     ga.afternmv = (int (*)(void)) 0;
     if (putting_on || otmp != stolenobj) {
-        Sprintf(buf, "You stop %s %s.",
-                putting_on ? "putting on" : "taking off",
+        Sprintf(buf,putting_on ? "You stop putting on %s." : "You stop taking off %s.",
                 thesimpleoname(otmp));
     } else {
         buf[0] = '\0';   /* silently stop doffing stolenobj */
@@ -2247,8 +2246,7 @@ accessory_or_armor_on(struct obj *obj)
                 return ECMD_OK;
             }
             if (uleft && uright) {
-                There("are no more %s%s to fill.",
-                      humanoid(gy.youmonst.data) ? "ring-" : "",
+                There(humanoid(gy.youmonst.data) ? "are no more ring-%s to fill." : "are no more %s to fill.",
                       fingers_or_gloves(FALSE));
                 return ECMD_OK;
             }
@@ -2258,8 +2256,7 @@ accessory_or_armor_on(struct obj *obj)
                 mask = LEFT_RING;
             } else {
                 do {
-                    Sprintf(qbuf, "Which %s%s, Right or Left?",
-                            humanoid(gy.youmonst.data) ? "ring-" : "",
+                    Sprintf(qbuf,humanoid(gy.youmonst.data) ? "Which ring-%s, Right or Left?" : "Which %s, Right or Left?",
                             body_part(FINGER));
                     answer = yn_function(qbuf, rightleftchars, '\0', TRUE);
                     switch (answer) {
@@ -2449,8 +2446,7 @@ doputon(void)
     if (uleft && uright && uamul && ublindf
         && uarm && uarmu && uarmc && uarmh && uarms && uarmg && uarmf) {
         /* 'P' message doesn't mention armor */
-        Your("%s%s are full, and you're already wearing an amulet and %s.",
-             humanoid(gy.youmonst.data) ? "ring-" : "",
+        Your(humanoid(gy.youmonst.data) ? "ring-%s are full, and you're already wearing an amulet and %s." : "%s are full, and you're already wearing an amulet and %s.",
              fingers_or_gloves(FALSE),
              (ublindf->otyp == LENSES) ? "some lenses" : "a blindfold");
         return ECMD_OK;
@@ -2537,8 +2533,7 @@ glibr(void)
 
     if (!uarmg && (leftfall || rightfall) && !nolimbs(gy.youmonst.data)) {
         /* changed so cursed rings don't fall off, GAN 10/30/86 */
-        Your("%s off your %s.",
-             (leftfall && rightfall) ? "rings slip" : "ring slips",
+        Your((leftfall && rightfall) ? "rings slip off your %s." : "ring slips off your %s.",
              (leftfall && rightfall) ? fingers_or_gloves(FALSE)
                                      : body_part(FINGER));
         xfl++;
@@ -2604,8 +2599,7 @@ glibr(void)
             /* preceding msg was about non-dominant hand */
             which = URIGHTY ? "right " : "left ";
         }
-        pline("%s %s%s %s%s from your %s%s.",
-              !strncmp(thiswep, "corpse", 6) ? "The" : "Your",
+        pline(!strncmp(thiswep, "corpse", 6) ? "The %s%s %s%s from your %s%s." : "Your %s%s %s%s from your %s%s.",
               otherwep ? "other " : "", thiswep, xfl ? "also " : "",
               otense(otmp, "slip"), which, hand);
         /* xfl++; */
@@ -2707,8 +2701,7 @@ select_off(struct obj *otmp)
             Sprintf(buf, "free a weapon %s", body_part(HAND));
             why = uwep;
         } else if (uarmg && (uarmg->cursed || Glib)) {
-            Sprintf(buf, "take off your %s%s",
-                    Glib ? "slippery " : "", gloves_simple_name(uarmg));
+            Sprintf(buf,Glib ? "take off your slippery %s" : "take off your %s", gloves_simple_name(uarmg));
             why = !Glib ? uarmg : &glibdummy;
         }
         if (why) {
@@ -2725,8 +2718,7 @@ select_off(struct obj *otmp)
             set_bknown(uwep, 1);
             return 0;
         } else if (Glib) {
-            pline("%s %s are too slippery to take off.",
-                  uarmg->unpaid ? "The" : "Your", /* simplified Shk_Your() */
+            pline(uarmg->unpaid ? "The %s are too slippery to take off." : "Your %s are too slippery to take off.", /* simplified Shk_Your() */
                   gloves_simple_name(uarmg));
             return 0;
         }
@@ -2829,7 +2821,7 @@ do_takeoff(void)
         }
     } else if (doff->what == W_SWAPWEP) {
         setuswapwep((struct obj *) 0);
-        You("%sno longer %s.", was_twoweap ? "are " : "",
+        You(was_twoweap ? "are no longer %s." : "no longer %s.",
             was_twoweap ? "wielding two weapons at once"
                         : "have a second weapon readied");
     } else if (doff->what == W_QUIVER) {
