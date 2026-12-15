@@ -1973,7 +1973,7 @@ msgstr "%s از تو محافظت نمی‌کند."
 #: src/ball.c:777
 #, c-format
 msgid "You cannot %sdrag the heavy iron ball."
-msgstr ""
+msgstr "تو نمی‌توانی %sگوی آهنین سنگین را بکشی."
 
 #. You_feel()
 #: src/ball.c:791 src/dothrow.c:1091
@@ -9414,88 +9414,88 @@ msgstr "به سختی صدای خرد شدنی می‌شنوی."
 #. You_hear()
 #: src/lock.c:1244
 msgid "You dream that you hear a crashing sound."
-msgstr ""
+msgstr "خواب می‌بینی که صدای خرد شدن چیزی را می‌شنوی."
 
 #. You()
 #: src/lock.c:1283
 #, c-format
 msgid "You %s %s shatter!"
-msgstr ""
+msgstr "%s %s تو خرد می‌شود!"
 
 #: src/mail.c:135
 #, c-format
 msgid "Cannot get status of MAIL=\"%s\"."
-msgstr ""
+msgstr "نمی‌توان وضعیت MAIL=\"%s\" را دریافت کرد."
 
 #. verbalize()
 #: src/mail.c:342
 msgid "\"Excuse me.\""
-msgstr ""
+msgstr "«ببخشید.»"
 
 #. verbalize()
 #: src/mail.c:373
 msgid "\"This place's too crowded.  I'm outta here.\""
-msgstr ""
+msgstr "«اینجا خیلی شلوغ است. من از اینجا می‌روم.»"
 
 #: src/mail.c:420
 #, c-format
 msgid "Message:  %s."
-msgstr ""
+msgstr "پیام: %s."
 
 #. verbalize()
 #: src/mail.c:434
 msgid "\"Catch!\""
-msgstr ""
+msgstr "«بگیر!»"
 
 #: src/mail.c:455
 #, c-format
 msgid "Hark!  \"%s.\""
-msgstr ""
+msgstr "گوش کن! «%s.»"
 
 #: src/mail.c:534
 msgid "Unfortunately you cannot see what it says."
-msgstr ""
+msgstr "متأسفانه نمی‌توانی ببینی چه نوشته است."
 
 #: src/mail.c:564
 #, c-format
 msgid "Cannot get status of MAIL=\"%s\" anymore."
-msgstr ""
+msgstr "دیگر نمی‌توان وضعیت MAIL=\"%s\" را دریافت کرد."
 
 #. There()
 #: src/mail.c:626
 #, c-format
 msgid "There is a%s message on this scroll."
-msgstr ""
+msgstr "یک پیام%s روی این طومار وجود دارد."
 
 #. urgent_pline()
 #: src/mail.c:646
 #, c-format
 msgid "The voice of %s booms through the caverns:"
-msgstr ""
+msgstr "صدای %s در غارها طنین‌انداز می‌شود:"
 
 #: src/mail.c:649
 #, c-format
 msgid "This message is from '%s'."
-msgstr ""
+msgstr "این پیام از طرف '%s' است."
 
 #: src/mail.c:650 src/read.c:412 src/read.c:471 src/read.c:509
 #: src/rumors.c:570
 msgid "It reads:"
-msgstr ""
+msgstr "این‌طور خوانده می‌شود:"
 
 #: src/mail.c:679
 msgid "It appears to be all gibberish."
-msgstr ""
+msgstr "به نظر می‌رسد که کاملاً نامفهوم است."
 
 #: src/makemon.c:109
 #, c-format
 msgid "cnt=%d using %d, cnttmp=%d, cntdiv=%d"
-msgstr ""
+msgstr "cnt=%d با استفاده از %d، cnttmp=%d، cntdiv=%d"
 
 #. raw_printf()
 #: src/makemon.c:1843
 msgid "int mongen_order[] = {"
-msgstr ""
+msgstr "int mongen_order[] = {"
 
 #. raw_printf()
 #: src/makemon.c:1852
@@ -9503,112 +9503,113 @@ msgstr ""
 msgid ""
 "    %*s /* %c seq=%3d, idx=%3d, sym='%c', diff=%2d, freq=%2d[%d] %s */"
 msgstr ""
+"    %*s /* %c seq=%3d, idx=%3d, sym='%c', diff=%2d, freq=%2d[%d] %s */"
 
 #: src/makemon.c:2127
 #, c-format
 msgid "As %s grows up into %s, %s %s!"
-msgstr ""
+msgstr "همان‌طور که %s به %s تبدیل می‌شود، %s %s!"
 
 #. pline_mon()
 #: src/mcastu.c:80
 #, c-format
 msgid "%s points %s."
-msgstr ""
+msgstr "%s به %s اشاره می‌کند."
 
 #. Norep()
 #: src/mcastu.c:83
 msgid "You hear a mumbled curse."
-msgstr ""
+msgstr "صدای نفرینی زیر لب را می‌شنوی."
 
 #. pline_mon()
 #: src/mcastu.c:200
 #, c-format
 msgid "%s casts a spell at %s!"
-msgstr ""
+msgstr "%s به سمت %s افسون می‌خواند!"
 
 #. pline_The()
 #: src/mcastu.c:212
 #, c-format
 msgid "The air crackles around %s."
-msgstr ""
+msgstr "هوا در اطراف %s جرقه می‌زند."
 
 #. pline_mon()
 #: src/mcastu.c:217
 #, c-format
 msgid "%s casts a spell%s!"
-msgstr ""
+msgstr "%s افسونی%s می‌خواند!"
 
 #: src/mcastu.c:254
 msgid "You're enveloped in flames."
-msgstr ""
+msgstr "تو در شعله‌های آتش محاصره شده‌ای."
 
 #: src/mcastu.c:257 src/mcastu.c:271
 msgid "But you resist the effects."
-msgstr ""
+msgstr "اما تو در برابر اثرات آن مقاومت می‌کنی."
 
 #: src/mcastu.c:268
 msgid "You're covered in frost."
-msgstr ""
+msgstr "تو با یخ پوشیده شده‌ای."
 
 #. You()
 #: src/mcastu.c:283
 msgid "You are hit by a shower of missiles!"
-msgstr ""
+msgstr "تو با رگباری از پرتابه‌ها مورد اصابت قرار می‌گیری!"
 
 #. pline_The()
 #: src/mcastu.c:286 src/zap.c:4413
 msgid "The missiles bounce off!"
-msgstr ""
+msgstr "پرتابه‌ها کمانه می‌کنند!"
 
 #. pline_mon()
 #: src/mcastu.c:312 src/muse.c:1170
 #, c-format
 msgid "%s looks better."
-msgstr ""
+msgstr "%s بهتر به نظر می‌رسد."
 
 #: src/mcastu.c:391
 #, c-format
 msgid "Oh no, %s's using the touch of death!"
-msgstr ""
+msgstr "اوه نه، %s از لمس مرگ استفاده می‌کند!"
 
 #. You()
 #: src/mcastu.c:393 src/zap.c:2890
 msgid "You seem no deader than before."
-msgstr ""
+msgstr "به نظر نمی‌رسد که نسبت به قبل مرده‌تر باشی."
 
 #. You()
 #: src/mcastu.c:396
 msgid "You have an out of body experience."
-msgstr ""
+msgstr "تو تجربه‌ای خارج از بدن داری."
 
 #: src/mcastu.c:406 src/uhitm.c:3880
 msgid "Lucky for you, it didn't work!"
-msgstr ""
+msgstr "خوش‌شانس هستی که کار نکرد!"
 
 #: src/mcastu.c:414
 msgid "Double Trouble..."
-msgstr ""
+msgstr "دردسر مضاعف..."
 
 #. verbalize()
 #: src/mcastu.c:429
 #, c-format
 msgid "\"Destroy the thief, my pet%s!\""
-msgstr ""
+msgstr "«دزد را نابود کن، حیوان همراه من%s!»"
 
 #: src/mcastu.c:439
 #, c-format
 msgid "%s %s a spot near you!"
-msgstr ""
+msgstr "%s %s نقطه‌ای در نزدیکی تو!"
 
 #: src/mcastu.c:442
 #, c-format
 msgid "%s %s your displaced image!"
-msgstr ""
+msgstr "%s %s تصویر جابه‌جاشده تو!"
 
 #: src/mcastu.c:445
 #, c-format
 msgid "%s from nowhere!"
-msgstr ""
+msgstr "%s از ناکجاآباد!"
 
 #: src/mcastu.c:455
 msgid "A field of force surrounds you!"
@@ -21234,110 +21235,110 @@ msgstr ""
 #: src/uhitm.c:2893
 #, c-format
 msgid "Your position suddenly seems %suncertain!"
-msgstr ""
+msgstr "موقعیت تو ناگهان %sنامطمئن به نظر می‌رسد!"
 
 #: src/uhitm.c:2968
 #, c-format
 msgid "%s is blinded."
-msgstr ""
+msgstr "%s کور شده است."
 
 #: src/uhitm.c:2980
 #, c-format
 msgid "%s blinds you!"
-msgstr ""
+msgstr "%s تو را کور می‌کند!"
 
 #: src/uhitm.c:3027 src/uhitm.c:3070
 #, c-format
 msgid "Some writing vanishes from %s head!"
-msgstr ""
+msgstr "مقداری نوشته از روی سر %s محو می‌شود!"
 
 #. You()
 #: src/uhitm.c:3033
 msgid "You chuckle."
-msgstr ""
+msgstr "تو می‌خندی."
 
 #. You_hear()
 #: src/uhitm.c:3046 src/uhitm.c:3090
 msgid "You hear laughter."
-msgstr ""
+msgstr "صدای خنده‌ای می‌شنوی."
 
 #. You_hear()
 #: src/uhitm.c:3046 src/uhitm.c:3090
 msgid "You barely hear laughter."
-msgstr ""
+msgstr "به سختی صدای خنده‌ای می‌شنوی."
 
 #. You_hear()
 #: src/uhitm.c:3046 src/uhitm.c:3090
 msgid "You dream that you hear laughter."
-msgstr ""
+msgstr "خواب می‌بینی که صدای خنده‌ای می‌شنوی."
 
 #. pline_mon()
 #: src/uhitm.c:3048 src/uhitm.c:3092
 #, c-format
 msgid "%s chuckles."
-msgstr ""
+msgstr "%s می‌خندد."
 
 #: src/uhitm.c:3052
 msgid "Some writing vanishes from your head!"
-msgstr ""
+msgstr "مقداری نوشته از روی سرت محو می‌شود!"
 
 #: src/uhitm.c:3108
 #, c-format
 msgid "%s %s was poisoned!"
-msgstr ""
+msgstr "%s %s مسموم شده بود!"
 
 #. Your()
 #: src/uhitm.c:3132
 #, c-format
 msgid "Your %s was poisoned!"
-msgstr ""
+msgstr "%s تو مسموم شده بود!"
 
 #. Your()
 #: src/uhitm.c:3137
 msgid "Your poison was deadly..."
-msgstr ""
+msgstr "سم تو کشنده بود..."
 
 #. pline_mon()
 #: src/uhitm.c:3190 src/uhitm.c:3278
 #, c-format
 msgid "%s doesn't seem harmed."
-msgstr ""
+msgstr "%s آسیب‌دیده به نظر نمی‌رسد."
 
 #. You()
 #: src/uhitm.c:3198
 msgid "You suck in some slime and don't feel very well."
-msgstr ""
+msgstr "مقداری لجن می‌مکی و احساس خوبی نداری."
 
 #: src/uhitm.c:3208
 #, c-format
 msgid "%s %s blocks your attack to %s head."
-msgstr ""
+msgstr "%s %s حمله تو به سر %s را مسدود می‌کند."
 
 #. You()
 #: src/uhitm.c:3226
 msgid "You don't seem harmed."
-msgstr ""
+msgstr "تو آسیب‌دیده به نظر نمی‌رسی."
 
 #. Your()
 #: src/uhitm.c:3237
 #, c-format
 msgid "Your %s blocks the attack to your head."
-msgstr ""
+msgstr "%s تو حمله به سرت را مسدود می‌کند."
 
 #: src/uhitm.c:3289
 #, c-format
 msgid "%s helmet blocks %s attack to %s head."
-msgstr ""
+msgstr "کلاه‌خود %s حمله %s به سر %s را مسدود می‌کند."
 
 #. Your()
 #: src/uhitm.c:3319
 #, c-format
 msgid "Your barbs stick to %s!"
-msgstr ""
+msgstr "خارهای تو به %s می‌چسبند!"
 
 #: src/uhitm.c:3327
 msgid "The barbs stick to you!"
-msgstr ""
+msgstr "خارها به تو می‌چسبند!"
 
 #. You()
 #: src/uhitm.c:3353
@@ -21349,101 +21350,101 @@ msgstr ""
 #: src/uhitm.c:3360
 #, c-format
 msgid "You drown %s..."
-msgstr ""
+msgstr "تو %s را غرق می‌کنی..."
 
 #: src/uhitm.c:3363
 #, c-format
 msgid "%s is being crushed."
-msgstr ""
+msgstr "%s در حال له شدن است."
 
 #. You()
 #: src/uhitm.c:3368
 #, c-format
 msgid "You brush against %s."
-msgstr ""
+msgstr "تو به %s برخورد می‌کنی."
 
 #. You()
 #: src/uhitm.c:3370
 #, c-format
 msgid "You brush against %s %s."
-msgstr ""
+msgstr "تو به %s %s برخورد می‌کنی."
 
 #. urgent_pline()
 #: src/uhitm.c:3384
 #, c-format
 msgid "%s %s itself around you!"
-msgstr ""
+msgstr "%s %s خودش را دور تو می‌پیچد!"
 
 #. urgent_pline()
 #: src/uhitm.c:3396
 #, c-format
 msgid "%s drowns you..."
-msgstr ""
+msgstr "%s تو را غرق می‌کند..."
 
 #. You()
 #: src/uhitm.c:3403
 msgid "You are being crushed."
-msgstr ""
+msgstr "تو در حال له شدن هستی."
 
 #. pline_mon()
 #: src/uhitm.c:3409
 #, c-format
 msgid "%s brushes against you."
-msgstr ""
+msgstr "%s به تو برخورد می‌کند."
 
 #. pline_mon()
 #: src/uhitm.c:3412
 #, c-format
 msgid "%s brushes against your %s."
-msgstr ""
+msgstr "%s به %s تو برخورد می‌کند."
 
 #: src/uhitm.c:3424
 #, c-format
 msgid "%s brushes against %s."
-msgstr ""
+msgstr "%s به %s برخورد می‌کند."
 
 #: src/uhitm.c:3440
 #, c-format
 msgid "%s is frozen by you!"
-msgstr ""
+msgstr "%s توسط تو منجمد می‌شود!"
 
 #. You()
 #: src/uhitm.c:3452
 msgid "You are frozen!"
-msgstr ""
+msgstr "تو منجمد شده‌ای!"
 
 #. You()
 #: src/uhitm.c:3454 src/uhitm.c:6057
 #, c-format
 msgid "You are frozen by %s!"
-msgstr ""
+msgstr "تو توسط %s منجمد شده‌ای!"
 
 #: src/uhitm.c:3489
 #, c-format
 msgid "%s is put to sleep by you!"
-msgstr ""
+msgstr "%s توسط تو به خواب می‌رود!"
 
 #. You()
 #: src/uhitm.c:3504
 msgid "You are put to sleep!"
-msgstr ""
+msgstr "تو به خواب می‌روی!"
 
 #. You()
 #: src/uhitm.c:3506
 #, c-format
 msgid "You are put to sleep by %s!"
-msgstr ""
+msgstr "تو توسط %s به خواب می‌روی!"
 
 #: src/uhitm.c:3516
 #, c-format
 msgid "%s is put to sleep by %s."
-msgstr ""
+msgstr "%s توسط %s به خواب می‌رود."
 
 #. You()
 #: src/uhitm.c:3541
 #, c-format
 msgid "You turn %s into slime."
-msgstr ""
+msgstr "تو %s را به لجن تبدیل می‌کنی."
 
 #. You()
 #: src/uhitm.c:3558
@@ -23318,49 +23319,49 @@ msgstr ""
 #: src/zap.c:2243
 #, c-format
 msgid "You aren't sure whether %s has %s or its corpse inside."
-msgstr ""
+msgstr "مطمئن نیستی که %s، %s یا جسدش را در درون خود دارد."
 
 #. You_hear()
 #: src/zap.c:2285 src/zap.c:2295
 msgid "You hear a crumbling sound."
-msgstr ""
+msgstr "صدای خرد شدن می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2285 src/zap.c:2295
 msgid "You barely hear a crumbling sound."
-msgstr ""
+msgstr "به‌سختی صدای خرد شدنی می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2285 src/zap.c:2295
 msgid "You dream that you hear a crumbling sound."
-msgstr ""
+msgstr "در خواب می‌بینی که صدای خرد شدنی می‌شنوی."
 
 #. pline_The()
 #: src/zap.c:2291
 #, c-format
 msgid "The %s shatters."
-msgstr ""
+msgstr "%s خرد می‌شود."
 
 #. pline_The()
 #: src/zap.c:2293
 msgid "The statue shatters."
-msgstr ""
+msgstr "مجسمه خرد می‌شود."
 
 #: src/zap.c:2359
 #, c-format
 msgid "%s is resurrected!"
-msgstr ""
+msgstr "%s زنده می‌شود!"
 
 #: src/zap.c:2368
 #, c-format
 msgid "%s disappears."
-msgstr ""
+msgstr "%s ناپدید می‌شود."
 
 #. You_hear()
 #: src/zap.c:2377
 #, c-format
 msgid "You hear %s reviving."
-msgstr ""
+msgstr "صدای زنده شدن %s را می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2377
@@ -23579,7 +23580,7 @@ msgstr "خون روی %s تو می‌چکد."
 #: src/zap.c:3371
 #, c-format
 msgid "Blood %ss %s your %s."
-msgstr ""
+msgstr "خون %s %s %s تو را."
 
 #. You_feel()
 #: src/zap.c:3425
