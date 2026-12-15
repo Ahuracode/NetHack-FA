@@ -531,6 +531,186 @@ nhl10n_stats(long *loaded, long *rejected_utf8, long *rejected_format)
         *rejected_format = cat.n_bad_fmt;
 }
 
+
+/*
+ * ---- helpers for UTF-8 text and right-to-left user interfaces ----
+ *
+ * The engine keeps all text as byte strings.  With a translation loaded
+ * these bytes are UTF-8, so any code that cuts a string at a byte count
+ * must move the cut to a code point boundary, and Latin technical tokens
+ * (keys, commands, file names, coordinates) that are embedded in
+ * right-to-left text must be wrapped in Unicode directional isolates so
+ * the bidi algorithm does not reorder them with the surrounding text.
+ * These helpers never reverse or reorder text themselves.
+ */
+
+#define NHL_IS_CONT(c) ((((unsigned char) (c)) & 0xC0) == 0x80)
+
+/* largest code point boundary <= n in s (s has at least n bytes) */
+size_t
+nhl10n_utf8_floor(const char *s, size_t n)
+{
+    size_t i = n, back = 0;
+
+    if (!s)
+        return 0;
+    while (i > 0 && back < 3 && NHL_IS_CONT(s[i])) {
+        i--, back++;
+    }
+    /* s[i] is a lead byte (or 4+ continuation bytes: invalid data, keep) */
+    if (i > 0 && NHL_IS_CONT(s[i]))
+        return n;
+    return i;
+}
+
+/* truncate s in place to at most maxbytes bytes without splitting a
+   UTF-8 sequence; returns the new length */
+size_t
+nhl10n_utf8_truncate(char *s, size_t maxbytes)
+{
+    size_t len, cut;
+
+    if (!s)
+        return 0;
+    len = strlen(s);
+    if (len <= maxbytes)
+        return len;
+    cut = nhl10n_utf8_floor(s, maxbytes);
+    s[cut] = '\0';
+    return cut;
+}
+
+/* remove an incomplete UTF-8 sequence from the end of s (left behind by a
+   byte-counting strncat/strncpy); returns the new length */
+size_t
+nhl10n_utf8_trim_partial(char *s)
+{
+    size_t len, i, need;
+    unsigned char c;
+
+    if (!s)
+        return 0;
+    len = strlen(s);
+    i = len;
+    while (i > 0 && len - i < 4 && NHL_IS_CONT(s[i - 1]))
+        i--;
+    if (i == 0)
+        return len;
+    c = (unsigned char) s[i - 1];
+    need = (c >= 0xF0) ? 4 : (c >= 0xE0) ? 3 : (c >= 0xC0) ? 2 : 1;
+    if (c >= 0xC0 && (len - (i - 1)) < need) {
+        s[i - 1] = '\0';
+        return i - 1;
+    }
+    return len;
+}
+
+/* Shorten src (srclen bytes, srclen >= dstsz) into dst (dstsz bytes incl.
+   NUL) as "head...tail", keeping about tailbytes bytes of the end; both
+   cuts are on code point boundaries.  dst may be the same as src. */
+void
+nhl10n_utf8_ellipsize(char *dst, size_t dstsz, const char *src,
+                      size_t srclen, size_t tailbytes)
+{
+    size_t t, tl, h, limit;
+
+    if (!dst || dstsz < 8 || !src)
+        return;
+    if (srclen < dstsz) {
+        if (dst != src)
+            (void) memmove(dst, src, srclen);
+        dst[srclen] = '\0';
+        return;
+    }
+    if (tailbytes > dstsz / 2)
+        tailbytes = dstsz / 2;
+    t = srclen - tailbytes;
+    while (t < srclen && NHL_IS_CONT(src[t]))
+        t++;
+    tl = srclen - t;
+    limit = dstsz - 1 - 3 - tl;
+    h = nhl10n_utf8_floor(src, limit);
+    (void) memmove(dst + h + 3, src + t, tl); /* tail first: t > h + 3 */
+    if (dst != src)
+        (void) memmove(dst, src, h);
+    dst[h] = dst[h + 1] = dst[h + 2] = '.';
+    dst[h + 3 + tl] = '\0';
+}
+
+/* override the language tag reported by nhl10n_lang() (unit tests, and
+   ports that load a catalog themselves with nhl10n_load_file()) */
+void
+nhl10n_set_lang(const char *lang)
+{
+    if (!lang_ok(lang))
+        return;
+    (void) strncpy(cat.lang, lang, sizeof cat.lang - 1);
+    cat.lang[sizeof cat.lang - 1] = '\0';
+}
+
+/* languages written right to left */
+int
+nhl10n_lang_is_rtl(const char *lang)
+{
+    static const char *const rtl[] = { "fa", "ar", "he", "ur", "ps",
+                                       "ckb", "yi", "dv", "sd", 0 };
+    int i;
+    size_t n;
+
+    if (!lang)
+        return 0;
+    for (i = 0; rtl[i]; i++) {
+        n = strlen(rtl[i]);
+        if (!strncmp(lang, rtl[i], n)
+            && (lang[n] == '\0' || lang[n] == '_' || lang[n] == '-'))
+            return 1;
+    }
+    return 0;
+}
+
+/* is the active (loaded) user interface language right-to-left? */
+int
+nhl10n_rtl(void)
+{
+    return nhl10n_lang_is_rtl(nhl10n_lang());
+}
+
+/* Copy s into buf wrapped in a directional isolate when the interface
+   is right-to-left: kind NHL_ISO_LTR uses LRI (U+2066) for tokens that
+   are always left-to-right (keys, commands, paths, coordinates, numbers
+   with units), NHL_ISO_AUTO uses FSI (U+2068) for text of unknown
+   direction (player-supplied names).  Both end with PDI (U+2069).  In a
+   left-to-right interface s is copied unchanged.  Never truncates in the
+   middle of a code point; returns buf. */
+char *
+nhl10n_isolate(char *buf, size_t bufsz, const char *s, int kind)
+{
+    static const char lri[] = "\xE2\x81\xA6", fsi[] = "\xE2\x81\xA8",
+                      pdi[] = "\xE2\x81\xA9";
+    size_t n, room;
+
+    if (!buf || !bufsz)
+        return buf;
+    buf[0] = '\0';
+    if (!s)
+        return buf;
+    if (!nhl10n_rtl() || bufsz < 7 + 1) {
+        (void) strncpy(buf, s, bufsz - 1);
+        buf[bufsz - 1] = '\0';
+        (void) nhl10n_utf8_trim_partial(buf);
+        return buf;
+    }
+    room = bufsz - 1 - 6;
+    n = strlen(s);
+    if (n > room)
+        n = nhl10n_utf8_floor(s, room);
+    (void) memcpy(buf, (kind == NHL_ISO_AUTO) ? fsi : lri, 3);
+    (void) memcpy(buf + 3, s, n);
+    (void) memcpy(buf + 3 + n, pdi, 3);
+    buf[3 + n + 3] = '\0';
+    return buf;
+}
+
 #else /* !NH_L10N */
 
 /* ISO C forbids an empty translation unit */

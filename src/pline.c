@@ -220,6 +220,10 @@ vpline(const char *line, va_list the_args)
         /* too long but modestly so; allow but truncate, preserving final
            3 chars: "___ extremely long text" -> "___ extremely l...ext"
            (this may be suboptimal if overflow is less than 3) */
+#ifdef NH_L10N
+        /* NetHack-FA: same, but both cuts on UTF-8 code point boundaries */
+        nhl10n_utf8_ellipsize(pbuf, BUFSZ, line, (size_t) ln, 3);
+#else
         if (line != pbuf) /* no '%' was present or format was just "%s" */
             (void) strncpy(pbuf, line, BUFSZ - 1); /* caveat: unterminated */
         pbuf[BUFSZ - 1 - 6] = pbuf[BUFSZ - 1 - 5] = pbuf[BUFSZ - 1 - 4] = '.';
@@ -228,6 +232,7 @@ vpline(const char *line, va_list the_args)
         pbuf[BUFSZ - 1 - 2] = line[ln - 2];
         pbuf[BUFSZ - 1 - 1] = line[ln - 1];
         pbuf[BUFSZ - 1] = '\0';
+#endif
         line = pbuf;
     }
     msgtyp = MSGTYP_NORMAL;

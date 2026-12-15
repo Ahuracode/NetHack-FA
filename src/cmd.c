@@ -5492,8 +5492,13 @@ yn_function(
     if (strlen(query) >= QBUFSZ) {
         /* caller shouldn't have passed anything this long */
         paniclog("Query truncated: ", query);
+#ifdef NH_L10N
+        /* NetHack-FA: cut on a UTF-8 code point boundary */
+        nhl10n_utf8_ellipsize(qbuf, QBUFSZ, query, strlen(query), 0);
+#else
         (void) strncpy(qbuf, query, QBUFSZ - 1 - 3);
         Strcpy(&qbuf[QBUFSZ - 1 - 3], "...");
+#endif
         query = qbuf;
     }
 
@@ -5621,7 +5626,12 @@ paranoid_ynq(
             k = (int) (strlen(promptprefix) + 1 + strlen(responsetype));
             if ((int) strlen(pbuf) + k > QBUFSZ - 1) {
                 /* chop off some at the end */
+#ifdef NH_L10N
+                Strcpy(pbuf + nhl10n_utf8_floor(pbuf, (QBUFSZ - 1) - k - 4),
+                       "...?"); /* NetHack-FA: UTF-8 boundary */
+#else
                 Strcpy(pbuf + (QBUFSZ - 1) - k - 4, "...?"); /* -4: "...?" */
+#endif
             }
 
             Snprintf(qbuf, sizeof qbuf, "%s%s %s", promptprefix, pbuf,

@@ -44,6 +44,20 @@ extern void nhl10n_stats(long *loaded, long *rejected_utf8,
 extern int nhl10n_formats_compatible(const char *orig, const char *trans);
 extern int nhl10n_utf8_valid(const char *s, unsigned long len);
 
+/* UTF-8 / right-to-left helpers (see nhl10n.c) */
+#define NHL_ISO_LTR 0  /* LRI ... PDI: keys, commands, paths, coords */
+#define NHL_ISO_AUTO 1 /* FSI ... PDI: text of unknown direction */
+extern size_t nhl10n_utf8_floor(const char *s, size_t n);
+extern size_t nhl10n_utf8_truncate(char *s, size_t maxbytes);
+extern size_t nhl10n_utf8_trim_partial(char *s);
+extern void nhl10n_utf8_ellipsize(char *dst, size_t dstsz, const char *src,
+                                  size_t srclen, size_t tailbytes);
+extern int nhl10n_lang_is_rtl(const char *lang);
+extern int nhl10n_rtl(void);
+extern void nhl10n_set_lang(const char *lang);
+extern char *nhl10n_isolate(char *buf, size_t bufsz, const char *s,
+                            int kind);
+
 #define NHL_(s) nhl10n_gettext(s)
 #define NHL_P(ctx, s) nhl10n_pgettext((ctx), (s))
 #define NHL_FMT(s) nhl10n_fmt(s)

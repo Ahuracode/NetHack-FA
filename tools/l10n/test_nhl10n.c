@@ -83,6 +83,54 @@ main(int argc, char **argv)
     nhl10n_stats(&loaded, &bad_utf8, &bad_fmt);
     CHECK(bad_fmt == 1 && bad_utf8 == 1, "rejection counters");
 
+    /* UTF-8 cutting helpers: "سلام" is 4 x 2 bytes */
+    {
+        char t[64];
+        const char *fa = "\xD8\xB3\xD9\x84\xD8\xA7\xD9\x85"; /* سلام */
+
+        CHECK(nhl10n_utf8_floor(fa, 3) == 2, "floor inside a sequence");
+        CHECK(nhl10n_utf8_floor(fa, 4) == 4, "floor on a boundary");
+        strcpy(t, fa);
+        CHECK(nhl10n_utf8_truncate(t, 5) == 4 && strlen(t) == 4,
+              "truncate backs up to a lead byte");
+        strcpy(t, "ab\xD8\xB3\xD9");
+        CHECK(nhl10n_utf8_trim_partial(t) == 4 && !strcmp(t, "ab\xD8\xB3"),
+              "trim dangling lead byte");
+        strcpy(t, "ab\xE2\x81");
+        CHECK(nhl10n_utf8_trim_partial(t) == 2, "trim partial 3-byte seq");
+        strcpy(t, fa);
+        CHECK(nhl10n_utf8_trim_partial(t) == 8, "complete text untouched");
+        {
+            char big[100], out[16];
+            int k;
+
+            for (k = 0; k < 40; k++)
+                memcpy(big + 2 * k, "\xD9\x85", 2); /* 40 x م */
+            big[80] = '\0';
+            nhl10n_utf8_ellipsize(out, sizeof out, big, 80, 3);
+            CHECK(nhl10n_utf8_valid(out, strlen(out))
+                      && strlen(out) <= 15 && strstr(out, "..."),
+                  "ellipsize keeps valid UTF-8");
+            nhl10n_utf8_ellipsize(big, 16, big, 80, 3);
+            CHECK(nhl10n_utf8_valid(big, strlen(big)) && strlen(big) <= 15,
+                  "ellipsize in place");
+        }
+        CHECK(nhl10n_lang_is_rtl("fa") && nhl10n_lang_is_rtl("fa_IR")
+                  && !nhl10n_lang_is_rtl("fr") && !nhl10n_lang_is_rtl("en"),
+              "rtl language table");
+        nhl10n_isolate(t, sizeof t, "?", NHL_ISO_LTR);
+        CHECK(!strcmp(t, "?"), "no isolate in an LTR interface");
+        nhl10n_set_lang("fa");
+        CHECK(nhl10n_rtl(), "fa interface is rtl");
+        nhl10n_isolate(t, sizeof t, "[ynq]", NHL_ISO_LTR);
+        CHECK(!strcmp(t, "\xE2\x81\xA6[ynq]\xE2\x81\xA9"), "LRI..PDI");
+        nhl10n_isolate(t, sizeof t, "Ali", NHL_ISO_AUTO);
+        CHECK(!strcmp(t, "\xE2\x81\xA8" "Ali\xE2\x81\xA9"), "FSI..PDI");
+        nhl10n_isolate(t, 12, fa, NHL_ISO_LTR);
+        CHECK(nhl10n_utf8_valid(t, strlen(t)) && strlen(t) <= 11,
+              "isolate truncates on a boundary");
+    }
+
     nhl10n_unload();
     CHECK(!strcmp(nhl10n_gettext("Hello"), "Hello"), "identity after unload");
     CHECK(nhl10n_load_file("/nonexistent/file.mo") < 0, "missing file");
