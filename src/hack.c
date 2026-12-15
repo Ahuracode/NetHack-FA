@@ -398,8 +398,7 @@ moverock_core(coordxy sx, coordxy sy)
                 sokoban_guilt();
                 res = 0; /* move to <sx,sy> */
             } else if (could_move_onto_boulder(sx, sy)) {
-                You("squeeze yourself %s the boulder.",
-                    Flying ? "over" : "against");
+                You(Flying ? "squeeze yourself over the boulder." : "squeeze yourself against the boulder.");
                 sokoban_guilt();
                 res = 0; /* move to <sx,sy> */
             } else {
@@ -1673,8 +1672,7 @@ trapmove(
                 pline("%s finally %s free.", upstart(steedname),
                       !anchored ? "lurches" : "wrenches the ball");
             else
-                You("finally %s free.",
-                    !anchored ? "wriggle" : "wrench the ball");
+                You(!anchored ? "finally wriggle free." : "finally wrench the ball free.");
             if (anchored)
                 buried_ball_to_punishment();
         }
@@ -2075,13 +2073,12 @@ domove_fight_web(coordxy x, coordxy y)
                            /* for weaponless, 'roll' was adjusted above */
                            + (uwep ? uwep->spe + wskill_minus_2 : 0))) {
             /* TODO: add failures, maybe make an occupation? */
-            You("%s ineffectually at some of the strands.",
-                uwep ? "hack" : "thrash");
+            You(uwep ? "hack ineffectually at some of the strands." : "thrash ineffectually at some of the strands.");
             return TRUE;
 
         /* hit has succeeded */
         } else {
-            You("%s through the web.", uwep ? "cut" : "punch");
+            You(uwep ? "cut through the web." : "punch through the web.");
             /* doesn't break "never hit with a wielded weapon" conduct */
             use_skill(wtype, 1);
         }
@@ -3675,9 +3672,8 @@ check_special_room(boolean newlev)
                   Blind ? "humid" : "muddy");
             break;
         case COURT:
-            You("enter an opulent%s room!",
-                /* the throne room in Sam quest home level lacks a throne */
-                !furniture_present(THRONE, roomno) ? "" : " throne");
+            You(/* the throne room in Sam quest home level lacks a throne */
+                !furniture_present(THRONE, roomno) ? "enter an opulent room!" : "enter an opulent throne room!");
             break;
         case LEPREHALL:
             You("enter a leprechaun hall!");
@@ -3796,8 +3792,7 @@ pickup_checks(void)
                 You("pick up %s tongue.", s_suffix(mon_nam(u.ustuck)));
                 pline("But it's kind of slimy, so you drop it.");
             } else
-                You("don't %s anything in here to pick up.",
-                    Blind ? "feel" : "see");
+                You(Blind ? "don't feel anything in here to pick up." : "don't see anything in here to pick up.");
             return 1;
         } else {
             return -2; /* loot the monster inventory */
@@ -3828,7 +3823,7 @@ pickup_checks(void)
         struct rm *lev = &levl[u.ux][u.uy];
 
         if (IS_THRONE(lev->typ))
-            pline("It must weigh%s a ton!", lev->looted ? " almost" : "");
+            pline(lev->looted ? "It must weigh almost a ton!" : "It must weigh a ton!");
         else if (IS_SINK(lev->typ))
             pline_The("plumbing connects it to the floor.");
         else if (IS_GRAVE(lev->typ))

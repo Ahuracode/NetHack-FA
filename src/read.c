@@ -628,8 +628,7 @@ doread(void)
             if (Hallucination)
                 pline("Being so trippy, you screw up...");
             else
-                pline("Being confused, you %s the magic words...",
-                      silently ? "misunderstand" : "mispronounce");
+                pline(silently ? "Being confused, you misunderstand the magic words..." : "Being confused, you mispronounce the magic words...");
         }
     }
     if (!seffects(scroll)) {
@@ -1707,8 +1706,7 @@ seffect_taming(struct obj **sobjp)
             }
     }
     if (!results) {
-        pline("Nothing interesting %s.",
-              !candidates ? "happens" : "seems to happen");
+        pline(!candidates ? "Nothing interesting happens." : "Nothing interesting seems to happen.");
     } else {
         pline_The("neighborhood %s %sfriendlier.",
                   vis_results ? "is" : "seems",
@@ -2093,8 +2091,7 @@ seffect_identify(struct obj **sobjp)
     } else {
         /* spell cast with inventory empty or scroll read when it's
            the only item leaving empty inventory after being used up */
-        pline("You're not carrying anything%s to be identified.",
-              (is_scroll) ? " else" : "");
+        pline((is_scroll) ? "You're not carrying anything else to be identified." : "You're not carrying anything to be identified.");
     }
 }
 
@@ -2163,16 +2160,13 @@ seffect_mail(struct obj **sobjp)
     switch (sobj->spe) {
     case 2:
         /* "stamped scroll" created via magic marker--without a stamp */
-        pline("This scroll is marked \"%s\".",
-              odd ? "Postage Due" : "Return to Sender");
+        pline(odd ? "This scroll is marked \"Postage Due\"." : "This scroll is marked \"Return to Sender\".");
         break;
     case 1:
         /* scroll of mail obtained from bones file or from wishing;
            note to the puzzled: the game Larn actually sends you junk
            mail if you win! */
-        pline("This seems to be %s.",
-              odd ? "a chain letter threatening your luck"
-              : "junk mail addressed to the finder of the Eye of Larn");
+        pline(odd ? "This seems to be a chain letter threatening your luck." : "This seems to be junk mail addressed to the finder of the Eye of Larn.");
         break;
     default:
 #ifdef MAIL
@@ -2562,7 +2556,7 @@ litroom(
                 pline("%s glistens.", Monnam(u.ustuck));
         } else if (!Blind && (!Is_rogue_level(&u.uz)
                               || levl[u.ux][u.uy].typ != CORR)) {
-            pline("A lit field %ssurrounds you!", no_op ? "briefly " : "");
+            pline(no_op ? "A lit field briefly surrounds you!" : "A lit field surrounds you!");
         }
     }
 
@@ -2716,8 +2710,7 @@ do_class_genocide(void)
                 pline("Eliminated %d monster%s.", gonecnt, plur(gonecnt));
                 return;
             } else
-                pline("That %s does not represent any monster.",
-                      strlen(buf) == 1 ? "symbol" : "response");
+                pline(strlen(buf) == 1 ? "That symbol does not represent any monster." : "That response does not represent any monster.");
             continue;
         }
 
@@ -2889,8 +2882,7 @@ do_genocide(
 
             mndx = name_to_mon(buf, (int *) 0);
             if (mndx == NON_PM || (svm.mvitals[mndx].mvflags & G_GENOD)) {
-                pline("Such creatures %s exist in this world.",
-                      (mndx == NON_PM) ? "do not" : "no longer");
+                pline((mndx == NON_PM) ? "Such creatures do not exist in this world." : "Such creatures no longer exist in this world.");
                 continue;
             }
             ptr = &mons[mndx];
@@ -3083,8 +3075,7 @@ do_stinking_cloud(struct obj *sobj, boolean mention_stinking)
 {
     coord cc;
 
-    pline("Where do you want to center the %scloud?",
-          mention_stinking ? "stinking " : "");
+    pline(mention_stinking ? "Where do you want to center the stinking cloud?" : "Where do you want to center the cloud?");
     cc.x = u.ux;
     cc.y = u.uy;
     getpos_sethilite(display_stinking_cloud_positions, can_center_cloud);
@@ -3095,9 +3086,7 @@ do_stinking_cloud(struct obj *sobj, boolean mention_stinking)
         if (Hallucination)
             pline("Ugh... someone cut the cheese.");
         else
-            pline("%s a whiff of rotten eggs.",
-                  sobj->oclass == SCROLL_CLASS ? "The scroll crumbles with"
-                                               : "You smell");
+            pline(sobj->oclass == SCROLL_CLASS ? "The scroll crumbles with a whiff of rotten eggs." : "You smell a whiff of rotten eggs.");
         return;
     }
     (void) create_gas_cloud(cc.x, cc.y, 15 + 10 * bcsign(sobj),

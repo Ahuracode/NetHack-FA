@@ -585,8 +585,7 @@ doextlist(void)
         add_menu_str(menuwin, "Extended Commands List");
         add_menu_str(menuwin, "");
 
-        Sprintf(buf, "Switch to %s commands that don't autocomplete",
-                menumode ? "including" : "excluding");
+        Sprintf(buf,menumode ? "Switch to including commands that don't autocomplete" : "Switch to excluding commands that don't autocomplete");
         any.a_int = 1;
         add_menu(menuwin, &nul_glyphinfo, &any, 'a', 0, ATR_NONE, clr, buf,
                  MENU_ITEMFLAGS_NONE);
@@ -1300,8 +1299,7 @@ lookaround_known_room(coordxy x, coordxy y)
             an(selection_size_description(sel, qbuf)),
             rmno >= 0 ? "room" : "area");
     } else {
-        You("can't guess the size of %s area.",
-            u_at(x, y) ? "this" : "that");
+        You(u_at(x, y) ? "can't guess the size of this area." : "can't guess the size of that area.");
     }
     selection_free(sel, TRUE);
 }
@@ -4457,13 +4455,11 @@ there_cmd_menu_self(winid win, coordxy x, coordxy y, int *act UNUSED)
         mcmd_addmenu(win, MCMD_OFFER, "Sacrifice something on the altar"), ++K;
 
     if (stway && stway->up) {
-        Sprintf(buf, "Go up the %s",
-                stway->isladder ? "ladder" : "stairs");
+        Sprintf(buf,stway->isladder ? "Go up the ladder" : "Go up the stairs");
         mcmd_addmenu(win, MCMD_UP, buf), ++K;
     }
     if (stway && !stway->up) {
-        Sprintf(buf, "Go down the %s",
-                stway->isladder ? "ladder" : "stairs");
+        Sprintf(buf,stway->isladder ? "Go down the ladder" : "Go down the stairs");
         mcmd_addmenu(win, MCMD_DOWN, buf), ++K;
     }
     if (u.usteed) { /* another movement choice */
@@ -4548,8 +4544,7 @@ there_cmd_menu_next2u(
             key_or_pick = (carrying(SKELETON_KEY) || carrying(LOCK_PICK));
             card = (carrying(CREDIT_CARD) != 0);
             if (key_or_pick || card) {
-                Sprintf(buf, "%sunlock the door",
-                        key_or_pick ? "lock or " : "");
+                Sprintf(buf,key_or_pick ? "lock or unlock the door" : "unlock the door");
                 mcmd_addmenu(win, MCMD_LOCK_DOOR, upstart(buf)), ++K;
             }
             /* unfortunately there's no tknown flag for doors (or chests)

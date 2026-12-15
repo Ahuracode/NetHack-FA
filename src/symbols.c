@@ -957,8 +957,7 @@ do_symset(boolean rogueflag)
                 big_desc = thissize;
         }
         if (!setcount) {
-            There("are no appropriate %s symbol sets available.",
-                  rogueflag ? "rogue level" : "primary");
+            There(rogueflag ? "are no appropriate rogue level symbol sets available." : "are no appropriate primary symbol sets available.");
             return TRUE;
         }
 
@@ -1000,8 +999,7 @@ do_symset(boolean rogueflag)
                                                 : MENU_ITEMFLAGS_NONE);
             }
         }
-        Sprintf(buf, "Select %ssymbol set:",
-                rogueflag ? "rogue level " : "");
+        Sprintf(buf,rogueflag ? "Select rogue level symbol set:" : "Select symbol set:");
         end_menu(tmpwin, buf);
         n = select_menu(tmpwin, PICK_ONE, &symset_pick);
         if (n > 0) {

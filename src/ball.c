@@ -239,9 +239,7 @@ lift_covet_and_placebc(int pin)
 #if (NH_DEVEL_STATUS != NH_STATUS_RELEASED)
         char panicbuf[BUFSZ];
 
-        Sprintf(panicbuf, "lift_covet_and_placebc denied, %s",
-                (pin != bcrestriction) ? "pin mismatch"
-                                       : "restriction in effect");
+        Sprintf(panicbuf,(pin != bcrestriction) ? "lift_covet_and_placebc denied, pin mismatch" : "lift_covet_and_placebc denied, restriction in effect");
         paniclog("placebc", panicbuf);
 #endif
         return;
@@ -774,8 +772,7 @@ drag_ball(coordxy x, coordxy y, int *bc_control,
  drag:
 
     if (near_capacity() > SLT_ENCUMBER && dist2(x, y, u.ux, u.uy) <= 2) {
-        You("cannot %sdrag the heavy iron ball.",
-            gi.invent ? "carry all that and also " : "");
+        You(gi.invent ? "cannot carry all that and also drag the heavy iron ball." : "cannot drag the heavy iron ball.");
         nomul(0);
         return FALSE;
     }

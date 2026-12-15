@@ -427,14 +427,13 @@ enlightenment(
     /* reminder to player and/or information for dumplog */
     if ((mode & BASICENLIGHTENMENT) != 0 && (wizard || discover || final)) {
         if (wizard || discover) {
-            Sprintf(buf, "running in %s mode", wizard ? "debug" : "explore");
+            Sprintf(buf,wizard ? "running in debug mode" : "running in explore mode");
             you_are(buf, "");
         }
 
         if (!flags.bones) {
             /* mention not saving bones iff hero just died */
-            Sprintf(buf, "disabled loading%s of bones levels",
-                    (final == ENL_GAMEOVERDEAD) ? " and storing" : "");
+            Sprintf(buf,(final == ENL_GAMEOVERDEAD) ? "disabled loading and storing of bones levels" : "disabled loading of bones levels");
             you_have_X(buf);
         } else if (!u.uroleplay.numbones) {
             enl_msg(You_, "haven't encountered", "didn't encounter",
@@ -553,7 +552,7 @@ background_enlightenment(int unused_mode UNUSED, int final)
     /* show the rest of this game's pantheon (finishes previous sentence)
        [appending "also Moloch" at the end would allow for straightforward
        trailing "and" on all three aligned entries but looks too verbose] */
-    Sprintf(buf, " who %s opposed by", !final ? "is" : "was");
+    Sprintf(buf,!final ? " who is opposed by" : " who was opposed by");
     if (u.ualign.type != A_LAWFUL)
         Sprintf(eos(buf), " %s (%s) and", align_gname(A_LAWFUL),
                 align_str(A_LAWFUL));
@@ -782,7 +781,7 @@ basics_enlightenment(int mode UNUSED, int final)
         long umoney = money_cnt(gi.invent), hmoney = hidden_gold(final);
 
         if (!umoney) {
-            Sprintf(buf, " Your wallet %s empty", !final ? "is" : "was");
+            Sprintf(buf,!final ? " Your wallet is empty" : " Your wallet was empty");
         } else {
             Sprintf(buf, " Your wallet contain%s %ld %s", !final ? "s" : "ed",
                     umoney, currency(umoney));
@@ -829,7 +828,7 @@ characteristics_enlightenment(int mode, int final)
     char buf[BUFSZ];
 
     enlght_out("");
-    Sprintf(buf, "%sCharacteristics:", !final ? "" : "Final ");
+    Sprintf(buf,!final ? "Characteristics:" : "Final Characteristics:");
     enlght_out(buf);
 
     /* bottom line order */
@@ -1669,8 +1668,7 @@ attributes_enlightenment(
     if (Stealth) {
         you_are("stealthy", from_what(STEALTH));
     } else if (BStealth && (HStealth || EStealth)) {
-        Sprintf(buf, " stealthy%s",
-                (BStealth == FROMOUTSIDE) ? " if not mounted" : "");
+        Sprintf(buf,(BStealth == FROMOUTSIDE) ? " stealthy if not mounted" : " stealthy");
         enl_msg(You_, "would be", "would have been", buf, "");
     }
     if (Aggravate_monster)
@@ -1822,8 +1820,7 @@ attributes_enlightenment(
 
         *cast_adj = '\0';
         if (suit) /* omit "wearing" to shorten the text */
-            Sprintf(cast_adj, " impaired by metallic armor%s",
-                    robe ? ", mitigated by your robe" : "");
+            Sprintf(cast_adj,robe ? " impaired by metallic armor, mitigated by your robe" : " impaired by metallic armor");
         else if (robe)
             Strcpy(cast_adj, " enhanced by wearing a robe");
 
@@ -1946,7 +1943,7 @@ attributes_enlightenment(
             Sprintf(buf, "%s%ssafely pray%s", can_pray(FALSE) ? "" : "not ",
                     final ? "have " : "", final ? "ed" : "");
 #else
-            Sprintf(buf, "%ssafely pray", can_pray(FALSE) ? "" : "not ");
+            Sprintf(buf,can_pray(FALSE) ? "safely pray" : "not safely pray");
 #endif
             if (wizard)
                 Sprintf(eos(buf), " (%d)", u.ublesscnt);
@@ -2057,8 +2054,7 @@ youhiding(boolean via_enlghtmt, /* enlightenment line vs topl message */
             if (u.utrap && u.utraptype == TT_PIT) {
                 struct trap *t = t_at(u.ux, u.uy);
 
-                Sprintf(bp, " in a %spit",
-                        (t && t->ttyp == SPIKED_PIT) ? "spiked " : "");
+                Sprintf(bp,(t && t->ttyp == SPIKED_PIT) ? " in a spiked pit" : " in a pit");
             } else
                 Sprintf(bp, " on the %s", surface(u.ux, u.uy));
         }
@@ -2567,7 +2563,7 @@ show_gamelog(int final)
     int eventcnt = 0;
 
     win = create_nhwindow(NHW_TEXT);
-    Sprintf(buf, "%s events:", final ? "Major" : "Logged");
+    Sprintf(buf,final ? "Major events:" : "Logged events:");
     putstr(win, 0, buf);
     for (llmsg = gg.gamelog; llmsg; llmsg = llmsg->next) {
         if (final && !majorevent(llmsg))
@@ -2746,9 +2742,7 @@ set_vanq_order(boolean for_vanq)
                  (i == flags.vanq_sortmode) ? MENU_ITEMFLAGS_SELECTED
                                             : MENU_ITEMFLAGS_NONE);
     }
-    Sprintf(buf, "Sort order for %s",
-            for_vanq ? "vanquished monster counts (also genocided types)"
-                     : "genocided monster types (also vanquished counts)");
+    Sprintf(buf,for_vanq ? "Sort order for vanquished monster counts (also genocided types)" : "Sort order for genocided monster types (also vanquished counts)");
     end_menu(tmpwin, buf);
 
     n = select_menu(tmpwin, PICK_ONE, &selected);
@@ -3122,7 +3116,7 @@ list_genocided(char defquery, boolean ask)
     } else if (!program_state.gameover) {
         /* #genocided rather than final disclosure, so pline() is ok and
            extinction has been ignored */
-        pline("No creatures have been genocided%s.", genoing ? " yet" : "");
+        pline(genoing ? "No creatures have been genocided yet." : "No creatures have been genocided.");
 #ifdef DUMPLOG
     } else if (dumping) { /* 'gameover' is True if we make it here */
         putstr(0, 0, "No species were genocided or became extinct.");

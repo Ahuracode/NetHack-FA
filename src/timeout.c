@@ -252,7 +252,7 @@ vomiting_dialogue(void)
                [vomit() issues its own message for the cantvomit() case
                and for the FAINTING-or-worse case where stomach is empty] */
             if (u.uhs < FAINTING)
-                You("%s!", !Hallucination ? "vomit" : "hurl chunks");
+                You(!Hallucination ? "vomit!" : "hurl chunks!");
         }
         vomit();
         break;
@@ -724,8 +724,7 @@ nh_timeout(void)
                 break;
             case FAST:
                 if (!Very_fast)
-                    You_feel("yourself slow down%s.",
-                             Fast ? " a bit" : "");
+                    You_feel(Fast ? "yourself slow down a bit." : "yourself slow down.");
                 break;
             case CONFUSION:
                 /* So make_confused works properly */
@@ -876,15 +875,13 @@ nh_timeout(void)
                     if (stuck_in_wall())
                         You_feel("hemmed in again.");
                     else
-                        pline("You're back to your %s self again.",
-                              !Upolyd ? "normal" : "unusual");
+                        pline(!Upolyd ? "You're back to your normal self again." : "You're back to your unusual self again.");
                 }
                 break;
             case MAGICAL_BREATHING:
                 if (!Breathless) {
                     if (region_danger())
-                        You("cough%s",
-                            Poison_resistance ? "." : " and spit blood!");
+                        You(Poison_resistance ? "cough." : "cough and spit blood!");
                 }
                 break;
             case STRANGLED:
@@ -1305,8 +1302,7 @@ slip_or_trip(void)
                     Hallucination ? "elbow" : makeplural(body_part(FOOT)));
                 break;
             case 2:
-                You("slip %s.",
-                    Hallucination ? "on a banana peel" : "and nearly fall");
+                You(Hallucination ? "slip on a banana peel." : "slip and nearly fall.");
                 break;
             case 3:
                 You("flounder.");
@@ -1597,8 +1593,7 @@ burn_object(anything *arg, long timeout)
                               many ? "s die" : " dies");
                         break;
                     case OBJ_FLOOR:
-                        You_see("a candelabrum's flame%s die.",
-                                many ? "s" : "");
+                        You_see(many ? "a candelabrum's flames die." : "a candelabrum's flame die.");
                         break;
                     }
                 } else {

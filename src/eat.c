@@ -871,8 +871,7 @@ fix_petrification(void)
     char buf[BUFSZ];
 
     if (Hallucination)
-        Sprintf(buf, "What a pity--you just ruined a future piece of %sart!",
-                ACURR(A_CHA) > 15 ? "fine " : "");
+        Sprintf(buf,ACURR(A_CHA) > 15 ? "What a pity--you just ruined a future piece of fine art!" : "What a pity--you just ruined a future piece of art!");
     else
         Strcpy(buf, "You feel limber!");
     make_stoned(0L, buf, 0, (char *) 0);
@@ -1084,15 +1083,13 @@ givit(int type, struct permonst *ptr)
     case ACID_RES:
         debugpline0("Giving timed acid resistance");
         if (!Acid_resistance)
-            You_feel("%s.", Hallucination ? "secure from flashbacks"
-                            : "less concerned about being harmed by acid");
+            You_feel(Hallucination ? "secure from flashbacks." : "less concerned about being harmed by acid.");
         incr_itimeout(&HAcid_resistance, d(3, 6));
         break;
     case STONE_RES:
         debugpline0("Giving timed stoning resistance");
         if (!Stone_resistance)
-            You_feel("%s.", Hallucination ? "unusually limber"
-                            : "less concerned about becoming petrified");
+            You_feel(Hallucination ? "unusually limber." : "less concerned about becoming petrified.");
         incr_itimeout(&HStone_resistance, d(3, 6));
         break;
     default:
@@ -1258,9 +1255,7 @@ cpostfx(int pm)
                 lesshungry(200 + (metallivorous(gy.youmonst.data) ? 5 : 0));
             }
 
-            You("%s.", (pm == PM_GENETIC_ENGINEER)
-                          ? "undergo a freakish metamorphosis"
-                          : "feel a change coming over you");
+            You((pm == PM_GENETIC_ENGINEER) ? "undergo a freakish metamorphosis." : "feel a change coming over you.");
             polyself(POLY_NOFLAGS);
         }
         break;
@@ -1558,9 +1553,7 @@ consume_tin(const char *mesg)
         mnum = tin->corpsenm;
         if (mnum == NON_PM) {
             if (Hallucination)
-                pline("It's full of %s.",
-                      rn2(2) ? "air elemental souffle"
-                             : "dehydrated water");
+                pline(rn2(2) ? "It's full of air elemental souffle." : "It's full of dehydrated water.");
             else
                 pline("It turns out to be empty.");
             observe_object(tin);
@@ -1949,7 +1942,7 @@ eatcorpse(struct obj *otmp)
     /* now any corpse left too long will make you mildly ill */
     } else if ((rotted > 5L || (rotted > 3L && rn2(5))) && !Sick_resistance) {
         tp++;
-        You_feel("%ssick.", (Sick) ? "very " : "");
+        You_feel((Sick) ? "very sick." : "sick.");
         losehp(rnd(8), !glob ? "cadaver" : "rotted glob", KILLED_BY_AN);
     }
 
@@ -2130,8 +2123,7 @@ fprefx(struct obj *otmp)
     case FOOD_RATION: /* nutrition 800 */
         /* 200+800 remains below 1000+1, the satiation threshold */
         if (u.uhunger <= 200)
-            pline("%s!", Hallucination ? "Oh wow, like, superior, man"
-                                       : "This food really hits the spot");
+            pline(Hallucination ? "Oh wow, like, superior, man!" : "This food really hits the spot!");
 
         /* 700-1+800 remains below 1500, the choking threshold which
            triggers "you're having a hard time getting it down" feedback */
@@ -2268,8 +2260,7 @@ bounded_increase(int old, int inc, int typ)
 staticfn void
 accessory_has_effect(struct obj *otmp)
 {
-    pline("Magic spreads through your body as you digest the %s.",
-          (otmp->oclass == RING_CLASS) ? "ring" : "amulet");
+    pline((otmp->oclass == RING_CLASS) ? "Magic spreads through your body as you digest the ring." : "Magic spreads through your body as you digest the amulet.");
 }
 
 staticfn void
@@ -2314,8 +2305,7 @@ eataccessory(struct obj *otmp)
                 if (!oldprop && !EInvis && !BInvis && !See_invisible
                     && !Blind) {
                     newsym(u.ux, u.uy);
-                    Your("body takes on a %s transparency...",
-                         Hallucination ? "normal" : "strange");
+                    Your(Hallucination ? "body takes on a normal transparency..." : "body takes on a strange transparency...");
                     makeknown(typ);
                 }
                 break;
@@ -2381,8 +2371,7 @@ eataccessory(struct obj *otmp)
             accessory_has_effect(otmp);
             makeknown(typ);
             change_sex();
-            You("are suddenly very %s!",
-                flags.female ? "feminine" : "masculine");
+            You(flags.female ? "are suddenly very feminine!" : "are suddenly very masculine!");
             disp.botl = TRUE;
             break;
         case AMULET_OF_UNCHANGING:
@@ -2954,8 +2943,7 @@ doeat(void)
            "you finish eating" message when done; use different wording
            for resuming with one bite remaining instead of trying to
            determine whether or not "you finish" is going to be given */
-        You("%s your meal.",
-            !one_bite_left ? "resume" : "consume the last bite of");
+        You(!one_bite_left ? "resume your meal." : "consume the last bite of your meal.");
         if (otmp)
             start_eating(otmp, FALSE);
         return ECMD_TIME;
@@ -3620,8 +3608,7 @@ floorfood(
             /* If not already stuck in the trap, perhaps there should
                be a chance to becoming trapped?  Probably not, because
                then the trap would just get eaten on the _next_ turn... */
-            Sprintf(qbuf, "There is a bear trap here (%s); eat it?",
-                    u_in_beartrap ? "holding you" : "armed");
+            Sprintf(qbuf,u_in_beartrap ? "There is a bear trap here (holding you); eat it?" : "There is a bear trap here (armed); eat it?");
             if ((c = yn_function(qbuf, ynqchars, 'n', TRUE)) == 'y') {
                 struct obj *beartrap;
 
@@ -3629,8 +3616,7 @@ floorfood(
                 if (u_in_beartrap)
                     reset_utrap(TRUE);
                 beartrap = mksobj(BEARTRAP, TRUE, FALSE);
-                Sprintf(qbuf,"You only manage to %s the bear trap.",
-                        u_in_beartrap ? "free yourself from" : "disarm");
+                Sprintf(qbuf,u_in_beartrap ? "You only manage to free yourself from the bear trap." : "You only manage to disarm the bear trap.");
                 if (check_capacity(qbuf) && beartrap) {
                     obj_extract_self(beartrap);
                     dropy(beartrap);           /* put it on the floor */

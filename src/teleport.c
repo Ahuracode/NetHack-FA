@@ -543,8 +543,7 @@ teleds(coordxy nux, coordxy nuy, int teleds_flags)
     /* this used to take place sooner, but if a --More-- prompt was issued
        then the old map display was shown instead of the new one */
     if (is_teleport && flags.verbose)
-        You("materialize in %s location!",
-            (nux == u.ux0 && nuy == u.uy0) ? "the same" : "a different");
+        You((nux == u.ux0 && nuy == u.uy0) ? "materialize in the same location!" : "materialize in a different location!");
     /* if terrain type changes, levitation or flying might become blocked
        or unblocked; might issue message, so do this after map+vision has
        been updated for new location instead of right after u_on_newpos() */
@@ -1256,8 +1255,7 @@ level_tele(void)
                 goto random_levtport;
             if (ynq("Go to Nowhere.  Are you sure?") != 'y')
                 return;
-            You("%s in agony as your body begins to warp...",
-                is_silent(gy.youmonst.data) ? "writhe" : "scream");
+            You(is_silent(gy.youmonst.data) ? "writhe in agony as your body begins to warp..." : "scream in agony as your body begins to warp...");
             display_nhwindow(WIN_MESSAGE, FALSE);
             You("cease to exist.");
             if (gi.invent)
@@ -1267,8 +1265,7 @@ level_tele(void)
             Strcpy(svk.killer.name, "committed suicide");
             done(DIED);
             pline("An energized cloud of dust begins to coalesce.");
-            Your("body rematerializes%s.",
-                 gi.invent ? ", and you gather up all your possessions" : "");
+            Your(gi.invent ? "body rematerializes, and you gather up all your possessions." : "body rematerializes.");
             return;
         }
 
@@ -1559,9 +1556,9 @@ level_tele_trap(struct trap *trap, unsigned int trflags)
     level_tele();
 
     if (Hallucination || Teleport_control)
-        You("briefly feel %s.", Hallucination ? "oriented" : "centered");
+        You(Hallucination ? "briefly feel oriented." : "briefly feel centered.");
     else
-        You_feel("%sdisoriented.", Confusion ? "even more " : "");
+        You_feel(Confusion ? "even more disoriented." : "disoriented.");
     /* magic portal traversal causes brief Stun; for level teleport, use
        confusion instead, and only when hero lacks control; do this after
        processing the level teleportation attempt because being confused
@@ -1929,7 +1926,7 @@ control_mon_tele(
                 return TRUE;
         }
     }
-    pline("%s destination.", via_rloc ? "Picking random" : "Using derived");
+    pline(via_rloc ? "Picking random destination." : "Using derived destination.");
     return FALSE;
 }
 

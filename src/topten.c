@@ -728,9 +728,7 @@ topten(int how, time_t when)
                 char pbuf[BUFSZ];
 
                 topten_print("");
-                Sprintf(pbuf,
-             "Since you were in %s mode, the score list will not be checked.",
-                        wizard ? "wizard" : "discover");
+                Sprintf(pbuf,wizard ? "Since you were in wizard mode, the score list will not be checked." : "Since you were in discover mode, the score list will not be checked.");
                 topten_print(pbuf);
             }
         goto showwin;
@@ -1297,8 +1295,7 @@ prscore(int argc, char **argv)
                 (void) outentry(rank, t1, FALSE);
         }
     } else {
-        Sprintf(pbuf, "Cannot find any %sentries for ",
-                current_ver ? "current " : "");
+        Sprintf(pbuf,current_ver ? "Cannot find any current entries for " : "Cannot find any entries for ");
         if (playerct < 1) {
             Strcat(pbuf, "you");
         } else {

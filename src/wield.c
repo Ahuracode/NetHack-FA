@@ -717,7 +717,7 @@ wield_tool(struct obj *obj,
         return FALSE;
     }
     if (cantwield(gy.youmonst.data)) {
-        You_cant("hold %s strongly enough.", more_than_1 ? "them" : "it");
+        You_cant(more_than_1 ? "hold them strongly enough." : "hold it strongly enough.");
         return FALSE;
     }
     /* check shield */

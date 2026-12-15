@@ -2220,8 +2220,7 @@ arti_invoke(struct obj *obj)
             }
             newsym(u.ux, u.uy);
             if (on)
-                Your("body takes on a %s transparency...",
-                     Hallucination ? "normal" : "strange");
+                Your(Hallucination ? "body takes on a normal transparency..." : "body takes on a strange transparency...");
             else
                 Your("body seems to unfade...");
             break;

@@ -305,8 +305,7 @@ rider_corpse_revival(struct obj *obj, boolean remotely)
     if (!obj || obj->otyp != CORPSE || !is_rider(&mons[obj->corpsenm]))
         return FALSE;
 
-    pline("At your %s, the corpse suddenly moves...",
-          remotely ? "attempted acquisition" : "touch");
+    pline(remotely ? "At your attempted acquisition, the corpse suddenly moves..." : "At your touch, the corpse suddenly moves...");
     (void) revive_corpse(obj);
     exercise(A_WIS, FALSE);
     return TRUE;
@@ -819,7 +818,7 @@ pickup(int what) /* should be a long */
         } else if (ct >= 2) {
             int via_menu = 0;
 
-            There("are %s objects here.", (ct <= 10) ? "several" : "many");
+            There((ct <= 10) ? "are several objects here." : "are many objects here.");
             if (!query_classes(oclasses, &selective, &all_of_a_type,
                                "pick up", *objchain_p,
                                (traverse_how & BY_NEXTHERE) ? TRUE : FALSE,
@@ -1148,8 +1147,7 @@ query_objlist(const char *qstr,        /* query string */
 
         any = cg.zeroany;
         if (sorted && n > 1) {
-            Sprintf(buf, "%s Creatures",
-                    digests(u.ustuck->data) ? "Swallowed" : "Engulfed");
+            Sprintf(buf,digests(u.ustuck->data) ? "Swallowed Creatures" : "Engulfed Creatures");
             add_menu_heading(win, buf);
         }
         fake_hero_object = cg.zeroobj;
@@ -1992,8 +1990,7 @@ encumber_msg(void)
                 stagger(gy.youmonst.data, "stagger"));
             break;
         default:
-            You("%s move a handspan with this load!",
-                newcap == 4 ? "can barely" : "can't even");
+            You(newcap == 4 ? "can barely move a handspan with this load!" : "can't even move a handspan with this load!");
             break;
         }
         disp.botl = TRUE;
@@ -2099,8 +2096,7 @@ do_loot_cont(
 
 #if 0
         if (ccount < 2 && (svl.level.objects[cobj->ox][cobj->oy] == cobj))
-            pline("%s locked.",
-                  cobj->lknown ? "It is" : "Hmmm, it turns out to be");
+            pline(cobj->lknown ? "It is locked." : "Hmmm, it turns out to be locked.");
         else
 #endif
         if (cobj->lknown)
@@ -3434,14 +3430,13 @@ in_or_out_menu(
     }
     if (outokay) {
         any.a_int = 4; /* 'b' */
-        Sprintf(buf, "%stake out, then put in", inokay ? "both; " : "");
+        Sprintf(buf,inokay ? "both; take out, then put in" : "take out, then put in");
         add_menu(win, &nul_glyphinfo, &any, menuselector[any.a_int], 0,
                  ATR_NONE, clr, buf, MENU_ITEMFLAGS_NONE);
     }
     if (inokay) {
         any.a_int = 5; /* 'r' */
-        Sprintf(buf, "%sput in, then take out",
-                outokay ? "both reversed; " : "");
+        Sprintf(buf,outokay ? "both reversed; put in, then take out" : "put in, then take out");
         add_menu(win, &nul_glyphinfo, &any, menuselector[any.a_int], 0,
                  ATR_NONE, clr, buf, MENU_ITEMFLAGS_NONE);
         any.a_int = 6; /* 's' */

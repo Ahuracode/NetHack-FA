@@ -18,44 +18,44 @@ msgstr ""
 "X-NetHack-Component: interface\n"
 
 #. getobj() prompt
-#: src/apply.c:1793
+#: src/apply.c:1789
 msgid "rub"
 msgstr ""
 
 #. getpos() prompt
-#: src/apply.c:2063 src/read.c:1900 src/read.c:3091 src/teleport.c:892
+#: src/apply.c:2059 src/read.c:1898 src/read.c:3082 src/teleport.c:891
 msgid "the desired position"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:2626
+#: src/apply.c:2619
 msgid "grease"
 msgstr ""
 
 #. getpos() prompt
-#: src/apply.c:3466 src/apply.c:3758
+#: src/apply.c:3459 src/apply.c:3751
 msgid "the spot to hit"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:3630
+#: src/apply.c:3623
 msgid "rub the royal jelly on"
 msgstr ""
 
 #. add_menu() menu
 #. getpos() prompt
-#: src/apply.c:3793 src/do_name.c:527 src/wizcmds.c:261 src/wizcmds.c:505
-#: src/wizcmds.c:903
+#: src/apply.c:3786 src/do_name.c:526 src/wizcmds.c:261 src/wizcmds.c:504
+#: src/wizcmds.c:902
 msgid "a monster"
 msgstr ""
 
 #. end_menu() menu
-#: src/apply.c:3798
+#: src/apply.c:3791
 msgid "Aim for what?"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:4226
+#: src/apply.c:4219
 msgid "use or apply"
 msgstr ""
 
@@ -66,12 +66,12 @@ msgstr ""
 
 #. getobj() prompt
 #. table
-#: src/artifact.c:1753 src/cmd.c:1745
+#: src/artifact.c:1753 src/cmd.c:1743
 msgid "invoke"
 msgstr ""
 
 #. getobj() prompt
-#: src/artifact.c:1851 src/read.c:1824
+#: src/artifact.c:1851 src/read.c:1822
 msgid "charge"
 msgstr ""
 
@@ -381,7 +381,7 @@ msgid "paralyzed"
 msgstr ""
 
 #. table
-#: src/botl.c:840 src/cmd.c:1834
+#: src/botl.c:840 src/cmd.c:1832
 msgid "ride"
 msgstr ""
 
@@ -401,7 +401,7 @@ msgid "slip"
 msgstr ""
 
 #. table
-#: src/botl.c:844 src/cmd.c:1074
+#: src/botl.c:844 src/cmd.c:1073
 msgid "stone"
 msgstr ""
 
@@ -1002,2211 +1002,2211 @@ msgid "Extended Commands List"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:602
+#: src/cmd.c:601
 msgid "Search extended commands"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:620
+#: src/cmd.c:619
 msgid "Switch to showing debugging commands in separate section"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:621
+#: src/cmd.c:620
 msgid "Switch to showing all alphabetically, including debugging commands"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/cmd.c:689
+#: src/cmd.c:688
 msgid "no matches"
 msgstr ""
 
 #. yn_function() prompt
-#: src/cmd.c:898
+#: src/cmd.c:897
 msgid "Hide [h] or spin a web [s]?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/cmd.c:973
+#: src/cmd.c:972
 msgid "Do you want to enter explore mode?"
 msgstr ""
 
 #. table
-#: src/cmd.c:1074
+#: src/cmd.c:1073
 msgid "vertical wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1074
+#: src/cmd.c:1073
 msgid "horizontal wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1074
+#: src/cmd.c:1073
 msgid "top-left corner wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1075
+#: src/cmd.c:1074
 msgid "top-right corner wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1075
+#: src/cmd.c:1074
 msgid "bottom-left corner wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1076
+#: src/cmd.c:1075
 msgid "bottom-right corner wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1076
+#: src/cmd.c:1075
 msgid "cross wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1076
+#: src/cmd.c:1075
 msgid "tee-up wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1076
+#: src/cmd.c:1075
 msgid "tee-down wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1077
+#: src/cmd.c:1076
 msgid "tee-left wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1077
+#: src/cmd.c:1076
 msgid "tee-right wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1077
+#: src/cmd.c:1076
 msgid "drawbridge wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1077
+#: src/cmd.c:1076
 msgid "tree"
 msgstr ""
 
 #. table
-#: src/cmd.c:1078
+#: src/cmd.c:1077
 msgid "secret door"
 msgstr ""
 
 #. table
-#: src/cmd.c:1078
+#: src/cmd.c:1077
 msgid "secret corridor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1078
+#: src/cmd.c:1077
 msgid "pool"
 msgstr ""
 
 #. table
-#: src/cmd.c:1078
+#: src/cmd.c:1077
 msgid "moat"
 msgstr ""
 
 #. table
-#: src/cmd.c:1078
+#: src/cmd.c:1077
 msgid "water"
 msgstr ""
 
 #. table
-#: src/cmd.c:1079
+#: src/cmd.c:1078
 msgid "drawbridge up"
 msgstr ""
 
 #. table
-#: src/cmd.c:1079
+#: src/cmd.c:1078
 msgid "lava pool"
 msgstr ""
 
 #. table
-#: src/cmd.c:1079
+#: src/cmd.c:1078
 msgid "lava wall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1079
+#: src/cmd.c:1078
 msgid "iron bars"
 msgstr ""
 
 #. table
-#: src/cmd.c:1079
+#: src/cmd.c:1078
 msgid "door"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "corridor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "room"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "stairs"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "ladder"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "fountain"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "throne"
 msgstr ""
 
 #. table
-#: src/cmd.c:1080
+#: src/cmd.c:1079
 msgid "sink"
 msgstr ""
 
 #. table
-#: src/cmd.c:1081
+#: src/cmd.c:1080
 msgid "grave"
 msgstr ""
 
 #. table
-#: src/cmd.c:1081
+#: src/cmd.c:1080
 msgid "altar"
 msgstr ""
 
 #. table
-#: src/cmd.c:1081
+#: src/cmd.c:1080
 msgid "drawbridge down"
 msgstr ""
 
 #. table
-#: src/cmd.c:1081
+#: src/cmd.c:1080
 msgid "cloud"
 msgstr ""
 
 #. table
-#: src/cmd.c:1084
+#: src/cmd.c:1083
 msgid "unreachable/undiggable"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:1127
+#: src/cmd.c:1126
 msgid "known map without monsters, objects, and traps"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:1131
+#: src/cmd.c:1130
 msgid "known map without monsters and objects"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:1135
+#: src/cmd.c:1134
 msgid "known map without monsters"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:1140
+#: src/cmd.c:1139
 msgid "full map without monsters, objects, and traps"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:1145
+#: src/cmd.c:1144
 msgid "internal levl[][].typ codes in base-36"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:1149
+#: src/cmd.c:1148
 msgid "legend of base-36 levl[][].typ codes"
 msgstr ""
 
 #. end_menu() menu
-#: src/cmd.c:1153
+#: src/cmd.c:1152
 msgid "View which?"
 msgstr ""
 
 #. table
-#: src/cmd.c:1669
+#: src/cmd.c:1667
 msgid "enter and perform an extended command"
 msgstr ""
 
 #. table
-#: src/cmd.c:1671
+#: src/cmd.c:1669
 msgid "list all extended commands"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1674 src/invent.c:5001
+#: src/cmd.c:1672 src/invent.c:5002
 msgid "adjust"
 msgstr ""
 
 #. table
-#: src/cmd.c:1674
+#: src/cmd.c:1672
 msgid "adjust inventory letters"
 msgstr ""
 
 #. table
-#: src/cmd.c:1676
+#: src/cmd.c:1674
 msgid "annotate"
 msgstr ""
 
 #. table
-#: src/cmd.c:1676
+#: src/cmd.c:1674
 msgid "name current level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1678
+#: src/cmd.c:1676
 msgid "apply"
 msgstr ""
 
 #. table
-#: src/cmd.c:1678
+#: src/cmd.c:1676
 msgid "apply (use) a tool (pick-axe, key, lamp...)"
 msgstr ""
 
 #. table
-#: src/cmd.c:1680
+#: src/cmd.c:1678
 msgid "attributes"
 msgstr ""
 
 #. table
-#: src/cmd.c:1680
+#: src/cmd.c:1678
 msgid "show your attributes"
 msgstr ""
 
 #. table
-#: src/cmd.c:1682
+#: src/cmd.c:1680
 msgid "autopickup"
 msgstr ""
 
 #. table
-#: src/cmd.c:1682
+#: src/cmd.c:1680
 msgid "toggle the 'autopickup' option on/off"
 msgstr ""
 
 #. table
-#: src/cmd.c:1685
+#: src/cmd.c:1683
 msgid "bugreport"
 msgstr ""
 
 #. table
-#: src/cmd.c:1685
+#: src/cmd.c:1683
 msgid "file a bug report"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1688 src/do_name.c:574
+#: src/cmd.c:1686 src/do_name.c:573
 msgid "call"
 msgstr ""
 
 #. table
-#: src/cmd.c:1688
+#: src/cmd.c:1686
 msgid "name a monster, specific object, or type of object"
 msgstr ""
 
 #. table
-#: src/cmd.c:1690
+#: src/cmd.c:1688
 msgid "cast"
 msgstr ""
 
 #. table
-#: src/cmd.c:1690
+#: src/cmd.c:1688
 msgid "zap (cast) a spell"
 msgstr ""
 
 #. table
-#: src/cmd.c:1692
+#: src/cmd.c:1690
 msgid "chat"
 msgstr ""
 
 #. table
-#: src/cmd.c:1692
+#: src/cmd.c:1690
 msgid "talk to someone"
 msgstr ""
 
 #. table
-#: src/cmd.c:1694
+#: src/cmd.c:1692
 msgid "chronicle"
 msgstr ""
 
 #. table
-#: src/cmd.c:1694
+#: src/cmd.c:1692
 msgid "show journal of major events"
 msgstr ""
 
 #. table
-#: src/cmd.c:1696
+#: src/cmd.c:1694
 msgid "close"
 msgstr ""
 
 #. table
-#: src/cmd.c:1696
+#: src/cmd.c:1694
 msgid "close a door"
 msgstr ""
 
 #. table
-#: src/cmd.c:1698
+#: src/cmd.c:1696
 msgid "conduct"
 msgstr ""
 
 #. table
-#: src/cmd.c:1698
+#: src/cmd.c:1696
 msgid "list voluntary challenges you have maintained"
 msgstr ""
 
 #. table
-#: src/cmd.c:1700
+#: src/cmd.c:1698
 msgid "debugfuzzer"
 msgstr ""
 
 #. table
-#: src/cmd.c:1700
+#: src/cmd.c:1698
 msgid "start the fuzz tester"
 msgstr ""
 
 #. table
-#: src/cmd.c:1702
+#: src/cmd.c:1700
 msgid "dip an object into something"
 msgstr ""
 
 #. table
-#: src/cmd.c:1704 src/cmd.c:4318
+#: src/cmd.c:1702 src/cmd.c:4316
 msgid "down"
 msgstr ""
 
 #. table
-#: src/cmd.c:1704
+#: src/cmd.c:1702
 msgid "go down a staircase"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1709 src/do.c:35
+#: src/cmd.c:1707 src/do.c:35
 msgid "drop"
 msgstr ""
 
 #. table
-#: src/cmd.c:1709
+#: src/cmd.c:1707
 msgid "drop an item"
 msgstr ""
 
 #. table
-#: src/cmd.c:1711
+#: src/cmd.c:1709
 msgid "droptype"
 msgstr ""
 
 #. table
-#: src/cmd.c:1711
+#: src/cmd.c:1709
 msgid "drop specific item types"
 msgstr ""
 
 #. table
-#: src/cmd.c:1713
+#: src/cmd.c:1711
 msgid "eat something"
 msgstr ""
 
 #. table
-#: src/cmd.c:1715
+#: src/cmd.c:1713
 msgid "engrave"
 msgstr ""
 
 #. table
-#: src/cmd.c:1715
+#: src/cmd.c:1713
 msgid "engrave writing on the floor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1717
+#: src/cmd.c:1715
 msgid "enhance"
 msgstr ""
 
 #. table
-#: src/cmd.c:1717
+#: src/cmd.c:1715
 msgid "advance or check weapon and spell skills"
 msgstr ""
 
 #. table
-#: src/cmd.c:1721
+#: src/cmd.c:1719
 msgid "exploremode"
 msgstr ""
 
 #. table
-#: src/cmd.c:1721
+#: src/cmd.c:1719
 msgid "enter explore (discovery) mode"
 msgstr ""
 
 #. table
-#: src/cmd.c:1723
+#: src/cmd.c:1721
 msgid "fight"
 msgstr ""
 
 #. table
-#: src/cmd.c:1723
+#: src/cmd.c:1721
 msgid "prefix: force fight even if you don't see a monster"
 msgstr ""
 
 #. table
-#: src/cmd.c:1725
+#: src/cmd.c:1723
 msgid "fire"
 msgstr ""
 
 #. table
-#: src/cmd.c:1725
+#: src/cmd.c:1723
 msgid "fire ammunition from quiver"
 msgstr ""
 
 #. table
-#: src/cmd.c:1727
+#: src/cmd.c:1725
 msgid "force"
 msgstr ""
 
 #. table
-#: src/cmd.c:1727
+#: src/cmd.c:1725
 msgid "force a lock"
 msgstr ""
 
 #. table
-#: src/cmd.c:1729
+#: src/cmd.c:1727
 msgid "genocided"
 msgstr ""
 
 #. table
-#: src/cmd.c:1730
+#: src/cmd.c:1728
 msgid "list monsters that have been genocided or become extinct"
 msgstr ""
 
 #. table
-#: src/cmd.c:1733
+#: src/cmd.c:1731
 msgid "glance"
 msgstr ""
 
 #. table
-#: src/cmd.c:1733
+#: src/cmd.c:1731
 msgid "show what type of thing a map symbol corresponds to"
 msgstr ""
 
 #. table
-#: src/cmd.c:1735
+#: src/cmd.c:1733
 msgid "help"
 msgstr ""
 
 #. table
-#: src/cmd.c:1735
+#: src/cmd.c:1733
 msgid "give a help message"
 msgstr ""
 
 #. table
-#: src/cmd.c:1737
+#: src/cmd.c:1735
 msgid "herecmdmenu"
 msgstr ""
 
 #. table
-#: src/cmd.c:1737
+#: src/cmd.c:1735
 msgid "show menu of commands you can do here"
 msgstr ""
 
 #. table
-#: src/cmd.c:1739
+#: src/cmd.c:1737
 msgid "history"
 msgstr ""
 
 #. table
-#: src/cmd.c:1739
+#: src/cmd.c:1737
 msgid "show a summary of the game's development"
 msgstr ""
 
 #. table
-#: src/cmd.c:1741
+#: src/cmd.c:1739
 msgid "inventory"
 msgstr ""
 
 #. table
-#: src/cmd.c:1741
+#: src/cmd.c:1739
 msgid "show your inventory"
 msgstr ""
 
 #. table
-#: src/cmd.c:1743
+#: src/cmd.c:1741
 msgid "inventtype"
 msgstr ""
 
 #. table
-#: src/cmd.c:1743
+#: src/cmd.c:1741
 msgid "show inventory of one specific item class"
 msgstr ""
 
 #. table
-#: src/cmd.c:1745
+#: src/cmd.c:1743
 msgid "invoke an object's special powers"
 msgstr ""
 
 #. table
-#: src/cmd.c:1747
+#: src/cmd.c:1745
 msgid "jump"
 msgstr ""
 
 #. table
-#: src/cmd.c:1747
+#: src/cmd.c:1745
 msgid "jump to another location"
 msgstr ""
 
 #. table
-#: src/cmd.c:1749
+#: src/cmd.c:1747
 msgid "kick"
 msgstr ""
 
 #. table
-#: src/cmd.c:1749
+#: src/cmd.c:1747
 msgid "kick something"
 msgstr ""
 
 #. table
-#: src/cmd.c:1751
+#: src/cmd.c:1749
 msgid "known"
 msgstr ""
 
 #. table
-#: src/cmd.c:1751
+#: src/cmd.c:1749
 msgid "show what object types have been discovered"
 msgstr ""
 
 #. table
-#: src/cmd.c:1753
+#: src/cmd.c:1751
 msgid "knownclass"
 msgstr ""
 
 #. table
-#: src/cmd.c:1753
+#: src/cmd.c:1751
 msgid "show discovered types for one class of objects"
 msgstr ""
 
 #. table
-#: src/cmd.c:1755
+#: src/cmd.c:1753
 msgid "levelchange"
 msgstr ""
 
 #. table
-#: src/cmd.c:1755
+#: src/cmd.c:1753
 msgid "change experience level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1757
+#: src/cmd.c:1755
 msgid "lightsources"
 msgstr ""
 
 #. table
-#: src/cmd.c:1757
+#: src/cmd.c:1755
 msgid "show mobile light sources"
 msgstr ""
 
 #. table
-#: src/cmd.c:1759
+#: src/cmd.c:1757
 msgid "look"
 msgstr ""
 
 #. table
-#: src/cmd.c:1759
+#: src/cmd.c:1757
 msgid "look at what is here"
 msgstr ""
 
 #. table
-#: src/cmd.c:1761
+#: src/cmd.c:1759
 msgid "lookaround"
 msgstr ""
 
 #. table
-#: src/cmd.c:1761
+#: src/cmd.c:1759
 msgid "describe what you can see"
 msgstr ""
 
 #. table
-#: src/cmd.c:1763
+#: src/cmd.c:1761
 msgid "loot"
 msgstr ""
 
 #. table
-#: src/cmd.c:1763
+#: src/cmd.c:1761
 msgid "loot a box on the floor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1765
+#: src/cmd.c:1763
 msgid "migratemons"
 msgstr ""
 
 #. table
-#: src/cmd.c:1767
+#: src/cmd.c:1765
 msgid "show migrating monsters and migrate N random ones"
 msgstr ""
 
 #. table
-#: src/cmd.c:1769
+#: src/cmd.c:1767
 msgid "show migrating monsters"
 msgstr ""
 
 #. table
-#: src/cmd.c:1772
+#: src/cmd.c:1770
 msgid "monster"
 msgstr ""
 
 #. table
-#: src/cmd.c:1772
+#: src/cmd.c:1770
 msgid "use monster's special ability"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1774 src/do_name.c:569
+#: src/cmd.c:1772 src/do_name.c:568
 msgid "name"
 msgstr ""
 
 #. table
-#: src/cmd.c:1774
+#: src/cmd.c:1772
 msgid "same as call; name a monster or object or object type"
 msgstr ""
 
 #. table
-#: src/cmd.c:1776
+#: src/cmd.c:1774
 msgid "offer"
 msgstr ""
 
 #. table
-#: src/cmd.c:1776
+#: src/cmd.c:1774
 msgid "offer a sacrifice to the gods"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1778 src/eat.c:3132
+#: src/cmd.c:1776 src/eat.c:3120
 msgid "open"
 msgstr ""
 
 #. table
-#: src/cmd.c:1778
+#: src/cmd.c:1776
 msgid "open a door"
 msgstr ""
 
 #. table
-#: src/cmd.c:1781
+#: src/cmd.c:1779
 msgid "options"
 msgstr ""
 
 #. table
-#: src/cmd.c:1781
+#: src/cmd.c:1779
 msgid "show option settings"
 msgstr ""
 
 #. table
-#: src/cmd.c:1784
+#: src/cmd.c:1782
 msgid "optionsfull"
 msgstr ""
 
 #. table
-#: src/cmd.c:1784
+#: src/cmd.c:1782
 msgid "show all option settings, possibly change them"
 msgstr ""
 
 #. table
-#: src/cmd.c:1790
+#: src/cmd.c:1788
 msgid "overview"
 msgstr ""
 
 #. table
-#: src/cmd.c:1790
+#: src/cmd.c:1788
 msgid "show a summary of the explored dungeon"
 msgstr ""
 
 #. table
-#: src/cmd.c:1794
+#: src/cmd.c:1792
 msgid "panic"
 msgstr ""
 
 #. table
-#: src/cmd.c:1794
+#: src/cmd.c:1792
 msgid "test panic routine (fatal to game)"
 msgstr ""
 
 #. table
-#: src/cmd.c:1796
+#: src/cmd.c:1794
 msgid "pay your shopping bill"
 msgstr ""
 
 #. table
-#: src/cmd.c:1798
+#: src/cmd.c:1796
 msgid "perminv"
 msgstr ""
 
 #. table
-#: src/cmd.c:1798
+#: src/cmd.c:1796
 msgid "scroll persistent inventory display"
 msgstr ""
 
 #. table
-#: src/cmd.c:1800
+#: src/cmd.c:1798
 msgid "pickup"
 msgstr ""
 
 #. table
-#: src/cmd.c:1800
+#: src/cmd.c:1798
 msgid "pick up things at the current location"
 msgstr ""
 
 #. table
-#: src/cmd.c:1802
+#: src/cmd.c:1800
 msgid "polyself"
 msgstr ""
 
 #. table
-#: src/cmd.c:1802
+#: src/cmd.c:1800
 msgid "polymorph self"
 msgstr ""
 
 #. table
-#: src/cmd.c:1804
+#: src/cmd.c:1802
 msgid "pray"
 msgstr ""
 
 #. table
-#: src/cmd.c:1804
+#: src/cmd.c:1802
 msgid "pray to the gods for help"
 msgstr ""
 
 #. table
-#: src/cmd.c:1806
+#: src/cmd.c:1804
 msgid "prevmsg"
 msgstr ""
 
 #. table
-#: src/cmd.c:1806
+#: src/cmd.c:1804
 msgid "view recent game messages"
 msgstr ""
 
 #. table
-#: src/cmd.c:1808
+#: src/cmd.c:1806
 msgid "puton"
 msgstr ""
 
 #. table
-#: src/cmd.c:1808
+#: src/cmd.c:1806
 msgid "put on an accessory (ring, amulet, etc)"
 msgstr ""
 
 #. table
-#: src/cmd.c:1810
+#: src/cmd.c:1808
 msgid "quaff"
 msgstr ""
 
 #. table
-#: src/cmd.c:1810
+#: src/cmd.c:1808
 msgid "quaff (drink) something"
 msgstr ""
 
 #. table
-#: src/cmd.c:1812
+#: src/cmd.c:1810
 msgid "quit"
 msgstr ""
 
 #. table
-#: src/cmd.c:1812
+#: src/cmd.c:1810
 msgid "exit without saving current game"
 msgstr ""
 
 #. table
-#: src/cmd.c:1815
+#: src/cmd.c:1813
 msgid "quiver"
 msgstr ""
 
 #. table
-#: src/cmd.c:1815
+#: src/cmd.c:1813
 msgid "select ammunition for quiver"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1817 src/read.c:358
+#: src/cmd.c:1815 src/read.c:358
 msgid "read"
 msgstr ""
 
 #. table
-#: src/cmd.c:1817
+#: src/cmd.c:1815
 msgid "read a scroll or spellbook"
 msgstr ""
 
 #. table
-#: src/cmd.c:1819
+#: src/cmd.c:1817
 msgid "redraw"
 msgstr ""
 
 #. table
-#: src/cmd.c:1819
+#: src/cmd.c:1817
 msgid "redraw screen"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1821 src/do_wear.c:1884
+#: src/cmd.c:1819 src/do_wear.c:1875
 msgid "remove"
 msgstr ""
 
 #. table
-#: src/cmd.c:1821
+#: src/cmd.c:1819
 msgid "remove an accessory (ring, amulet, etc)"
 msgstr ""
 
 #. table
-#: src/cmd.c:1823
+#: src/cmd.c:1821
 msgid "repeat"
 msgstr ""
 
 #. table
-#: src/cmd.c:1823
+#: src/cmd.c:1821
 msgid "repeat a previous command"
 msgstr ""
 
 #. table
-#: src/cmd.c:1830
+#: src/cmd.c:1828
 msgid "reqmenu"
 msgstr ""
 
 #. table
-#: src/cmd.c:1830
+#: src/cmd.c:1828
 msgid "prefix: request menu or modify command"
 msgstr ""
 
 #. table
-#: src/cmd.c:1832
+#: src/cmd.c:1830
 msgid "retravel"
 msgstr ""
 
 #. table
-#: src/cmd.c:1832
+#: src/cmd.c:1830
 msgid "travel to previously selected travel location"
 msgstr ""
 
 #. table
-#: src/cmd.c:1834
+#: src/cmd.c:1832
 msgid "mount or dismount a saddled steed"
 msgstr ""
 
 #. table
-#: src/cmd.c:1836
+#: src/cmd.c:1834
 msgid "rub a lamp or a stone"
 msgstr ""
 
 #. table
-#: src/cmd.c:1838
+#: src/cmd.c:1836
 msgid "prefix: run until something interesting is seen"
 msgstr ""
 
 #. table
-#: src/cmd.c:1840
+#: src/cmd.c:1838
 msgid "rush"
 msgstr ""
 
 #. table
-#: src/cmd.c:1840
+#: src/cmd.c:1838
 msgid "prefix: rush until something interesting is seen"
 msgstr ""
 
 #. table
-#: src/cmd.c:1842
+#: src/cmd.c:1840
 msgid "save"
 msgstr ""
 
 #. table
-#: src/cmd.c:1842
+#: src/cmd.c:1840
 msgid "save the game and exit"
 msgstr ""
 
 #. table
-#: src/cmd.c:1844
+#: src/cmd.c:1842
 msgid "saveoptions"
 msgstr ""
 
 #. table
-#: src/cmd.c:1844
+#: src/cmd.c:1842
 msgid "save the game configuration"
 msgstr ""
 
 #. table
-#: src/cmd.c:1847
+#: src/cmd.c:1845
 msgid "search"
 msgstr ""
 
 #. table
-#: src/cmd.c:1847
+#: src/cmd.c:1845
 msgid "search for traps and secret doors"
 msgstr ""
 
 #. table
-#: src/cmd.c:1848
+#: src/cmd.c:1846
 msgid "searching"
 msgstr ""
 
 #. table
-#: src/cmd.c:1849
+#: src/cmd.c:1847
 msgid "seeall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1849
+#: src/cmd.c:1847
 msgid "show all equipment in use"
 msgstr ""
 
 #. table
-#: src/cmd.c:1851
+#: src/cmd.c:1849
 msgid "seeamulet"
 msgstr ""
 
 #. table
-#: src/cmd.c:1851
+#: src/cmd.c:1849
 msgid "show the amulet currently worn"
 msgstr ""
 
 #. table
-#: src/cmd.c:1853
+#: src/cmd.c:1851
 msgid "seearmor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1853
+#: src/cmd.c:1851
 msgid "show the armor currently worn"
 msgstr ""
 
 #. table
-#: src/cmd.c:1855
+#: src/cmd.c:1853
 msgid "seerings"
 msgstr ""
 
 #. table
-#: src/cmd.c:1855
+#: src/cmd.c:1853
 msgid "show the ring(s) currently worn"
 msgstr ""
 
 #. table
-#: src/cmd.c:1857
+#: src/cmd.c:1855
 msgid "seetools"
 msgstr ""
 
 #. table
-#: src/cmd.c:1857
+#: src/cmd.c:1855
 msgid "show the tools currently in use"
 msgstr ""
 
 #. table
-#: src/cmd.c:1859
+#: src/cmd.c:1857
 msgid "seeweapon"
 msgstr ""
 
 #. table
-#: src/cmd.c:1859
+#: src/cmd.c:1857
 msgid "show the weapon currently wielded"
 msgstr ""
 
 #. table
-#: src/cmd.c:1861
+#: src/cmd.c:1859
 msgid "shell"
 msgstr ""
 
 #. table
-#: src/cmd.c:1862
+#: src/cmd.c:1860
 msgid "leave game to enter a sub-shell ('exit' to come back)"
 msgstr ""
 
 #. table
-#: src/cmd.c:1869
+#: src/cmd.c:1867
 msgid "showgold"
 msgstr ""
 
 #. table
-#: src/cmd.c:1869
+#: src/cmd.c:1867
 msgid "show gold, possibly shop credit or debt"
 msgstr ""
 
 #. table
-#: src/cmd.c:1871
+#: src/cmd.c:1869
 msgid "showspells"
 msgstr ""
 
 #. table
-#: src/cmd.c:1871
+#: src/cmd.c:1869
 msgid "list and reorder known spells"
 msgstr ""
 
 #. table
-#: src/cmd.c:1873
+#: src/cmd.c:1871
 msgid "showtrap"
 msgstr ""
 
 #. table
-#: src/cmd.c:1873
+#: src/cmd.c:1871
 msgid "describe an adjacent, discovered trap"
 msgstr ""
 
 #. table
-#: src/cmd.c:1875
+#: src/cmd.c:1873
 msgid "sit down"
 msgstr ""
 
 #. table
-#: src/cmd.c:1877
+#: src/cmd.c:1875
 msgid "stats"
 msgstr ""
 
 #. table
-#: src/cmd.c:1877
+#: src/cmd.c:1875
 msgid "show memory statistics"
 msgstr ""
 
 #. table
-#: src/cmd.c:1879
+#: src/cmd.c:1877
 msgid "suspend"
 msgstr ""
 
 #. table
-#: src/cmd.c:1879
+#: src/cmd.c:1877
 msgid "push game to background ('fg' to come back)"
 msgstr ""
 
 #. table
-#: src/cmd.c:1885
+#: src/cmd.c:1883
 msgid "swap"
 msgstr ""
 
 #. table
-#: src/cmd.c:1885
+#: src/cmd.c:1883
 msgid "swap wielded and secondary weapons"
 msgstr ""
 
 #. table
-#: src/cmd.c:1887
+#: src/cmd.c:1885
 msgid "takeoff"
 msgstr ""
 
 #. table
-#: src/cmd.c:1887
+#: src/cmd.c:1885
 msgid "take off one piece of armor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1889
+#: src/cmd.c:1887
 msgid "takeoffall"
 msgstr ""
 
 #. table
-#: src/cmd.c:1889
+#: src/cmd.c:1887
 msgid "remove all armor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1891
+#: src/cmd.c:1889
 msgid "teleport"
 msgstr ""
 
 #. table
-#: src/cmd.c:1891
+#: src/cmd.c:1889
 msgid "teleport around the level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1896
+#: src/cmd.c:1894
 msgid "terrain"
 msgstr ""
 
 #. table
-#: src/cmd.c:1897
+#: src/cmd.c:1895
 msgid "view map without monsters or objects obstructing it"
 msgstr ""
 
 #. table
-#: src/cmd.c:1899
+#: src/cmd.c:1897
 msgid "therecmdmenu"
 msgstr ""
 
 #. table
-#: src/cmd.c:1900
+#: src/cmd.c:1898
 msgid "menu of commands you can do from here to adjacent spot"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1902 src/dothrow.c:371
+#: src/cmd.c:1900 src/dothrow.c:371
 msgid "throw"
 msgstr ""
 
 #. table
-#: src/cmd.c:1902
+#: src/cmd.c:1900
 msgid "throw something"
 msgstr ""
 
 #. table
-#: src/cmd.c:1904
+#: src/cmd.c:1902
 msgid "timeout"
 msgstr ""
 
 #. table
-#: src/cmd.c:1904
+#: src/cmd.c:1902
 msgid "look at timeout queue and hero's timed intrinsics"
 msgstr ""
 
 #. table
-#: src/cmd.c:1906
+#: src/cmd.c:1904
 msgid "empty a container"
 msgstr ""
 
 #. table
-#: src/cmd.c:1908
+#: src/cmd.c:1906
 msgid "toggle"
 msgstr ""
 
 #. table
-#: src/cmd.c:1908
+#: src/cmd.c:1906
 msgid "toggle boolean option"
 msgstr ""
 
 #. table
-#: src/cmd.c:1910
+#: src/cmd.c:1908
 msgid "travel"
 msgstr ""
 
 #. table
-#: src/cmd.c:1910
+#: src/cmd.c:1908
 msgid "travel to a specific location on the map"
 msgstr ""
 
 #. table
-#: src/cmd.c:1912
+#: src/cmd.c:1910
 msgid "turn"
 msgstr ""
 
 #. table
-#: src/cmd.c:1912
+#: src/cmd.c:1910
 msgid "turn undead away"
 msgstr ""
 
 #. table
-#: src/cmd.c:1914
+#: src/cmd.c:1912
 msgid "twoweapon"
 msgstr ""
 
 #. table
-#: src/cmd.c:1914
+#: src/cmd.c:1912
 msgid "toggle two-weapon combat"
 msgstr ""
 
 #. table
-#: src/cmd.c:1916
+#: src/cmd.c:1914
 msgid "untrap"
 msgstr ""
 
 #. table
-#: src/cmd.c:1916
+#: src/cmd.c:1914
 msgid "untrap something"
 msgstr ""
 
 #. table
-#: src/cmd.c:1918
+#: src/cmd.c:1916
 msgid "go up a staircase"
 msgstr ""
 
 #. table
-#: src/cmd.c:1921
+#: src/cmd.c:1919
 msgid "vanquished"
 msgstr ""
 
 #. table
-#: src/cmd.c:1921
+#: src/cmd.c:1919
 msgid "list vanquished monsters"
 msgstr ""
 
 #. table
-#: src/cmd.c:1924
+#: src/cmd.c:1922
 msgid "version"
 msgstr ""
 
 #. table
-#: src/cmd.c:1925
+#: src/cmd.c:1923
 msgid "list compile time options for this version of NetHack"
 msgstr ""
 
 #. table
-#: src/cmd.c:1927
+#: src/cmd.c:1925
 msgid "versionshort"
 msgstr ""
 
 #. table
-#: src/cmd.c:1927
+#: src/cmd.c:1925
 msgid "show version and date+time program was built"
 msgstr ""
 
 #. table
-#: src/cmd.c:1929
+#: src/cmd.c:1927
 msgid "vision"
 msgstr ""
 
 #. table
-#: src/cmd.c:1929
+#: src/cmd.c:1927
 msgid "show vision array"
 msgstr ""
 
 #. table
-#: src/cmd.c:1931 src/cmd.c:3491
+#: src/cmd.c:1929 src/cmd.c:3489
 msgid "wait"
 msgstr ""
 
 #. table
-#: src/cmd.c:1931
+#: src/cmd.c:1929
 msgid "rest one move while doing nothing"
 msgstr ""
 
 #. table
-#: src/cmd.c:1932 src/cmd.c:3492
+#: src/cmd.c:1930 src/cmd.c:3490
 msgid "waiting"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1933 src/do_wear.c:2448
+#: src/cmd.c:1931 src/do_wear.c:2439
 msgid "wear"
 msgstr ""
 
 #. table
-#: src/cmd.c:1933
+#: src/cmd.c:1931
 msgid "wear a piece of armor"
 msgstr ""
 
 #. table
-#: src/cmd.c:1935
+#: src/cmd.c:1933
 msgid "whatdoes"
 msgstr ""
 
 #. table
-#: src/cmd.c:1935
+#: src/cmd.c:1933
 msgid "tell what a command does"
 msgstr ""
 
 #. table
-#: src/cmd.c:1937
+#: src/cmd.c:1935
 msgid "whatis"
 msgstr ""
 
 #. table
-#: src/cmd.c:1937
+#: src/cmd.c:1935
 msgid "show what type of thing a symbol corresponds to"
 msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1939 src/wield.c:373
+#: src/cmd.c:1937 src/wield.c:373
 msgid "wield"
 msgstr ""
 
 #. table
-#: src/cmd.c:1939
+#: src/cmd.c:1937
 msgid "wield (put in use) a weapon"
 msgstr ""
 
 #. table
-#: src/cmd.c:1941
+#: src/cmd.c:1939
 msgid "wipe"
 msgstr ""
 
 #. table
-#: src/cmd.c:1941
+#: src/cmd.c:1939
 msgid "wipe off your face"
 msgstr ""
 
 #. table
-#: src/cmd.c:1943
+#: src/cmd.c:1941
 msgid "wizborn"
 msgstr ""
 
 #. table
-#: src/cmd.c:1943
+#: src/cmd.c:1941
 msgid "show stats of monsters created"
 msgstr ""
 
 #. table
-#: src/cmd.c:1946
+#: src/cmd.c:1944
 msgid "wizbury"
 msgstr ""
 
 #. table
-#: src/cmd.c:1946
+#: src/cmd.c:1944
 msgid "bury objs under and around you"
 msgstr ""
 
 #. table
-#: src/cmd.c:1950
+#: src/cmd.c:1948
 msgid "wizcast"
 msgstr ""
 
 #. table
-#: src/cmd.c:1950
+#: src/cmd.c:1948
 msgid "cast any spell"
 msgstr ""
 
 #. table
-#: src/cmd.c:1952
+#: src/cmd.c:1950
 msgid "wizcustom"
 msgstr ""
 
 #. table
-#: src/cmd.c:1952
+#: src/cmd.c:1950
 msgid "show customized glyphs"
 msgstr ""
 
 #. table
-#: src/cmd.c:1954
+#: src/cmd.c:1952
 msgid "wizdetect"
 msgstr ""
 
 #. table
-#: src/cmd.c:1954
+#: src/cmd.c:1952
 msgid "reveal hidden things within a small radius"
 msgstr ""
 
 #. table
-#: src/cmd.c:1957
+#: src/cmd.c:1955
 msgid "wizdispmacros"
 msgstr ""
 
 #. table
-#: src/cmd.c:1957
+#: src/cmd.c:1955
 msgid "validate the display macro ranges"
 msgstr ""
 
 #. table
-#: src/cmd.c:1960
+#: src/cmd.c:1958
 msgid "wizfliplevel"
 msgstr ""
 
 #. table
-#: src/cmd.c:1960
+#: src/cmd.c:1958
 msgid "flip the level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1962
+#: src/cmd.c:1960
 msgid "wizgenesis"
 msgstr ""
 
 #. table
-#: src/cmd.c:1962
+#: src/cmd.c:1960
 msgid "create a monster"
 msgstr ""
 
 #. table
-#: src/cmd.c:1964
+#: src/cmd.c:1962
 msgid "wizidentify"
 msgstr ""
 
 #. table
-#: src/cmd.c:1964
+#: src/cmd.c:1962
 msgid "identify all items in inventory"
 msgstr ""
 
 #. table
-#: src/cmd.c:1966
+#: src/cmd.c:1964
 msgid "wizintrinsic"
 msgstr ""
 
 #. table
-#: src/cmd.c:1966
+#: src/cmd.c:1964
 msgid "set an intrinsic"
 msgstr ""
 
 #. table
-#: src/cmd.c:1968
+#: src/cmd.c:1966
 msgid "wizkill"
 msgstr ""
 
 #. table
-#: src/cmd.c:1968
+#: src/cmd.c:1966
 msgid "slay a monster"
 msgstr ""
 
 #. table
-#: src/cmd.c:1971
+#: src/cmd.c:1969
 msgid "wizlevelport"
 msgstr ""
 
 #. table
-#: src/cmd.c:1971
+#: src/cmd.c:1969
 msgid "teleport to another level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1973
+#: src/cmd.c:1971
 msgid "wizloaddes"
 msgstr ""
 
 #. table
-#: src/cmd.c:1973
+#: src/cmd.c:1971
 msgid "load and execute a des-file lua script"
 msgstr ""
 
 #. table
-#: src/cmd.c:1975
+#: src/cmd.c:1973
 msgid "wizloadlua"
 msgstr ""
 
 #. table
-#: src/cmd.c:1975
+#: src/cmd.c:1973
 msgid "load and execute a lua script"
 msgstr ""
 
 #. table
-#: src/cmd.c:1978
+#: src/cmd.c:1976
 msgid "wizobjprobs"
 msgstr ""
 
 #. table
-#: src/cmd.c:1978
+#: src/cmd.c:1976
 msgid "list object generation probabilities"
 msgstr ""
 
 #. table
-#: src/cmd.c:1981
+#: src/cmd.c:1979
 msgid "wizmakemap"
 msgstr ""
 
 #. table
-#: src/cmd.c:1981
+#: src/cmd.c:1979
 msgid "recreate the current level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1983
+#: src/cmd.c:1981
 msgid "wizmap"
 msgstr ""
 
 #. table
-#: src/cmd.c:1983
+#: src/cmd.c:1981
 msgid "map the level"
 msgstr ""
 
 #. table
-#: src/cmd.c:1986
+#: src/cmd.c:1984
 msgid "wizmondiff"
 msgstr ""
 
 #. table
-#: src/cmd.c:1986
+#: src/cmd.c:1984
 msgid "validate the difficulty ratings of monsters"
 msgstr ""
 
 #. table
-#: src/cmd.c:1989
+#: src/cmd.c:1987
 msgid "wizrumorcheck"
 msgstr ""
 
 #. table
-#: src/cmd.c:1989
+#: src/cmd.c:1987
 msgid "verify rumor boundaries"
 msgstr ""
 
 #. table
-#: src/cmd.c:1991
+#: src/cmd.c:1989
 msgid "wizseenv"
 msgstr ""
 
 #. table
-#: src/cmd.c:1991
+#: src/cmd.c:1989
 msgid "show map locations' seen vectors"
 msgstr ""
 
 #. table
-#: src/cmd.c:1993
+#: src/cmd.c:1991
 msgid "wizshownhuuid"
 msgstr ""
 
 #. table
-#: src/cmd.c:1993
+#: src/cmd.c:1991
 msgid "show NHUUID for this game"
 msgstr ""
 
 #. table
-#: src/cmd.c:1995
+#: src/cmd.c:1993
 msgid "wizsmell"
 msgstr ""
 
 #. table
-#: src/cmd.c:1995
+#: src/cmd.c:1993
 msgid "smell monster"
 msgstr ""
 
 #. table
-#: src/cmd.c:1997
+#: src/cmd.c:1995
 msgid "wiztelekinesis"
 msgstr ""
 
 #. table
-#: src/cmd.c:1997
+#: src/cmd.c:1995
 msgid "telekinesis"
 msgstr ""
 
 #. table
-#: src/cmd.c:1999
+#: src/cmd.c:1997
 msgid "wizwhere"
 msgstr ""
 
 #. table
-#: src/cmd.c:1999
+#: src/cmd.c:1997
 msgid "show locations of special levels"
 msgstr ""
 
 #. table
-#: src/cmd.c:2001
+#: src/cmd.c:1999
 msgid "wizwish"
 msgstr ""
 
 #. table
-#: src/cmd.c:2001
+#: src/cmd.c:1999
 msgid "wish for something"
 msgstr ""
 
 #. table
-#: src/cmd.c:2003
+#: src/cmd.c:2001
 msgid "wmode"
 msgstr ""
 
 #. table
-#: src/cmd.c:2003
+#: src/cmd.c:2001
 msgid "show wall modes"
 msgstr ""
 
 #. table
-#: src/cmd.c:2005
+#: src/cmd.c:2003
 msgid "zap a wand"
 msgstr ""
 
 #. table
-#: src/cmd.c:2009
+#: src/cmd.c:2007
 msgid "movewest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2009
+#: src/cmd.c:2007
 msgid "move west (screen left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2011
+#: src/cmd.c:2009
 msgid "movenorthwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2011
+#: src/cmd.c:2009
 msgid "move northwest (screen upper left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2013
+#: src/cmd.c:2011
 msgid "movenorth"
 msgstr ""
 
 #. table
-#: src/cmd.c:2013
+#: src/cmd.c:2011
 msgid "move north (screen up)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2015
+#: src/cmd.c:2013
 msgid "movenortheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2015
+#: src/cmd.c:2013
 msgid "move northeast (screen upper right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2017
+#: src/cmd.c:2015
 msgid "moveeast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2017
+#: src/cmd.c:2015
 msgid "move east (screen right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2019
+#: src/cmd.c:2017
 msgid "movesoutheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2019
+#: src/cmd.c:2017
 msgid "move southeast (screen lower right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2021
+#: src/cmd.c:2019
 msgid "movesouth"
 msgstr ""
 
 #. table
-#: src/cmd.c:2021
+#: src/cmd.c:2019
 msgid "move south (screen down)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2023
+#: src/cmd.c:2021
 msgid "movesouthwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2023
+#: src/cmd.c:2021
 msgid "move southwest (screen lower left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2026
+#: src/cmd.c:2024
 msgid "rushwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2026
+#: src/cmd.c:2024
 msgid "rush west (screen left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2028
+#: src/cmd.c:2026
 msgid "rushnorthwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2028
+#: src/cmd.c:2026
 msgid "rush northwest (screen upper left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2030
+#: src/cmd.c:2028
 msgid "rushnorth"
 msgstr ""
 
 #. table
-#: src/cmd.c:2030
+#: src/cmd.c:2028
 msgid "rush north (screen up)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2032
+#: src/cmd.c:2030
 msgid "rushnortheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2032
+#: src/cmd.c:2030
 msgid "rush northeast (screen upper right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2034
+#: src/cmd.c:2032
 msgid "rusheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2034
+#: src/cmd.c:2032
 msgid "rush east (screen right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2036
+#: src/cmd.c:2034
 msgid "rushsoutheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2036
+#: src/cmd.c:2034
 msgid "rush southeast (screen lower right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2038
+#: src/cmd.c:2036
 msgid "rushsouth"
 msgstr ""
 
 #. table
-#: src/cmd.c:2038
+#: src/cmd.c:2036
 msgid "rush south (screen down)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2040
+#: src/cmd.c:2038
 msgid "rushsouthwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2040
+#: src/cmd.c:2038
 msgid "rush southwest (screen lower left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2043
+#: src/cmd.c:2041
 msgid "runwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2043
+#: src/cmd.c:2041
 msgid "run west (screen left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2045
+#: src/cmd.c:2043
 msgid "runnorthwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2045
+#: src/cmd.c:2043
 msgid "run northwest (screen upper left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2047
+#: src/cmd.c:2045
 msgid "runnorth"
 msgstr ""
 
 #. table
-#: src/cmd.c:2047
+#: src/cmd.c:2045
 msgid "run north (screen up)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2049
+#: src/cmd.c:2047
 msgid "runnortheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2049
+#: src/cmd.c:2047
 msgid "run northeast (screen upper right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2051
+#: src/cmd.c:2049
 msgid "runeast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2051
+#: src/cmd.c:2049
 msgid "run east (screen right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2053
+#: src/cmd.c:2051
 msgid "runsoutheast"
 msgstr ""
 
 #. table
-#: src/cmd.c:2053
+#: src/cmd.c:2051
 msgid "run southeast (screen lower right)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2055
+#: src/cmd.c:2053
 msgid "runsouth"
 msgstr ""
 
 #. table
-#: src/cmd.c:2055
+#: src/cmd.c:2053
 msgid "run south (screen down)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2057
+#: src/cmd.c:2055
 msgid "runsouthwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:2057
+#: src/cmd.c:2055
 msgid "run southwest (screen lower left)"
 msgstr ""
 
 #. table
-#: src/cmd.c:2061
+#: src/cmd.c:2059
 msgid "clicklook"
 msgstr ""
 
 #. table
-#: src/cmd.c:2062
+#: src/cmd.c:2060
 msgid "mouseaction"
 msgstr ""
 
 #. table
-#: src/cmd.c:2063
+#: src/cmd.c:2061
 msgid "altadjust"
 msgstr ""
 
 #. table
-#: src/cmd.c:2064
+#: src/cmd.c:2062
 msgid "altdip"
 msgstr ""
 
 #. table
-#: src/cmd.c:2065
+#: src/cmd.c:2063
 msgid "alttakeoff"
 msgstr ""
 
 #. table
-#: src/cmd.c:2066
+#: src/cmd.c:2064
 msgid "altunwield"
 msgstr ""
 
 #. table
-#: src/cmd.c:2092
+#: src/cmd.c:2090
 msgid "cancel current prompt or pending prefix"
 msgstr ""
 
 #. table
-#: src/cmd.c:2094
+#: src/cmd.c:2092
 msgid "Prefix: for digits when preceding a command with a count"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:2332
+#: src/cmd.c:2330
 msgid "nothing: unbind the key"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:2424
+#: src/cmd.c:2422
 msgid "bind key to a command"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:2427
+#: src/cmd.c:2425
 msgid "bind command to a key"
 msgstr ""
 
 #. add_menu() menu
-#: src/cmd.c:2431
+#: src/cmd.c:2429
 msgid "view changed key binds"
 msgstr ""
 
 #. end_menu() menu
-#: src/cmd.c:2433 src/options.c:9241
+#: src/cmd.c:2431 src/options.c:9238
 msgid "Do what?"
 msgstr ""
 
 #. end_menu() menu
-#: src/cmd.c:2482
+#: src/cmd.c:2480
 msgid "Which commands autocomplete?"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/cmd.c:2630
+#: src/cmd.c:2628
 #, c-format
 msgid "Wrong mouse button, valid are 1-%i"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/cmd.c:2699
+#: src/cmd.c:2697
 #, c-format
 msgid "'%s' requires a parameter"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/cmd.c:2705
+#: src/cmd.c:2703
 msgid "Required parameter cannot be empty"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/cmd.c:2713
+#: src/cmd.c:2711
 #, c-format
 msgid "'%s' does not take a parameter"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:2919
+#: src/cmd.c:2917
 msgid "Directional keys:"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:2925
+#: src/cmd.c:2923
 msgid ""
 "Ctrl+<direction> will run in specified direction until something very"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:2941
+#: src/cmd.c:2939
 msgid "Miscellaneous keys:"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:2990
+#: src/cmd.c:2988
 msgid "General commands:"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:2997
+#: src/cmd.c:2995
 msgid "Game commands:"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:3006
+#: src/cmd.c:3004
 msgid "Debug mode commands:"
 msgstr ""
 
 #. table
-#: src/cmd.c:3164
+#: src/cmd.c:3162
 msgid "getdir.self"
 msgstr ""
 
 #. table
-#: src/cmd.c:3165
+#: src/cmd.c:3163
 msgid "getdir.self2"
 msgstr ""
 
 #. table
-#: src/cmd.c:3166
+#: src/cmd.c:3164
 msgid "getdir.help"
 msgstr ""
 
 #. table
-#: src/cmd.c:3167
+#: src/cmd.c:3165
 msgid "getdir.mouse"
 msgstr ""
 
 #. table
-#: src/cmd.c:3168
+#: src/cmd.c:3166
 msgid "count"
 msgstr ""
 
 #. table
-#: src/cmd.c:3169
+#: src/cmd.c:3167
 msgid "getpos.self"
 msgstr ""
 
 #. table
-#: src/cmd.c:3170
+#: src/cmd.c:3168
 msgid "getpos.pick"
 msgstr ""
 
 #. table
-#: src/cmd.c:3171
+#: src/cmd.c:3169
 msgid "getpos.pick.quick"
 msgstr ""
 
 #. table
-#: src/cmd.c:3172
+#: src/cmd.c:3170
 msgid "getpos.pick.once"
 msgstr ""
 
 #. table
-#: src/cmd.c:3173
+#: src/cmd.c:3171
 msgid "getpos.pick.verbose"
 msgstr ""
 
 #. table
-#: src/cmd.c:3174
+#: src/cmd.c:3172
 msgid "getpos.valid"
 msgstr ""
 
 #. table
-#: src/cmd.c:3175
+#: src/cmd.c:3173
 msgid "getpos.autodescribe"
 msgstr ""
 
 #. table
-#: src/cmd.c:3176
+#: src/cmd.c:3174
 msgid "getpos.mon.next"
 msgstr ""
 
 #. table
-#: src/cmd.c:3177
+#: src/cmd.c:3175
 msgid "getpos.mon.prev"
 msgstr ""
 
 #. table
-#: src/cmd.c:3178
+#: src/cmd.c:3176
 msgid "getpos.obj.next"
 msgstr ""
 
 #. table
-#: src/cmd.c:3179
+#: src/cmd.c:3177
 msgid "getpos.obj.prev"
 msgstr ""
 
 #. table
-#: src/cmd.c:3180
+#: src/cmd.c:3178
 msgid "getpos.door.next"
 msgstr ""
 
 #. table
-#: src/cmd.c:3181
+#: src/cmd.c:3179
 msgid "getpos.door.prev"
 msgstr ""
 
 #. table
-#: src/cmd.c:3182
+#: src/cmd.c:3180
 msgid "getpos.unexplored.next"
 msgstr ""
 
 #. table
-#: src/cmd.c:3183
+#: src/cmd.c:3181
 msgid "getpos.unexplored.prev"
 msgstr ""
 
 #. table
-#: src/cmd.c:3184
+#: src/cmd.c:3182
 msgid "getpos.valid.next"
 msgstr ""
 
 #. table
-#: src/cmd.c:3185
+#: src/cmd.c:3183
 msgid "getpos.valid.prev"
 msgstr ""
 
 #. table
-#: src/cmd.c:3186
+#: src/cmd.c:3184
 msgid "getpos.all.next"
 msgstr ""
 
 #. table
-#: src/cmd.c:3187
+#: src/cmd.c:3185
 msgid "getpos.all.prev"
 msgstr ""
 
 #. table
-#: src/cmd.c:3188
+#: src/cmd.c:3186
 msgid "getpos.help"
 msgstr ""
 
 #. table
-#: src/cmd.c:3189
+#: src/cmd.c:3187
 msgid "getpos.filter"
 msgstr ""
 
 #. table
-#: src/cmd.c:3190
+#: src/cmd.c:3188
 msgid "getpos.moveskip"
 msgstr ""
 
 #. table
-#: src/cmd.c:3191
+#: src/cmd.c:3189
 msgid "getpos.menu"
 msgstr ""
 
 #. table
-#: src/cmd.c:3491
+#: src/cmd.c:3489
 msgid "rest one move via 'rest_on_space' option"
 msgstr ""
 
 #. yn_function() prompt
-#: src/cmd.c:3989
+#: src/cmd.c:3987
 msgid "In what direction?"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:4258
+#: src/cmd.c:4256
 msgid "To use that command, hold down the <Ctrl> key as a shift"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:4277
+#: src/cmd.c:4275
 msgid "          <  up"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:4278
+#: src/cmd.c:4276
 msgid "          >  down"
 msgstr ""
 
 #. putstr() menu
-#: src/cmd.c:4292
+#: src/cmd.c:4290
 msgid "(Suppress this message with !cmdassist in config file.)"
 msgstr ""
 
 #. table
-#: src/cmd.c:4317
+#: src/cmd.c:4315
 msgid "west"
 msgstr ""
 
 #. table
-#: src/cmd.c:4317
+#: src/cmd.c:4315
 msgid "northwest"
 msgstr ""
 
 #. table
-#: src/cmd.c:4317
+#: src/cmd.c:4315
 msgid "north"
 msgstr ""
 
 #. table
-#: src/cmd.c:4317
+#: src/cmd.c:4315
 msgid "northeast"
 msgstr ""
 
 #. table
-#: src/cmd.c:4317
+#: src/cmd.c:4315
 msgid "east"
 msgstr ""
 
 #. table
-#: src/cmd.c:4318
+#: src/cmd.c:4316
 msgid "southeast"
 msgstr ""
 
 #. table
-#: src/cmd.c:4318
+#: src/cmd.c:4316
 msgid "south"
 msgstr ""
 
 #. table
-#: src/cmd.c:4318
+#: src/cmd.c:4316
 msgid "southwest"
 msgstr ""
 
 #. end_menu() menu
-#: src/cmd.c:4884
+#: src/cmd.c:4879
 msgid "What do you want to do?"
 msgstr ""
 
 #. table
-#: src/cmd.c:5203
+#: src/cmd.c:5198
 msgid "end_of_input"
 msgstr ""
 
 #. getpos() prompt
-#: src/cmd.c:5335
+#: src/cmd.c:5330
 msgid "the desired destination"
 msgstr ""
 
 #. table
-#: src/cmd.c:5610
+#: src/cmd.c:5605
 msgid "[yes|no|quit]"
 msgstr ""
 
 #. table
-#: src/cmd.c:5611
+#: src/cmd.c:5606
 msgid "[yes|no]"
 msgstr ""
 
 #. table
-#: src/cmd.c:5614
+#: src/cmd.c:5609
 msgid "[yes|n|q] (n)"
 msgstr ""
 
 #. table
-#: src/cmd.c:5615
+#: src/cmd.c:5610
 msgid "[yes|n] (n)"
 msgstr ""
 
@@ -3238,27 +3238,27 @@ msgid "Malformed MENUCOLOR"
 msgstr ""
 
 #. yn_function() prompt
-#: src/detect.c:1300
+#: src/detect.c:1299
 msgid "What do you look for?"
 msgstr ""
 
 #. query_category() prompt
-#: src/do.c:994
+#: src/do.c:991
 msgid "Drop what type of items?"
 msgstr ""
 
 #. query_objlist() prompt
-#: src/do.c:1071
+#: src/do.c:1068
 msgid "What would you like to drop?"
 msgstr ""
 
 #. y_n() prompt
-#: src/do.c:1245
+#: src/do.c:1239
 msgid "Are you sure you want to enter?"
 msgstr ""
 
 #. y_n() prompt
-#: src/do.c:1333
+#: src/do.c:1326
 msgid "Beware, there will be no return!  Still climb?"
 msgstr ""
 
@@ -3268,57 +3268,57 @@ msgid "the monster you want to name"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:533
+#: src/do_name.c:532
 msgid "a particular object in inventory"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:537
+#: src/do_name.c:536
 msgid "the type of an object in inventory"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:542
+#: src/do_name.c:541
 msgid "the type of an object upon the floor"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:546
+#: src/do_name.c:545
 msgid "the type of an object on discoveries list"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:550
+#: src/do_name.c:549
 msgid "record an annotation for the current level"
 msgstr ""
 
 #. end_menu() menu
-#: src/do_name.c:552
+#: src/do_name.c:551
 msgid "What do you want to name?"
 msgstr ""
 
 #. getobj() prompt
-#: src/do_wear.c:1850
+#: src/do_wear.c:1841
 msgid "take off"
 msgstr ""
 
 #. getobj() prompt
-#: src/do_wear.c:2467
+#: src/do_wear.c:2458
 msgid "put on"
 msgstr ""
 
 #. query_category() prompt
-#: src/do_wear.c:3100
+#: src/do_wear.c:3091
 msgid "What type of things do you want to take off?"
 msgstr ""
 
 #. query_objlist() prompt
-#: src/do_wear.c:3126
+#: src/do_wear.c:3117
 msgid "What do you want to take off?"
 msgstr ""
 
 #. yn_function() prompt
-#: src/dokick.c:1272
+#: src/dokick.c:1271
 msgid "Kick your steed?"
 msgstr ""
 
@@ -3351,22 +3351,22 @@ msgid "Missing required value: %.60s"
 msgstr ""
 
 #. y_n() prompt
-#: src/eat.c:1596 src/eat.c:1668
+#: src/eat.c:1589 src/eat.c:1661
 msgid "Eat it?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/eat.c:3335
+#: src/eat.c:3323
 msgid "Continue eating?"
 msgstr ""
 
 #. getobj() prompt
-#: src/eat.c:3723
+#: src/eat.c:3709
 msgid "eat"
 msgstr ""
 
 #. getobj() prompt
-#: src/eat.c:3725
+#: src/eat.c:3711
 msgid "sacrifice"
 msgstr ""
 
@@ -3406,32 +3406,32 @@ msgid "Inventory:"
 msgstr ""
 
 #. yn_function() prompt
-#: src/end.c:647
+#: src/end.c:646
 msgid "Do you want to see your attributes?"
 msgstr ""
 
 #. yn_function() prompt
-#: src/end.c:692
+#: src/end.c:691
 msgid "Do you want to see the dungeon overview?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/end.c:1112
+#: src/end.c:1111
 msgid "Die?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/end.c:1364
+#: src/end.c:1363
 msgid "Save bones?"
 msgstr ""
 
 #. getobj() prompt
-#: src/engrave.c:977
+#: src/engrave.c:976
 msgid "write with"
 msgstr ""
 
 #. yn_function() prompt
-#: src/engrave.c:1120
+#: src/engrave.c:1117
 msgid "Do you want to add to the current engraving?"
 msgstr ""
 
@@ -3468,98 +3468,98 @@ msgid "Unimplemented customization feature, ignoring for now"
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:2096
+#: src/insight.c:2092
 msgid "Voluntary challenges:"
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:2578
+#: src/insight.c:2574
 msgid " Turn"
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:2585
+#: src/insight.c:2581
 msgid " none"
 msgstr ""
 
 #. yn_function() prompt
-#: src/insight.c:2842
+#: src/insight.c:2836
 msgid "Do you want an account of creatures vanquished?"
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:2863
+#: src/insight.c:2857
 msgid "Vanquished creatures:"
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:2946
+#: src/insight.c:2940
 msgid "No creatures were vanquished."
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:3128
+#: src/insight.c:3122
 msgid "No species were genocided or became extinct."
 msgstr ""
 
 #. putstr() menu
-#: src/insight.c:3153
+#: src/insight.c:3147
 msgid "died born"
 msgstr ""
 
 #. add_menu() menu
-#: src/invent.c:2569
+#: src/invent.c:2576
 msgid "start the game with this character"
 msgstr ""
 
 #. add_menu() menu
-#: src/invent.c:2573
+#: src/invent.c:2580
 msgid "reroll another character"
 msgstr ""
 
 #. end_menu() menu
 #. y_n() prompt
-#: src/invent.c:2599 src/invent.c:2607
+#: src/invent.c:2606 src/invent.c:2614
 msgid "Reroll this character?"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/invent.c:3235
+#: src/invent.c:3240
 msgid "(all items are permanently identified already)"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/invent.c:3256
+#: src/invent.c:3260
 msgid "Miscellaneous"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/invent.c:3279
+#: src/invent.c:3283
 msgid "In use"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/invent.c:3280
+#: src/invent.c:3284
 msgid "Inventory in use"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/invent.c:3362
+#: src/invent.c:3366
 msgid "Special"
 msgstr ""
 
 #. end_menu() menu
-#: src/invent.c:3508
+#: src/invent.c:3512
 msgid "Inventory letters used:"
 msgstr ""
 
 #. getobj() prompt
-#: src/invent.c:5015
+#: src/invent.c:5016
 msgid "split"
 msgstr ""
 
 #. yn_function() prompt
-#: src/invent.c:5023
+#: src/invent.c:5024
 msgid "Split off how many?"
 msgstr ""
 
@@ -3579,27 +3579,27 @@ msgid "Do you want to try to disarm it?"
 msgstr ""
 
 #. ynq() prompt
-#: src/lock.c:607
+#: src/lock.c:606
 msgid "Check this door for a trap?"
 msgstr ""
 
 #. ynq() prompt
-#: src/lock.c:886
+#: src/lock.c:884
 msgid "Kick it?"
 msgstr ""
 
 #. ynq() prompt
-#: src/music.c:778
+#: src/music.c:775
 msgid "Improvise?"
 msgstr ""
 
 #. ynq() prompt
-#: src/music.c:787
+#: src/music.c:784
 msgid "Play the passtune?"
 msgstr ""
 
 #. getlin() prompt
-#: src/music.c:793
+#: src/music.c:790
 msgid "What tune are you playing? [5 notes, A-G]"
 msgstr ""
 
@@ -3644,69 +3644,69 @@ msgid "Pick an object type to name"
 msgstr ""
 
 #. y_n() prompt
-#: src/objnam.c:5247
+#: src/objnam.c:5244
 msgid "Override glob weight limit?"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:455
+#: src/options.c:456
 msgid "Yes, do a tutorial"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:459
+#: src/options.c:460
 msgid "No, just start play"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/options.c:464
+#: src/options.c:465
 msgid "(Please choose 'y' or 'n'.)"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:466
+#: src/options.c:467
 msgid "Do you want a tutorial?"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:523
+#: src/options.c:524
 #, c-format
 msgid "Option too long, max length is %i characters"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:536
+#: src/options.c:537
 msgid "Empty statement"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:586
+#: src/options.c:587
 #, c-format
 msgid "Ambiguous option %s, %d characters are needed to differentiate"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:680
+#: src/options.c:681
 #, c-format
 msgid "bad option suffix variation '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:689
+#: src/options.c:690
 #, c-format
 msgid "Unknown option '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:902 src/options.c:1794 src/options.c:3524 src/options.c:3606
+#: src/options.c:903 src/options.c:1795 src/options.c:3524 src/options.c:3606
 #, c-format
 msgid "Unknown %s '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:944 src/options.c:993 src/options.c:2013 src/options.c:2361
-#: src/options.c:2494 src/options.c:3009 src/options.c:3096 src/options.c:3159
-#: src/options.c:3289 src/options.c:3385 src/options.c:3455 src/options.c:3647
+#: src/options.c:945 src/options.c:994 src/options.c:2014 src/options.c:2362
+#: src/options.c:2495 src/options.c:3010 src/options.c:3097 src/options.c:3160
+#: src/options.c:3290 src/options.c:3386 src/options.c:3456 src/options.c:3647
 #: src/options.c:3730 src/options.c:3894 src/options.c:3935 src/options.c:3983
 #: src/options.c:4724 src/options.c:4774 src/options.c:5075 src/options.c:5103
 #, c-format
@@ -3714,118 +3714,118 @@ msgid "Unknown %s parameter '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1130
+#: src/options.c:1131
 #, c-format
 msgid "Invalid value for \"%s\": \"%s\""
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1138
+#: src/options.c:1139
 #, c-format
 msgid "Invalid value combination for \"%s\": 'none' with some"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1200
+#: src/options.c:1201
 msgid "boulder symbol cannot be a control character"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1205
+#: src/options.c:1206
 #, c-format
 msgid "Badoption - boulder symbol '%s' would conflict with a %s symbol"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1230
+#: src/options.c:1231
 #, c-format
 msgid "'%s' no longer supported; use S_boulder:c instead"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1323
+#: src/options.c:1324
 #, c-format
 msgid "Invalid value %d for crash_urlmax.  Minimum value is 75."
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1373 src/options.c:1422 src/options.c:1940
+#: src/options.c:1374 src/options.c:1423 src/options.c:1941
 #, c-format
 msgid "Failure to load symbol set %s."
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1380 src/options.c:1429 src/options.c:1950
+#: src/options.c:1381 src/options.c:1430 src/options.c:1951
 #, c-format
 msgid "'%s' no longer supported; use 'symset:%s' instead"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1538
+#: src/options.c:1539
 #, c-format
 msgid "Unknown %s parameter '%c'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1742
+#: src/options.c:1743
 msgid "Doing that so many times isn't very fruitful."
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1870
+#: src/options.c:1871
 msgid "Value is mandatory for hilite_status"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:1879 src/options.c:4040
+#: src/options.c:1880 src/options.c:4040
 #, c-format
 msgid "'%s' is not supported"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:2253 src/options.c:2304 src/options.c:2418 src/options.c:2600
+#: src/options.c:2254 src/options.c:2305 src/options.c:2419 src/options.c:2601
 #, c-format
 msgid "Illegal %s parameter '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:2715
+#: src/options.c:2716
 #, c-format
 msgid "Error in palette parameter '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:2868
+#: src/options.c:2869
 #, c-format
 msgid "deprecated %sprayconfirm option takes no parameters (found '%s')"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:2878
+#: src/options.c:2879
 #, c-format
 msgid "%sprayconfirm option is deprecated; switching to %s:%cpray"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:2902
+#: src/options.c:2903
 #, c-format
 msgid "!%s does not accept a value"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:2908
+#: src/options.c:2909
 #, c-format
 msgid "%s requires a value; use 'none' to cancel all"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:3085
+#: src/options.c:3086
 #, c-format
 msgid "%s: unavailable perm_invent mode '%s', using '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:3229
+#: src/options.c:3230
 #, c-format
 msgid "Unrecognized pet type '%s'."
 msgstr ""
@@ -3964,356 +3964,356 @@ msgid "right"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:5704
+#: src/options.c:5703
 msgid "Change which disclosure options categories:"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:5728
+#: src/options.c:5727
 msgid "Never disclose, without prompting"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:5734
+#: src/options.c:5733
 msgid "Always disclose, without prompting"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:5741
+#: src/options.c:5740
 msgid "Always disclose, pick sort order from menu"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:5748
+#: src/options.c:5747
 msgid "Prompt, with default answer of \"No\""
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:5754
+#: src/options.c:5753
 msgid "Prompt, with default answer of \"Yes\""
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:5761
+#: src/options.c:5760
 msgid "Prompt, with default answer of \"Ask\" to request sort menu"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:5817
+#: src/options.c:5816
 msgid "Set object symbols in menus to what?"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:5867
+#: src/options.c:5866
 msgid "Select message history display type:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:5915
+#: src/options.c:5914
 msgid "Select number_pad mode:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:5992
+#: src/options.c:5991
 msgid "Actions requiring extra confirmation:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6048
+#: src/options.c:6047
 msgid "Choose permanent inventory mode:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6104
+#: src/options.c:6103
 msgid "Select encumbrance level:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6142
+#: src/options.c:6141
 msgid "Select run/travel display mode:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6188
+#: src/options.c:6187
 msgid "Select loot sorting type:"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6222
+#: src/options.c:6221
 msgid "compass ('east' or '3s' or '2n,4w')"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6228
+#: src/options.c:6227
 msgid "full compass ('east' or '3south' or '2north,4west')"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6233
+#: src/options.c:6232
 msgid "map <x,y>"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6238
+#: src/options.c:6237
 msgid "screen [row,column]"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6243
+#: src/options.c:6242
 msgid "none (no coordinates displayed)"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/options.c:6253
+#: src/options.c:6252
 msgid "screen: row is offset to accommodate tty interface's use of top line"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6265
+#: src/options.c:6264
 msgid "Select coordinate display when auto-describing a map position:"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6293
+#: src/options.c:6292
 msgid "no filtering"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6298
+#: src/options.c:6297
 msgid "in view only"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6303
+#: src/options.c:6302
 msgid "in same area"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6307
+#: src/options.c:6306
 msgid "Select location filtering when going for next/previous map position:"
 msgstr ""
 
 #. getlin() prompt
-#: src/options.c:6350
+#: src/options.c:6349
 msgid "What new autopickup exception pattern?"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/options.c:6374
+#: src/options.c:6373
 msgid "Always pickup '<'; never pickup '>'"
 msgstr ""
 
 #. getlin() prompt
-#: src/options.c:6434
+#: src/options.c:6432
 msgid "What new menucolor pattern?"
 msgstr ""
 
 #. getlin() prompt
-#: src/options.c:6516
+#: src/options.c:6513
 msgid "What new message pattern?"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6587
+#: src/options.c:6583
 msgid "version number"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:6591
+#: src/options.c:6587
 msgid "game name"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6603
+#: src/options.c:6599
 msgid "Select version information flags:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:6647
+#: src/options.c:6643
 msgid "Select window borders mode:"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:6676
+#: src/options.c:6672
 #, c-format
 msgid "Missing parameter for '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:6695
+#: src/options.c:6691
 #, c-format
 msgid "The %s option may not %sbe negated."
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:6803
+#: src/options.c:6799
 #, c-format
 msgid "%s option specified multiple times: %s%s"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7481
+#: src/options.c:7477
 #, c-format
 msgid "Not an object class '%c'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7488
+#: src/options.c:7484
 #, c-format
 msgid "Object class '%c' not allowed"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7492
+#: src/options.c:7488
 #, c-format
 msgid "Duplicate object class '%c'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7570
+#: src/options.c:7566
 #, c-format
 msgid "%s=%s Invalid reference to a future version ignored"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7638
+#: src/options.c:7634
 #, c-format
 msgid "Error binding mouse button %i"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7647
+#: src/options.c:7643
 #, c-format
 msgid "Unknown key binding key '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7659
+#: src/options.c:7655
 #, c-format
 msgid "Bad menu key %s:%s"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7670
+#: src/options.c:7666
 #, c-format
 msgid "Unknown key binding command '%s'"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:7719
+#: src/options.c:7715
 msgid "How to show the message"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7861
+#: src/options.c:7857
 #, c-format
 msgid "Unknown message type '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7863
+#: src/options.c:7859
 msgid "Malformed MSGTYPE"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7948
+#: src/options.c:7944
 #, c-format
 msgid "Negated nothing for '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7954
+#: src/options.c:7950
 #, c-format
 msgid "Invalid mixed negation for '%s%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7959
+#: src/options.c:7955
 msgid "Multiple role values only allowed when list is negated"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:7981
+#: src/options.c:7977
 #, c-format
 msgid "Invalid %s '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:8041
+#: src/options.c:8037
 #, c-format
 msgid "Reserved menu command key '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:8048
+#: src/options.c:8044
 #, c-format
 msgid "Menu command key '%s' is an object class"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:8578
+#: src/options.c:8574
 msgid "hide help"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:8578
+#: src/options.c:8574
 msgid "show help"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:8642
+#: src/options.c:8639
 msgid "Options"
 msgstr ""
 
 #. add_menu() menu
-#: src/options.c:8806
+#: src/options.c:8803
 msgid "view help for options menu"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/options.c:8831
+#: src/options.c:8828
 msgid "Booleans (selecting will toggle value):"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/options.c:8864
+#: src/options.c:8861
 msgid "Compounds (selecting will prompt for new value):"
 msgstr ""
 
 #. add_menu_heading() menu
 #. putstr() menu
-#: src/options.c:8881 src/options.c:9513
+#: src/options.c:8878 src/options.c:9511
 msgid "Other settings:"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/options.c:8899
+#: src/options.c:8896
 msgid "Variable playground locations:"
 msgstr ""
 
 #. end_menu() menu
-#: src/options.c:8903
+#: src/options.c:8900
 msgid "Set what options?"
 msgstr ""
 
 #. putstr() menu
-#: src/options.c:9095
+#: src/options.c:9092
 msgid "Menu control keys:"
 msgstr ""
 
 #. putstr() menu
-#: src/options.c:9493
+#: src/options.c:9490
 msgid "Compound options:"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:10099
+#: src/options.c:10097
 #, c-format
 msgid "windowcolors for %s windows specified multiple times"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/options.c:10107
+#: src/options.c:10105
 #, c-format
 msgid "windowcolors for unrecognized window type: %s"
 msgstr ""
@@ -4404,107 +4404,107 @@ msgid "Select one item:"
 msgstr ""
 
 #. query_objlist() prompt
-#: src/pickup.c:774 src/pickup.c:831
+#: src/pickup.c:773 src/pickup.c:830
 msgid "Pick up what?"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1323
+#: src/pickup.c:1321
 msgid "Auto-select every item being worn or wielded"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1324
+#: src/pickup.c:1322
 msgid "Auto-select every relevant item"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/pickup.c:1330
+#: src/pickup.c:1328
 msgid "    (ignored unless some other choices are also picked)"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/pickup.c:1334
+#: src/pickup.c:1332
 msgid "    (if no other choices are picked, 'a' is implied)"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1345
+#: src/pickup.c:1343
 msgid "All worn and wielded types"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1345
+#: src/pickup.c:1343
 msgid "All types"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1391
+#: src/pickup.c:1389
 msgid "Unpaid items"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1399
+#: src/pickup.c:1397
 msgid "Unpaid items already used up"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1410
+#: src/pickup.c:1408
 msgid "Items known to be Blessed"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1417
+#: src/pickup.c:1415
 msgid "Items known to be Cursed"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1424
+#: src/pickup.c:1422
 msgid "Items known to be Uncursed"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:1431
+#: src/pickup.c:1429
 msgid "Items of unknown Bless/Curse status"
 msgstr ""
 
 #. end_menu() menu
-#: src/pickup.c:2255
+#: src/pickup.c:2251
 msgid "Loot which containers?"
 msgstr ""
 
 #. getobj() prompt
-#: src/pickup.c:3176
+#: src/pickup.c:3172
 msgid "stash"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:3456
+#: src/pickup.c:3451
 msgid "loot next container"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:3533
+#: src/pickup.c:3528
 msgid "tip something being carried"
 msgstr ""
 
 #. end_menu() menu
-#: src/pickup.c:3536
+#: src/pickup.c:3531
 msgid "Tip which container?"
 msgstr ""
 
 #. getobj() prompt
-#: src/pickup.c:3624
+#: src/pickup.c:3619
 msgid "tip"
 msgstr ""
 
 #. add_menu() menu
-#: src/pickup.c:3905
+#: src/pickup.c:3900
 msgid "on the floor"
 msgstr ""
 
 #. yn_function() prompt
-#: src/pline.c:635
+#: src/pline.c:643
 msgid "Report now?"
 msgstr ""
 
@@ -4514,37 +4514,37 @@ msgid "Become what kind of monster? [type the name]"
 msgstr ""
 
 #. y_n() prompt
-#: src/potion.c:545
+#: src/potion.c:544
 msgid "Drink from the fountain?"
 msgstr ""
 
 #. y_n() prompt
-#: src/potion.c:555
+#: src/potion.c:554
 msgid "Drink from the sink?"
 msgstr ""
 
 #. y_n() prompt
-#: src/potion.c:563
+#: src/potion.c:562
 msgid "Drink the water around you?"
 msgstr ""
 
 #. getobj() prompt
-#: src/potion.c:571
+#: src/potion.c:570
 msgid "drink"
 msgstr ""
 
 #. getobj() prompt
-#: src/potion.c:2279 src/potion.c:2392
+#: src/potion.c:2273 src/potion.c:2386
 msgid "dip"
 msgstr ""
 
 #. y_n() prompt
-#: src/pray.c:1790
+#: src/pray.c:1783
 msgid "Gift an artifact?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/pray.c:2210
+#: src/pray.c:2201
 msgid "Are you sure you want to pray?"
 msgstr ""
 
@@ -4559,7 +4559,7 @@ msgid "Reading mail will violate \"illiterate\" conduct.  Read anyway?"
 msgstr ""
 
 #. getobj() prompt
-#: src/read.c:1376
+#: src/read.c:1375
 msgid "destroy"
 msgstr ""
 
@@ -5824,49 +5824,49 @@ msgid "random"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:1950 win/win32/mswproc.c:455 win/win32/mswproc.c:529
+#: src/role.c:1949 win/win32/mswproc.c:455 win/win32/mswproc.c:529
 #: win/win32/mswproc.c:604 win/win32/mswproc.c:678
 msgid "Random"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:1955 src/role.c:2672 win/win32/mswproc.c:458
+#: src/role.c:1954 src/role.c:2671 win/win32/mswproc.c:458
 #: win/win32/mswproc.c:532 win/win32/mswproc.c:607 win/win32/mswproc.c:681
 msgid "Quit"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:2660
+#: src/role.c:2659
 msgid "Yes; start game"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:2663
+#: src/role.c:2662
 msgid "No; choose role again"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:2667
+#: src/role.c:2666
 msgid "Not yet; choose another name"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/role.c:2739
+#: src/role.c:2738
 msgid "Unacceptable roles"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/role.c:2743
+#: src/role.c:2742
 msgid "Unacceptable races"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/role.c:2747
+#: src/role.c:2746
 msgid "Unacceptable genders"
 msgstr ""
 
 #. add_menu_str() menu
-#: src/role.c:2751
+#: src/role.c:2750
 msgid "Unacceptable alignments"
 msgstr ""
 
@@ -5926,27 +5926,27 @@ msgid "Saving:"
 msgstr ""
 
 #. end_menu() menu
-#: src/shk.c:1725
+#: src/shk.c:1724
 msgid "Pay for which items?"
 msgstr ""
 
 #. getpos() prompt
-#: src/shk.c:1821
+#: src/shk.c:1820
 msgid "the creature you want to pay"
 msgstr ""
 
 #. yn_function() prompt
-#: src/shk.c:2103
+#: src/shk.c:2102
 msgid "Itemized billing?"
 msgstr ""
 
 #. putstr() menu
-#: src/shk.c:4232
+#: src/shk.c:4230
 msgid "Unpaid articles already used up:"
 msgstr ""
 
 #. putstr() menu
-#: src/shk.c:5425
+#: src/shk.c:5420
 msgid "Fine goods for sale:"
 msgstr ""
 
@@ -5956,18 +5956,18 @@ msgid "Throne sit effect (1..13) [0=random]"
 msgstr ""
 
 #. y_n() prompt
-#: src/sit.c:225
+#: src/sit.c:222
 msgid "Analyze throne?"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/sounds.c:1840
+#: src/sounds.c:1838
 #, c-format
 msgid "Soundlib type %s not recognized.  The only choice is: %s"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/sounds.c:1853
+#: src/sounds.c:1851
 #, c-format
 msgid "Soundlib type %s not recognized.  Choices are:  %s"
 msgstr ""
@@ -5988,72 +5988,72 @@ msgid "Unknown sym keyword"
 msgstr ""
 
 #. add_menu() menu
-#: src/symbols.c:973
+#: src/symbols.c:972
 msgid "Default Symbols"
 msgstr ""
 
 #. y_n() prompt
-#: src/teleport.c:869
+#: src/teleport.c:868
 msgid "Override?"
 msgstr ""
 
 #. end_menu() menu
-#: src/teleport.c:980
+#: src/teleport.c:979
 msgid "Which way do you want to teleport?"
 msgstr ""
 
 #. y_n() prompt
-#: src/teleport.c:1047
+#: src/teleport.c:1046
 msgid "There is a level teleporter here. Trigger it?"
 msgstr ""
 
 #. y_n() prompt
-#: src/teleport.c:1058
+#: src/teleport.c:1057
 msgid "Jump in?"
 msgstr ""
 
 #. ynq() prompt
-#: src/teleport.c:1257
+#: src/teleport.c:1256
 msgid "Go to Nowhere.  Are you sure?"
 msgstr ""
 
 #. putstr() menu
-#: src/timeout.c:2020
+#: src/timeout.c:2015
 msgid " <empty>"
 msgstr ""
 
 #. putstr() menu
-#: src/timeout.c:2022
+#: src/timeout.c:2017
 msgid "timeout  id   kind   call"
 msgstr ""
 
 #. putstr() menu
-#: src/timeout.c:2056
+#: src/timeout.c:2051
 msgid "Active timeout queue:"
 msgstr ""
 
 #. putstr() menu
-#: src/timeout.c:2078
+#: src/timeout.c:2073
 msgid "No timed properties."
 msgstr ""
 
 #. putstr() menu
-#: src/timeout.c:2080
+#: src/timeout.c:2075
 msgid "Timed properties:"
 msgstr ""
 
 #. putstr() menu
-#: src/timeout.c:2087
+#: src/timeout.c:2082
 msgid " -- settable via #wizintrinsic only --"
 msgstr ""
 
 #. getobj() prompt
-#: src/trap.c:5636
+#: src/trap.c:5624
 msgid "untrap with"
 msgstr ""
 
 #. ynq() prompt
-#: src/trap.c:5839 src/trap.c:6068
+#: src/trap.c:5827 src/trap.c:6056
 msgid "Disarm it?"
 msgstr ""
 
@@ -6105,82 +6105,82 @@ msgid "Toggle on 'autopickup' to automatically pick these things up."
 msgstr ""
 
 #. getlin() prompt
-#: src/wizcmds.c:363
+#: src/wizcmds.c:362
 msgid "Load which lua file?"
 msgstr ""
 
 #. getlin() prompt
-#: src/wizcmds.c:382
+#: src/wizcmds.c:381
 msgid "Load which des lua file?"
 msgstr ""
 
 #. getlin() prompt
-#: src/wizcmds.c:453
+#: src/wizcmds.c:452
 msgid "To what experience level do you want to be set?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/wizcmds.c:542
+#: src/wizcmds.c:541
 msgid "Do you want to call panic() and end your game?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/wizcmds.c:555
+#: src/wizcmds.c:554
 msgid "Do you want to start fuzz testing?"
 msgstr ""
 
 #. y_n() prompt
-#: src/wizcmds.c:557
+#: src/wizcmds.c:556
 msgid "Do you want to call panic() after impossible()?"
 msgstr ""
 
 #. putstr() menu
-#: src/wizcmds.c:849
+#: src/wizcmds.c:848
 msgid "#terrain encodings:"
 msgstr ""
 
 #. end_menu() menu
-#: src/wizcmds.c:996
+#: src/wizcmds.c:994
 msgid "Which intrinsics?"
 msgstr ""
 
 #. yn_function() prompt
-#: src/wizcmds.c:1539
+#: src/wizcmds.c:1537
 msgid "List which?"
 msgstr ""
 
 #. putstr() menu
-#: src/wizcmds.c:1626
+#: src/wizcmds.c:1624
 msgid "Current memory statistics:"
 msgstr ""
 
 #. putstr() menu
-#: src/wizcmds.c:1667
+#: src/wizcmds.c:1665
 msgid "  Overview"
 msgstr ""
 
 #. putstr() menu
-#: src/wizcmds.c:1675
+#: src/wizcmds.c:1673
 msgid "  Miscellaneous"
 msgstr ""
 
 #. putstr() menu
-#: src/wizcmds.c:1774
+#: src/wizcmds.c:1772
 msgid "No display macro issues detected."
 msgstr ""
 
 #. putstr() menu
-#: src/wizcmds.c:1824
+#: src/wizcmds.c:1822
 msgid "No monster difficulty discrepancies were detected."
 msgstr ""
 
 #. getlin() prompt
-#: src/wizcmds.c:1897
+#: src/wizcmds.c:1895
 msgid "How many random monsters to migrate to next level? [0]"
 msgstr ""
 
 #. add_menu_heading() menu
-#: src/wizcmds.c:1954
+#: src/wizcmds.c:1952
 msgid ""
 "    glyph  glyph identifier                             sym   clr "
 "customcolor unicode utf8"
@@ -6192,12 +6192,12 @@ msgid "write on"
 msgstr ""
 
 #. getobj() prompt
-#: src/zap.c:2638
+#: src/zap.c:2637
 msgid "zap"
 msgstr ""
 
 #. end_menu() menu
-#: src/zap.c:6297
+#: src/zap.c:6295
 msgid "Wish what?"
 msgstr ""
 
@@ -7636,29 +7636,4 @@ msgstr ""
 #: win/win32/NetHackW.rc:209
 msgctxt "Windows resource"
 msgid "Welcome to NetHack"
-msgstr ""
-
-#. NetHack-FA: whole format added for composed text
-#, c-format
-msgid " [%s or ?*]"
-msgstr ""
-
-#. NetHack-FA: whole format added for composed text
-msgid "Using the '#optionsfull' or 'm O' command to set options."
-msgstr ""
-
-#. NetHack-FA: whole format added for composed text
-msgid "For what do you wish?"
-msgstr ""
-
-#. NetHack-FA: whole format added for composed text
-msgid "What do you want to write in the dust here?"
-msgstr ""
-
-#. NetHack-FA: whole format added for composed text
-msgid "What would you like to identify first?"
-msgstr ""
-
-#. NetHack-FA: whole format added for composed text
-msgid "Discoveries, by order of discovery within each class"
 msgstr ""

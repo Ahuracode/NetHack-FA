@@ -433,8 +433,7 @@ pick_lock(
         int count;
 
         if (u.dz < 0 && !autounlock) { /* beware stale u.dz value */
-            There("isn't any sort of lock up %s.",
-                  Levitation ? "here" : "there");
+            There(Levitation ? "isn't any sort of lock up here." : "isn't any sort of lock up there.");
             return PICKLOCK_LEARNED_SOMETHING;
         } else if (is_lava(u.ux, u.uy)) {
             pline("Doing that would probably melt %s.", yname(pick));
@@ -586,9 +585,9 @@ pick_lock(
                 res = PICKLOCK_LEARNED_SOMETHING;
 
             if (is_drawbridge_wall(cc.x, cc.y) >= 0)
-                You("%s no lock on the drawbridge.", Blind ? "feel" : "see");
+                You(Blind ? "feel no lock on the drawbridge." : "see no lock on the drawbridge.");
             else
-                You("%s no door there.", Blind ? "feel" : "see");
+                You(Blind ? "feel no door there." : "see no door there.");
             return res;
         }
         switch (door->doormask) {
@@ -845,10 +844,9 @@ doopen_indir(coordxy x, coordxy y)
         else if (portcullis || door->typ == DRAWBRIDGE_DOWN)
             pline_The("drawbridge is already open.");
         else if (container_at(cc.x, cc.y, TRUE))
-            pline("%s like something lootable over there.",
-                  Blind ? "Feels" : "Seems");
+            pline(Blind ? "Feels like something lootable over there." : "Seems like something lootable over there.");
         else
-            You("%s no door there.", Blind ? "feel" : "see");
+            You(Blind ? "feel no door there." : "see no door there.");
         return res;
     }
 
@@ -1012,7 +1010,7 @@ doclose(void)
             There("is no obvious way to close the drawbridge.");
         else {
  nodoor:
-            You("%s no door there.", Blind ? "feel" : "see");
+            You(Blind ? "feel no door there." : "see no door there.");
         }
         return res;
     }

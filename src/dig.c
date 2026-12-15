@@ -97,8 +97,7 @@ mkcavearea(boolean rockit)
         Soundeffect(se_crashing_rock, 100);
         pline("Crash!  The ceiling collapses around you!");
     } else {
-        pline("A mysterious force %s cave around you!",
-              (levl[u.ux][u.uy].typ == CORR) ? "creates a" : "extends the");
+        pline((levl[u.ux][u.uy].typ == CORR) ? "A mysterious force creates a cave around you!" : "A mysterious force extends the cave around you!");
     }
     display_nhwindow(WIN_MESSAGE, TRUE);
 
@@ -942,8 +941,7 @@ dighole(boolean pit_only, boolean by_magic, coord *cc)
     } else if ((boulder_here = sobj_at(BOULDER, dig_x, dig_y)) != 0) {
         if (ttmp && is_pit(ttmp->ttyp)
             && rn2(2)) {
-            pline_The("boulder settles into the %spit.",
-                      (dig_x != u.ux || dig_y != u.uy) ? "adjacent " : "");
+            pline_The((dig_x != u.ux || dig_y != u.uy) ? "boulder settles into the adjacent pit." : "boulder settles into the pit.");
             ttmp->ttyp = PIT; /* crush spikes */
         } else {
             /*
@@ -1065,14 +1063,12 @@ dig_up_grave(coord *cc)
         break;
     case 2:
         if (!Blind)
-            pline("%s!", Hallucination ? "Dude!  The living dead"
-                                       : "The grave's owner is very upset");
+            pline(Hallucination ? "Dude!  The living dead!" : "The grave's owner is very upset!");
         (void) makemon(mkclass(S_ZOMBIE, 0), dig_x, dig_y, MM_NOMSG);
         break;
     case 3:
         if (!Blind)
-            pline("%s!", Hallucination ? "I want my mummy"
-                                       : "You've disturbed a tomb");
+            pline(Hallucination ? "I want my mummy!" : "You've disturbed a tomb!");
         (void) makemon(mkclass(S_MUMMY, 0), dig_x, dig_y, MM_NOMSG);
         break;
     default:
@@ -1317,8 +1313,7 @@ use_pick_axe2(struct obj *obj)
         cant_reach_floor(u.ux, u.uy, FALSE, FALSE, FALSE);
     } else if (is_pool_or_lava(u.ux, u.uy)) {
         /* Monsters which swim also happen not to be able to dig */
-        You("cannot stay under%s long enough.",
-            is_pool(u.ux, u.uy) ? "water" : " the lava");
+        You(is_pool(u.ux, u.uy) ? "cannot stay underwater long enough." : "cannot stay under the lava long enough.");
     } else if ((trap = t_at(u.ux, u.uy)) != 0
                && (uteetering_at_seen_pit(trap) || uescaped_shaft(trap))) {
         dotrap(trap, FORCEBUNGLE);

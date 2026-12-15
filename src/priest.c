@@ -501,8 +501,7 @@ intemple(int roomno)
                 msg1 = "You desecrate this place by your presence!";
             }
         } else if (svm.moves >= epri_p->enter_time) {
-            Sprintf(buf, "Pilgrim, you enter a %s place!",
-                    !shrined ? "desecrated" : "sacred");
+            Sprintf(buf,!shrined ? "Pilgrim, you enter a desecrated place!" : "Pilgrim, you enter a sacred place!");
             msg1 = buf;
         }
         if (msg1 && can_speak && !Deaf) {

@@ -1004,8 +1004,7 @@ polymon(int mntmp)
             || unsolid(gy.youmonst.data)
             || (gy.youmonst.data->msize <= MZ_SMALL
                 && u.utraptype == TT_BEARTRAP))) {
-        You("are no longer stuck in the %s.",
-            u.utraptype == TT_WEB ? "web" : "bear trap");
+        You(u.utraptype == TT_WEB ? "are no longer stuck in the web." : "are no longer stuck in the bear trap.");
         /* probably should burn webs too if PM_FIRE_ELEMENTAL */
         reset_utrap(TRUE);
     }
@@ -1252,7 +1251,7 @@ break_armor(void)
             if (donning(otmp))
                 cancel_don();
             /* Drop weapon along with gloves */
-            You("drop your gloves%s!", uwep ? " and weapon" : "");
+            You(uwep ? "drop your gloves and weapon!" : "drop your gloves!");
             drop_weapon(0);
             (void) Gloves_off();
             /* Glib manipulation (ends immediately) handled by Gloves_off */
@@ -1280,8 +1279,7 @@ break_armor(void)
             if (is_whirly(uptr))
                 Your("boots fall away!");
             else
-                Your("boots %s off your feet!",
-                     verysmall(uptr) ? "slide" : "are pushed");
+                Your(verysmall(uptr) ? "boots slide off your feet!" : "boots are pushed off your feet!");
             (void) Boots_off();
             dropp(otmp);
         }
@@ -1507,8 +1505,7 @@ dospinweb(void)
        webmaker and a flyer, but with the advent of amulet of flying that
        became a possibility; at present hero can spin a web while flying] */
     if (Levitation || reject_terrain) {
-        You("must be on %s ground to spin a web.",
-            reject_terrain ? "solid" : "the");
+        You(reject_terrain ? "must be on solid ground to spin a web." : "must be on the ground to spin a web.");
         return ECMD_OK;
     }
     if (u.uswallow) {
@@ -1577,8 +1574,7 @@ dospinweb(void)
             return ECMD_TIME;
         case HOLE:
         case TRAPDOOR:
-            You("web over the %s.",
-                (ttmp->ttyp == TRAPDOOR) ? "trap door" : "hole");
+            You((ttmp->ttyp == TRAPDOOR) ? "web over the trap door." : "web over the hole.");
             deltrap(ttmp);
             newsym(x, y);
             return ECMD_TIME;
@@ -1607,8 +1603,7 @@ dospinweb(void)
         }
     } else if (On_stairs(x, y)) {
         /* cop out: don't let them hide the stairs */
-        Your("web fails to impede access to the %s.",
-             (levl[x][y].typ == STAIRS) ? "stairs" : "ladder");
+        Your((levl[x][y].typ == STAIRS) ? "web fails to impede access to the stairs." : "web fails to impede access to the ladder.");
         return ECMD_TIME;
     }
     ttmp = maketrap(x, y, WEB);

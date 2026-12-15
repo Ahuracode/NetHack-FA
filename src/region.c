@@ -986,9 +986,7 @@ enter_force_field(genericptr_t p1, genericptr_t p2)
 
     if (p2 == (genericptr_t) 0) { /* That means the player */
         if (!Blind)
-            You("bump into %s.  Ouch!",
-                Hallucination ? "an invisible tree"
-                              : "some kind of invisible wall");
+            You(Hallucination ? "bump into an invisible tree.  Ouch!" : "bump into some kind of invisible wall.  Ouch!");
         else
             pline("Ouch!");
     } else {

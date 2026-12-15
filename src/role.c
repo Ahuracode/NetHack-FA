@@ -1940,8 +1940,7 @@ role_menu_extra(int which, winid where, boolean preselect)
         char setfiltering[40];
 
         any.a_int = RS_menu_arg(RS_filter);
-        Sprintf(setfiltering, "%s role/race/&c filtering",
-                gotrolefilter() ? "Reset" : "Set");
+        Sprintf(setfiltering,gotrolefilter() ? "Reset role/race/&c filtering" : "Set role/race/&c filtering");
         add_menu(where, &nul_glyphinfo, &any, '~', 0, ATR_NONE,
                  clr, setfiltering, MENU_ITEMFLAGS_NONE);
     } else if (which == ROLE_RANDOM) {
@@ -2670,7 +2669,7 @@ genl_player_setup(int screenheight)
         any.a_int = -1;
         add_menu(win, &nul_glyphinfo, &any, 'q', 0,
                  ATR_NONE, clr, "Quit", MENU_ITEMFLAGS_NONE);
-        Sprintf(pbuf, "Is this ok? [yn%sq]", iflags.renameallowed ? "a" : "");
+        Sprintf(pbuf,iflags.renameallowed ? "Is this ok? [ynaq]" : "Is this ok? [ynq]");
         end_menu(win, pbuf);
         n = select_menu(win, PICK_ONE, &selected);
         /* [pick-one menus with a preselected entry behave oddly...] */
@@ -2751,8 +2750,7 @@ reset_role_filtering(void)
     add_menu_str(win, "Unacceptable alignments");
     setup_algnmenu(win, FALSE, ROLE_NONE, ROLE_NONE, ROLE_NONE);
 
-    Sprintf(filterprompt, "Pick all that apply%s",
-            gotrolefilter() ? " and/or unpick any that no longer apply" : "");
+    Sprintf(filterprompt,gotrolefilter() ? "Pick all that apply and/or unpick any that no longer apply" : "Pick all that apply");
     end_menu(win, filterprompt);
     n = select_menu(win, PICK_ANY, &selected);
 

@@ -352,8 +352,7 @@ dog_starve(struct monst *mtmp)
     else if (cansee(mtmp->mx, mtmp->my))
         pline_mon(mtmp, "%s starves.", Monnam(mtmp));
     else
-        You_feel("%s for a moment.",
-                    Hallucination ? "bummed" : "sad");
+        You_feel(Hallucination ? "bummed for a moment." : "sad for a moment.");
     mondied(mtmp);
 }
 

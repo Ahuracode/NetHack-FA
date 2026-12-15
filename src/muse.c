@@ -2932,8 +2932,7 @@ mon_consume_unstone(
               distant_name(obj, doname));
         obj->quan = save_quan;
     } else if (!Deaf)
-        You_hear("%s.",
-                 (obj->oclass == POTION_CLASS) ? "drinking" : "chewing");
+        You_hear((obj->oclass == POTION_CLASS) ? "drinking." : "chewing.");
 
     m_useup(mon, obj);
     /* obj is now gone */

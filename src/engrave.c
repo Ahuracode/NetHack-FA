@@ -522,8 +522,7 @@ u_can_engrave(void)
         return FALSE;
     } else if (IS_AIR(levtyp)) {
         /* airlevel or inside bubble on waterlevel */
-        You_cant("write in %s!",
-                 (levtyp == CLOUD) ? "cloud vapor" : "thin air");
+        You_cant((levtyp == CLOUD) ? "write in cloud vapor!" : "write in thin air!");
         return FALSE;
     } else if (!ACCESSIBLE(levtyp)) {
         /* stone, tree, wall, secret corridor, pool, lava, bars */
@@ -1088,9 +1087,7 @@ doengrave(void)
         pline("%s %sturns to dust.", The(xname(de->otmp)),
               Blind ? "" : "glows violently, then ");
         if (!IS_GRAVE(levl[u.ux][u.uy].typ))
-            You(
-    "are not going to get anywhere trying to write in the %s with your dust.",
-                de->frosted ? "frost" : "dust");
+            You(de->frosted ? "are not going to get anywhere trying to write in the frost with your dust." : "are not going to get anywhere trying to write in the dust with your dust.");
         useup(de->otmp);
         de->otmp = 0; /* wand is now gone */
         de->ptext = FALSE;

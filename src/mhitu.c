@@ -863,9 +863,7 @@ mattacku(struct monst *mtmp)
                         if (is_whirly(mtmp->data)) {
                             Soundeffect(se_rushing_wind_noise, 60);
                         }
-                        You_hear("a %s nearby.",
-                                 is_whirly(mtmp->data) ? "rushing noise"
-                                                       : "splat");
+                        You_hear(is_whirly(mtmp->data) ? "a rushing noise nearby." : "a splat nearby.");
                     }
                 }
             }
@@ -1341,8 +1339,7 @@ gulpmu(struct monst *mtmp, struct attack *mattk)
         reset_occupations(); /* behave as if you had moved */
 
         if (u.utrap) {
-            You("are released from the %s!",
-                (u.utraptype == TT_WEB) ? "web" : "trap");
+            You((u.utraptype == TT_WEB) ? "are released from the web!" : "are released from the trap!");
             reset_utrap(FALSE);
         }
 
@@ -1447,8 +1444,7 @@ gulpmu(struct monst *mtmp, struct attack *mattk)
             if ((Amphibious || Breathless) && !flaming(gy.youmonst.data))
                 tmp = 0;
         } else {
-            You("are %s!", enfolds(mtmp->data) ? "being squashed"
-                                               : "pummeled with debris");
+            You(enfolds(mtmp->data) ? "are being squashed!" : "are pummeled with debris!");
             exercise(A_STR, FALSE);
         }
         break;
@@ -1646,7 +1642,7 @@ explmu(
             kill_agr = FALSE; /* already killed (maybe lifesaved) */
             chg =
                 make_hallucinated(HHallucination + (long) tmp, FALSE, 0L);
-            You("%s.", chg ? "are freaked out" : "seem unaffected");
+            You(chg ? "are freaked out." : "seem unaffected.");
         }
         break;
     default:
@@ -2140,8 +2136,7 @@ doseduce(struct monst *mon)
         if (!Deaf) {
             if (!(ld() && mon->female)) {
                 SetVoice(mon, 0, 80, 0);
-                verbalize("You're such a %s; I wish...",
-                          flags.female ? "sweet lady" : "nice guy");
+                verbalize(flags.female ? "You're such a sweet lady; I wish..." : "You're such a nice guy; I wish...");
             } else {
                 struct obj *yourgloves = u_carried_gloves();
 

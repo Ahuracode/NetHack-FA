@@ -838,8 +838,7 @@ xname_flags(
         }
         break;
     case BALL_CLASS:
-        Sprintf(buf, "%sheavy iron ball",
-                (obj->owt > ocl->oc_weight) ? "very " : "");
+        Sprintf(buf,(obj->owt > ocl->oc_weight) ? "very heavy iron ball" : "heavy iron ball");
         break;
     case POTION_CLASS:
         if (dknown && obj->odiluted)
@@ -1808,8 +1807,7 @@ doname_base(
             /* for !offsetbp, we'll only get here if strlen(bp)==BUFSZ-1 */
             if (!doname_full++) {
                 paniclog("doname", bp);
-                Sprintf(tmpbuf, "long object description%s.",
-                        offsetbp ? " truncated for menu use" : "");
+                Sprintf(tmpbuf,offsetbp ? "long object description truncated for menu use." : "long object description.");
                 paniclog("doname", tmpbuf);
             }
             bp[BUFSZ - 1 - offsetbp] = '\0';
@@ -3775,7 +3773,7 @@ wizterrainwish(struct _readobjnam_data *d)
             svl.level.flags.nfountains++;
         lev->looted = d->looted ? F_LOOTED : 0; /* overlays 'flags' */
         lev->blessedftn = d->blessed || !strncmpi(bp, "magic ", 6);
-        pline("A %sfountain.", lev->blessedftn ? "magic " : "");
+        pline(lev->blessedftn ? "A magic fountain." : "A fountain.");
         madeterrain = TRUE;
     } else if (!BSTRCMPI(bp, p - 6, "throne")) {
         lev->typ = THRONE;
@@ -3836,8 +3834,7 @@ wizterrainwish(struct _readobjnam_data *d)
         }
         del_engr_at(x, y);
         if (!is_dbridge) {
-            pline("A %s of molten lava.",
-                  (lev->typ == LAVAPOOL) ? "pool" : "wall");
+            pline((lev->typ == LAVAPOOL) ? "A pool of molten lava." : "A wall of molten lava.");
             if (!(Levitation || Flying) || lev->typ == LAVAWALL)
                 pooleffects(FALSE);
         } else {
@@ -3891,7 +3888,7 @@ wizterrainwish(struct _readobjnam_data *d)
         if (IS_GRAVE(lev->typ)) {
             lev->looted = 0; /* overlays 'flags' */
             lev->disturbed = d->looted ? 1 : 0;
-            pline("A %sgrave.", lev->disturbed ? "disturbed " : "");
+            pline(lev->disturbed ? "A disturbed grave." : "A grave.");
             madeterrain = TRUE;
         } else {
             pline("Can't place a grave here.");

@@ -233,8 +233,7 @@ do_pit(coordxy x, coordxy y, unsigned tu_pit)
     mtmp = m_at(x, y); /* (redundant?) */
     if ((otmp = sobj_at(BOULDER, x, y)) != 0) {
         if (cansee(x, y))
-            pline("KADOOM!  The boulder falls into a chasm%s!",
-                  u_at(x, y) ? " below you" : "");
+            pline(u_at(x, y) ? "KADOOM!  The boulder falls into a chasm below you!" : "KADOOM!  The boulder falls into a chasm!");
         if (mtmp)
             mtmp->mtrapped = 0;
         obj_extract_self(otmp);
@@ -638,8 +637,7 @@ do_improvisation(struct obj *instr)
         break;
     case TOOLED_HORN: /* Awaken or scare monsters */
         if (!Deaf)
-            You("produce a frightful, grave%s sound.",
-                same_old_song ? ", yet familiar," : "");
+            You(same_old_song ? "produce a frightful, grave, yet familiar, sound." : "produce a frightful, grave sound.");
         else
             You("blow into the horn.");
         Hero_playnotes(obj_to_instr(&itmp), improvisation, 80);
@@ -703,8 +701,7 @@ do_improvisation(struct obj *instr)
     case LEATHER_DRUM: /* Awaken monsters */
         if (!mundane) {
             if (!Deaf) {
-                You("beat a %sdeafening row!",
-                    same_old_song ? "familiar " : "");
+                You(same_old_song ? "beat a familiar deafening row!" : "beat a deafening row!");
                 Hero_playnotes(obj_to_instr(&itmp), "CCC", 100);
                 incr_itimeout(&HDeaf, rn1(20, 30));
             } else {

@@ -1729,8 +1729,7 @@ getobj_hands_txt(const char *action, char *qbuf)
                 makeplural(body_part(HAND)),
                 !uwep ? " (wielded)" : "");
     } else if (!strcmp(action, "ready")) {
-        Sprintf(qbuf, "empty quiver%s",
-                !uquiver ? " (nothing readied)" : "");
+        Sprintf(qbuf,!uquiver ? "empty quiver (nothing readied)" : "empty quiver");
     } else {
         Sprintf(qbuf, "your %s", makeplural(body_part(HAND)));
     }
@@ -2673,8 +2672,7 @@ menu_identify(int id_limit)
     /* assumptions:  id_limit > 0 and at least one unID'd item is present */
 
     while (id_limit) {
-        Sprintf(buf, "What would you like to identify %s?",
-                first ? "first" : "next");
+        Sprintf(buf,first ? "What would you like to identify first?" : "What would you like to identify next?");
         n = query_objlist(buf, &gi.invent, (SIGNAL_NOMENU | SIGNAL_ESCAPE
                                            | USE_INVLET | INVORDER_SORT),
                           &pick_list, PICK_ANY, not_fully_identified);
@@ -2724,8 +2722,7 @@ identify_pack(
     int n, unid_cnt = count_unidentified(gi.invent);
 
     if (!unid_cnt) {
-        You("have already identified %s of your possessions.",
-            !learning_id ? "all" : "the rest");
+        You(!learning_id ? "have already identified all of your possessions." : "have already identified the rest of your possessions.");
     } else if (!id_limit || id_limit >= unid_cnt) {
         /* identify everything */
         /* TODO:  use fully_identify_obj and cornline/menu/whatever here */
@@ -3244,8 +3241,7 @@ display_pickinv(
             gotsomething = TRUE;
         } else {
             any.a_obj = &wizid_fakeobj;
-            Sprintf(prompt, "select %s to permanently identify",
-                    (unid_cnt == 1) ? "it": "any or all of them");
+            Sprintf(prompt,(unid_cnt == 1) ? "select it to permanently identify" : "select any or all of them to permanently identify");
             /* wiz_identify stuffed the wiz_identify command character (^I)
                into iflags.override_ID for our use as an accelerator;
                it could be ambiguous if player has assigned a letter to
@@ -3952,8 +3948,7 @@ dotypeinv(void)
         if (billx)
             (void) doinvbill(1);
         else
-            pline("No used-up objects%s.",
-                  any_unpaid ? " on your shopping bill" : "");
+            pline(any_unpaid ? "No used-up objects on your shopping bill." : "No used-up objects.");
         goto doI_done;
     }
     if (c == 'u' || (c == 'U' && any_unpaid && !ucnt)) {
@@ -4173,8 +4168,7 @@ look_here(
 
         regbuf[0] = '\0';
         if ((reg = visible_region_at(u.ux, u.uy)) != 0)
-            Sprintf(regbuf, "a %s cloud",
-                    reg_damg(reg) ? "poison gas" : "vapor");
+            Sprintf(regbuf,reg_damg(reg) ? "a poison gas cloud" : "a vapor cloud");
         if ((trap = t_at(u.ux, u.uy)) != 0 && !trap->tseen)
             trap = (struct trap *) NULL;
 
@@ -4262,7 +4256,7 @@ look_here(
             pline1(fbuf);
         read_engr_at(u.ux, u.uy); /* Eric Backus */
         if (obj_cnt == 1 && otmp->quan == 1L)
-            There("is %s object here.", picked_some ? "another" : "an");
+            There(picked_some ? "is another object here." : "is an object here.");
         else
             There("are %s%s objects here.",
                   (obj_cnt == 2) ? "two"
@@ -4994,8 +4988,7 @@ doorganize(void) /* inventory organizer by Del Lamb */
     /* when no invent, or just gold in '$' slot, there's nothing to adjust */
     if (!gi.invent || (gi.invent->oclass == COIN_CLASS
                       && gi.invent->invlet == GOLD_SYM && !gi.invent->nobj)) {
-        You("aren't carrying anything %s.",
-            !gi.invent ? "to adjust" : "adjustable");
+        You(!gi.invent ? "aren't carrying anything to adjust." : "aren't carrying anything adjustable.");
         return ECMD_OK;
     }
 

@@ -715,8 +715,7 @@ build_options(void)
     optbuf[0] = '\0';
     winsyscnt = count_and_validate_winopts();
     STOREOPTTEXT(optbuf);
-    Sprintf(optbuf, "Supported windowing system%s:",
-            (winsyscnt > 1) ? "s" : "");
+    Sprintf(optbuf,(winsyscnt > 1) ? "Supported windowing systems:" : "Supported windowing system:");
     STOREOPTTEXT(optbuf);
     optbuf[0] = '\0';
     length = COLNO + 1; /* force 1st item onto new line */
@@ -753,7 +752,7 @@ build_options(void)
     optbuf[0] = '\0';
     soundlibcnt = count_and_validate_soundlibopts();
     STOREOPTTEXT(optbuf);
-    Sprintf(optbuf, "Supported soundlib%s:", (soundlibcnt > 1) ? "s" : "");
+    Sprintf(optbuf,(soundlibcnt > 1) ? "Supported soundlibs:" : "Supported soundlib:");
     STOREOPTTEXT(optbuf);
     optbuf[0] = '\0';
     length = COLNO + 1; /* force 1st item onto new line */

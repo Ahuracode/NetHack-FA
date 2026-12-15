@@ -1696,8 +1696,7 @@ menu_pick_pay_items(
        the bill, no matter whether there are also any intact items;
        note: ibill[] has been sorted to hold used-up items first */
     if (ibill[0].usedup <= PartlyUsedUp) {
-        Sprintf(buf, "Used up item%s:",
-                (ibillct > 1 && ibill[1].usedup <= PartlyUsedUp) ? "s" : "");
+        Sprintf(buf,(ibillct > 1 && ibill[1].usedup <= PartlyUsedUp) ? "Used up items:" : "Used up item:");
         add_menu_heading(win, buf);
     }
     for (i = 0; i < ibillct; ++i) {
@@ -1705,7 +1704,7 @@ menu_pick_pay_items(
            one was shown before the first menu entry */
         if (i > 0 && ibill[i - 1].usedup <= PartlyUsedUp
             && ibill[i].usedup >= PartlyIntact) {
-            Sprintf(buf, "Unpaid item%s:", (i < ibillct - 1) ? "s" : "");
+            Sprintf(buf,(i < ibillct - 1) ? "Unpaid items:" : "Unpaid item:");
             add_menu_heading(win, buf);
         }
         otmp = ibill[i].obj;
@@ -1832,7 +1831,7 @@ dopay(void)
         }
         mtmp = m_at(cx, cy);
         if (!cansee(cx, cy) && (!mtmp || !canspotmon(mtmp))) {
-            You("can't %s anyone there.", !Blind ? "see" : "sense");
+            You(!Blind ? "can't see anyone there." : "can't sense anyone there.");
             return ECMD_OK;
         }
         if (!mtmp) {
@@ -1873,7 +1872,7 @@ dopay(void)
         if (!ltmp) {
             You("do not owe %s anything.", shkname(shkp));
         } else if (!umoney) {
-            You("%shave no gold.", stashed_gold ? "seem to " : "");
+            You(stashed_gold ? "seem to have no gold." : "have no gold.");
             if (stashed_gold)
                 pline("But you have some gold stashed away.");
         } else {
@@ -2435,7 +2434,7 @@ reject_purchase(
             Snprintf(which, sizeof which, "the one%s in %s",
                      plur(intact_quan), thesimpleoname(obj->ocontainer));
         else
-            Sprintf(which, "%s", (intact_quan > 1L) ? "these" : "this one");
+            Sprintf(which,(intact_quan > 1L) ? "these" : "this one");
 
         SetVoice(shkp, 0, 80, 0);
         verbalize("%s for the other %s before buying %s.",
@@ -2467,8 +2466,7 @@ insufficient_funds(
        buy_container() checks for both early but uses separate calls to us */
     if (!cost && umoney + ecredit == 0L) {
         stashed_gold = hidden_gold(TRUE);
-        You("%shave no gold or credit left.",
-            (stashed_gold > 0) ? "seem to " : "");
+        You((stashed_gold > 0) ? "seem to have no gold or credit left." : "have no gold or credit left.");
         return TRUE;
     }
     if (cost && umoney + ecredit < cost) {
@@ -3891,7 +3889,7 @@ donate_gold(
                 eshkp->loan = 0L;
         }
         eshkp->debit -= gltmp;
-        Your("debt is %spaid off.", eshkp->debit ? "partially " : "");
+        Your(eshkp->debit ? "debt is partially paid off." : "debt is paid off.");
     } else {
         long delta = gltmp - eshkp->debit;
 
@@ -5047,12 +5045,9 @@ shopdig(int fall)
             if (!Deaf && !muteshk(shkp)) {
                 SetVoice(shkp, 0, 80, 0);
                 if (u.utraptype == TT_PIT) {
-                    verbalize(
-                       "Be careful, %s, or you might fall through the floor.",
-                              flags.female ? "madam" : "sir");
+                    verbalize(flags.female ? "Be careful, madam, or you might fall through the floor." : "Be careful, sir, or you might fall through the floor.");
                 } else {
-                    verbalize("%s, do not damage the floor here!",
-                              flags.female ? "Madam" : "Sir");
+                    verbalize(flags.female ? "Madam, do not damage the floor here!" : "Sir, do not damage the floor here!");
                 }
             }
         }

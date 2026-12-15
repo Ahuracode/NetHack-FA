@@ -869,10 +869,7 @@ staticfn void
 gd_letknow(struct monst *grd)
 {
     if (!cansee(grd->mx, grd->my) || !mon_visible(grd))
-        You_hear("%s.",
-                    m_carrying(grd, TIN_WHISTLE)
-                        ? "the shrill sound of a guard's whistle"
-                        : "angry shouting");
+        You_hear(m_carrying(grd, TIN_WHISTLE) ? "the shrill sound of a guard's whistle." : "angry shouting.");
     else
         You(um_dist(grd->mx, grd->my, 2)
                 ? "see %s approaching."
@@ -933,8 +930,7 @@ gd_move(struct monst *grd)
     if (egrd->witness) {
         if (!Deaf) {
             SetVoice(grd, 0, 80, 0);
-            verbalize("How dare you %s that gold, scoundrel!",
-                      (egrd->witness & GD_EATGOLD) ? "consume" : "destroy");
+            verbalize((egrd->witness & GD_EATGOLD) ? "How dare you consume that gold, scoundrel!" : "How dare you destroy that gold, scoundrel!");
         }
         egrd->witness = 0;
         grd->mpeaceful = 0;

@@ -394,8 +394,7 @@ ghitm(struct monst *mtmp, struct obj *gold)
                 verbalize("That should do.  Now beat it!");
             } else {
                 SetVoice(mtmp, 0, 80, 0);
-                verbalize("Thanks for the tip, %s.",
-                          flags.female ? "lady" : "buddy");
+                verbalize(flags.female ? "Thanks for the tip, lady." : "Thanks for the tip, buddy.");
             }
         }
         return TRUE;

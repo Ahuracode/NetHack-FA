@@ -74,8 +74,7 @@ throne_sit_effect(void)
             (void) adjattrib(rn2(A_MAX), 1, FALSE);
             break;
         case 3:
-            pline("A%s electric shock shoots through your body!",
-                  (Shock_resistance) ? "n" : " massive");
+            pline((Shock_resistance) ? "An electric shock shoots through your body!" : "A massive electric shock shoots through your body!");
             losehp(Shock_resistance ? rnd(6) : rnd(30), "electric chair",
                    KILLED_BY_AN);
             exercise(A_CON, FALSE);
@@ -116,8 +115,7 @@ throne_sit_effect(void)
                 /* Magical voice not affected by deafness */
                 pline("A voice echoes:");
                 SetVoice((struct monst *) 0, 0, 80, voice_throne);
-                verbalize("Thine audience hath been summoned, %s!",
-                          flags.female ? "Dame" : "Sire");
+                verbalize(flags.female ? "Thine audience hath been summoned, Dame!" : "Thine audience hath been summoned, Sire!");
                 while (cnt--)
                     (void) makemon(courtmon(), tx, ty, NO_MM_FLAGS);
                 break;
@@ -126,8 +124,7 @@ throne_sit_effect(void)
             /* Magical voice not affected by deafness */
             pline("A voice echoes:");
             SetVoice((struct monst *) 0, 0, 80, voice_throne);
-            verbalize("By thine Imperious order, %s...",
-                      flags.female ? "Dame" : "Sire");
+            verbalize(flags.female ? "By thine Imperious order, Dame..." : "By thine Imperious order, Sire...");
             do_genocide(5); /* REALLY|ONTHRONE, see do_genocide() */
             break;
         case 9:
@@ -228,8 +225,7 @@ throne_sit_effect(void)
         newsym_force(tx, ty);
         /* "[God] promptly vanishes in a puff of logic" is from
            Douglas Adams' _The_Hitchhiker's_Guide_to_the_Galaxy_. */
-        pline_The("throne %s in a puff of logic.",
-                  cansee(tx, ty) ? "vanishes" : "has vanished");
+        pline_The(cansee(tx, ty) ? "throne vanishes in a puff of logic." : "throne has vanished in a puff of logic.");
     }
 }
 
@@ -360,10 +356,7 @@ lay_an_egg(void)
     struct obj *uegg;
 
     if (!flags.female) {
-        pline("%s can't lay eggs!",
-              Hallucination
-              ? "You may think you are a platypus, but a male still"
-              : "Males");
+        pline(Hallucination ? "You may think you are a platypus, but a male still can't lay eggs!" : "Males can't lay eggs!");
         return ECMD_OK;
     } else if (u.uhunger < (int) objects[EGG].oc_nutrition) {
         You("don't have enough energy to lay an egg.");
@@ -388,7 +381,7 @@ lay_an_egg(void)
     set_corpsenm(uegg, egg_type_from_parent(u.umonnum, FALSE));
     uegg->known = 1;
     observe_object(uegg);
-    You("%s an egg.", eggs_in_water(gy.youmonst.data) ? "spawn" : "lay");
+    You(eggs_in_water(gy.youmonst.data) ? "spawn an egg." : "lay an egg.");
     dropy(uegg);
     stackobj(uegg);
     morehungry((int) objects[EGG].oc_nutrition);
@@ -499,7 +492,7 @@ dosit(void)
             /* when flying, "you land" might need some refinement; it sounds
                as if you're staying on the ground but you will immediately
                take off again unless you become stuck in a holding trap */
-            You("%s.", Flying ? "land" : "sit down");
+            You(Flying ? "land." : "sit down.");
             dotrap(trap, VIASITTING);
         }
     } else if ((Underwater || Is_waterlevel(&u.uz))
@@ -525,8 +518,7 @@ dosit(void)
         }
     } else if (IS_SINK(typ)) {
         You(sit_message, defsyms[S_sink].explanation);
-        Your("%s gets wet.",
-             humanoid(gy.youmonst.data) ? "rump" : "underside");
+        Your(humanoid(gy.youmonst.data) ? "rump gets wet." : "underside gets wet.");
     } else if (IS_ALTAR(typ)) {
         You(sit_message, defsyms[S_altar].explanation);
         altar_wrath(u.ux, u.uy);
@@ -711,8 +703,7 @@ attrcurse(void)
                 /* might not be able to see self anymore */
                 newsym(u.ux, u.uy);
             }
-            You("%s!", Hallucination ? "tawt you taw a puttie tat"
-                                     : "thought you saw something");
+            You(Hallucination ? "tawt you taw a puttie tat!" : "thought you saw something!");
             ret = SEE_INVIS;
             break;
         }

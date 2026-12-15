@@ -1881,8 +1881,7 @@ trapeffect_pit(
             } else if (conj_pit) {
                 You("move into an adjacent pit.");
             } else if (adj_pit) {
-                You("stumble over debris%s.",
-                    !rn2(5) ? " between the pits" : "");
+                You(!rn2(5) ? "stumble over debris between the pits." : "stumble over debris.");
             } else {
                 Strcpy(verbbuf,
                        !plunged ? "fall" : (Flying ? "dive" : "plunge"));
@@ -2618,8 +2617,7 @@ trapeffect_landmine(
                 return Trap_Effect_Finished;
             if (in_sight) {
                 newsym(mtmp->mx, mtmp->my);
-                pline_The("air currents set %s off!",
-                          already_seen ? "a land mine" : "it");
+                pline_The(already_seen ? "air currents set a land mine off!" : "air currents set it off!");
             }
         } else if (in_sight) {
             newsym(mtmp->mx, mtmp->my);
@@ -2667,8 +2665,7 @@ trapeffect_rolling_boulder_trap(
         int style = ROLL | (trap->tseen ? LAUNCH_KNOWN : 0);
 
         feeltrap(trap);
-        pline("%sYou trigger a rolling boulder trap!",
-              !Deaf ? "Click!  " : "");
+        pline(!Deaf ? "Click!  You trigger a rolling boulder trap!" : "You trigger a rolling boulder trap!");
         if (!launch_obj(BOULDER, trap->launch.x, trap->launch.y,
                         trap->launch2.x, trap->launch2.y, style)) {
             /* if this is a known trap, the player may have known there wasn't
@@ -3438,10 +3435,7 @@ launch_obj(
                     if (rn2(10) > 2) {
                         if (cansee(x, y))
                             set_msg_xy(x, y);
-                        pline("KAABLAMM!!!%s",
-                              cansee(x, y)
-                               ? "  The rolling boulder triggers a land mine."
-                               : "");
+                        pline(cansee(x, y) ? "KAABLAMM!!!  The rolling boulder triggers a land mine." : "KAABLAMM!!!");
                         deltrap(t);
                         del_engr_at(x, y);
                         place_object(singleobj, x, y);
@@ -4064,8 +4058,7 @@ float_down(
         }
     }
     if (u.uswallow) {
-        You("float down, but you are still %s.",
-            digests(u.ustuck->data) ? "swallowed" : "engulfed");
+        You(digests(u.ustuck->data) ? "float down, but you are still swallowed." : "float down, but you are still engulfed.");
         encumber_msg();
         return 1;
     }
@@ -4136,10 +4129,7 @@ float_down(
                                         || is_flyer(u.usteed->data))) {
                     You("settle more firmly in the saddle.");
                 } else if (Hallucination) {
-                    pline("Bummer!  You've %s.",
-                          is_pool(u.ux, u.uy)
-                             ? "splashed down"
-                             : "hit the ground");
+                    pline(is_pool(u.ux, u.uy) ? "Bummer!  You've splashed down." : "Bummer!  You've hit the ground.");
                 } else {
                     You("float gently to the %s.", surface(u.ux, u.uy));
                 }
@@ -4371,8 +4361,7 @@ domagictrap(void)
                 }
             } else {
                 /* If we're invisible from another source */
-                You_feel("a little more %s now.",
-                         HInvis ? "obvious" : "hidden");
+                You_feel(HInvis ? "a little more obvious now." : "a little more hidden now.");
             }
             HInvis = HInvis ? 0 : HInvis | FROMOUTSIDE;
             newsym(u.ux, u.uy);
@@ -5080,7 +5069,7 @@ drown(void)
             waterbody_name(u.ux, u.uy),
             (Amphibious || Swimming || Breathless) ? '.' : '!');
         if (!Swimming && !is_solid)
-            You("sink like %s.", Hallucination ? "the Titanic" : "a rock");
+            You(Hallucination ? "sink like the Titanic." : "sink like a rock.");
     }
 
     water_damage_chain(gi.invent, FALSE);
@@ -5431,8 +5420,7 @@ move_into_trap(struct trap *ttmp)
     } else {
         /* caller has just printed "Whoops..." so if hero is prevented from
            moving, a followup message is needed */
-        pline("Fortunately, you don't move %s it.",
-              into_vs_onto(ttmp->ttyp) ? "into" : "onto");
+        pline(into_vs_onto(ttmp->ttyp) ? "Fortunately, you don't move into it." : "Fortunately, you don't move onto it.");
     }
 }
 
@@ -5986,7 +5974,7 @@ untrap(
                     }
                     return help_monster_out(mtmp, ttmp);
                 default:
-                    You("cannot disable %s trap.", !here ? "that" : "this");
+                    You(!here ? "cannot disable that trap." : "cannot disable this trap.");
                     return 0;
                 }
             }
@@ -6050,7 +6038,7 @@ untrap(
 
     switch (levl[x][y].doormask) {
     case D_NODOOR:
-        You("%s no door there.", Blind ? "feel" : "see");
+        You(Blind ? "feel no door there." : "see no door there.");
         return 0;
     case D_ISOPEN:
         pline("This door is safely open.");
@@ -6930,8 +6918,7 @@ lava_effects(void)
                because lifesaving resets them */
             svk.killer.format = KILLED_BY;
             Strcpy(svk.killer.name, lava_killer);
-            urgent_pline("You %s...", boil_away ? "boil away"
-                                                : "burn to a crisp");
+            urgent_pline(boil_away ? "You boil away..." : "You burn to a crisp...");
             done(BURNING);
             if (safe_teleds(TELEDS_ALLOW_DRAG | TELEDS_TELEPORT))
                 break; /* successful life-save */

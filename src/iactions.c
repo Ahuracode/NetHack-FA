@@ -411,7 +411,7 @@ itemactions(struct obj *otmp)
        always have a takeoff/remove choice so we don't have to worry
        about the menu maybe being empty when 'd' is suppressed */
     if (!already_worn) {
-        Sprintf(buf, "Drop this %s", (otmp->quan > 1L) ? "stack" : "item");
+        Sprintf(buf,(otmp->quan > 1L) ? "Drop this stack" : "Drop this item");
         ia_addmenu(win, IA_DROP_OBJ, 'd', buf);
     }
 
@@ -423,7 +423,7 @@ itemactions(struct obj *otmp)
                 ? " with your tin opener" : "");
         ia_addmenu(win, IA_EAT_OBJ, 'e', buf);
     } else if (is_edible(otmp)) {
-        Sprintf(buf, "Eat %s", (otmp->quan > 1L) ? "one of these" : "this");
+        Sprintf(buf,(otmp->quan > 1L) ? "Eat one of these" : "Eat this");
         ia_addmenu(win, IA_EAT_OBJ, 'e', buf);
     }
 
@@ -488,8 +488,7 @@ itemactions(struct obj *otmp)
            flagged 'unpaid') holding shop owned items */
         && (mtmp = shop_keeper(*in_rooms(u.ux, u.uy, SHOPBASE))) != 0
         && inhishop(mtmp)) {
-        Sprintf(buf, "Buy this unpaid %s",
-                (otmp->quan > 1L) ? "stack" : "item");
+        Sprintf(buf,(otmp->quan > 1L) ? "Buy this unpaid stack" : "Buy this unpaid item");
         ia_addmenu(win, IA_BUY_OBJ, 'p', buf);
     }
 
@@ -517,8 +516,7 @@ itemactions(struct obj *otmp)
             else if (otmp->otyp == LENSES)
                 Strcpy(buf, "Put these lenses on");
             else
-                Sprintf(buf, "Put this on%s",
-                        (otmp->otyp == TOWEL) ? " to blindfold yourself" : "");
+                Sprintf(buf,(otmp->otyp == TOWEL) ? "Put this on to blindfold yourself" : "Put this on");
         }
         if (*buf)
             ia_addmenu(win, IA_WEAR_OBJ, 'P', buf);
@@ -526,8 +524,7 @@ itemactions(struct obj *otmp)
 
     /* q: drink item */
     if (otmp->oclass == POTION_CLASS) {
-        Sprintf(buf, "Quaff (drink) %s",
-                (otmp->quan > 1L) ? "one of these potions" : "this potion");
+        Sprintf(buf,(otmp->quan > 1L) ? "Quaff (drink) one of these potions" : "Quaff (drink) this potion");
         ia_addmenu(win, IA_QUAFF_OBJ, 'q', buf);
     }
 
@@ -609,8 +606,7 @@ itemactions(struct obj *otmp)
         ; /* either already wielded or can't wield anything; skip 'w' */
     } else if (otmp->oclass == WEAPON_CLASS || is_weptool(otmp)
                || is_wet_towel(otmp) || otmp->otyp == HEAVY_IRON_BALL) {
-        Sprintf(buf, "Wield this %s as your weapon",
-                (otmp->quan > 1L) ? "stack" : "item");
+        Sprintf(buf,(otmp->quan > 1L) ? "Wield this stack as your weapon" : "Wield this item as your weapon");
         ia_addmenu(win, IA_WIELD_OBJ, 'w', buf);
     } else if (otmp->otyp == TIN_OPENER) {
         ia_addmenu(win, IA_WIELD_OBJ, 'w',
@@ -677,7 +673,7 @@ itemactions(struct obj *otmp)
             || (could_twoweap(gy.youmonst.data) && !uarms
                 && uwep && MAYBETWOWEAPON(uwep)
                 && uswapwep && MAYBETWOWEAPON(uswapwep)))) {
-        Sprintf(buf, "Toggle two-weapon combat %s", u.twoweap ? "off" : "on");
+        Sprintf(buf,u.twoweap ? "Toggle two-weapon combat off" : "Toggle two-weapon combat on");
         ia_addmenu(win, IA_TWOWEAPON, 'X', buf);
     }
 
@@ -690,8 +686,7 @@ itemactions(struct obj *otmp)
 
     /* ?: Look up an item in the game's database */
     if (ia_checkfile(otmp)) {
-        Sprintf(buf, "Look up information about %s",
-                (otmp->quan > 1L) ? "these" : "this");
+        Sprintf(buf,(otmp->quan > 1L) ? "Look up information about these" : "Look up information about this");
         ia_addmenu(win, IA_WHATIS_OBJ, '/', buf);
     }
 

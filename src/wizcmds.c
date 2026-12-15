@@ -274,8 +274,7 @@ wiz_kill(void)
                     mtmp = u.usteed;
             }
             if (!mtmp) {
-                Sprintf(qbuf, "%s?", Role_if(PM_SAMURAI) ? "Perform seppuku"
-                                                         : "Commit suicide");
+                Sprintf(qbuf,Role_if(PM_SAMURAI) ? "Perform seppuku?" : "Commit suicide?");
                 if (paranoid_query(TRUE, qbuf)) {
                     Sprintf(svk.killer.name, "%s own player", uhis());
                     svk.killer.format = KILLED_BY;
@@ -925,8 +924,7 @@ wiz_smell(void)
             if (is_you)
                 You("surreptitiously sniff under your %s.", body_part(ARM));
             if (!usmellmon(mptr))
-                pline("%s to not give off any smell.",
-                      is_you ? "You seem" : "That monster seems");
+                pline(is_you ? "You seem to not give off any smell." : "That monster seems to not give off any smell.");
             if (!glyph_is_monster(glyph))
                 map_invisible(cc.x, cc.y);
         } else {

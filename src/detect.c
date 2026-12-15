@@ -995,7 +995,7 @@ display_trap_map(int cursed_src)
         newsym(u.ux, u.uy);
         ter_typ |= TER_MON; /* for autodescribe at <u.ux,u.uy> */
     }
-    You_feel("%s.", cursed_src ? "very greedy" : "entrapped");
+    You_feel(cursed_src ? "very greedy." : "entrapped.");
 
     browse_map(ter_typ, cursed_src ? "gold" : "trap of interest");
 
@@ -1271,8 +1271,7 @@ use_crystal_ball(struct obj **optr)
                 You("grok some groovy globs of incandescent lava.");
                 break;
             case 2:
-                pline("Whoa!  Psychedelic colors, %s!",
-                      poly_gender() == 1 ? "babe" : "dude");
+                pline(poly_gender() == 1 ? "Whoa!  Psychedelic colors, babe!" : "Whoa!  Psychedelic colors, dude!");
                 break;
             case 3:
                 pline_The("crystal pulses with sinister %s light!",
@@ -1869,8 +1868,7 @@ findit(void)
             Sprintf(buf, "%d%s unseen monsters", found.num_invis,
                     found.num_kept_invis ? " other" : "");
         else
-            Sprintf(buf, "%s unseen monster",
-                    found.num_kept_invis ? "another" : "an");
+            Sprintf(buf,found.num_kept_invis ? "another unseen monster" : "an unseen monster");
         You("detect %s!", buf);
         num += found.num_invis;
     }
@@ -1878,8 +1876,7 @@ findit(void)
     if (found.num_cleared_invis) {
         /* at least 1 "remembered, unseen monster" marker has been removed */
         if (!num)
-            You_feel("%sless paranoid.",
-                     found.num_kept_invis ? "somewhat " : "");
+            You_feel(found.num_kept_invis ? "somewhat less paranoid." : "less paranoid.");
         num += found.num_cleared_invis;
     }
     /* note: num_kept_invis is not included in the final result */
@@ -1982,8 +1979,7 @@ mfind0(struct monst *mtmp, boolean via_warning)
                                   || mtmp->data->mlet == S_EEL)) {
             if (via_warning && found_something) {
                 set_msg_xy(x, y);
-                Your("danger sense causes you to take a second %s.",
-                     Blind ? "to check nearby" : "look close by");
+                Your(Blind ? "danger sense causes you to take a second to check nearby." : "danger sense causes you to take a second look close by.");
                 display_nhwindow(WIN_MESSAGE, FALSE); /* flush messages */
             }
             mtmp->mundetected = 0;

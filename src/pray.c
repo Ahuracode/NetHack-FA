@@ -693,8 +693,7 @@ god_zaps_you(aligntyp resp_god)
 staticfn void
 fry_by_god(aligntyp resp_god, boolean via_disintegration)
 {
-    You("%s!", !via_disintegration ? "fry to a crisp"
-                                   : "disintegrate into a pile of dust");
+    You(!via_disintegration ? "fry to a crisp!" : "disintegrate into a pile of dust!");
     svk.killer.format = KILLED_BY;
     Sprintf(svk.killer.name, "the wrath of %s", align_gname(resp_god));
     done(DIED);
@@ -766,8 +765,7 @@ angrygods(aligntyp resp_god)
                       ? "scorn"
                       : "call upon");
         /* [why isn't this using verbalize()?] */
-        pline("\"Then die, %s!\"",
-              (gy.youmonst.data->mlet == S_HUMAN) ? "mortal" : "creature");
+        pline((gy.youmonst.data->mlet == S_HUMAN) ? "\"Then die, mortal!\"" : "\"Then die, creature!\"");
         summon_minion(resp_god, FALSE);
         break;
 
@@ -1224,9 +1222,7 @@ pleased(aligntyp g_align)
                 if (u.uevent.uheard_tune < 1) {
                     godvoice(g_align, (char *) 0);
                     SetVoice((struct monst *) 0, 0, 80, voice_deity);
-                    verbalize("Hark, %s!", is_human(gy.youmonst.data)
-                                               ? "mortal"
-                                               : "creature");
+                    verbalize(is_human(gy.youmonst.data) ? "Hark, mortal!" : "Hark, creature!");
                     SetVoice((struct monst *) 0, 0, 80, voice_deity);
                     verbalize(
                        "To enter the castle, thou must play the right tune!");
@@ -1515,8 +1511,7 @@ desecrate_altar(boolean highaltar, aligntyp altaralign)
     You_feel("the air around you grow charged...");
     pline("Suddenly, you realize that %s has noticed you...",
           align_gname(altaralign));
-    Sprintf(gvbuf, "So, mortal!  You dare desecrate my %s!",
-            highaltar ? "High Temple" : "altar");
+    Sprintf(gvbuf,highaltar ? "So, mortal!  You dare desecrate my High Temple!" : "So, mortal!  You dare desecrate my altar!");
     godvoice(altaralign, gvbuf);
     /* Throw everything we have at the player */
     god_zaps_you(altaralign);
@@ -1580,8 +1575,7 @@ offer_real_amulet(struct obj *otmp, aligntyp altaralign)
         SetVoice((struct monst *) 0, 0, 80, voice_deity);
         verbalize(
           "In return for thy service, I grant thee the gift of Immortality!");
-        You("ascend to the status of Demigod%s...",
-            flags.female ? "dess" : "");
+        You(flags.female ? "ascend to the status of Demigoddess..." : "ascend to the status of Demigod...");
         done(ASCENDED);
         /*NOTREACHED*/
     }
@@ -1611,8 +1605,7 @@ offer_fake_amulet(
     Soundeffect(se_thunderclap, 100);
     You_hear("a nearby thunderclap.");
     if (!otmp->known) {
-        You("realize you have made a %s.",
-            Hallucination ? "boo-boo" : "mistake");
+        You(Hallucination ? "realize you have made a boo-boo." : "realize you have made a mistake.");
         otmp->known = TRUE;
         change_luck(-1);
     } else {
@@ -1858,8 +1851,7 @@ dosacrifice(void)
     aligntyp altaralign = a_align(u.ux, u.uy);
 
     if (!on_altar() || u.uswallow) {
-        You("are not %s an altar.",
-            (Levitation || Flying) ? "over" : "on");
+        You((Levitation || Flying) ? "are not over an altar." : "are not on an altar.");
         return ECMD_OK;
     } else if (Confusion || Stunned) {
         You("are too impaired to perform the rite.");
@@ -2131,8 +2123,7 @@ can_pray(boolean praying) /* false means no messages should be given */
     if (is_demon(gy.youmonst.data) /* ok if chaotic or none (Moloch) */
         && (gp.p_aligntyp == A_LAWFUL || gp.p_aligntyp != A_NEUTRAL)) {
         if (praying)
-            pline_The("very idea of praying to a %s god is repugnant to you.",
-                      gp.p_aligntyp ? "lawful" : "neutral");
+            pline_The(gp.p_aligntyp ? "very idea of praying to a lawful god is repugnant to you." : "very idea of praying to a neutral god is repugnant to you.");
         return FALSE;
     }
 
@@ -2280,8 +2271,7 @@ prayer_done(void) /* M. Stephenson (1.0.3b) */
     u.uinvulnerable = FALSE;
     if (gp.p_type == -2) {
         /* praying at an unaligned altar, not necessarily in Gehennom */
-        You("%s diabolical laughter all around you...",
-            !Deaf ? "hear" : "intuit");
+        You(!Deaf ? "hear diabolical laughter all around you..." : "intuit diabolical laughter all around you...");
         wake_nearby(FALSE);
         adjalign(-2);
         exercise(A_WIS, FALSE);

@@ -3461,8 +3461,7 @@ optfn_player_selection(
         return optn_ok;
     }
     if (req == get_val || req == get_cnf_val) {
-        Sprintf(opts, "%s",
-                iflags.wc_player_selection ? "prompts" : "dialog");
+        Sprintf(opts,iflags.wc_player_selection ? "prompts" : "dialog");
         return optn_ok;
     }
     return optn_ok;
@@ -5607,8 +5606,7 @@ handler_align_misc(int optidx)
     any.a_int = ALIGN_RIGHT;
     add_menu(tmpwin, &nul_glyphinfo, &any, 'r', 0, ATR_NONE, clr, "right",
              MENU_ITEMFLAGS_NONE);
-    Sprintf(abuf, "Select %s window placement relative to the map:",
-            (optidx == opt_align_message) ? "message" : "status");
+    Sprintf(abuf,(optidx == opt_align_message) ? "Select message window placement relative to the map:" : "Select status window placement relative to the map:");
     end_menu(tmpwin, abuf);
     if (select_menu(tmpwin, PICK_ONE, &window_pick) > 0) {
         if (optidx == opt_align_message)
@@ -6384,8 +6382,7 @@ handler_autopickup_exception(void)
                 ape = ape->next;
             }
         }
-        Sprintf(apebuf, "%s autopickup exceptions",
-                (opt_idx == 1) ? "List of" : "Remove which");
+        Sprintf(apebuf,(opt_idx == 1) ? "List of autopickup exceptions" : "Remove which autopickup exceptions");
         end_menu(tmpwin, apebuf);
         pick_cnt = select_menu(tmpwin,
                                (opt_idx == 1) ? PICK_NONE : PICK_ANY,
@@ -6480,8 +6477,7 @@ handler_menu_colors(void)
                      ATR_NONE, clr, mcbuf, MENU_ITEMFLAGS_NONE);
             tmp = tmp->next;
         }
-        Sprintf(mcbuf, "%s menu colors",
-                (opt_idx == 1) ? "List of" : "Remove which");
+        Sprintf(mcbuf,(opt_idx == 1) ? "List of menu colors" : "Remove which menu colors");
         end_menu(tmpwin, mcbuf);
         pick_cnt = select_menu(tmpwin,
                                (opt_idx == 1) ? PICK_NONE : PICK_ANY,
@@ -6551,8 +6547,7 @@ handler_msgtype(void)
                      ATR_NONE, clr, mtbuf, MENU_ITEMFLAGS_NONE);
             tmp = tmp->next;
         }
-        Sprintf(mtbuf, "%s message types",
-                (opt_idx == 1) ? "List of" : "Remove which");
+        Sprintf(mtbuf,(opt_idx == 1) ? "List of message types" : "Remove which message types");
         end_menu(tmpwin, mtbuf);
         pick_cnt = select_menu(tmpwin,
                                (opt_idx == 1) ? PICK_NONE : PICK_ANY,
@@ -8489,7 +8484,7 @@ get_option_value(const char *optname, boolean cnfvalid)
         if (!strcmp(optname, allopt[i].name)) {
             if (allopt[i].opttyp == BoolOpt
                 && (bool_p = allopt[i].addr) != 0) {
-                Sprintf(retbuf, "%s", *bool_p ? "true" : "false");
+                Sprintf(retbuf,*bool_p ? "true" : "false");
                 return retbuf;
             } else if (allopt[i].opttyp == CompOpt && allopt[i].optfn) {
                 int reslt = optn_err;

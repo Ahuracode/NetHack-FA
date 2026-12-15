@@ -48,12 +48,12 @@ msgctxt "status"
 msgid "Lawful"
 msgstr ""
 
-#: src/do_name.c:1192 src/priest.c:327
+#: src/do_name.c:1190 src/priest.c:327
 msgctxt "monster phrase"
 msgid "high priest"
 msgstr ""
 
-#: src/nhl10n_fa.c:275 src/nhl10n_fa.c:1062 src/objnam.c:2200
+#: src/nhl10n_fa.c:275 src/nhl10n_fa.c:1062 src/objnam.c:2198
 #, c-format
 msgctxt "noun phrase"
 msgid "a %s"
@@ -945,18 +945,18 @@ msgctxt "monster phrase"
 msgid "%s's ghost"
 msgstr ""
 
-#: src/nhl10n_fa.c:1418
+#: src/nhl10n_fa.c:1425
 msgctxt "monster phrase"
 msgid "itself"
 msgstr ""
 
-#: src/objnam.c:2476
+#: src/objnam.c:2474
 #, c-format
 msgctxt "noun phrase"
 msgid "%s and its contents"
 msgstr ""
 
-#: src/objnam.c:2477
+#: src/objnam.c:2475
 #, c-format
 msgctxt "noun phrase"
 msgid "the contents of %s"
@@ -993,24 +993,24 @@ msgctxt "monster phrase"
 msgid "%s of %s"
 msgstr ""
 
-#: src/spell.c:396
+#: src/spell.c:393
 #, c-format
 msgctxt "noun phrase"
 msgid "\"%s\""
 msgstr ""
 
-#: src/spell.c:397
+#: src/spell.c:394
 #, c-format
 msgctxt "noun phrase"
 msgid "the \"%s\" spell"
 msgstr ""
 
-#: src/spell.c:420
+#: src/spell.c:417
 msgctxt "spell"
 msgid "keener"
 msgstr ""
 
-#: src/spell.c:421
+#: src/spell.c:418
 msgctxt "spell"
 msgid "restored"
 msgstr ""

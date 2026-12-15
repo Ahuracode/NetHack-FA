@@ -202,8 +202,7 @@ confused_book(struct obj *spellbook)
         useup(spellbook);
         gone = TRUE;
     } else {
-        You("find yourself reading the %s line over and over again.",
-            spellbook == svc.context.spbook.book ? "next" : "first");
+        You(spellbook == svc.context.spbook.book ? "find yourself reading the next line over and over again." : "find yourself reading the first line over and over again.");
     }
     return gone;
 }
@@ -246,9 +245,7 @@ deadbook(struct obj *book2)
                          arti_cursed = FALSE;
 
         if (book2->cursed) {
-            pline_The("%s!",
-                      Blind ? "Book seems to be ignoring you"
-                            : "runes appear scrambled.  You can't read them");
+            pline_The(Blind ? "Book seems to be ignoring you!" : "runes appear scrambled.  You can't read them!");
             return;
         }
 
@@ -510,9 +507,7 @@ study_book(struct obj *spellbook)
         /* handle the sequence: start reading, get interrupted, have
            svc.context.spbook.book become erased somehow, resume reading it */
         && booktype != SPE_BLANK_PAPER) {
-        You("continue your efforts to %s.",
-            (booktype == SPE_NOVEL) ? "read the novel"
-                                    : "memorize the spell");
+        You((booktype == SPE_NOVEL) ? "continue your efforts to read the novel." : "continue your efforts to memorize the spell.");
     } else {
         /* KMH -- Simplified this code */
         if (booktype == SPE_BLANK_PAPER) {
@@ -641,8 +636,7 @@ study_book(struct obj *spellbook)
         }
         spellbook->in_use = FALSE;
 
-        You("begin to %s the runes.",
-            spellbook->otyp == SPE_BOOK_OF_THE_DEAD ? "recite" : "memorize");
+        You(spellbook->otyp == SPE_BOOK_OF_THE_DEAD ? "begin to recite the runes." : "begin to memorize the runes.");
     }
 
     svc.context.spbook.book = spellbook;
@@ -1573,7 +1567,7 @@ spelleffects(int spell_otyp, boolean atme, boolean force)
          *  Sick +  Slimed -- You are no longer ill.  The slime disappears.
          */
         if (was_sick || !was_slimed)
-            You("are %s ill.", was_sick ? "no longer" : "not");
+            You(was_sick ? "are no longer ill." : "are not ill.");
         if (was_slimed)
             make_slimed(0L, "The slime disappears!");
         break;

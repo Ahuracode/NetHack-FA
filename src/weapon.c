@@ -455,7 +455,7 @@ silver_sears(struct monst *magr UNUSED, struct monst *mdef,
            rtyp will always be STRANGE_OBJECT) even if both rings are known
            silver [see hmonas(uhitm.c) for explanation of 'multi_claw'] */
         both = ((ltyp == rtyp && l_dknown == r_dknown) || (l_ag && r_ag));
-        Sprintf(rings, "ring%s", both ? "s" : "");
+        Sprintf(rings,both ? "rings" : "ring");
         Your("%s%s %s %s!",
              (l_ag || r_ag) ? "silver "
              : both ? ""

@@ -632,8 +632,7 @@ dismount_steed(
     case DISMOUNT_BYCHOICE:
     default:
         if (otmp && otmp->cursed) {
-            You("can't.  The saddle %s cursed.",
-                otmp->bknown ? "is" : "seems to be");
+            You(otmp->bknown ? "can't.  The saddle is cursed." : "can't.  The saddle seems to be cursed.");
             otmp->bknown = 1; /* ok to skip set_bknown() here */
             return;
         }

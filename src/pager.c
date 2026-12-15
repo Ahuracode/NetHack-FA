@@ -2134,7 +2134,7 @@ look_traps(boolean nearby)
     if (count)
         display_nhwindow(win, TRUE);
     else
-        pline("No traps seen or remembered%s.", nearby ? " nearby" : "");
+        pline(nearby ? "No traps seen or remembered nearby." : "No traps seen or remembered.");
     destroy_nhwindow(win);
 }
 
@@ -2167,7 +2167,7 @@ look_engrs(boolean nearby)
             if (!e)
                 continue;
             is_headstone = IS_GRAVE(svl.lastseentyp[x][y]);
-            Sprintf(lookbuf, " (%s", is_headstone ? "grave" : "engraving");
+            Sprintf(lookbuf,is_headstone ? " (grave" : " (engraving");
             (void) add_quoted_engraving(x, y, lookbuf, TRUE);
             /* the paren is used by farlook and add_quoted_engraving()
                expected to see it; we don't want it here */
@@ -2223,7 +2223,7 @@ look_engrs(boolean nearby)
     if (count)
         display_nhwindow(win, TRUE);
     else
-        pline("No engravings seen or remembered%s.", nearby ? " nearby" : "");
+        pline(nearby ? "No engravings seen or remembered nearby." : "No engravings seen or remembered.");
     destroy_nhwindow(win);
 }
 
@@ -2355,7 +2355,7 @@ doidtrap(void)
         boolean chesttrap = trapped_chest_at(tt, x, y);
 
         if (chesttrap || trapped_door_at(tt, x, y)) {
-            pline("That is a trapped %s.", chesttrap ? "chest" : "door");
+            pline(chesttrap ? "That is a trapped chest." : "That is a trapped door.");
             return ECMD_OK; /* trap ID'd, but no time elapses */
         }
     }

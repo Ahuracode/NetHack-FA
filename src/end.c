@@ -624,8 +624,7 @@ disclose(int how, boolean taken)
 
     if (gi.invent && !done_stopprint) {
         if (taken)
-            Sprintf(qbuf, "Do you want to see what you had when you %s?",
-                    (how == QUIT) ? "quit" : "died");
+            Sprintf(qbuf,(how == QUIT) ? "Do you want to see what you had when you quit?" : "Do you want to see what you had when you died?");
         else
             Strcpy(qbuf, "Do you want your possessions identified?");
 
@@ -1082,7 +1081,7 @@ done(int how)
         pline("But wait...");
         /* assumes that only one type of item confers LifeSaved property */
         makeknown(AMULET_OF_LIFE_SAVING);
-        Your("medallion %s!", !Blind ? "begins to glow" : "feels warm");
+        Your(!Blind ? "medallion begins to glow!" : "medallion feels warm!");
         if (how == CHOKING)
             You("vomit ...");
         You_feel("much better!");
@@ -1110,7 +1109,7 @@ done(int how)
         && !(program_state.done_hup && gd.done_seq++ == gh.hero_seq)
 #endif
         && !paranoid_query(ParanoidDie, "Die?")) {
-        pline("OK, so you don't %s.", (how == CHOKING) ? "choke" : "die");
+        pline((how == CHOKING) ? "OK, so you don't choke." : "OK, so you don't die.");
         iflags.last_msg = PLNMSG_OK_DONT_DIE;
         savelife(how);
         survive = TRUE;

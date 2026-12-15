@@ -301,8 +301,7 @@ do_oname(struct obj *obj)
         return;
     }
 
-    Sprintf(qbuf, "What do you want to name %s ",
-            is_plural(obj) ? "these" : "this");
+    Sprintf(qbuf,is_plural(obj) ? "What do you want to name these " : "What do you want to name this ");
     (void) safe_qbuf(qbuf, qbuf, "?", obj, xname, simpleonames, "item");
     /* use getlin() to get a name string from the player */
     if (!name_from_player(buf, qbuf, safe_oname(obj)))
@@ -705,8 +704,7 @@ namefloorobj(void)
     }
     if (!obj) {
         /* "under you" is safe here since there's no object to hide under */
-        There("doesn't seem to be any object %s.",
-              u_at(cc.x, cc.y) ? "under you" : "there");
+        There(u_at(cc.x, cc.y) ? "doesn't seem to be any object under you." : "doesn't seem to be any object there.");
         return;
     }
     /* note well: 'obj' might be an instance of STRANGE_OBJECT if target
