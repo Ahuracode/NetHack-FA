@@ -21680,7 +21680,7 @@ msgstr ""
 #: src/uhitm.c:4724
 #, c-format
 msgid "%s steals %s from %s!"
-msgstr ""
+msgstr "%s، %s را از %s می‌دزدد!"
 
 #. You_feel()
 #: src/uhitm.c:4870
@@ -21844,7 +21844,7 @@ msgstr "خواب می‌بینی که احساس می‌کنی %s به سمت %s
 #: src/uhitm.c:5647
 #, c-format
 msgid "Your %s %s harmlessly through %s."
-msgstr ""
+msgstr "%s تو بی‌ضرر از میان %s %s."
 
 #. Your()
 #: src/uhitm.c:5656

@@ -3490,6 +3490,13 @@ msgid ""
 "You order that his unwashed head be given to the crows and his body\n"
 "thrown into the sea."
 msgstr ""
+"مهارت‌های درمانگری‌ات به تو می‌گویند که زخم‌های %ns مهلک هستند.\n"
+"\n"
+"می‌دانی که بوشیدو به تو می‌گوید کارش را تمام کنی و بگذاری کامی‌اش با افتخار "
+"بمیرد، اما فکر کشته شدن این‌همه سامورایی به خاطر بی‌آبرویی این مرد، مانع از "
+"این می‌شود که ضربه آخر را بزنی.\n"
+"\n"
+"دستور می‌دهی سر نشسته‌اش را به کلاغ‌ها بدهند و تنش را به دریا بیندازند."
 
 #: dat/quest.lua:2334
 msgid "[%lC needs someone to lead %lj samurai against %n.  Are you ready?]"
@@ -3880,13 +3887,15 @@ msgstr "\"امیدوارم به خاطر %H این بار خودت را آماد
 
 #: dat/quest.lua:2578
 msgid "[You %x the handiwork of %ns henchlings.]"
-msgstr ""
+msgstr "[تو کاردستی دسته‌چک‌های %ns را %x.]"
 
 #: dat/quest.lua:2580
 msgid ""
 "Only your faith in %d keeps you from trembling.  You %x\n"
 "the handiwork of %ns henchlings everywhere."
 msgstr ""
+"فقط ایمانت به %d مانع از لرزیدنت می‌شود. تو کاردستی دسته‌چک‌های %ns را "
+"همه‌جا %x."
 
 #: dat/quest.lua:2584
 msgid "You know that this time you must find and destroy %n."
@@ -3961,7 +3970,7 @@ msgstr ""
 
 #: dat/quest.lua:2623
 msgid "[Take %o and with %ds guidance, recover the Amulet.]"
-msgstr ""
+msgstr "[%o را بردار و با راهنمایی %ds، گردن‌آویز را پس بگیر.]"
 
 #: dat/quest.lua:2625
 msgid ""
@@ -4040,6 +4049,25 @@ msgid ""
 "from there and you will find %ns lair.  Defeat him and\n"
 "return %o to me.\""
 msgstr ""
+"\"روشن نیست، %p، زیرا بینایی من بدون یادگارمان محدود است.\n"
+"اما اکنون محتمل است که بتوانی %n را شکست دهی و\n"
+"%o را پس بگیری.\n"
+"\n"
+"\"مدتی پیش، %n و نوچه‌هایش به این مکان حمله کردند. آن‌ها\n"
+"دریچه‌های بزرگ آتشفشانی را که پیرامون تپه %x دیدی، باز کردند و یورش آوردند. "
+"من می‌دانستم\n"
+"که این اتفاق خواهد افتاد، و از %d خواسته بودم گروهی از %gP را\n"
+"برای کمک به دفاع از این جا بفرستد. معدود کسانی که اینجا %x می‌بینی، "
+"قدرتمندترین‌های\n"
+"والهالا هستند و تمام آن چیزی‌اند که از صد %d فرستاده‌شده باقی مانده‌اند.\n"
+"\n"
+"\"با وجود نبرد بزرگ و شکوهمندی که کردیم، %n سرانجام موفق شد\n"
+"%o را بدزدد. این امر تعادل کیهان را بر هم زده است،\n"
+"و تا زمانی که %oh به مراقبت من بازگردد، ممکن است %n راگناروک را آغاز کند.\n"
+"\n"
+"\"باید ورودی %i را پیدا کنی. از آنجا\n"
+"به سمت پایین سفر کن و مخفیگاه %ns را خواهی یافت. او را شکست ده\n"
+"و %o را به من بازگردان.\""
 
 #: dat/quest.lua:2674
 msgid ""
@@ -4070,6 +4098,10 @@ msgid ""
 "Go back out into the world, and grow more experienced at the ways of war.\n"
 "Only when you have returned %Ra will you be able to defeat %n.\""
 msgstr ""
+"\"می‌بینم که تو و %n می‌جنگید، %p. اما تو آماده نیستی و\n"
+"اگر پیشروی کنی به دست %ns خواهی مرد. نه. این فایده‌ای ندارد.\n"
+"به جهان بازگرد، و در راه‌های جنگ باتجربه‌تر شو.\n"
+"تنها زمانی که %Ra را بازگردانده باشی قادر خواهی بود %n را شکست دهی.\""
 
 #: dat/quest.lua:2714
 msgid "[You arrive below %H.  Something is wrong; there is lava present.]"
@@ -4111,7 +4143,7 @@ msgstr ""
 
 #: dat/quest.lua:2733
 msgid "Once again, you stand in sight of %ns lair."
-msgstr ""
+msgstr "یک بار دیگر، در دیدرس مخفیگاه %ns می‌ایستی."
 
 #: dat/quest.lua:2736
 msgid "[You must return %o to %l.]"
@@ -4131,7 +4163,7 @@ msgstr ""
 
 #: dat/quest.lua:2758
 msgid "[Take the Amulet to %ds temple on the Astral Plane and offer it.]"
-msgstr ""
+msgstr "[گردن‌آویز را به معبد %ds در سطح اختری ببر و قربانی کن.]"
 
 #: dat/quest.lua:2760
 msgid ""
@@ -4163,6 +4195,11 @@ msgid ""
 "\n"
 "Suddenly, %n grasps his head and screams in agony, then dies."
 msgstr ""
+"چهره‌ای از تعجب و وحشت بر صورت %ns پدیدار می‌شود.\n"
+"\n"
+"    \"نه!!! %o به من دروغ گفته است! من گمراه شده‌ام!\"\n"
+"\n"
+"ناگهان، %n سرش را می‌گیرد و در عذاب فریاد می‌کشد، سپس می‌میرد."
 
 #: dat/quest.lua:2778
 msgid "[We need your aid.  Are you ready?]"
@@ -4281,6 +4318,14 @@ msgid ""
 "\"You must now begin in %ds name to search for the Amulet of Yendor.\n"
 "May your steps be guided by %d, my %S.\""
 msgstr ""
+"هنگامی که نزدیک می‌شوی، %l برمی‌خیزد و %o را لمس می‌کند.\n"
+"\n"
+"\"می‌توانی %o را با خود ببری، %p. من توانایی پیش‌گویی آینده را\n"
+"از آن زدوده‌ام، زیرا هیچ فانی نباید آن توان را داشته باشد.\n"
+"با این حال، دیگر توانایی‌های آن در اختیار توست.\n"
+"\n"
+"\"اکنون باید به نام %ds جست‌وجو برای گردن‌آویز یندور را آغاز کنی.\n"
+"ای %S من، باشد که گام‌هایت توسط %d هدایت شود.\""
 
 #: dat/quest.lua:2846
 msgid ""
@@ -4442,7 +4487,7 @@ msgstr ""
 
 #: dat/quest.lua:2977
 msgid "[Take the Amulet to %ds altar on the Astral Plane.]"
-msgstr ""
+msgstr "[گردن‌آویز را به محراب %ds در سطح اختری ببر.]"
 
 #: dat/quest.lua:2979
 msgid ""
@@ -4527,6 +4572,7 @@ msgstr ""
 #: dat/quest.lua:3022
 msgid "Wisps of fog swirl nearby.  You feel that %ns lair is close."
 msgstr ""
+"رگه‌هایی از مه در این نزدیکی می‌چرخد. احساس می‌کنی مخفیگاه %ns نزدیک است."
 
 #: dat/quest.lua:3025
 msgid "You believe that you may once again invade %i."
