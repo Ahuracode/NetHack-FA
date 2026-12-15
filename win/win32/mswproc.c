@@ -160,6 +160,10 @@ mswin_init_nhwindows(int *argc, char **argv)
     logDebug("mswin_init_nhwindows()\n");
 
     mswin_nh_input_init();
+#ifdef NH_L10N
+    /* NetHack-FA: DirectWrite renderer and the private Vazirmatn fonts */
+    nhw_init_text_rendering();
+#endif
 
     /* set it to WIN_ERR so we can detect attempts to
        use this ID before it is initialized */
@@ -1457,6 +1461,9 @@ mswin_nhgetch(void)
     int key = 0;
 
     logDebug("mswin_nhgetch()\n");
+#ifdef NH_L10N
+    nhw_selftest_maybe_run(); /* NETHACKW_RTL_SELFTEST only */
+#endif
 
     while ((event = mswin_input_pop()) == NULL || event->type != NHEVENT_CHAR)
         mswin_main_loop();
@@ -1487,6 +1494,9 @@ mswin_nh_poskey(coordxy *x, coordxy *y, int *mod)
     int key;
 
     logDebug("mswin_nh_poskey()\n");
+#ifdef NH_L10N
+    nhw_selftest_maybe_run(); /* NETHACKW_RTL_SELFTEST only */
+#endif
 
     while ((event = mswin_input_pop()) == NULL)
         mswin_main_loop();
@@ -1590,9 +1600,25 @@ mswin_yn_function(const char *question, const char *choices, char def)
         }
         (void) strncpy(message, question, QBUFSZ - 1);
         message[QBUFSZ - 1] = '\0';
+#ifdef NH_L10N
+        /* NetHack-FA: no split UTF-8 character; the Latin choice letters
+           are one left-to-right isolate so the bidi algorithm keeps
+           "[ynq] (y)" intact at the end of a right-to-left question */
+        nhw_utf8_fix_end(message);
+        {
+            char lat[QBUFSZ], iso[QBUFSZ + 8];
+
+            Snprintf(lat, sizeof lat, "[%s]", choicebuf);
+            if (def)
+                Snprintf(eos(lat), sizeof lat - strlen(lat), " (%c)", def);
+            Strcat(message, " ");
+            Strcat(message, nhl10n_isolate(iso, sizeof iso, lat, NHL_ISO_LTR));
+        }
+#else
         sprintf(eos(message), " [%s]", choicebuf);
         if (def)
             sprintf(eos(message), " (%c)", def);
+#endif
         Strcat(message, " ");
         /* escape maps to 'q' or 'n' or default, in that order */
         yn_esc_map =
@@ -1730,6 +1756,9 @@ mswin_getlin(const char *question, char *input)
         int len;
         int done;
         int createcaret;
+#ifdef NH_L10N
+        int u8pending = 0;
+#endif
 
         createcaret = 1;
         SendMessage(mswin_hwnd_from_winid(WIN_MESSAGE), WM_MSNH_COMMAND,
@@ -1747,8 +1776,30 @@ mswin_getlin(const char *question, char *input)
 #endif
         ShowCaret(mswin_hwnd_from_winid(WIN_MESSAGE));
         done = FALSE;
+#ifdef NH_L10N
+        /* NetHack-FA: keys deliver the layout's characters as UTF-8 */
+        nhw_text_entry = 1;
+#endif
         while (!done) {
             c = mswin_nhgetch();
+#ifdef NH_L10N
+            /* continuation bytes of a typed UTF-8 character (0x8D would
+               otherwise be taken for Enter below) */
+            if (u8pending > 0 && ((uchar) c & 0xC0) == 0x80) {
+                u8pending--;
+                if (input[0])
+                    mswin_putstr_ex(WIN_MESSAGE, ATR_NONE, input, -len);
+                if (len < BUFSZ - 1) {
+                    input[len++] = c;
+                    input[len] = '\0';
+                }
+                mswin_putstr_ex(WIN_MESSAGE, ATR_NONE, input, 1);
+                continue;
+            }
+            u8pending = ((uchar) c >= 0xF0) ? 3
+                        : ((uchar) c >= 0xE0) ? 2
+                        : ((uchar) c >= 0xC0) ? 1 : 0;
+#endif
             switch (c) {
             case VK_ESCAPE:
                 strcpy(input, "\033");
@@ -1765,6 +1816,11 @@ mswin_getlin(const char *question, char *input)
                 if (c == VK_BACK) {
                     if (len > 0)
                         len--;
+#ifdef NH_L10N
+                    /* erase a whole UTF-8 character */
+                    while (len > 0 && ((uchar) input[len] & 0xC0) == 0x80)
+                        len--;
+#endif
                     input[len] = '\0';
                 } else if (len>=(BUFSZ-1)) {
                     PlaySound((LPCSTR)SND_ALIAS_SYSTEMEXCLAMATION, NULL, SND_ALIAS_ID|SND_ASYNC);
@@ -1776,6 +1832,10 @@ mswin_getlin(const char *question, char *input)
                 break;
             }
         }
+#ifdef NH_L10N
+        nhw_text_entry = 0;
+        nhw_utf8_fix_end(input);
+#endif
         HideCaret(mswin_hwnd_from_winid(WIN_MESSAGE));
         createcaret = 0;
         SendMessage(mswin_hwnd_from_winid(WIN_MESSAGE), WM_MSNH_COMMAND,
@@ -2848,7 +2908,11 @@ NHMessageBox(HWND hWnd, LPCTSTR text, UINT type)
 
     LoadString(GetNHApp()->hApp, IDS_APP_TITLE_SHORT, title, MAX_LOADSTRING);
 
+#ifdef NH_L10N
+    return nhw_MessageBoxU8(hWnd, text, title, type); /* UTF-8 text */
+#else
     return MessageBox(hWnd, text, title, type);
+#endif
 }
 
 static mswin_status_lines _status_lines;

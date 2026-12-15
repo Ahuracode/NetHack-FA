@@ -388,6 +388,28 @@ MainWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
             ZeroMemory(kbd_state, sizeof(kbd_state));
             (void) GetKeyboardState(kbd_state);
 
+#ifdef NH_L10N
+            /* NetHack-FA: with a non-Latin keyboard layout (Persian)
+               command keys are read as on a US keyboard, by scan code;
+               while a line of text is being typed (getlin) the layout's
+               own characters are delivered as UTF-8 bytes instead */
+            if (nhw_text_entry) {
+                char u8[16];
+                int k, n = nhw_kbd_text_input(wParam, lParam, kbd_state,
+                                              u8, sizeof u8);
+
+                if (n > 0) {
+                    for (k = 0; k < n; k++)
+                        NHEVENT_KBD((unsigned char) u8[k]);
+                    return 0;
+                }
+                if (n == 0)
+                    return 1;
+            } else if (nhw_kbd_command_key(wParam, lParam, kbd_state, &c)) {
+                NHEVENT_KBD(c & 0xFF);
+                return 0;
+            }
+#endif
             if (ToAscii((UINT) wParam, (lParam >> 16) & 0xFF, kbd_state, &c, 0)) {
                 NHEVENT_KBD(c & 0xFF);
                 return 0;
@@ -406,7 +428,13 @@ MainWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
           If no Alt-key pressed it can never be an extended command
         */
         if (GetNHApp()->regNetHackMode && ((lParam & 1 << 29) != 0)) {
+#ifdef NH_L10N
+            /* NetHack-FA: Alt+letter on a Persian layout */
+            unsigned char c =
+                (unsigned char) (nhw_kbd_fix_char(wParam, lParam) & 0xFF);
+#else
             unsigned char c = (unsigned char) (wParam & 0xFF);
+#endif
             unsigned char scancode = (lParam >> 16) & 0xFF;
             if (strchr(extendedlist, tolower(c)) != 0) {
                 NHEVENT_KBD(M(tolower(c)));
