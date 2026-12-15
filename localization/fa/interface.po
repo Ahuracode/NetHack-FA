@@ -796,12 +796,12 @@ msgstr "شرط ناشناخته '%s'"
 #. config_error_add() prompt
 #: src/botl.c:3283
 msgid "Missing condition(s)"
-msgstr "شرط(ها) گم شده‌اند"
+msgstr "شرط(ها) ناموجود"
 
 #. config_error_add() prompt
 #: src/botl.c:3312
 msgid "Missing color+attribute"
-msgstr "رنگ+ویژگی گم شده است"
+msgstr "رنگ+ویژگی ناموجود"
 
 #. config_error_add() prompt
 #: src/botl.c:3359
@@ -908,12 +908,12 @@ msgstr "مقدار غیرمجاز برای LIVELOG (باید بین ۰ و ۰xFFF
 #. config_error_add() prompt
 #: src/cfgfiles.c:1058
 msgid "Illegal value in PANICTRACE_LIBC (not 0,1,2)"
-msgstr "مقدار غیرمجاز در PANICTRACE_LIBC (نه ۰، ۱، ۲)"
+msgstr "مقدار غیرمجاز در PANICTRACE_LIBC (باید ۰، ۱ یا ۲ باشد)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1073
 msgid "Illegal value in PANICTRACE_GDB (not 0,1,2)"
-msgstr "مقدار غیرمجاز در PANICTRACE_GDB (نه ۰، ۱، ۲)"
+msgstr "مقدار غیرمجاز در PANICTRACE_GDB (باید ۰، ۱ یا ۲ باشد)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1086
@@ -928,12 +928,12 @@ msgstr "فایل مشخص‌شده در GREPPATH وجود ندارد"
 #. config_error_add() prompt
 #: src/cfgfiles.c:1126
 msgid "Illegal value in ACCESSIBILITY (not 0,1)"
-msgstr "مقدار غیرمجاز در ACCESSIBILITY (نه ۰، ۱)"
+msgstr "مقدار غیرمجاز در ACCESSIBILITY (باید ۰ یا ۱ باشد)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1140
 msgid "Illegal value in PORTABLE_DEVICE_PATHS (not 0 or 1)"
-msgstr "مقدار غیرمجاز در PORTABLE_DEVICE_PATHS (نه ۰ یا ۱)"
+msgstr "مقدار غیرمجاز در PORTABLE_DEVICE_PATHS (باید ۰ یا ۱ باشد)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1147
@@ -1711,7 +1711,7 @@ msgstr "استفاده از توانایی ویژهٔ هیولا"
 #. getobj() prompt
 #: src/cmd.c:1774 src/do_name.c:569
 msgid "name"
-msgstr "نام‌گذاری چه چیزی؟"
+msgstr "نام‌گذاری"
 
 #. table
 #: src/cmd.c:1774
@@ -1734,7 +1734,7 @@ msgstr "قربانی کردن برای خدایان"
 #. getobj() prompt
 #: src/cmd.c:1778 src/eat.c:3132
 msgid "open"
-msgstr "باز کردن چه چیزی؟"
+msgstr "باز کردن"
 
 #. table
 #: src/cmd.c:1778
@@ -1882,7 +1882,7 @@ msgstr "انتخاب مهمات برای تیردان"
 #. getobj() prompt
 #: src/cmd.c:1817 src/read.c:358
 msgid "read"
-msgstr "خواندن چه چیزی؟"
+msgstr "خواندن"
 
 #. table
 #: src/cmd.c:1817
@@ -1904,7 +1904,7 @@ msgstr "بازترسیم صفحه"
 #. getobj() prompt
 #: src/cmd.c:1821 src/do_wear.c:1884
 msgid "remove"
-msgstr "برداشتن چه چیزی؟"
+msgstr "برداشتن"
 
 #. table
 #: src/cmd.c:1821
@@ -2192,7 +2192,7 @@ msgstr "فهرست کارهایی که از اینجا روی خانهٔ کنا�
 #. getobj() prompt
 #: src/cmd.c:1902 src/dothrow.c:371
 msgid "throw"
-msgstr "چه چیزی را می‌خواهی پرتاب کنی؟"
+msgstr "پرتاب کردن"
 
 #. table
 #: src/cmd.c:1902
@@ -2330,7 +2330,7 @@ msgstr "در حال صبر کردن"
 #. getobj() prompt
 #: src/cmd.c:1933 src/do_wear.c:2448
 msgid "wear"
-msgstr "چه چیزی را می‌خواهی بپوشی؟"
+msgstr "پوشیدن"
 
 #. table
 #: src/cmd.c:1933
@@ -2402,7 +2402,7 @@ msgstr "دفن اشیای زیر و پیرامونت"
 #. table
 #: src/cmd.c:1950
 msgid "wizcast"
-msgstr "افسون خواندن جادویی"
+msgstr "افسون‌خوانی جادویی"
 
 #. table
 #: src/cmd.c:1950
@@ -2767,7 +2767,7 @@ msgstr "شتافتن به شمال‌شرق (بالا-راست صفحه)"
 #. table
 #: src/cmd.c:2034
 msgid "rusheast"
-msgstr "حرکت سریع به شرق"
+msgstr "شتاب به شرق"
 
 #. table
 #: src/cmd.c:2034
@@ -2777,7 +2777,7 @@ msgstr "شتافتن به شرق (راست صفحه)"
 #. table
 #: src/cmd.c:2036
 msgid "rushsoutheast"
-msgstr "حرکت سریع به جنوب‌شرق"
+msgstr "شتاب به جنوب‌شرقی"
 
 #. table
 #: src/cmd.c:2036
@@ -2787,7 +2787,7 @@ msgstr "شتافتن به جنوب‌شرق (پایین-راست صفحه)"
 #. table
 #: src/cmd.c:2038
 msgid "rushsouth"
-msgstr "حرکت سریع به جنوب"
+msgstr "شتاب به جنوب"
 
 #. table
 #: src/cmd.c:2038
@@ -2797,7 +2797,7 @@ msgstr "شتافتن به جنوب (پایین صفحه)"
 #. table
 #: src/cmd.c:2040
 msgid "rushsouthwest"
-msgstr "حرکت سریع به جنوب‌غرب"
+msgstr "شتاب به جنوب‌غربی"
 
 #. table
 #: src/cmd.c:2040
@@ -2877,7 +2877,7 @@ msgstr "دویدن به جنوب (پایین صفحه)"
 #. table
 #: src/cmd.c:2057
 msgid "runsouthwest"
-msgstr "دویدن به جنوب‌غرب"
+msgstr "دویدن به جنوب‌غربی"
 
 #. table
 #: src/cmd.c:2057
@@ -3101,12 +3101,12 @@ msgstr "در قبلی"
 #. table
 #: src/cmd.c:3182
 msgid "getpos.unexplored.next"
-msgstr "ناشناخته بعدی"
+msgstr "مکان ناشناخته بعدی"
 
 #. table
 #: src/cmd.c:3183
 msgid "getpos.unexplored.prev"
-msgstr "ناشناخته قبلی"
+msgstr "مکان ناشناخته قبلی"
 
 #. table
 #: src/cmd.c:3184
@@ -3774,7 +3774,7 @@ msgstr "ترکیب مقدار نامعتبر برای \"%s\": 'none' با سای
 #. config_error_add() prompt
 #: src/options.c:1200
 msgid "boulder symbol cannot be a control character"
-msgstr "نماد تخته‌سنگ نمی‌تواند یک کاراکتر کنترلی باشد"
+msgstr "نماد تخته‌سنگ نمی‌تواند یک نویسه کنترلی باشد"
 
 #. config_error_add() prompt
 #: src/options.c:1205
@@ -3798,7 +3798,7 @@ msgstr "مقدار %d برای crash_urlmax نامعتبر است. حداقل م
 #: src/options.c:1373 src/options.c:1422 src/options.c:1940
 #, c-format
 msgid "Failure to load symbol set %s."
-msgstr "شکست در بارگذاری مجموعه نماد %s."
+msgstr "خطا در بارگذاری مجموعه نماد %s."
 
 #. config_error_add() prompt
 #: src/options.c:1380 src/options.c:1429 src/options.c:1950
@@ -3886,7 +3886,7 @@ msgstr "مقدار نامعتبر برای \"%s\":%s"
 #: src/options.c:3561 src/options.c:4183
 #, c-format
 msgid "Unable to load symbol set \"%s\" from \"%s\""
-msgstr "ناتوان در بارگذاری مجموعه نماد \"%s\" از \"%s\""
+msgstr "ناتوانی در بارگذاری مجموعه نماد \"%s\" از \"%s\""
 
 #. config_error_add() prompt
 #: src/options.c:3652
@@ -4238,7 +4238,7 @@ msgstr "کلید اتصال ناشناخته '%s'"
 #: src/options.c:7659
 #, c-format
 msgid "Bad menu key %s:%s"
-msgstr "کلید فهرست بد %s:%s"
+msgstr "کلید فهرست نامعتبر %s:%s"
 
 #. config_error_add() prompt
 #: src/options.c:7670
@@ -6033,7 +6033,7 @@ msgstr "اثر نشستن روی تخت پادشاهی (۱..۱۳) [۰=تصادف
 #. y_n() prompt
 #: src/sit.c:225
 msgid "Analyze throne?"
-msgstr "تخت پادشاهی تحلیل شود؟"
+msgstr "تخت پادشاهی بررسی شود؟"
 
 #. config_error_add() prompt
 #: src/sounds.c:1840
