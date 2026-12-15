@@ -275,6 +275,8 @@ def scan_c(path: str, rel: str) -> List[Lit]:
 
 def classify(l: Lit) -> str:
     if l.directive:
+        if re.fullmatch(r"[\w./-]+\.h", l.text):
+            return "include"
         return "macro"
     if not re.search(r"[A-Za-z]{2}", l.text):
         return "nonword"
@@ -683,7 +685,9 @@ def scan_lua(cat: Catalog, relp: str) -> int:
             val, _ = lua_string_at(t2, j)
             if val and re.search(r"[A-Za-z]{2}", val):
                 lineno = t2.count("\n", 0, j) + 1
-                cat.add(val, f"{relp}:{lineno}", None, None, cformat=True)
+                # Lua text is never a printf format (quest text uses its own
+                # %p/%d/... substitutions, see questpgr.c)
+                cat.add(val, f"{relp}:{lineno}", None, None, cformat=False)
                 k += 1
     return k
 
@@ -739,6 +743,8 @@ def main(argv=None) -> int:
     interface_tables = {"src/role.c", "src/botl.c", "src/cmd.c"}
     for p in files(C_SOURCES) + files(WIN_SOURCES):
         r = rel(p)
+        if r in ("src/nhl10n.c",):   # NetHack-FA's own code, not upstream text
+            continue
         lits = scan_c(p, r)
         cnt = Counter()
         for l in lits:
@@ -829,9 +835,9 @@ def main(argv=None) -> int:
             json.dump(stats, f, indent=1, sort_keys=False)
     if a.csv:
         cols = ["message", "prompt", "menu", "fragment", "table", "expression", "other-call",
-                "debug", "macro", "nonword"]
+                "debug", "macro", "include", "nonword"]
         with open(a.csv, "w", newline="", encoding="utf-8") as f:
-            w = csv.writer(f)
+            w = csv.writer(f, lineterminator="\n")
             w.writerow(["file"] + cols + ["total"])
             for k, v in sorted(per_file.items()):
                 w.writerow([k] + [v.get(c, 0) for c in cols] + [sum(v.values())])

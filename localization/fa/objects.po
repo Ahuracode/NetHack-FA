@@ -1,0 +1,3330 @@
+# Persian (fa) translation of NetHack 5.0.0 — component: objects
+# This file is distributed under the same license as NetHack.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: NetHack-FA team\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-NetHack-Component: objects\n"
+
+#: include/objects.h:73
+msgctxt "object name"
+msgid "generic "
+msgstr ""
+
+#: include/objects.h:78
+msgctxt "object name"
+msgid "strange object"
+msgstr ""
+
+#: include/objects.h:141
+msgctxt "object name"
+msgid "arrow"
+msgstr ""
+
+#: include/objects.h:144
+msgctxt "object name"
+msgid "elven arrow"
+msgstr ""
+
+#: include/objects.h:144
+msgctxt "object appearance"
+msgid "runed arrow"
+msgstr ""
+
+#: include/objects.h:147
+msgctxt "object name"
+msgid "orcish arrow"
+msgstr ""
+
+#: include/objects.h:147
+msgctxt "object appearance"
+msgid "crude arrow"
+msgstr ""
+
+#: include/objects.h:150
+msgctxt "object name"
+msgid "silver arrow"
+msgstr ""
+
+#: include/objects.h:153
+msgctxt "object name"
+msgid "ya"
+msgstr ""
+
+#: include/objects.h:153
+msgctxt "object appearance"
+msgid "bamboo arrow"
+msgstr ""
+
+#: include/objects.h:155
+msgctxt "object name"
+msgid "crossbow bolt"
+msgstr ""
+
+#: include/objects.h:160
+msgctxt "object name"
+msgid "dart"
+msgstr ""
+
+#: include/objects.h:163
+msgctxt "object name"
+msgid "shuriken"
+msgstr ""
+
+#: include/objects.h:163
+msgctxt "object appearance"
+msgid "throwing star"
+msgstr ""
+
+#: include/objects.h:166
+msgctxt "object name"
+msgid "boomerang"
+msgstr ""
+
+#: include/objects.h:174
+msgctxt "object name"
+msgid "spear"
+msgstr ""
+
+#: include/objects.h:177
+msgctxt "object name"
+msgid "elven spear"
+msgstr ""
+
+#: include/objects.h:177
+msgctxt "object appearance"
+msgid "runed spear"
+msgstr ""
+
+#: include/objects.h:180
+msgctxt "object name"
+msgid "orcish spear"
+msgstr ""
+
+#: include/objects.h:180
+msgctxt "object appearance"
+msgid "crude spear"
+msgstr ""
+
+#: include/objects.h:183
+msgctxt "object name"
+msgid "dwarvish spear"
+msgstr ""
+
+#: include/objects.h:183
+msgctxt "object appearance"
+msgid "stout spear"
+msgstr ""
+
+#: include/objects.h:186
+msgctxt "object name"
+msgid "silver spear"
+msgstr ""
+
+#: include/objects.h:189
+msgctxt "object name"
+msgid "javelin"
+msgstr ""
+
+#: include/objects.h:189
+msgctxt "object appearance"
+msgid "throwing spear"
+msgstr ""
+
+#: include/objects.h:194
+msgctxt "object name"
+msgid "trident"
+msgstr ""
+
+#: include/objects.h:200
+msgctxt "object name"
+msgid "dagger"
+msgstr ""
+
+#: include/objects.h:203
+msgctxt "object name"
+msgid "elven dagger"
+msgstr ""
+
+#: include/objects.h:203
+msgctxt "object appearance"
+msgid "runed dagger"
+msgstr ""
+
+#: include/objects.h:206
+msgctxt "object name"
+msgid "orcish dagger"
+msgstr ""
+
+#: include/objects.h:206
+msgctxt "object appearance"
+msgid "crude dagger"
+msgstr ""
+
+#: include/objects.h:209
+msgctxt "object name"
+msgid "silver dagger"
+msgstr ""
+
+#: include/objects.h:212
+msgctxt "object name"
+msgid "athame"
+msgstr ""
+
+#: include/objects.h:215
+msgctxt "object name"
+msgid "scalpel"
+msgstr ""
+
+#: include/objects.h:218
+msgctxt "object name"
+msgid "knife"
+msgstr ""
+
+#: include/objects.h:221
+msgctxt "object name"
+msgid "stiletto"
+msgstr ""
+
+#: include/objects.h:228
+msgctxt "object name"
+msgid "worm tooth"
+msgstr ""
+
+#: include/objects.h:231
+msgctxt "object name"
+msgid "crysknife"
+msgstr ""
+
+#: include/objects.h:236
+msgctxt "object name"
+msgid "axe"
+msgstr ""
+
+#: include/objects.h:239
+msgctxt "object name"
+msgid "battle-axe"
+msgstr ""
+
+#: include/objects.h:239
+msgctxt "object appearance"
+msgid "double-headed axe"
+msgstr ""
+
+#: include/objects.h:244
+msgctxt "object name"
+msgid "short sword"
+msgstr ""
+
+#: include/objects.h:247
+msgctxt "object name"
+msgid "elven short sword"
+msgstr ""
+
+#: include/objects.h:247
+msgctxt "object appearance"
+msgid "runed short sword"
+msgstr ""
+
+#: include/objects.h:250
+msgctxt "object name"
+msgid "orcish short sword"
+msgstr ""
+
+#: include/objects.h:250
+msgctxt "object appearance"
+msgid "crude short sword"
+msgstr ""
+
+#: include/objects.h:253
+msgctxt "object name"
+msgid "dwarvish short sword"
+msgstr ""
+
+#: include/objects.h:253
+msgctxt "object appearance"
+msgid "broad short sword"
+msgstr ""
+
+#: include/objects.h:256
+msgctxt "object name"
+msgid "scimitar"
+msgstr ""
+
+#: include/objects.h:256
+msgctxt "object appearance"
+msgid "curved sword"
+msgstr ""
+
+#: include/objects.h:259
+msgctxt "object name"
+msgid "silver saber"
+msgstr ""
+
+#: include/objects.h:262
+msgctxt "object name"
+msgid "broadsword"
+msgstr ""
+
+#: include/objects.h:266
+msgctxt "object name"
+msgid "elven broadsword"
+msgstr ""
+
+#: include/objects.h:266 include/objects.h:287
+msgctxt "object appearance"
+msgid "runed broadsword"
+msgstr ""
+
+#: include/objects.h:270
+msgctxt "object name"
+msgid "long sword"
+msgstr ""
+
+#: include/objects.h:273
+msgctxt "object name"
+msgid "two-handed sword"
+msgstr ""
+
+#: include/objects.h:278
+msgctxt "object name"
+msgid "katana"
+msgstr ""
+
+#: include/objects.h:278
+msgctxt "object appearance"
+msgid "samurai sword"
+msgstr ""
+
+#: include/objects.h:282
+msgctxt "object name"
+msgid "tsurugi"
+msgstr ""
+
+#: include/objects.h:282
+msgctxt "object appearance"
+msgid "long samurai sword"
+msgstr ""
+
+#: include/objects.h:287
+msgctxt "object name"
+msgid "runesword"
+msgstr ""
+
+#: include/objects.h:294
+msgctxt "object name"
+msgid "partisan"
+msgstr ""
+
+#: include/objects.h:294
+msgctxt "object appearance"
+msgid "vulgar polearm"
+msgstr ""
+
+#: include/objects.h:298
+msgctxt "object name"
+msgid "ranseur"
+msgstr ""
+
+#: include/objects.h:298
+msgctxt "object appearance"
+msgid "hilted polearm"
+msgstr ""
+
+#: include/objects.h:302
+msgctxt "object name"
+msgid "spetum"
+msgstr ""
+
+#: include/objects.h:302
+msgctxt "object appearance"
+msgid "forked polearm"
+msgstr ""
+
+#: include/objects.h:306
+msgctxt "object name"
+msgid "glaive"
+msgstr ""
+
+#: include/objects.h:306
+msgctxt "object appearance"
+msgid "single-edged polearm"
+msgstr ""
+
+#: include/objects.h:310
+msgctxt "object name"
+msgid "halberd"
+msgstr ""
+
+#: include/objects.h:310
+msgctxt "object appearance"
+msgid "angled poleaxe"
+msgstr ""
+
+#: include/objects.h:314
+msgctxt "object name"
+msgid "bardiche"
+msgstr ""
+
+#: include/objects.h:314
+msgctxt "object appearance"
+msgid "long poleaxe"
+msgstr ""
+
+#: include/objects.h:318
+msgctxt "object name"
+msgid "voulge"
+msgstr ""
+
+#: include/objects.h:318
+msgctxt "object appearance"
+msgid "pole cleaver"
+msgstr ""
+
+#: include/objects.h:323
+msgctxt "object name"
+msgid "fauchard"
+msgstr ""
+
+#: include/objects.h:323
+msgctxt "object appearance"
+msgid "pole sickle"
+msgstr ""
+
+#: include/objects.h:326
+msgctxt "object name"
+msgid "guisarme"
+msgstr ""
+
+#: include/objects.h:326
+msgctxt "object appearance"
+msgid "pruning hook"
+msgstr ""
+
+#: include/objects.h:330
+msgctxt "object name"
+msgid "bill-guisarme"
+msgstr ""
+
+#: include/objects.h:330
+msgctxt "object appearance"
+msgid "hooked polearm"
+msgstr ""
+
+#: include/objects.h:335
+msgctxt "object name"
+msgid "lucern hammer"
+msgstr ""
+
+#: include/objects.h:335
+msgctxt "object appearance"
+msgid "pronged polearm"
+msgstr ""
+
+#: include/objects.h:339
+msgctxt "object name"
+msgid "bec de corbin"
+msgstr ""
+
+#: include/objects.h:339
+msgctxt "object appearance"
+msgid "beaked polearm"
+msgstr ""
+
+#: include/objects.h:345
+msgctxt "object name"
+msgid "dwarvish mattock"
+msgstr ""
+
+#: include/objects.h:345
+msgctxt "object appearance"
+msgid "broad pick"
+msgstr ""
+
+#: include/objects.h:348
+msgctxt "object name"
+msgid "lance"
+msgstr ""
+
+#: include/objects.h:355
+msgctxt "object name"
+msgid "mace"
+msgstr ""
+
+#: include/objects.h:359
+msgctxt "object name"
+msgid "silver mace"
+msgstr ""
+
+#: include/objects.h:363
+msgctxt "object name"
+msgid "morning star"
+msgstr ""
+
+#: include/objects.h:367
+msgctxt "object name"
+msgid "war hammer"
+msgstr ""
+
+#: include/objects.h:371
+msgctxt "object name"
+msgid "club"
+msgstr ""
+
+#: include/objects.h:374
+msgctxt "object name"
+msgid "rubber hose"
+msgstr ""
+
+#: include/objects.h:377
+msgctxt "object name"
+msgid "quarterstaff"
+msgstr ""
+
+#: include/objects.h:377
+msgctxt "object appearance"
+msgid "staff"
+msgstr ""
+
+#: include/objects.h:381
+msgctxt "object name"
+msgid "aklys"
+msgstr ""
+
+#: include/objects.h:381
+msgctxt "object appearance"
+msgid "thonged club"
+msgstr ""
+
+#: include/objects.h:384
+msgctxt "object name"
+msgid "flail"
+msgstr ""
+
+#: include/objects.h:390
+msgctxt "object name"
+msgid "bullwhip"
+msgstr ""
+
+#: include/objects.h:395
+msgctxt "object name"
+msgid "bow"
+msgstr ""
+
+#: include/objects.h:397
+msgctxt "object name"
+msgid "elven bow"
+msgstr ""
+
+#: include/objects.h:397
+msgctxt "object appearance"
+msgid "runed bow"
+msgstr ""
+
+#: include/objects.h:399
+msgctxt "object name"
+msgid "orcish bow"
+msgstr ""
+
+#: include/objects.h:399
+msgctxt "object appearance"
+msgid "crude bow"
+msgstr ""
+
+#: include/objects.h:401
+msgctxt "object name"
+msgid "yumi"
+msgstr ""
+
+#: include/objects.h:401
+msgctxt "object appearance"
+msgid "long bow"
+msgstr ""
+
+#: include/objects.h:403
+msgctxt "object name"
+msgid "sling"
+msgstr ""
+
+#: include/objects.h:405
+msgctxt "object name"
+msgid "crossbow"
+msgstr ""
+
+#: include/objects.h:445
+msgctxt "object name"
+msgid "elven leather helm"
+msgstr ""
+
+#: include/objects.h:445
+msgctxt "object appearance"
+msgid "leather hat"
+msgstr ""
+
+#: include/objects.h:448
+msgctxt "object name"
+msgid "orcish helm"
+msgstr ""
+
+#: include/objects.h:448
+msgctxt "object appearance"
+msgid "iron skull cap"
+msgstr ""
+
+#: include/objects.h:451
+msgctxt "object name"
+msgid "dwarvish iron helm"
+msgstr ""
+
+#: include/objects.h:451
+msgctxt "object appearance"
+msgid "hard hat"
+msgstr ""
+
+#: include/objects.h:454
+msgctxt "object name"
+msgid "fedora"
+msgstr ""
+
+#: include/objects.h:457
+msgctxt "object name"
+msgid "cornuthaum"
+msgstr ""
+
+#: include/objects.h:457 include/objects.h:462
+msgctxt "object appearance"
+msgid "conical hat"
+msgstr ""
+
+#: include/objects.h:462
+msgctxt "object name"
+msgid "dunce cap"
+msgstr ""
+
+#: include/objects.h:467
+msgctxt "object name"
+msgid "dented pot"
+msgstr ""
+
+#: include/objects.h:470
+msgctxt "object name"
+msgid "helm of brilliance"
+msgstr ""
+
+#: include/objects.h:470
+msgctxt "object appearance"
+msgid "crystal helmet"
+msgstr ""
+
+#: include/objects.h:476
+msgctxt "object name"
+msgid "helmet"
+msgstr ""
+
+#: include/objects.h:476
+msgctxt "object appearance"
+msgid "plumed helmet"
+msgstr ""
+
+#: include/objects.h:479
+msgctxt "object name"
+msgid "helm of caution"
+msgstr ""
+
+#: include/objects.h:479
+msgctxt "object appearance"
+msgid "etched helmet"
+msgstr ""
+
+#: include/objects.h:482
+msgctxt "object name"
+msgid "helm of opposite alignment"
+msgstr ""
+
+#: include/objects.h:482
+msgctxt "object appearance"
+msgid "crested helmet"
+msgstr ""
+
+#: include/objects.h:485
+msgctxt "object name"
+msgid "helm of telepathy"
+msgstr ""
+
+#: include/objects.h:485
+msgctxt "object appearance"
+msgid "visored helmet"
+msgstr ""
+
+#: include/objects.h:502
+msgctxt "object name"
+msgid "gray dragon scale mail"
+msgstr ""
+
+#: include/objects.h:505
+msgctxt "object name"
+msgid "gold dragon scale mail"
+msgstr ""
+
+#: include/objects.h:507
+msgctxt "object name"
+msgid "silver dragon scale mail"
+msgstr ""
+
+#: include/objects.h:510
+msgctxt "object name"
+msgid "shimmering dragon scale mail"
+msgstr ""
+
+#: include/objects.h:513
+msgctxt "object name"
+msgid "red dragon scale mail"
+msgstr ""
+
+#: include/objects.h:515
+msgctxt "object name"
+msgid "white dragon scale mail"
+msgstr ""
+
+#: include/objects.h:517
+msgctxt "object name"
+msgid "orange dragon scale mail"
+msgstr ""
+
+#: include/objects.h:519
+msgctxt "object name"
+msgid "black dragon scale mail"
+msgstr ""
+
+#: include/objects.h:521
+msgctxt "object name"
+msgid "blue dragon scale mail"
+msgstr ""
+
+#: include/objects.h:523
+msgctxt "object name"
+msgid "green dragon scale mail"
+msgstr ""
+
+#: include/objects.h:525
+msgctxt "object name"
+msgid "yellow dragon scale mail"
+msgstr ""
+
+#: include/objects.h:530
+msgctxt "object name"
+msgid "gray dragon scales"
+msgstr ""
+
+#: include/objects.h:532
+msgctxt "object name"
+msgid "gold dragon scales"
+msgstr ""
+
+#: include/objects.h:534
+msgctxt "object name"
+msgid "silver dragon scales"
+msgstr ""
+
+#: include/objects.h:537
+msgctxt "object name"
+msgid "shimmering dragon scales"
+msgstr ""
+
+#: include/objects.h:540
+msgctxt "object name"
+msgid "red dragon scales"
+msgstr ""
+
+#: include/objects.h:542
+msgctxt "object name"
+msgid "white dragon scales"
+msgstr ""
+
+#: include/objects.h:544
+msgctxt "object name"
+msgid "orange dragon scales"
+msgstr ""
+
+#: include/objects.h:546
+msgctxt "object name"
+msgid "black dragon scales"
+msgstr ""
+
+#: include/objects.h:548
+msgctxt "object name"
+msgid "blue dragon scales"
+msgstr ""
+
+#: include/objects.h:550
+msgctxt "object name"
+msgid "green dragon scales"
+msgstr ""
+
+#: include/objects.h:552
+msgctxt "object name"
+msgid "yellow dragon scales"
+msgstr ""
+
+#: include/objects.h:556
+msgctxt "object name"
+msgid "plate mail"
+msgstr ""
+
+#: include/objects.h:559
+msgctxt "object name"
+msgid "crystal plate mail"
+msgstr ""
+
+#: include/objects.h:562
+msgctxt "object name"
+msgid "bronze plate mail"
+msgstr ""
+
+#: include/objects.h:565
+msgctxt "object name"
+msgid "splint mail"
+msgstr ""
+
+#: include/objects.h:568
+msgctxt "object name"
+msgid "banded mail"
+msgstr ""
+
+#: include/objects.h:571
+msgctxt "object name"
+msgid "dwarvish mithril-coat"
+msgstr ""
+
+#: include/objects.h:574
+msgctxt "object name"
+msgid "elven mithril-coat"
+msgstr ""
+
+#: include/objects.h:577
+msgctxt "object name"
+msgid "chain mail"
+msgstr ""
+
+#: include/objects.h:580
+msgctxt "object name"
+msgid "orcish chain mail"
+msgstr ""
+
+#: include/objects.h:580
+msgctxt "object appearance"
+msgid "crude chain mail"
+msgstr ""
+
+#: include/objects.h:583
+msgctxt "object name"
+msgid "scale mail"
+msgstr ""
+
+#: include/objects.h:586
+msgctxt "object name"
+msgid "studded leather armor"
+msgstr ""
+
+#: include/objects.h:589
+msgctxt "object name"
+msgid "ring mail"
+msgstr ""
+
+#: include/objects.h:592
+msgctxt "object name"
+msgid "orcish ring mail"
+msgstr ""
+
+#: include/objects.h:592
+msgctxt "object appearance"
+msgid "crude ring mail"
+msgstr ""
+
+#: include/objects.h:595
+msgctxt "object name"
+msgid "leather armor"
+msgstr ""
+
+#: include/objects.h:598
+msgctxt "object name"
+msgid "leather jacket"
+msgstr ""
+
+#: include/objects.h:603
+msgctxt "object name"
+msgid "Hawaiian shirt"
+msgstr ""
+
+#: include/objects.h:606
+msgctxt "object name"
+msgid "T-shirt"
+msgstr ""
+
+#: include/objects.h:611
+msgctxt "object name"
+msgid "mummy wrapping"
+msgstr ""
+
+#: include/objects.h:615
+msgctxt "object name"
+msgid "elven cloak"
+msgstr ""
+
+#: include/objects.h:615
+msgctxt "object appearance"
+msgid "faded pall"
+msgstr ""
+
+#: include/objects.h:617
+msgctxt "object name"
+msgid "orcish cloak"
+msgstr ""
+
+#: include/objects.h:617
+msgctxt "object appearance"
+msgid "coarse mantelet"
+msgstr ""
+
+#: include/objects.h:620
+msgctxt "object name"
+msgid "dwarvish cloak"
+msgstr ""
+
+#: include/objects.h:620
+msgctxt "object appearance"
+msgid "hooded cloak"
+msgstr ""
+
+#: include/objects.h:623
+msgctxt "object name"
+msgid "oilskin cloak"
+msgstr ""
+
+#: include/objects.h:623
+msgctxt "object appearance"
+msgid "slippery cloak"
+msgstr ""
+
+#: include/objects.h:626
+msgctxt "object name"
+msgid "robe"
+msgstr ""
+
+#: include/objects.h:630
+msgctxt "object name"
+msgid "alchemy smock"
+msgstr ""
+
+#: include/objects.h:630
+msgctxt "object appearance"
+msgid "apron"
+msgstr ""
+
+#: include/objects.h:633
+msgctxt "object name"
+msgid "leather cloak"
+msgstr ""
+
+#: include/objects.h:637
+msgctxt "object name"
+msgid "cloak of protection"
+msgstr ""
+
+#: include/objects.h:637
+msgctxt "object appearance"
+msgid "tattered cape"
+msgstr ""
+
+#: include/objects.h:641
+msgctxt "object name"
+msgid "cloak of invisibility"
+msgstr ""
+
+#: include/objects.h:641
+msgctxt "object appearance"
+msgid "opera cloak"
+msgstr ""
+
+#: include/objects.h:644
+msgctxt "object name"
+msgid "cloak of magic resistance"
+msgstr ""
+
+#: include/objects.h:644
+msgctxt "object appearance"
+msgid "ornamental cope"
+msgstr ""
+
+#: include/objects.h:648
+msgctxt "object name"
+msgid "cloak of displacement"
+msgstr ""
+
+#: include/objects.h:648
+msgctxt "object appearance"
+msgid "piece of cloth"
+msgstr ""
+
+#: include/objects.h:653
+msgctxt "object name"
+msgid "small shield"
+msgstr ""
+
+#: include/objects.h:653 include/objects.h:656 include/objects.h:659
+msgctxt "object appearance"
+msgid "wooden shield"
+msgstr ""
+
+#: include/objects.h:656
+msgctxt "object name"
+msgid "shield of drain resistance"
+msgstr ""
+
+#: include/objects.h:659
+msgctxt "object name"
+msgid "shield of shock resistance"
+msgstr ""
+
+#: include/objects.h:662
+msgctxt "object name"
+msgid "elven shield"
+msgstr ""
+
+#: include/objects.h:662
+msgctxt "object appearance"
+msgid "blue and green shield"
+msgstr ""
+
+#: include/objects.h:665
+msgctxt "object name"
+msgid "Uruk-hai shield"
+msgstr ""
+
+#: include/objects.h:665
+msgctxt "object appearance"
+msgid "white-handed shield"
+msgstr ""
+
+#: include/objects.h:668
+msgctxt "object name"
+msgid "orcish shield"
+msgstr ""
+
+#: include/objects.h:668
+msgctxt "object appearance"
+msgid "red-eyed shield"
+msgstr ""
+
+#: include/objects.h:671
+msgctxt "object name"
+msgid "large shield"
+msgstr ""
+
+#: include/objects.h:674
+msgctxt "object name"
+msgid "dwarvish roundshield"
+msgstr ""
+
+#: include/objects.h:674
+msgctxt "object appearance"
+msgid "large round shield"
+msgstr ""
+
+#: include/objects.h:677
+msgctxt "object name"
+msgid "shield of reflection"
+msgstr ""
+
+#: include/objects.h:677
+msgctxt "object appearance"
+msgid "polished silver shield"
+msgstr ""
+
+#: include/objects.h:686
+msgctxt "object name"
+msgid "leather gloves"
+msgstr ""
+
+#: include/objects.h:686
+msgctxt "object appearance"
+msgid "old gloves"
+msgstr ""
+
+#: include/objects.h:689
+msgctxt "object name"
+msgid "gauntlets of fumbling"
+msgstr ""
+
+#: include/objects.h:689
+msgctxt "object appearance"
+msgid "padded gloves"
+msgstr ""
+
+#: include/objects.h:692
+msgctxt "object name"
+msgid "gauntlets of power"
+msgstr ""
+
+#: include/objects.h:692
+msgctxt "object appearance"
+msgid "riding gloves"
+msgstr ""
+
+#: include/objects.h:695
+msgctxt "object name"
+msgid "gauntlets of dexterity"
+msgstr ""
+
+#: include/objects.h:695
+msgctxt "object appearance"
+msgid "fencing gloves"
+msgstr ""
+
+#: include/objects.h:700
+msgctxt "object name"
+msgid "low boots"
+msgstr ""
+
+#: include/objects.h:700
+msgctxt "object appearance"
+msgid "walking shoes"
+msgstr ""
+
+#: include/objects.h:702
+msgctxt "object name"
+msgid "iron shoes"
+msgstr ""
+
+#: include/objects.h:702
+msgctxt "object appearance"
+msgid "hard shoes"
+msgstr ""
+
+#: include/objects.h:704
+msgctxt "object name"
+msgid "high boots"
+msgstr ""
+
+#: include/objects.h:704
+msgctxt "object appearance"
+msgid "jackboots"
+msgstr ""
+
+#: include/objects.h:707
+msgctxt "object name"
+msgid "speed boots"
+msgstr ""
+
+#: include/objects.h:707
+msgctxt "object appearance"
+msgid "combat boots"
+msgstr ""
+
+#: include/objects.h:709
+msgctxt "object name"
+msgid "water walking boots"
+msgstr ""
+
+#: include/objects.h:709
+msgctxt "object appearance"
+msgid "jungle boots"
+msgstr ""
+
+#: include/objects.h:712
+msgctxt "object name"
+msgid "jumping boots"
+msgstr ""
+
+#: include/objects.h:712
+msgctxt "object appearance"
+msgid "hiking boots"
+msgstr ""
+
+#: include/objects.h:715
+msgctxt "object name"
+msgid "elven boots"
+msgstr ""
+
+#: include/objects.h:715
+msgctxt "object appearance"
+msgid "mud boots"
+msgstr ""
+
+#: include/objects.h:718
+msgctxt "object name"
+msgid "kicking boots"
+msgstr ""
+
+#: include/objects.h:718
+msgctxt "object appearance"
+msgid "buckled boots"
+msgstr ""
+
+#: include/objects.h:722
+msgctxt "object name"
+msgid "fumble boots"
+msgstr ""
+
+#: include/objects.h:722
+msgctxt "object appearance"
+msgid "riding boots"
+msgstr ""
+
+#: include/objects.h:725
+msgctxt "object name"
+msgid "levitation boots"
+msgstr ""
+
+#: include/objects.h:725
+msgctxt "object appearance"
+msgid "snow boots"
+msgstr ""
+
+#: include/objects.h:741
+msgctxt "object name"
+msgid "adornment"
+msgstr ""
+
+#: include/objects.h:741
+msgctxt "object appearance"
+msgid "wooden"
+msgstr ""
+
+#: include/objects.h:743
+msgctxt "object name"
+msgid "gain strength"
+msgstr ""
+
+#: include/objects.h:743
+msgctxt "object appearance"
+msgid "granite"
+msgstr ""
+
+#: include/objects.h:746
+msgctxt "object name"
+msgid "gain constitution"
+msgstr ""
+
+#: include/objects.h:746
+msgctxt "object appearance"
+msgid "opal"
+msgstr ""
+
+#: include/objects.h:749
+msgctxt "object name"
+msgid "increase accuracy"
+msgstr ""
+
+#: include/objects.h:749
+msgctxt "object appearance"
+msgid "clay"
+msgstr ""
+
+#: include/objects.h:752
+msgctxt "object name"
+msgid "increase damage"
+msgstr ""
+
+#: include/objects.h:752
+msgctxt "object appearance"
+msgid "coral"
+msgstr ""
+
+#: include/objects.h:755
+msgctxt "object name"
+msgid "protection"
+msgstr ""
+
+#: include/objects.h:755
+msgctxt "object appearance"
+msgid "black onyx"
+msgstr ""
+
+#: include/objects.h:762
+msgctxt "object name"
+msgid "regeneration"
+msgstr ""
+
+#: include/objects.h:762
+msgctxt "object appearance"
+msgid "moonstone"
+msgstr ""
+
+#: include/objects.h:765
+msgctxt "object name"
+msgid "searching"
+msgstr ""
+
+#: include/objects.h:765
+msgctxt "object appearance"
+msgid "tiger eye"
+msgstr ""
+
+#: include/objects.h:768
+msgctxt "object name"
+msgid "stealth"
+msgstr ""
+
+#: include/objects.h:768
+msgctxt "object appearance"
+msgid "jade"
+msgstr ""
+
+#: include/objects.h:771
+msgctxt "object name"
+msgid "sustain ability"
+msgstr ""
+
+#: include/objects.h:771
+msgctxt "object appearance"
+msgid "bronze"
+msgstr ""
+
+#: include/objects.h:774 include/objects.h:1137
+msgctxt "object name"
+msgid "levitation"
+msgstr ""
+
+#: include/objects.h:774
+msgctxt "object appearance"
+msgid "agate"
+msgstr ""
+
+#: include/objects.h:777
+msgctxt "object name"
+msgid "hunger"
+msgstr ""
+
+#: include/objects.h:777
+msgctxt "object appearance"
+msgid "topaz"
+msgstr ""
+
+#: include/objects.h:780
+msgctxt "object name"
+msgid "aggravate monster"
+msgstr ""
+
+#: include/objects.h:780
+msgctxt "object appearance"
+msgid "sapphire"
+msgstr ""
+
+#: include/objects.h:783
+msgctxt "object name"
+msgid "conflict"
+msgstr ""
+
+#: include/objects.h:783 include/objects.h:1125
+msgctxt "object appearance"
+msgid "ruby"
+msgstr ""
+
+#: include/objects.h:786
+msgctxt "object name"
+msgid "warning"
+msgstr ""
+
+#: include/objects.h:786
+msgctxt "object appearance"
+msgid "diamond"
+msgstr ""
+
+#: include/objects.h:789
+msgctxt "object name"
+msgid "poison resistance"
+msgstr ""
+
+#: include/objects.h:789
+msgctxt "object appearance"
+msgid "pearl"
+msgstr ""
+
+#: include/objects.h:792
+msgctxt "object name"
+msgid "fire resistance"
+msgstr ""
+
+#: include/objects.h:792 include/objects.h:1486
+msgctxt "object appearance"
+msgid "iron"
+msgstr ""
+
+#: include/objects.h:795
+msgctxt "object name"
+msgid "cold resistance"
+msgstr ""
+
+#: include/objects.h:795 include/objects.h:1470
+msgctxt "object appearance"
+msgid "brass"
+msgstr ""
+
+#: include/objects.h:798
+msgctxt "object name"
+msgid "shock resistance"
+msgstr ""
+
+#: include/objects.h:798 include/objects.h:1472
+msgctxt "object appearance"
+msgid "copper"
+msgstr ""
+
+#: include/objects.h:801
+msgctxt "object name"
+msgid "free action"
+msgstr ""
+
+#: include/objects.h:801
+msgctxt "object appearance"
+msgid "twisted"
+msgstr ""
+
+#: include/objects.h:804
+msgctxt "object name"
+msgid "slow digestion"
+msgstr ""
+
+#: include/objects.h:804 include/objects.h:1489
+msgctxt "object appearance"
+msgid "steel"
+msgstr ""
+
+#: include/objects.h:807 include/objects.h:1207 include/objects.h:1478
+msgctxt "object name"
+msgid "teleportation"
+msgstr ""
+
+#: include/objects.h:807 include/objects.h:1474
+msgctxt "object appearance"
+msgid "silver"
+msgstr ""
+
+#: include/objects.h:810
+msgctxt "object name"
+msgid "teleport control"
+msgstr ""
+
+#: include/objects.h:810
+msgctxt "object appearance"
+msgid "gold"
+msgstr ""
+
+#: include/objects.h:813 include/objects.h:1163 include/objects.h:1474
+msgctxt "object name"
+msgid "polymorph"
+msgstr ""
+
+#: include/objects.h:813
+msgctxt "object appearance"
+msgid "ivory"
+msgstr ""
+
+#: include/objects.h:816
+msgctxt "object name"
+msgid "polymorph control"
+msgstr ""
+
+#: include/objects.h:816 include/objects.h:1133
+msgctxt "object appearance"
+msgid "emerald"
+msgstr ""
+
+#: include/objects.h:819 include/objects.h:1141
+msgctxt "object name"
+msgid "invisibility"
+msgstr ""
+
+#: include/objects.h:819
+msgctxt "object appearance"
+msgid "wire"
+msgstr ""
+
+#: include/objects.h:822 include/objects.h:1143
+msgctxt "object name"
+msgid "see invisible"
+msgstr ""
+
+#: include/objects.h:822
+msgctxt "object appearance"
+msgid "engagement"
+msgstr ""
+
+#: include/objects.h:825
+msgctxt "object name"
+msgid "protection from shape changers"
+msgstr ""
+
+#: include/objects.h:825
+msgctxt "object appearance"
+msgid "shiny"
+msgstr ""
+
+#: include/objects.h:835
+msgctxt "object name"
+msgid "amulet of ESP"
+msgstr ""
+
+#: include/objects.h:835
+msgctxt "object appearance"
+msgid "circular"
+msgstr ""
+
+#: include/objects.h:838
+msgctxt "object name"
+msgid "amulet of life saving"
+msgstr ""
+
+#: include/objects.h:838
+msgctxt "object appearance"
+msgid "spherical"
+msgstr ""
+
+#: include/objects.h:840
+msgctxt "object name"
+msgid "amulet of strangulation"
+msgstr ""
+
+#: include/objects.h:840
+msgctxt "object appearance"
+msgid "oval"
+msgstr ""
+
+#: include/objects.h:842
+msgctxt "object name"
+msgid "amulet of restful sleep"
+msgstr ""
+
+#: include/objects.h:842
+msgctxt "object appearance"
+msgid "triangular"
+msgstr ""
+
+#: include/objects.h:844
+msgctxt "object name"
+msgid "amulet versus poison"
+msgstr ""
+
+#: include/objects.h:844
+msgctxt "object appearance"
+msgid "pyramidal"
+msgstr ""
+
+#: include/objects.h:846
+msgctxt "object name"
+msgid "amulet of change"
+msgstr ""
+
+#: include/objects.h:846
+msgctxt "object appearance"
+msgid "square"
+msgstr ""
+
+#: include/objects.h:848
+msgctxt "object name"
+msgid "amulet of unchanging"
+msgstr ""
+
+#: include/objects.h:848
+msgctxt "object appearance"
+msgid "concave"
+msgstr ""
+
+#: include/objects.h:850
+msgctxt "object name"
+msgid "amulet of reflection"
+msgstr ""
+
+#: include/objects.h:850 include/objects.h:1491
+msgctxt "object appearance"
+msgid "hexagonal"
+msgstr ""
+
+#: include/objects.h:852
+msgctxt "object name"
+msgid "amulet of magical breathing"
+msgstr ""
+
+#: include/objects.h:852
+msgctxt "object appearance"
+msgid "octagonal"
+msgstr ""
+
+#: include/objects.h:855
+msgctxt "object name"
+msgid "amulet of guarding"
+msgstr ""
+
+#: include/objects.h:855
+msgctxt "object appearance"
+msgid "perforated"
+msgstr ""
+
+#: include/objects.h:859
+msgctxt "object name"
+msgid "amulet of flying"
+msgstr ""
+
+#: include/objects.h:859
+msgctxt "object appearance"
+msgid "cubical"
+msgstr ""
+
+#: include/objects.h:865
+msgctxt "object name"
+msgid "cheap plastic imitation of the Amulet of Yendor"
+msgstr ""
+
+#: include/objects.h:865 include/objects.h:870
+msgctxt "object appearance"
+msgid "Amulet of Yendor"
+msgstr ""
+
+#: include/objects.h:870
+msgctxt "object name"
+msgid "Amulet of Yendor"
+msgstr ""
+
+#: include/objects.h:899
+msgctxt "object name"
+msgid "large box"
+msgstr ""
+
+#: include/objects.h:901
+msgctxt "object name"
+msgid "chest"
+msgstr ""
+
+#: include/objects.h:903
+msgctxt "object name"
+msgid "ice box"
+msgstr ""
+
+#: include/objects.h:905
+msgctxt "object name"
+msgid "sack"
+msgstr ""
+
+#: include/objects.h:905 include/objects.h:907 include/objects.h:909
+#: include/objects.h:911
+msgctxt "object appearance"
+msgid "bag"
+msgstr ""
+
+#: include/objects.h:907
+msgctxt "object name"
+msgid "oilskin sack"
+msgstr ""
+
+#: include/objects.h:909
+msgctxt "object name"
+msgid "bag of holding"
+msgstr ""
+
+#: include/objects.h:911
+msgctxt "object name"
+msgid "bag of tricks"
+msgstr ""
+
+#: include/objects.h:916
+msgctxt "object name"
+msgid "skeleton key"
+msgstr ""
+
+#: include/objects.h:916
+msgctxt "object appearance"
+msgid "key"
+msgstr ""
+
+#: include/objects.h:918
+msgctxt "object name"
+msgid "lock pick"
+msgstr ""
+
+#: include/objects.h:920
+msgctxt "object name"
+msgid "credit card"
+msgstr ""
+
+#: include/objects.h:923
+msgctxt "object name"
+msgid "tallow candle"
+msgstr ""
+
+#: include/objects.h:923 include/objects.h:925
+msgctxt "object appearance"
+msgid "candle"
+msgstr ""
+
+#: include/objects.h:925
+msgctxt "object name"
+msgid "wax candle"
+msgstr ""
+
+#: include/objects.h:927
+msgctxt "object name"
+msgid "brass lantern"
+msgstr ""
+
+#: include/objects.h:929
+msgctxt "object name"
+msgid "oil lamp"
+msgstr ""
+
+#: include/objects.h:929 include/objects.h:931
+msgctxt "object appearance"
+msgid "lamp"
+msgstr ""
+
+#: include/objects.h:931
+msgctxt "object name"
+msgid "magic lamp"
+msgstr ""
+
+#: include/objects.h:934
+msgctxt "object name"
+msgid "expensive camera"
+msgstr ""
+
+#: include/objects.h:936
+msgctxt "object name"
+msgid "mirror"
+msgstr ""
+
+#: include/objects.h:936
+msgctxt "object appearance"
+msgid "looking glass"
+msgstr ""
+
+#: include/objects.h:938
+msgctxt "object name"
+msgid "crystal ball"
+msgstr ""
+
+#: include/objects.h:938
+msgctxt "object appearance"
+msgid "glass orb"
+msgstr ""
+
+#: include/objects.h:944
+msgctxt "object name"
+msgid "lenses"
+msgstr ""
+
+#: include/objects.h:946
+msgctxt "object name"
+msgid "blindfold"
+msgstr ""
+
+#: include/objects.h:948
+msgctxt "object name"
+msgid "towel"
+msgstr ""
+
+#: include/objects.h:953
+msgctxt "object name"
+msgid "saddle"
+msgstr ""
+
+#: include/objects.h:955
+msgctxt "object name"
+msgid "leash"
+msgstr ""
+
+#: include/objects.h:957
+msgctxt "object name"
+msgid "stethoscope"
+msgstr ""
+
+#: include/objects.h:959
+msgctxt "object name"
+msgid "tinning kit"
+msgstr ""
+
+#: include/objects.h:961
+msgctxt "object name"
+msgid "tin opener"
+msgstr ""
+
+#: include/objects.h:963
+msgctxt "object name"
+msgid "can of grease"
+msgstr ""
+
+#: include/objects.h:965
+msgctxt "object name"
+msgid "figurine"
+msgstr ""
+
+#: include/objects.h:968
+msgctxt "object name"
+msgid "magic marker"
+msgstr ""
+
+#: include/objects.h:971
+msgctxt "object name"
+msgid "land mine"
+msgstr ""
+
+#: include/objects.h:973
+msgctxt "object name"
+msgid "beartrap"
+msgstr ""
+
+#: include/objects.h:977
+msgctxt "object name"
+msgid "tin whistle"
+msgstr ""
+
+#: include/objects.h:977 include/objects.h:979
+msgctxt "object appearance"
+msgid "whistle"
+msgstr ""
+
+#: include/objects.h:979
+msgctxt "object name"
+msgid "magic whistle"
+msgstr ""
+
+#: include/objects.h:981
+msgctxt "object name"
+msgid "wooden flute"
+msgstr ""
+
+#: include/objects.h:981 include/objects.h:983
+msgctxt "object appearance"
+msgid "flute"
+msgstr ""
+
+#: include/objects.h:983
+msgctxt "object name"
+msgid "magic flute"
+msgstr ""
+
+#: include/objects.h:985
+msgctxt "object name"
+msgid "tooled horn"
+msgstr ""
+
+#: include/objects.h:985 include/objects.h:987 include/objects.h:989
+#: include/objects.h:991
+msgctxt "object appearance"
+msgid "horn"
+msgstr ""
+
+#: include/objects.h:987
+msgctxt "object name"
+msgid "frost horn"
+msgstr ""
+
+#: include/objects.h:989
+msgctxt "object name"
+msgid "fire horn"
+msgstr ""
+
+#: include/objects.h:991
+msgctxt "object name"
+msgid "horn of plenty"
+msgstr ""
+
+#: include/objects.h:994
+msgctxt "object name"
+msgid "wooden harp"
+msgstr ""
+
+#: include/objects.h:994 include/objects.h:996
+msgctxt "object appearance"
+msgid "harp"
+msgstr ""
+
+#: include/objects.h:996
+msgctxt "object name"
+msgid "magic harp"
+msgstr ""
+
+#: include/objects.h:998
+msgctxt "object name"
+msgid "bell"
+msgstr ""
+
+#: include/objects.h:1000
+msgctxt "object name"
+msgid "bugle"
+msgstr ""
+
+#: include/objects.h:1002
+msgctxt "object name"
+msgid "leather drum"
+msgstr ""
+
+#: include/objects.h:1002 include/objects.h:1004
+msgctxt "object appearance"
+msgid "drum"
+msgstr ""
+
+#: include/objects.h:1004
+msgctxt "object name"
+msgid "drum of earthquake"
+msgstr ""
+
+#: include/objects.h:1007
+msgctxt "object name"
+msgid "pick-axe"
+msgstr ""
+
+#: include/objects.h:1010
+msgctxt "object name"
+msgid "grappling hook"
+msgstr ""
+
+#: include/objects.h:1013
+msgctxt "object name"
+msgid "unicorn horn"
+msgstr ""
+
+#: include/objects.h:1021
+msgctxt "object name"
+msgid "Candelabrum of Invocation"
+msgstr ""
+
+#: include/objects.h:1021
+msgctxt "object appearance"
+msgid "candelabrum"
+msgstr ""
+
+#: include/objects.h:1025
+msgctxt "object name"
+msgid "Bell of Opening"
+msgstr ""
+
+#: include/objects.h:1025
+msgctxt "object appearance"
+msgid "silver bell"
+msgstr ""
+
+#: include/objects.h:1048
+msgctxt "object name"
+msgid "tripe ration"
+msgstr ""
+
+# glossary
+#: include/objects.h:1050
+msgctxt "object name"
+msgid "corpse"
+msgstr "جسد"
+
+#: include/objects.h:1052
+msgctxt "object name"
+msgid "egg"
+msgstr ""
+
+#: include/objects.h:1054
+msgctxt "object name"
+msgid "meatball"
+msgstr ""
+
+#: include/objects.h:1056
+msgctxt "object name"
+msgid "meat stick"
+msgstr ""
+
+#: include/objects.h:1059
+msgctxt "object name"
+msgid "enormous meatball"
+msgstr ""
+
+#: include/objects.h:1062
+msgctxt "object name"
+msgid "meat ring"
+msgstr ""
+
+#: include/objects.h:1067
+msgctxt "object name"
+msgid "glob of gray ooze"
+msgstr ""
+
+#: include/objects.h:1069
+msgctxt "object name"
+msgid "glob of brown pudding"
+msgstr ""
+
+#: include/objects.h:1071
+msgctxt "object name"
+msgid "glob of green slime"
+msgstr ""
+
+#: include/objects.h:1073
+msgctxt "object name"
+msgid "glob of black pudding"
+msgstr ""
+
+#: include/objects.h:1077
+msgctxt "object name"
+msgid "kelp frond"
+msgstr ""
+
+#: include/objects.h:1078
+msgctxt "object name"
+msgid "eucalyptus leaf"
+msgstr ""
+
+#: include/objects.h:1080
+msgctxt "object name"
+msgid "apple"
+msgstr ""
+
+#: include/objects.h:1081
+msgctxt "object name"
+msgid "orange"
+msgstr ""
+
+#: include/objects.h:1082
+msgctxt "object name"
+msgid "pear"
+msgstr ""
+
+#: include/objects.h:1084
+msgctxt "object name"
+msgid "melon"
+msgstr ""
+
+#: include/objects.h:1086
+msgctxt "object name"
+msgid "banana"
+msgstr ""
+
+#: include/objects.h:1087
+msgctxt "object name"
+msgid "carrot"
+msgstr ""
+
+#: include/objects.h:1088
+msgctxt "object name"
+msgid "sprig of wolfsbane"
+msgstr ""
+
+#: include/objects.h:1090
+msgctxt "object name"
+msgid "clove of garlic"
+msgstr ""
+
+#: include/objects.h:1094
+msgctxt "object name"
+msgid "slime mold"
+msgstr ""
+
+#: include/objects.h:1098
+msgctxt "object name"
+msgid "lump of royal jelly"
+msgstr ""
+
+#: include/objects.h:1100
+msgctxt "object name"
+msgid "cream pie"
+msgstr ""
+
+#: include/objects.h:1101
+msgctxt "object name"
+msgid "candy bar"
+msgstr ""
+
+#: include/objects.h:1103
+msgctxt "object name"
+msgid "fortune cookie"
+msgstr ""
+
+#: include/objects.h:1105
+msgctxt "object name"
+msgid "pancake"
+msgstr ""
+
+#: include/objects.h:1106
+msgctxt "object name"
+msgid "lembas wafer"
+msgstr ""
+
+#: include/objects.h:1108
+msgctxt "object name"
+msgid "cram ration"
+msgstr ""
+
+#: include/objects.h:1110
+msgctxt "object name"
+msgid "food ration"
+msgstr ""
+
+#: include/objects.h:1112
+msgctxt "object name"
+msgid "K-ration"
+msgstr ""
+
+#: include/objects.h:1113
+msgctxt "object name"
+msgid "C-ration"
+msgstr ""
+
+#: include/objects.h:1117
+msgctxt "object name"
+msgid "tin"
+msgstr ""
+
+#: include/objects.h:1125
+msgctxt "object name"
+msgid "gain ability"
+msgstr ""
+
+#: include/objects.h:1127
+msgctxt "object name"
+msgid "restore ability"
+msgstr ""
+
+#: include/objects.h:1127
+msgctxt "object appearance"
+msgid "pink"
+msgstr ""
+
+#: include/objects.h:1129
+msgctxt "object name"
+msgid "confusion"
+msgstr ""
+
+#: include/objects.h:1129 include/objects.h:1533 include/objects.h:1567
+#: include/objects.h:1581
+msgctxt "object appearance"
+msgid "orange"
+msgstr ""
+
+#: include/objects.h:1131
+msgctxt "object name"
+msgid "blindness"
+msgstr ""
+
+#: include/objects.h:1131 include/objects.h:1543 include/objects.h:1555
+#: include/objects.h:1583
+msgctxt "object appearance"
+msgid "yellow"
+msgstr ""
+
+#: include/objects.h:1133
+msgctxt "object name"
+msgid "paralysis"
+msgstr ""
+
+#: include/objects.h:1135
+msgctxt "object name"
+msgid "speed"
+msgstr ""
+
+#: include/objects.h:1135
+msgctxt "object appearance"
+msgid "dark green"
+msgstr ""
+
+#: include/objects.h:1137
+msgctxt "object appearance"
+msgid "cyan"
+msgstr ""
+
+#: include/objects.h:1139
+msgctxt "object name"
+msgid "hallucination"
+msgstr ""
+
+#: include/objects.h:1139
+msgctxt "object appearance"
+msgid "sky blue"
+msgstr ""
+
+#: include/objects.h:1141
+msgctxt "object appearance"
+msgid "brilliant blue"
+msgstr ""
+
+#: include/objects.h:1143
+msgctxt "object appearance"
+msgid "magenta"
+msgstr ""
+
+#: include/objects.h:1145
+msgctxt "object name"
+msgid "healing"
+msgstr ""
+
+#: include/objects.h:1145
+msgctxt "object appearance"
+msgid "purple-red"
+msgstr ""
+
+#: include/objects.h:1147
+msgctxt "object name"
+msgid "extra healing"
+msgstr ""
+
+#: include/objects.h:1147
+msgctxt "object appearance"
+msgid "puce"
+msgstr ""
+
+#: include/objects.h:1149
+msgctxt "object name"
+msgid "gain level"
+msgstr ""
+
+#: include/objects.h:1149
+msgctxt "object appearance"
+msgid "milky"
+msgstr ""
+
+#: include/objects.h:1151 include/objects.h:1454
+msgctxt "object name"
+msgid "enlightenment"
+msgstr ""
+
+#: include/objects.h:1151
+msgctxt "object appearance"
+msgid "swirly"
+msgstr ""
+
+#: include/objects.h:1153
+msgctxt "object name"
+msgid "monster detection"
+msgstr ""
+
+#: include/objects.h:1153
+msgctxt "object appearance"
+msgid "bubbly"
+msgstr ""
+
+#: include/objects.h:1155
+msgctxt "object name"
+msgid "object detection"
+msgstr ""
+
+#: include/objects.h:1155
+msgctxt "object appearance"
+msgid "smoky"
+msgstr ""
+
+#: include/objects.h:1157
+msgctxt "object name"
+msgid "gain energy"
+msgstr ""
+
+#: include/objects.h:1157
+msgctxt "object appearance"
+msgid "cloudy"
+msgstr ""
+
+#: include/objects.h:1159
+msgctxt "object name"
+msgid "sleeping"
+msgstr ""
+
+#: include/objects.h:1159
+msgctxt "object appearance"
+msgid "effervescent"
+msgstr ""
+
+#: include/objects.h:1161
+msgctxt "object name"
+msgid "full healing"
+msgstr ""
+
+#: include/objects.h:1161 include/objects.h:1537 include/objects.h:1551
+#: include/objects.h:1565 include/objects.h:1585
+msgctxt "object appearance"
+msgid "black"
+msgstr ""
+
+#: include/objects.h:1163
+msgctxt "object appearance"
+msgid "golden"
+msgstr ""
+
+#: include/objects.h:1165
+msgctxt "object name"
+msgid "booze"
+msgstr ""
+
+#: include/objects.h:1165
+msgctxt "object appearance"
+msgid "brown"
+msgstr ""
+
+#: include/objects.h:1167
+msgctxt "object name"
+msgid "sickness"
+msgstr ""
+
+#: include/objects.h:1167
+msgctxt "object appearance"
+msgid "fizzy"
+msgstr ""
+
+#: include/objects.h:1169
+msgctxt "object name"
+msgid "fruit juice"
+msgstr ""
+
+#: include/objects.h:1169
+msgctxt "object appearance"
+msgid "dark"
+msgstr ""
+
+#: include/objects.h:1171
+msgctxt "object name"
+msgid "acid"
+msgstr ""
+
+#: include/objects.h:1171 include/objects.h:1526 include/objects.h:1529
+#: include/objects.h:1553 include/objects.h:1572
+msgctxt "object appearance"
+msgid "white"
+msgstr ""
+
+#: include/objects.h:1173
+msgctxt "object name"
+msgid "oil"
+msgstr ""
+
+#: include/objects.h:1173
+msgctxt "object appearance"
+msgid "murky"
+msgstr ""
+
+#: include/objects.h:1177
+msgctxt "object name"
+msgid "water"
+msgstr ""
+
+#: include/objects.h:1177
+msgctxt "object appearance"
+msgid "clear"
+msgstr ""
+
+#: include/objects.h:1187
+msgctxt "object name"
+msgid "enchant armor"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1187
+msgctxt "scroll label"
+msgid "ZELGO MER"
+msgstr ""
+
+#: include/objects.h:1189
+msgctxt "object name"
+msgid "destroy armor"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1189
+msgctxt "scroll label"
+msgid "JUYED AWK YACC"
+msgstr ""
+
+#: include/objects.h:1191
+msgctxt "object name"
+msgid "confuse monster"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1191
+msgctxt "scroll label"
+msgid "NR 9"
+msgstr ""
+
+#: include/objects.h:1193
+msgctxt "object name"
+msgid "scare monster"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1193
+msgctxt "scroll label"
+msgid "XIXAXA XOXAXA XUXAXA"
+msgstr ""
+
+#: include/objects.h:1195
+msgctxt "object name"
+msgid "remove curse"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1195
+msgctxt "scroll label"
+msgid "PRATYAVAYAH"
+msgstr ""
+
+#: include/objects.h:1197
+msgctxt "object name"
+msgid "enchant weapon"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1197
+msgctxt "scroll label"
+msgid "DAIYEN FOOELS"
+msgstr ""
+
+#: include/objects.h:1199 include/objects.h:1456
+msgctxt "object name"
+msgid "create monster"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1199
+msgctxt "scroll label"
+msgid "LEP GEX VEN ZEA"
+msgstr ""
+
+#: include/objects.h:1201
+msgctxt "object name"
+msgid "taming"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1201
+msgctxt "scroll label"
+msgid "PRIRUTSENIE"
+msgstr ""
+
+#: include/objects.h:1203
+msgctxt "object name"
+msgid "genocide"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1203
+msgctxt "scroll label"
+msgid "ELBIB YLOH"
+msgstr ""
+
+#: include/objects.h:1205 include/objects.h:1449
+msgctxt "object name"
+msgid "light"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1205
+msgctxt "scroll label"
+msgid "VERR YED HORRE"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1207
+msgctxt "scroll label"
+msgid "VENZAR BORGAVVE"
+msgstr ""
+
+#: include/objects.h:1209
+msgctxt "object name"
+msgid "gold detection"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1209
+msgctxt "scroll label"
+msgid "THARR"
+msgstr ""
+
+#: include/objects.h:1211
+msgctxt "object name"
+msgid "food detection"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1211
+msgctxt "scroll label"
+msgid "YUM YUM"
+msgstr ""
+
+#: include/objects.h:1213
+msgctxt "object name"
+msgid "identify"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1213
+msgctxt "scroll label"
+msgid "KERNOD WEL"
+msgstr ""
+
+#: include/objects.h:1215
+msgctxt "object name"
+msgid "magic mapping"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1215
+msgctxt "scroll label"
+msgid "ELAM EBOW"
+msgstr ""
+
+#: include/objects.h:1217
+msgctxt "object name"
+msgid "amnesia"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1217
+msgctxt "scroll label"
+msgid "DUAM XNAHT"
+msgstr ""
+
+#: include/objects.h:1219 include/objects.h:1491
+msgctxt "object name"
+msgid "fire"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1219
+msgctxt "scroll label"
+msgid "ANDOVA BEGARIN"
+msgstr ""
+
+#: include/objects.h:1221
+msgctxt "object name"
+msgid "earth"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1221
+msgctxt "scroll label"
+msgid "KIRJE"
+msgstr ""
+
+#: include/objects.h:1223
+msgctxt "object name"
+msgid "punishment"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1223
+msgctxt "scroll label"
+msgid "VE FORBRYDERNE"
+msgstr ""
+
+#: include/objects.h:1225
+msgctxt "object name"
+msgid "charging"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1225
+msgctxt "scroll label"
+msgid "HACKEM MUCHE"
+msgstr ""
+
+#: include/objects.h:1227
+msgctxt "object name"
+msgid "stinking cloud"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1227
+msgctxt "scroll label"
+msgid "VELOX NEB"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1237
+msgctxt "scroll label"
+msgid "FOOBIE BLETCH"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1238
+msgctxt "scroll label"
+msgid "TEMOV"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1239
+msgctxt "scroll label"
+msgid "GARVEN DEH"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1240
+msgctxt "scroll label"
+msgid "READ ME"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1241
+msgctxt "scroll label"
+msgid "ETAOIN SHRDLU"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1242
+msgctxt "scroll label"
+msgid "LOREM IPSUM"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1243
+msgctxt "scroll label"
+msgid "FNORD"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1244
+msgctxt "scroll label"
+msgid "KO BATE"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1245
+msgctxt "scroll label"
+msgid "ABRA KA DABRA"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1246
+msgctxt "scroll label"
+msgid "ASHPD SODALG"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1247
+msgctxt "scroll label"
+msgid "ZLORFIK"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1248
+msgctxt "scroll label"
+msgid "GNIK SISI VLE"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1249
+msgctxt "scroll label"
+msgid "HAPAX LEGOMENON"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1250
+msgctxt "scroll label"
+msgid "EIRIS SAZUN IDISI"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1251
+msgctxt "scroll label"
+msgid "PHOL ENDE WODAN"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1252
+msgctxt "scroll label"
+msgid "GHOTI"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1254
+msgctxt "scroll label"
+msgid "MAPIRO MAHAMA DIROMAT"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1255
+msgctxt "scroll label"
+msgid "VAS CORP BET MANI"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1256
+msgctxt "scroll label"
+msgid "XOR OTA"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1257
+msgctxt "scroll label"
+msgid "STRC PRST SKRZ KRK"
+msgstr ""
+
+#: include/objects.h:1263
+msgctxt "object name"
+msgid "mail"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1263
+msgctxt "scroll label"
+msgid "stamped"
+msgstr ""
+
+#: include/objects.h:1265
+msgctxt "object name"
+msgid "blank paper"
+msgstr ""
+
+#. scroll labels are nonsense words; transliterate, do not translate
+#: include/objects.h:1265
+msgctxt "scroll label"
+msgid "unlabeled"
+msgstr ""
+
+#: include/objects.h:1433
+msgctxt "object name"
+msgid "novel"
+msgstr ""
+
+#: include/objects.h:1433
+msgctxt "object appearance"
+msgid "paperback"
+msgstr ""
+
+#: include/objects.h:1438
+msgctxt "object name"
+msgid "Book of the Dead"
+msgstr ""
+
+#: include/objects.h:1438
+msgctxt "object appearance"
+msgid "papyrus"
+msgstr ""
+
+#: include/objects.h:1449
+msgctxt "object appearance"
+msgid "glass"
+msgstr ""
+
+#: include/objects.h:1451
+msgctxt "object name"
+msgid "secret door detection"
+msgstr ""
+
+#: include/objects.h:1451
+msgctxt "object appearance"
+msgid "balsa"
+msgstr ""
+
+#: include/objects.h:1454
+msgctxt "object appearance"
+msgid "crystal"
+msgstr ""
+
+#: include/objects.h:1456
+msgctxt "object appearance"
+msgid "maple"
+msgstr ""
+
+#: include/objects.h:1458
+msgctxt "object name"
+msgid "wishing"
+msgstr ""
+
+#: include/objects.h:1458
+msgctxt "object appearance"
+msgid "pine"
+msgstr ""
+
+#: include/objects.h:1460
+msgctxt "object name"
+msgid "stasis"
+msgstr ""
+
+#: include/objects.h:1460
+msgctxt "object appearance"
+msgid "redwood"
+msgstr ""
+
+#: include/objects.h:1462
+msgctxt "object name"
+msgid "nothing"
+msgstr ""
+
+#: include/objects.h:1462
+msgctxt "object appearance"
+msgid "oak"
+msgstr ""
+
+#: include/objects.h:1464
+msgctxt "object name"
+msgid "striking"
+msgstr ""
+
+#: include/objects.h:1464
+msgctxt "object appearance"
+msgid "ebony"
+msgstr ""
+
+#: include/objects.h:1466
+msgctxt "object name"
+msgid "make invisible"
+msgstr ""
+
+#: include/objects.h:1466
+msgctxt "object appearance"
+msgid "marble"
+msgstr ""
+
+#: include/objects.h:1468
+msgctxt "object name"
+msgid "slow monster"
+msgstr ""
+
+#: include/objects.h:1468
+msgctxt "object appearance"
+msgid "tin"
+msgstr ""
+
+#: include/objects.h:1470
+msgctxt "object name"
+msgid "speed monster"
+msgstr ""
+
+#: include/objects.h:1472
+msgctxt "object name"
+msgid "undead turning"
+msgstr ""
+
+#: include/objects.h:1476
+msgctxt "object name"
+msgid "cancellation"
+msgstr ""
+
+#: include/objects.h:1476
+msgctxt "object appearance"
+msgid "platinum"
+msgstr ""
+
+#: include/objects.h:1478
+msgctxt "object appearance"
+msgid "iridium"
+msgstr ""
+
+#: include/objects.h:1480
+msgctxt "object name"
+msgid "opening"
+msgstr ""
+
+#: include/objects.h:1480
+msgctxt "object appearance"
+msgid "zinc"
+msgstr ""
+
+#: include/objects.h:1482
+msgctxt "object name"
+msgid "locking"
+msgstr ""
+
+#: include/objects.h:1482
+msgctxt "object appearance"
+msgid "aluminum"
+msgstr ""
+
+#: include/objects.h:1484
+msgctxt "object name"
+msgid "probing"
+msgstr ""
+
+#: include/objects.h:1484
+msgctxt "object appearance"
+msgid "uranium"
+msgstr ""
+
+#: include/objects.h:1486
+msgctxt "object name"
+msgid "digging"
+msgstr ""
+
+#: include/objects.h:1489
+msgctxt "object name"
+msgid "magic missile"
+msgstr ""
+
+#: include/objects.h:1493
+msgctxt "object name"
+msgid "cold"
+msgstr ""
+
+#: include/objects.h:1493
+msgctxt "object appearance"
+msgid "short"
+msgstr ""
+
+#: include/objects.h:1495
+msgctxt "object name"
+msgid "sleep"
+msgstr ""
+
+#: include/objects.h:1495
+msgctxt "object appearance"
+msgid "runed"
+msgstr ""
+
+#: include/objects.h:1497
+msgctxt "object name"
+msgid "death"
+msgstr ""
+
+#: include/objects.h:1497
+msgctxt "object appearance"
+msgid "long"
+msgstr ""
+
+#: include/objects.h:1499
+msgctxt "object name"
+msgid "lightning"
+msgstr ""
+
+#: include/objects.h:1499
+msgctxt "object appearance"
+msgid "curved"
+msgstr ""
+
+#: include/objects.h:1502
+msgctxt "object appearance"
+msgid "forked"
+msgstr ""
+
+#: include/objects.h:1503
+msgctxt "object appearance"
+msgid "spiked"
+msgstr ""
+
+#: include/objects.h:1504
+msgctxt "object appearance"
+msgid "jeweled"
+msgstr ""
+
+#: include/objects.h:1512
+msgctxt "object name"
+msgid "gold piece"
+msgstr ""
+
+#: include/objects.h:1526
+msgctxt "object name"
+msgid "dilithium crystal"
+msgstr ""
+
+#: include/objects.h:1529
+msgctxt "object name"
+msgid "diamond"
+msgstr ""
+
+#: include/objects.h:1531
+msgctxt "object name"
+msgid "ruby"
+msgstr ""
+
+#: include/objects.h:1531 include/objects.h:1557 include/objects.h:1561
+#: include/objects.h:1577
+msgctxt "object appearance"
+msgid "red"
+msgstr ""
+
+#: include/objects.h:1533
+msgctxt "object name"
+msgid "jacinth"
+msgstr ""
+
+#: include/objects.h:1535
+msgctxt "object name"
+msgid "sapphire"
+msgstr ""
+
+#: include/objects.h:1535 include/objects.h:1575
+msgctxt "object appearance"
+msgid "blue"
+msgstr ""
+
+#: include/objects.h:1537
+msgctxt "object name"
+msgid "black opal"
+msgstr ""
+
+#: include/objects.h:1539
+msgctxt "object name"
+msgid "emerald"
+msgstr ""
+
+#: include/objects.h:1539 include/objects.h:1541 include/objects.h:1545
+#: include/objects.h:1569 include/objects.h:1587
+msgctxt "object appearance"
+msgid "green"
+msgstr ""
+
+#: include/objects.h:1541
+msgctxt "object name"
+msgid "turquoise"
+msgstr ""
+
+#: include/objects.h:1543
+msgctxt "object name"
+msgid "citrine"
+msgstr ""
+
+#: include/objects.h:1545
+msgctxt "object name"
+msgid "aquamarine"
+msgstr ""
+
+#: include/objects.h:1547
+msgctxt "object name"
+msgid "amber"
+msgstr ""
+
+#: include/objects.h:1547 include/objects.h:1549 include/objects.h:1579
+msgctxt "object appearance"
+msgid "yellowish brown"
+msgstr ""
+
+#: include/objects.h:1549
+msgctxt "object name"
+msgid "topaz"
+msgstr ""
+
+#: include/objects.h:1551
+msgctxt "object name"
+msgid "jet"
+msgstr ""
+
+#: include/objects.h:1553
+msgctxt "object name"
+msgid "opal"
+msgstr ""
+
+#: include/objects.h:1555
+msgctxt "object name"
+msgid "chrysoberyl"
+msgstr ""
+
+#: include/objects.h:1557
+msgctxt "object name"
+msgid "garnet"
+msgstr ""
+
+#: include/objects.h:1559
+msgctxt "object name"
+msgid "amethyst"
+msgstr ""
+
+#: include/objects.h:1559 include/objects.h:1563 include/objects.h:1589
+msgctxt "object appearance"
+msgid "violet"
+msgstr ""
+
+#: include/objects.h:1561
+msgctxt "object name"
+msgid "jasper"
+msgstr ""
+
+#: include/objects.h:1563
+msgctxt "object name"
+msgid "fluorite"
+msgstr ""
+
+#: include/objects.h:1565
+msgctxt "object name"
+msgid "obsidian"
+msgstr ""
+
+#: include/objects.h:1567
+msgctxt "object name"
+msgid "agate"
+msgstr ""
+
+#: include/objects.h:1569
+msgctxt "object name"
+msgid "jade"
+msgstr ""
+
+#: include/objects.h:1572
+msgctxt "object name"
+msgid "worthless piece of white glass"
+msgstr ""
+
+#: include/objects.h:1575
+msgctxt "object name"
+msgid "worthless piece of blue glass"
+msgstr ""
+
+#: include/objects.h:1577
+msgctxt "object name"
+msgid "worthless piece of red glass"
+msgstr ""
+
+#: include/objects.h:1579
+msgctxt "object name"
+msgid "worthless piece of yellowish brown glass"
+msgstr ""
+
+#: include/objects.h:1581
+msgctxt "object name"
+msgid "worthless piece of orange glass"
+msgstr ""
+
+#: include/objects.h:1583
+msgctxt "object name"
+msgid "worthless piece of yellow glass"
+msgstr ""
+
+#: include/objects.h:1585
+msgctxt "object name"
+msgid "worthless piece of black glass"
+msgstr ""
+
+#: include/objects.h:1587
+msgctxt "object name"
+msgid "worthless piece of green glass"
+msgstr ""
+
+#: include/objects.h:1589
+msgctxt "object name"
+msgid "worthless piece of violet glass"
+msgstr ""
+
+#: include/objects.h:1598
+msgctxt "object name"
+msgid "luckstone"
+msgstr ""
+
+#: include/objects.h:1598 include/objects.h:1600 include/objects.h:1602
+#: include/objects.h:1604
+msgctxt "object appearance"
+msgid "gray"
+msgstr ""
+
+#: include/objects.h:1600
+msgctxt "object name"
+msgid "loadstone"
+msgstr ""
+
+#: include/objects.h:1602
+msgctxt "object name"
+msgid "touchstone"
+msgstr ""
+
+#: include/objects.h:1604
+msgctxt "object name"
+msgid "flint"
+msgstr ""
+
+#: include/objects.h:1606
+msgctxt "object name"
+msgid "rock"
+msgstr ""
+
+# glossary
+#: include/objects.h:1617
+msgctxt "object name"
+msgid "boulder"
+msgstr "تخته‌سنگ"
+
+#: include/objects.h:1620
+msgctxt "object name"
+msgid "statue"
+msgstr ""
+
+#: include/objects.h:1624
+msgctxt "object name"
+msgid "heavy iron ball"
+msgstr ""
+
+#: include/objects.h:1629
+msgctxt "object name"
+msgid "iron chain"
+msgstr ""
+
+#: include/objects.h:1637
+msgctxt "object name"
+msgid "splash of blinding venom"
+msgstr ""
+
+#: include/objects.h:1637 include/objects.h:1640
+msgctxt "object appearance"
+msgid "splash of venom"
+msgstr ""
+
+#: include/objects.h:1640
+msgctxt "object name"
+msgid "splash of acid venom"
+msgstr ""
+
+#: include/artilist.h:85
+msgctxt "artifact name"
+msgid "Excalibur"
+msgstr ""
+
+#: include/artilist.h:93
+msgctxt "artifact name"
+msgid "Stormbringer"
+msgstr ""
+
+#: include/artilist.h:109
+msgctxt "artifact name"
+msgid "Mjollnir"
+msgstr ""
+
+#: include/artilist.h:114
+msgctxt "artifact name"
+msgid "Cleaver"
+msgstr ""
+
+#: include/artilist.h:123
+msgctxt "artifact name"
+msgid "Grimtooth"
+msgstr ""
+
+#: include/artilist.h:134
+msgctxt "artifact name"
+msgid "Orcrist"
+msgstr ""
+
+#: include/artilist.h:138
+msgctxt "artifact name"
+msgid "Sting"
+msgstr ""
+
+#: include/artilist.h:145
+msgctxt "artifact name"
+msgid "Magicbane"
+msgstr ""
+
+#: include/artilist.h:149
+msgctxt "artifact name"
+msgid "Frost Brand"
+msgstr ""
+
+#: include/artilist.h:153
+msgctxt "artifact name"
+msgid "Fire Brand"
+msgstr ""
+
+#: include/artilist.h:157
+msgctxt "artifact name"
+msgid "Dragonbane"
+msgstr ""
+
+#: include/artilist.h:162
+msgctxt "artifact name"
+msgid "Demonbane"
+msgstr ""
+
+#: include/artilist.h:166
+msgctxt "artifact name"
+msgid "Werebane"
+msgstr ""
+
+#: include/artilist.h:170
+msgctxt "artifact name"
+msgid "Grayswandir"
+msgstr ""
+
+#: include/artilist.h:174
+msgctxt "artifact name"
+msgid "Giantslayer"
+msgstr ""
+
+#: include/artilist.h:178
+msgctxt "artifact name"
+msgid "Ogresmasher"
+msgstr ""
+
+#: include/artilist.h:182
+msgctxt "artifact name"
+msgid "Trollsbane"
+msgstr ""
+
+#: include/artilist.h:191
+msgctxt "artifact name"
+msgid "Vorpal Blade"
+msgstr ""
+
+#: include/artilist.h:203
+msgctxt "artifact name"
+msgid "Snickersnee"
+msgstr ""
+
+#: include/artilist.h:209
+msgctxt "artifact name"
+msgid "Sunsword"
+msgstr ""
+
+#: include/artilist.h:219
+msgctxt "artifact name"
+msgid "The Orb of Detection"
+msgstr ""
+
+#: include/artilist.h:225
+msgctxt "artifact name"
+msgid "The Heart of Ahriman"
+msgstr ""
+
+#: include/artilist.h:232
+msgctxt "artifact name"
+msgid "The Sceptre of Might"
+msgstr ""
+
+#: include/artilist.h:241
+msgctxt "artifact name"
+msgid "The Palantir of Westernesse"
+msgstr ""
+
+#: include/artilist.h:248
+msgctxt "artifact name"
+msgid "The Staff of Aesculapius"
+msgstr ""
+
+#: include/artilist.h:255
+msgctxt "artifact name"
+msgid "The Magic Mirror of Merlin"
+msgstr ""
+
+#: include/artilist.h:260
+msgctxt "artifact name"
+msgid "The Eyes of the Overworld"
+msgstr ""
+
+#: include/artilist.h:265
+msgctxt "artifact name"
+msgid "The Mitre of Holiness"
+msgstr ""
+
+#: include/artilist.h:271
+msgctxt "artifact name"
+msgid "The Longbow of Diana"
+msgstr ""
+
+#: include/artilist.h:279
+msgctxt "artifact name"
+msgid "The Master Key of Thievery"
+msgstr ""
+
+#: include/artilist.h:285
+msgctxt "artifact name"
+msgid "The Tsurugi of Muramasa"
+msgstr ""
+
+#: include/artilist.h:291
+msgctxt "artifact name"
+msgid "The Platinum Yendorian Express Card"
+msgstr ""
+
+#: include/artilist.h:297
+msgctxt "artifact name"
+msgid "The Orb of Fate"
+msgstr ""
+
+#: include/artilist.h:303
+msgctxt "artifact name"
+msgid "The Eye of the Aethiopica"
+msgstr ""

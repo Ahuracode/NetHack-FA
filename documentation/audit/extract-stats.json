@@ -1,12 +1,13 @@
 {
  "c": {
   "totals": {
-   "macro": 557,
+   "include": 431,
    "message": 4529,
    "debug": 2749,
    "other-call": 2191,
    "nonword": 3415,
    "fragment": 4514,
+   "macro": 129,
    "table": 5463,
    "expression": 1485,
    "prompt": 281,
@@ -15,7 +16,7 @@
   "files": 166,
   "per_file": {
    "src/allmain.c": {
-    "macro": 1,
+    "include": 1,
     "message": 10,
     "debug": 3,
     "other-call": 7,
@@ -23,24 +24,26 @@
     "fragment": 1
    },
    "src/alloc.c": {
-    "macro": 4,
+    "include": 2,
     "debug": 10,
+    "macro": 2,
     "nonword": 6
    },
    "src/apply.c": {
-    "macro": 7,
+    "include": 1,
     "table": 42,
     "message": 266,
     "nonword": 54,
     "expression": 48,
     "fragment": 157,
+    "macro": 6,
     "debug": 9,
     "other-call": 30,
     "prompt": 7,
     "menu": 2
    },
    "src/artifact.c": {
-    "macro": 3,
+    "include": 3,
     "other-call": 7,
     "nonword": 29,
     "debug": 14,
@@ -52,7 +55,7 @@
     "prompt": 2
    },
    "src/attrib.c": {
-    "macro": 1,
+    "include": 1,
     "table": 73,
     "nonword": 57,
     "message": 10,
@@ -61,7 +64,7 @@
     "expression": 4
    },
    "src/ball.c": {
-    "macro": 1,
+    "include": 1,
     "message": 14,
     "other-call": 6,
     "debug": 26,
@@ -70,7 +73,7 @@
     "expression": 1
    },
    "src/bones.c": {
-    "macro": 1,
+    "include": 1,
     "prompt": 3,
     "message": 3,
     "nonword": 2,
@@ -79,7 +82,7 @@
     "fragment": 3
    },
    "src/botl.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 126,
     "table": 212,
     "fragment": 126,
@@ -91,15 +94,16 @@
     "message": 10
    },
    "src/calendar.c": {
-    "macro": 1,
+    "include": 1,
     "fragment": 1,
     "debug": 1,
     "nonword": 1
    },
    "src/cfgfiles.c": {
-    "macro": 3,
+    "include": 2,
     "table": 5,
     "message": 11,
+    "macro": 1,
     "nonword": 34,
     "debug": 10,
     "other-call": 6,
@@ -108,7 +112,7 @@
     "expression": 4
    },
    "src/cmd.c": {
-    "macro": 2,
+    "include": 3,
     "nonword": 100,
     "table": 425,
     "debug": 18,
@@ -120,7 +124,7 @@
     "expression": 11
    },
    "src/coloratt.c": {
-    "macro": 1,
+    "include": 1,
     "table": 191,
     "nonword": 15,
     "prompt": 3,
@@ -130,26 +134,28 @@
     "other-call": 1
    },
    "src/date.c": {
-    "macro": 2,
+    "include": 2,
     "table": 15,
     "nonword": 3
    },
    "src/dbridge.c": {
-    "macro": 2,
+    "include": 1,
     "debug": 26,
     "expression": 1,
     "fragment": 20,
     "nonword": 2,
     "message": 30,
+    "macro": 1,
     "other-call": 21
    },
    "src/decl.c": {
-    "macro": 2,
+    "include": 1,
     "table": 94,
-    "nonword": 4
+    "nonword": 4,
+    "macro": 1
    },
    "src/detect.c": {
-    "macro": 2,
+    "include": 2,
     "fragment": 55,
     "message": 53,
     "other-call": 18,
@@ -160,7 +166,7 @@
     "prompt": 1
    },
    "src/dig.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 14,
     "message": 98,
     "fragment": 42,
@@ -170,21 +176,22 @@
     "table": 22
    },
    "src/display.c": {
-    "macro": 2,
+    "include": 1,
     "debug": 16,
     "table": 42,
     "nonword": 11,
     "expression": 51,
     "message": 2,
+    "macro": 1,
     "other-call": 4
    },
    "src/dlb.c": {
-    "macro": 2,
+    "include": 2,
     "other-call": 2,
     "nonword": 1
    },
    "src/do.c": {
-    "macro": 1,
+    "include": 1,
     "prompt": 5,
     "debug": 15,
     "fragment": 77,
@@ -195,7 +202,7 @@
     "table": 6
    },
    "src/do_name.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 28,
     "message": 20,
     "fragment": 50,
@@ -207,7 +214,7 @@
     "table": 226
    },
    "src/do_wear.c": {
-    "macro": 1,
+    "include": 1,
     "table": 16,
     "message": 104,
     "fragment": 73,
@@ -218,7 +225,7 @@
     "expression": 8
    },
    "src/dog.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 7,
     "message": 13,
     "nonword": 4,
@@ -227,7 +234,7 @@
     "table": 2
    },
    "src/dogmove.c": {
-    "macro": 2,
+    "include": 2,
     "message": 16,
     "nonword": 1,
     "fragment": 12,
@@ -235,7 +242,7 @@
     "other-call": 1
    },
    "src/dokick.c": {
-    "macro": 1,
+    "include": 1,
     "table": 9,
     "nonword": 28,
     "message": 93,
@@ -245,7 +252,7 @@
     "prompt": 1
    },
    "src/dothrow.c": {
-    "macro": 1,
+    "include": 1,
     "other-call": 9,
     "message": 73,
     "fragment": 35,
@@ -256,13 +263,14 @@
     "table": 2
    },
    "src/drawing.c": {
-    "macro": 9,
+    "include": 9,
     "nonword": 4,
     "table": 6,
     "expression": 2
    },
    "src/dungeon.c": {
-    "macro": 14,
+    "include": 3,
+    "macro": 11,
     "nonword": 40,
     "debug": 102,
     "other-call": 79,
@@ -273,7 +281,7 @@
     "menu": 2
    },
    "src/earlyarg.c": {
-    "macro": 13,
+    "include": 13,
     "table": 27,
     "prompt": 3,
     "other-call": 10,
@@ -283,7 +291,7 @@
     "expression": 6
    },
    "src/eat.c": {
-    "macro": 1,
+    "include": 1,
     "table": 58,
     "nonword": 23,
     "expression": 23,
@@ -294,7 +302,7 @@
     "prompt": 6
    },
    "src/end.c": {
-    "macro": 3,
+    "include": 2,
     "table": 40,
     "prompt": 9,
     "other-call": 10,
@@ -303,10 +311,11 @@
     "debug": 11,
     "expression": 8,
     "nonword": 32,
-    "menu": 2
+    "menu": 2,
+    "macro": 1
    },
    "src/engrave.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 54,
     "table": 13,
     "message": 54,
@@ -317,14 +326,14 @@
     "other-call": 13
    },
    "src/exper.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 5,
     "message": 3,
     "nonword": 2,
     "fragment": 1
    },
    "src/explode.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 12,
     "expression": 27,
     "message": 15,
@@ -333,11 +342,12 @@
     "other-call": 5
    },
    "src/extralev.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 9
    },
    "src/files.c": {
-    "macro": 11,
+    "include": 5,
+    "macro": 6,
     "expression": 15,
     "nonword": 76,
     "debug": 43,
@@ -348,7 +358,7 @@
     "prompt": 2
    },
    "src/fountain.c": {
-    "macro": 1,
+    "include": 1,
     "expression": 3,
     "message": 81,
     "fragment": 11,
@@ -359,7 +369,7 @@
     "table": 3
    },
    "src/getpos.c": {
-    "macro": 1,
+    "include": 1,
     "table": 35,
     "nonword": 32,
     "expression": 5,
@@ -370,7 +380,7 @@
     "message": 9
    },
    "src/glyphs.c": {
-    "macro": 2,
+    "include": 2,
     "prompt": 2,
     "nonword": 22,
     "debug": 2,
@@ -380,7 +390,7 @@
     "other-call": 6
    },
    "src/hack.c": {
-    "macro": 2,
+    "include": 2,
     "nonword": 28,
     "message": 160,
     "fragment": 86,
@@ -390,7 +400,7 @@
     "table": 7
    },
    "src/hacklib.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 11,
     "nonword": 8,
     "expression": 7,
@@ -398,7 +408,7 @@
     "table": 8
    },
    "src/iactions.c": {
-    "macro": 1,
+    "include": 1,
     "expression": 14,
     "nonword": 8,
     "fragment": 93,
@@ -407,9 +417,10 @@
     "other-call": 43
    },
    "src/insight.c": {
-    "macro": 5,
+    "include": 1,
     "table": 83,
     "nonword": 281,
+    "macro": 4,
     "debug": 21,
     "expression": 56,
     "fragment": 362,
@@ -419,7 +430,7 @@
     "prompt": 1
    },
    "src/invent.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 74,
     "table": 44,
     "debug": 58,
@@ -431,10 +442,10 @@
     "prompt": 4
    },
    "src/isaac64.c": {
-    "macro": 2
+    "include": 2
    },
    "src/light.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 27,
     "fragment": 2,
     "other-call": 5,
@@ -444,7 +455,7 @@
     "table": 3
    },
    "src/lock.c": {
-    "macro": 1,
+    "include": 1,
     "table": 8,
     "message": 77,
     "prompt": 3,
@@ -455,7 +466,8 @@
     "debug": 2
    },
    "src/mail.c": {
-    "macro": 7,
+    "include": 2,
+    "macro": 5,
     "debug": 7,
     "message": 13,
     "table": 17,
@@ -465,7 +477,7 @@
     "fragment": 2
    },
    "src/makemon.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 13,
     "message": 4,
     "expression": 2,
@@ -474,7 +486,7 @@
     "other-call": 1
    },
    "src/mcastu.c": {
-    "macro": 3,
+    "include": 3,
     "expression": 14,
     "message": 51,
     "debug": 9,
@@ -483,16 +495,17 @@
     "other-call": 3
    },
    "src/mdlib.c": {
-    "macro": 21,
+    "include": 18,
     "nonword": 30,
     "table": 109,
     "fragment": 25,
     "other-call": 3,
     "expression": 2,
+    "macro": 3,
     "debug": 2
    },
    "src/mhitm.c": {
-    "macro": 2,
+    "include": 2,
     "table": 1,
     "nonword": 19,
     "fragment": 42,
@@ -502,7 +515,7 @@
     "debug": 1
    },
    "src/mhitu.c": {
-    "macro": 2,
+    "include": 2,
     "nonword": 24,
     "message": 130,
     "fragment": 79,
@@ -512,14 +525,14 @@
     "other-call": 19
    },
    "src/minion.c": {
-    "macro": 1,
+    "include": 1,
     "message": 31,
     "debug": 6,
     "fragment": 2,
     "other-call": 1
    },
    "src/mklev.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 25,
     "other-call": 8,
     "table": 4,
@@ -529,11 +542,12 @@
     "message": 3
    },
    "src/mkmap.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 2
    },
    "src/mkmaze.c": {
-    "macro": 3,
+    "include": 2,
+    "macro": 1,
     "debug": 26,
     "nonword": 10,
     "table": 2,
@@ -542,7 +556,7 @@
     "other-call": 12
    },
    "src/mkobj.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 44,
     "table": 35,
     "expression": 48,
@@ -552,12 +566,12 @@
     "fragment": 41
    },
    "src/mkroom.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 4,
     "other-call": 4
    },
    "src/mon.c": {
-    "macro": 2,
+    "include": 2,
     "table": 6,
     "debug": 68,
     "expression": 22,
@@ -567,7 +581,7 @@
     "fragment": 59
    },
    "src/mondata.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 15,
     "other-call": 1,
     "nonword": 9,
@@ -576,7 +590,7 @@
     "expression": 17
    },
    "src/monmove.c": {
-    "macro": 3,
+    "include": 3,
     "nonword": 2,
     "other-call": 7,
     "fragment": 18,
@@ -585,11 +599,11 @@
     "debug": 1
    },
    "src/monst.c": {
-    "macro": 7,
+    "include": 7,
     "nonword": 1
    },
    "src/mplayer.c": {
-    "macro": 1,
+    "include": 1,
     "table": 63,
     "nonword": 2,
     "fragment": 5,
@@ -597,7 +611,7 @@
     "message": 1
    },
    "src/mthrowu.c": {
-    "macro": 1,
+    "include": 1,
     "table": 111,
     "debug": 6,
     "nonword": 12,
@@ -606,7 +620,7 @@
     "other-call": 6
    },
    "src/muse.c": {
-    "macro": 1,
+    "include": 1,
     "expression": 6,
     "other-call": 18,
     "message": 96,
@@ -616,7 +630,7 @@
     "table": 3
    },
    "src/music.c": {
-    "macro": 1,
+    "include": 1,
     "message": 52,
     "nonword": 16,
     "fragment": 26,
@@ -627,34 +641,35 @@
     "prompt": 3
    },
    "src/nhlobj.c": {
-    "macro": 2,
+    "include": 2,
     "other-call": 3,
     "debug": 93,
     "nonword": 1,
     "table": 16
    },
    "src/nhlsel.c": {
-    "macro": 2,
+    "include": 2,
     "other-call": 5,
     "debug": 27,
     "nonword": 6,
     "table": 40
    },
    "src/nhlua.c": {
-    "macro": 3,
+    "include": 2,
     "table": 151,
     "other-call": 25,
     "debug": 153,
     "fragment": 1,
     "nonword": 26,
     "expression": 2,
-    "message": 2
+    "message": 2,
+    "macro": 1
    },
    "src/nhmd4.c": {
-    "macro": 2
+    "include": 2
    },
    "src/o_init.c": {
-    "macro": 1,
+    "include": 1,
     "message": 4,
     "debug": 14,
     "nonword": 17,
@@ -666,10 +681,10 @@
     "prompt": 1
    },
    "src/objects.c": {
-    "macro": 9
+    "include": 9
    },
    "src/objnam.c": {
-    "macro": 1,
+    "include": 1,
     "table": 283,
     "nonword": 101,
     "debug": 288,
@@ -680,7 +695,7 @@
     "prompt": 1
    },
    "src/options.c": {
-    "macro": 14,
+    "include": 7,
     "table": 291,
     "nonword": 246,
     "debug": 111,
@@ -689,10 +704,11 @@
     "prompt": 103,
     "other-call": 36,
     "message": 16,
-    "expression": 13
+    "expression": 13,
+    "macro": 7
    },
    "src/pager.c": {
-    "macro": 2,
+    "include": 2,
     "table": 44,
     "expression": 24,
     "debug": 68,
@@ -704,7 +720,7 @@
     "prompt": 2
    },
    "src/pickup.c": {
-    "macro": 1,
+    "include": 1,
     "table": 14,
     "debug": 17,
     "nonword": 45,
@@ -716,7 +732,7 @@
     "menu": 17
    },
    "src/pline.c": {
-    "macro": 1,
+    "include": 2,
     "debug": 6,
     "nonword": 12,
     "other-call": 14,
@@ -725,7 +741,7 @@
     "prompt": 1
    },
    "src/polyself.c": {
-    "macro": 1,
+    "include": 1,
     "table": 233,
     "message": 94,
     "fragment": 57,
@@ -736,7 +752,7 @@
     "expression": 25
    },
    "src/potion.c": {
-    "macro": 1,
+    "include": 1,
     "message": 137,
     "fragment": 92,
     "nonword": 25,
@@ -747,7 +763,7 @@
     "prompt": 6
    },
    "src/pray.c": {
-    "macro": 1,
+    "include": 1,
     "table": 26,
     "debug": 18,
     "message": 128,
@@ -758,7 +774,7 @@
     "prompt": 2
    },
    "src/priest.c": {
-    "macro": 2,
+    "include": 2,
     "message": 28,
     "expression": 14,
     "fragment": 17,
@@ -767,14 +783,15 @@
     "table": 3
    },
    "src/quest.c": {
-    "macro": 2,
+    "include": 2,
     "other-call": 34,
     "message": 7,
     "prompt": 1,
     "debug": 4
    },
    "src/questpgr.c": {
-    "macro": 4,
+    "include": 3,
+    "macro": 1,
     "debug": 24,
     "nonword": 16,
     "fragment": 2,
@@ -783,7 +800,7 @@
     "table": 5
    },
    "src/read.c": {
-    "macro": 1,
+    "include": 1,
     "table": 138,
     "nonword": 47,
     "fragment": 107,
@@ -794,11 +811,11 @@
     "other-call": 19
    },
    "src/rect.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 2
    },
    "src/region.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 2,
     "message": 14,
     "nonword": 6,
@@ -807,7 +824,8 @@
     "other-call": 50
    },
    "src/report.c": {
-    "macro": 9,
+    "include": 3,
+    "macro": 6,
     "message": 3,
     "expression": 1,
     "fragment": 6,
@@ -817,7 +835,7 @@
     "table": 1
    },
    "src/restore.c": {
-    "macro": 3,
+    "include": 3,
     "message": 7,
     "other-call": 70,
     "debug": 10,
@@ -826,18 +844,18 @@
     "menu": 4
    },
    "src/rip.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 25,
     "table": 10,
     "fragment": 1,
     "other-call": 1
    },
    "src/rnd.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 5
    },
    "src/role.c": {
-    "macro": 1,
+    "include": 1,
     "table": 304,
     "nonword": 42,
     "debug": 5,
@@ -848,7 +866,7 @@
     "message": 4
    },
    "src/rumors.c": {
-    "macro": 2,
+    "include": 2,
     "expression": 5,
     "nonword": 17,
     "fragment": 12,
@@ -859,7 +877,7 @@
     "table": 3
    },
    "src/save.c": {
-    "macro": 1,
+    "include": 1,
     "prompt": 2,
     "message": 4,
     "table": 1,
@@ -870,19 +888,20 @@
     "debug": 3
    },
    "src/selvar.c": {
-    "macro": 3,
+    "include": 3,
     "expression": 1,
     "debug": 1,
     "fragment": 4
    },
    "src/sfbase.c": {
-    "macro": 3,
+    "include": 3,
     "debug": 2,
     "nonword": 26,
     "fragment": 5
    },
    "src/sfstruct.c": {
-    "macro": 5,
+    "include": 3,
+    "macro": 2,
     "nonword": 5,
     "table": 1,
     "debug": 9,
@@ -891,7 +910,7 @@
     "other-call": 1
    },
    "src/shk.c": {
-    "macro": 1,
+    "include": 1,
     "table": 29,
     "debug": 46,
     "nonword": 92,
@@ -903,7 +922,7 @@
     "other-call": 15
    },
    "src/shknam.c": {
-    "macro": 1,
+    "include": 1,
     "table": 395,
     "debug": 10,
     "expression": 3,
@@ -911,7 +930,7 @@
     "fragment": 1
    },
    "src/sit.c": {
-    "macro": 2,
+    "include": 2,
     "message": 75,
     "prompt": 2,
     "nonword": 8,
@@ -921,7 +940,7 @@
     "expression": 2
    },
    "src/sounds.c": {
-    "macro": 2,
+    "include": 2,
     "table": 100,
     "message": 42,
     "nonword": 29,
@@ -932,7 +951,7 @@
     "prompt": 2
    },
    "src/sp_lev.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 254,
     "expression": 5,
     "table": 196,
@@ -941,7 +960,7 @@
     "fragment": 4
    },
    "src/spell.c": {
-    "macro": 1,
+    "include": 1,
     "table": 20,
     "message": 66,
     "other-call": 11,
@@ -953,14 +972,14 @@
     "menu": 3
    },
    "src/stairs.c": {
-    "macro": 1,
+    "include": 1,
     "expression": 5,
     "nonword": 3,
     "fragment": 6,
     "other-call": 2
    },
    "src/steal.c": {
-    "macro": 1,
+    "include": 1,
     "expression": 6,
     "debug": 17,
     "message": 19,
@@ -970,7 +989,7 @@
     "table": 4
    },
    "src/steed.c": {
-    "macro": 1,
+    "include": 1,
     "message": 50,
     "fragment": 9,
     "other-call": 10,
@@ -980,11 +999,11 @@
     "expression": 2
    },
    "src/strutil.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 1
    },
    "src/symbols.c": {
-    "macro": 5,
+    "include": 5,
     "table": 42,
     "expression": 1,
     "debug": 7,
@@ -996,11 +1015,11 @@
     "other-call": 1
    },
    "src/sys.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 2
    },
    "src/teleport.c": {
-    "macro": 1,
+    "include": 1,
     "other-call": 7,
     "debug": 9,
     "message": 47,
@@ -1012,7 +1031,7 @@
     "expression": 12
    },
    "src/timeout.c": {
-    "macro": 1,
+    "include": 1,
     "table": 111,
     "debug": 31,
     "other-call": 34,
@@ -1023,7 +1042,7 @@
     "menu": 6
    },
    "src/topten.c": {
-    "macro": 2,
+    "include": 2,
     "table": 12,
     "nonword": 66,
     "debug": 32,
@@ -1033,12 +1052,12 @@
     "message": 3
    },
    "src/track.c": {
-    "macro": 1,
+    "include": 1,
     "other-call": 6,
     "debug": 1
    },
    "src/trap.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 62,
     "table": 110,
     "other-call": 71,
@@ -1049,12 +1068,12 @@
     "prompt": 3
    },
    "src/u_init.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 3,
     "nonword": 1
    },
    "src/uhitm.c": {
-    "macro": 1,
+    "include": 1,
     "table": 1,
     "message": 251,
     "nonword": 45,
@@ -1064,11 +1083,11 @@
     "expression": 36
    },
    "src/utf8map.c": {
-    "macro": 1,
+    "include": 1,
     "nonword": 1
    },
    "src/vault.c": {
-    "macro": 1,
+    "include": 1,
     "message": 47,
     "debug": 13,
     "table": 3,
@@ -1078,7 +1097,7 @@
     "other-call": 1
    },
    "src/version.c": {
-    "macro": 2,
+    "include": 2,
     "nonword": 45,
     "fragment": 6,
     "table": 99,
@@ -1088,12 +1107,12 @@
     "other-call": 8
    },
    "src/vision.c": {
-    "macro": 1,
+    "include": 1,
     "other-call": 2,
     "debug": 2
    },
    "src/weapon.c": {
-    "macro": 1,
+    "include": 1,
     "table": 24,
     "message": 19,
     "nonword": 20,
@@ -1104,7 +1123,7 @@
     "prompt": 1
    },
    "src/were.c": {
-    "macro": 1,
+    "include": 1,
     "expression": 2,
     "message": 3,
     "debug": 1,
@@ -1112,7 +1131,7 @@
     "prompt": 1
    },
    "src/wield.c": {
-    "macro": 1,
+    "include": 1,
     "table": 6,
     "message": 50,
     "fragment": 78,
@@ -1123,7 +1142,7 @@
     "debug": 4
    },
    "src/windows.c": {
-    "macro": 3,
+    "include": 4,
     "other-call": 4,
     "message": 4,
     "prompt": 2,
@@ -1133,7 +1152,7 @@
     "menu": 3
    },
    "src/wizard.c": {
-    "macro": 1,
+    "include": 1,
     "message": 16,
     "fragment": 3,
     "debug": 4,
@@ -1143,7 +1162,7 @@
     "other-call": 2
    },
    "src/wizcmds.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 12,
     "expression": 9,
     "nonword": 40,
@@ -1155,13 +1174,13 @@
     "menu": 8
    },
    "src/worm.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 13,
     "message": 4,
     "other-call": 8
    },
    "src/worn.c": {
-    "macro": 1,
+    "include": 1,
     "table": 16,
     "debug": 8,
     "fragment": 22,
@@ -1171,7 +1190,7 @@
     "other-call": 3
    },
    "src/write.c": {
-    "macro": 1,
+    "include": 1,
     "debug": 6,
     "message": 23,
     "fragment": 14,
@@ -1182,7 +1201,7 @@
     "table": 6
    },
    "src/zap.c": {
-    "macro": 1,
+    "include": 1,
     "table": 68,
     "nonword": 50,
     "expression": 48,
@@ -1194,7 +1213,7 @@
     "menu": 1
    },
    "win/curses/cursdial.c": {
-    "macro": 8,
+    "include": 8,
     "nonword": 12,
     "message": 1,
     "debug": 9,
@@ -1202,54 +1221,57 @@
     "other-call": 2
    },
    "win/curses/cursinit.c": {
-    "macro": 10,
+    "include": 4,
+    "macro": 6,
     "nonword": 1,
     "other-call": 10,
     "debug": 1
    },
    "win/curses/cursinvt.c": {
-    "macro": 4,
+    "include": 4,
     "fragment": 4,
     "nonword": 6
    },
    "win/curses/cursmain.c": {
-    "macro": 6,
+    "include": 4,
+    "macro": 2,
     "nonword": 14,
     "fragment": 5,
     "other-call": 4,
     "debug": 11
    },
    "win/curses/cursmesg.c": {
-    "macro": 7,
+    "include": 5,
+    "macro": 2,
     "debug": 1,
     "nonword": 19,
     "other-call": 2,
     "fragment": 1
    },
    "win/curses/cursmisc.c": {
-    "macro": 6,
+    "include": 6,
     "debug": 5,
     "nonword": 4,
     "message": 1
    },
    "win/curses/cursstat.c": {
-    "macro": 4,
+    "include": 4,
     "debug": 1,
     "nonword": 19,
     "expression": 4
    },
    "win/curses/curswins.c": {
-    "macro": 7,
+    "include": 7,
     "debug": 8,
     "nonword": 3
    },
    "win/share/bmptiles.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 1,
     "other-call": 1
    },
    "win/share/gifread.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 29,
     "expression": 4,
     "fragment": 1,
@@ -1257,17 +1279,17 @@
     "table": 7
    },
    "win/share/giftiles.c": {
-    "macro": 2,
+    "include": 2,
     "debug": 1,
     "other-call": 3
    },
    "win/share/ppmwrite.c": {
-    "macro": 2,
+    "include": 2,
     "nonword": 1,
     "debug": 4
    },
    "win/share/thintile.c": {
-    "macro": 2,
+    "include": 2,
     "table": 6,
     "other-call": 1,
     "nonword": 10,
@@ -1275,28 +1297,30 @@
     "debug": 7
    },
    "win/share/tile2bmp.c": {
-    "macro": 4,
+    "include": 4,
     "table": 10,
     "debug": 15,
     "nonword": 4
    },
    "win/share/tilemap.c": {
-    "macro": 14,
+    "include": 7,
     "table": 105,
     "nonword": 68,
     "expression": 2,
     "fragment": 56,
+    "macro": 7,
     "debug": 96,
     "other-call": 19
    },
    "win/share/tileset.c": {
-    "macro": 4,
+    "include": 4,
     "debug": 1,
     "other-call": 3
    },
    "win/share/tiletext.c": {
-    "macro": 3,
+    "include": 2,
     "table": 6,
+    "macro": 1,
     "debug": 25,
     "nonword": 9,
     "expression": 2
@@ -1305,29 +1329,31 @@
     "macro": 1
    },
    "win/tty/getline.c": {
-    "macro": 3,
+    "include": 3,
     "nonword": 15,
     "message": 1
    },
    "win/tty/termcap.c": {
-    "macro": 8,
+    "include": 3,
     "nonword": 66,
     "debug": 5,
     "expression": 1,
     "other-call": 61,
-    "fragment": 5
+    "fragment": 5,
+    "macro": 5
    },
    "win/tty/topl.c": {
-    "macro": 3,
+    "include": 3,
     "menu": 3,
     "nonword": 16,
     "debug": 2,
     "fragment": 1
    },
    "win/tty/wintty.c": {
-    "macro": 5,
+    "include": 4,
     "table": 44,
     "nonword": 49,
+    "macro": 1,
     "other-call": 15,
     "debug": 20,
     "expression": 8,
@@ -1335,77 +1361,81 @@
     "message": 5
    },
    "win/win32/NetHackW.c": {
-    "macro": 8,
+    "include": 7,
+    "macro": 1,
     "debug": 6,
     "nonword": 5,
     "fragment": 5,
     "other-call": 2
    },
    "win/win32/mhaskyn.c": {
-    "macro": 2
+    "include": 2
    },
    "win/win32/mhdlg.c": {
-    "macro": 6,
+    "include": 6,
     "debug": 5
    },
    "win/win32/mhfont.c": {
-    "macro": 3,
+    "include": 3,
     "other-call": 1,
     "debug": 1,
     "nonword": 1
    },
    "win/win32/mhinput.c": {
-    "macro": 2
+    "include": 2
    },
    "win/win32/mhmain.c": {
-    "macro": 11,
+    "include": 11,
     "other-call": 9,
     "debug": 2,
     "table": 1,
     "nonword": 2
    },
    "win/win32/mhmap.c": {
-    "macro": 12,
+    "include": 10,
+    "macro": 2,
     "other-call": 2,
     "debug": 3
    },
    "win/win32/mhmenu.c": {
-    "macro": 8,
+    "include": 8,
     "debug": 6,
     "other-call": 4,
     "nonword": 8
    },
    "win/win32/mhmsgwnd.c": {
-    "macro": 5,
+    "include": 4,
+    "macro": 1,
     "other-call": 2,
     "debug": 2,
     "nonword": 4
    },
    "win/win32/mhrip.c": {
-    "macro": 6,
+    "include": 6,
     "debug": 2,
     "nonword": 1
    },
    "win/win32/mhsplash.c": {
-    "macro": 9,
+    "include": 9,
     "debug": 1,
     "nonword": 4,
     "other-call": 1
    },
    "win/win32/mhstatus.c": {
-    "macro": 5,
+    "include": 5,
     "other-call": 2,
     "debug": 2,
     "nonword": 3
    },
    "win/win32/mhtext.c": {
-    "macro": 5,
+    "include": 5,
     "debug": 3,
     "other-call": 1,
     "nonword": 1
    },
    "win/win32/mswproc.c": {
-    "macro": 59,
+    "include": 19,
+    "macro": 40,
     "nonword": 28,
     "other-call": 69,
     "debug": 3,
@@ -1491,7 +1521,7 @@
   "messages-dat": {
    "entries": 1841,
    "words": 67921,
-   "c_format": 1
+   "c_format": 0
   },
   "monsters": {
    "entries": 792,
@@ -1511,7 +1541,7 @@
   "quests": {
    "entries": 488,
    "words": 13311,
-   "c_format": 387
+   "c_format": 0
   },
   "help": {
    "entries": 937,

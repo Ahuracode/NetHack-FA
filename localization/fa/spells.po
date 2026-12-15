@@ -1,0 +1,875 @@
+# Persian (fa) translation of NetHack 5.0.0 — component: spells
+# This file is distributed under the same license as NetHack.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: NetHack-FA team\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-NetHack-Component: spells\n"
+
+#. You_feel()
+#: src/spell.c:138
+msgid "You feel a wrenching sensation."
+msgstr ""
+
+#. You_feel()
+#: src/spell.c:138
+msgid "You dream that you feel a wrenching sensation."
+msgstr ""
+
+#. You_feel()
+#: src/spell.c:142
+msgid "You feel threatened."
+msgstr ""
+
+#. You_feel()
+#: src/spell.c:142
+msgid "You dream that you feel threatened."
+msgstr ""
+
+#: src/spell.c:152
+msgid "These runes were just too much to comprehend."
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:156
+msgid "The book was coated with contact poison!"
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:172
+#, c-format
+msgid "The book %s, but you are unharmed!"
+msgstr ""
+
+#: src/spell.c:174
+#, c-format
+msgid "As you read the book, it %s in your %s!"
+msgstr ""
+
+#: src/spell.c:196
+msgid "Being confused you have difficulties in controlling your actions."
+msgstr ""
+
+#. You()
+#: src/spell.c:198
+msgid "You accidentally tear the spellbook to pieces."
+msgstr ""
+
+#. You()
+#: src/spell.c:203
+#, c-format
+msgid "You find yourself reading the %s line over and over again."
+msgstr ""
+
+#. You()
+#: src/spell.c:236
+msgid "You turn the pages of the Book of the Dead..."
+msgstr ""
+
+#: src/spell.c:254
+#, c-format
+msgid "A chill runs down your %s."
+msgstr ""
+
+#. You_hear()
+#: src/spell.c:257
+msgid "You hear a faint chime..."
+msgstr ""
+
+#. You_hear()
+#: src/spell.c:257
+msgid "You barely hear a faint chime..."
+msgstr ""
+
+#. You_hear()
+#: src/spell.c:257
+msgid "You dream that you hear a faint chime..."
+msgstr ""
+
+#: src/spell.c:260
+msgid "Vlad's doppelganger is amused."
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:282
+msgid "The invocation fails!"
+msgstr ""
+
+#: src/spell.c:285
+msgid "At least one of your relics is cursed..."
+msgstr ""
+
+#. You()
+#: src/spell.c:299
+#, c-format
+msgid "You have a feeling that %s is amiss..."
+msgstr ""
+
+#. You()
+#: src/spell.c:309
+msgid "You raised the dead!"
+msgstr ""
+
+#. Your()
+#: src/spell.c:329
+msgid "Your ancestors are annoyed with you!"
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:332
+msgid "The headstones in the cemetery begin to move!"
+msgstr ""
+
+#: src/spell.c:335
+msgid "Oh my!  Your name appears in the book!"
+msgstr ""
+
+#: src/spell.c:347
+#, c-format
+msgid "%s shut!"
+msgstr ""
+
+#: src/spell.c:402
+msgid "This spellbook is too faint to be read any more."
+msgstr ""
+
+#. Your()
+#: src/spell.c:408
+#, c-format
+msgid "Your knowledge of %s is %s."
+msgstr ""
+
+#: src/spell.c:420
+msgid "This spellbook is too faint to read even once."
+msgstr ""
+
+#. You()
+#: src/spell.c:432
+#, c-format
+msgid "You learn %s."
+msgstr ""
+
+#. You()
+#: src/spell.c:434
+#, c-format
+msgid "You add %s to your repertoire, as '%c'."
+msgstr ""
+
+#: src/spell.c:488
+#, c-format
+msgid "This book is so dull that you can't keep your %s open."
+msgstr ""
+
+#. You()
+#: src/spell.c:501
+#, c-format
+msgid "You continue your efforts to %s."
+msgstr ""
+
+#: src/spell.c:507
+msgid "This spellbook is all blank."
+msgstr ""
+
+#. You()
+#: src/spell.c:566
+#, c-format
+msgid "You know \"%s\" quite well already."
+msgstr ""
+
+#. y_n() prompt
+#: src/spell.c:571
+msgid "Refresh your memory anyway?"
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:614
+msgid "The spellbook crumbles to dust!"
+msgstr ""
+
+#. You()
+#: src/spell.c:632
+#, c-format
+msgid "You begin to %s the runes."
+msgstr ""
+
+#. You()
+#: src/spell.c:691
+msgid "You are too impaired to cast a spell."
+msgstr ""
+
+#. You()
+#: src/spell.c:694
+msgid "You are unable to chant the incantation."
+msgstr ""
+
+#. Your()
+#: src/spell.c:704
+msgid "Your arms are not free to cast!"
+msgstr ""
+
+#. You()
+#: src/spell.c:723 src/spell.c:2028
+msgid "You don't know any spells right now."
+msgstr ""
+
+#: src/spell.c:761
+msgid "That's enough tries."
+msgstr ""
+
+#. You()
+#: src/spell.c:774
+msgid "You don't know that spell."
+msgstr ""
+
+#. end_menu() menu
+#: src/spell.c:806
+msgid "Cast which spell?"
+msgstr ""
+
+#: src/spell.c:1051
+#, c-format
+msgid "You shock %s%s"
+msgstr ""
+
+#: src/spell.c:1059
+#, c-format
+msgid "%s resists."
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:1148
+#, c-format
+msgid "The %s haze around you becomes more dense."
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:1164
+#, c-format
+msgid "The %s around you begins to shimmer with %s haze."
+msgstr ""
+
+#. Your()
+#: src/spell.c:1175
+msgid "Your skin feels warm for a moment."
+msgstr ""
+
+#. Your()
+#: src/spell.c:1252
+msgid "Your knowledge of this spell is twisted."
+msgstr ""
+
+#: src/spell.c:1253
+msgid "It invokes nightmarish images in your mind..."
+msgstr ""
+
+#. You()
+#: src/spell.c:1262
+msgid "You strain to recall the spell."
+msgstr ""
+
+#. You()
+#: src/spell.c:1264
+msgid "You have difficulty remembering the spell."
+msgstr ""
+
+#. Your()
+#: src/spell.c:1266
+msgid "Your knowledge of this spell is growing faint."
+msgstr ""
+
+#. Your()
+#: src/spell.c:1268
+msgid "Your recall of this spell is gradually fading."
+msgstr ""
+
+#. You()
+#: src/spell.c:1272
+msgid "You are too hungry to cast that spell."
+msgstr ""
+
+#. You()
+#: src/spell.c:1276
+msgid "You lack the strength to cast spells."
+msgstr ""
+
+#. You_feel()
+#: src/spell.c:1291
+msgid "You feel the amulet draining your energy away."
+msgstr ""
+
+#. You_feel()
+#: src/spell.c:1291
+msgid "You dream that you feel the amulet draining your energy away."
+msgstr ""
+
+#. You()
+#: src/spell.c:1315
+#, c-format
+msgid "You don't have enough energy to cast that spell%s."
+msgstr ""
+
+#. You()
+#: src/spell.c:1373
+msgid "You fail to cast the spell correctly."
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:1498
+msgid "The magical energy is released!"
+msgstr ""
+
+#. You()
+#: src/spell.c:1564
+#, c-format
+msgid "You are %s ill."
+msgstr ""
+
+#. You()
+#: src/spell.c:1579
+#, c-format
+msgid "You sense a pointy hat on top of your %s."
+msgstr ""
+
+#: src/spell.c:1661
+msgid "You're joking!  In this weather?"
+msgstr ""
+
+#. You()
+#: src/spell.c:1664
+msgid "You had better wait for the sun to come out."
+msgstr ""
+
+#: src/spell.c:1668
+msgid "Where do you want to cast the spell?"
+msgstr ""
+
+#. getpos() prompt
+#: src/spell.c:1673
+msgid "the desired position"
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:1679
+msgid "The spell dissipates over the distance!"
+msgstr ""
+
+#. pline_The()
+#: src/spell.c:1682
+msgid "The spell is cut short!"
+msgstr ""
+
+#. Your()
+#: src/spell.c:1690
+msgid "Your mind fails to lock onto that location!"
+msgstr ""
+
+#. end_menu() menu
+#: src/spell.c:2003
+msgid "View known spells list sorted"
+msgstr ""
+
+#: src/spell.c:2063
+msgid "You didn't know any spells."
+msgstr ""
+
+#: src/spell.c:2066
+msgid "Spells:"
+msgstr ""
+
+#. add_menu() menu
+#: src/spell.c:2142
+msgid "[sort spells]"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1293
+msgctxt "spell name"
+msgid "dig"
+msgstr ""
+
+#: include/objects.h:1293
+msgctxt "spellbook appearance"
+msgid "parchment"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1297
+msgctxt "spell name"
+msgid "magic missile"
+msgstr ""
+
+#: include/objects.h:1297
+msgctxt "spellbook appearance"
+msgid "vellum"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1300
+msgctxt "spell name"
+msgid "fireball"
+msgstr ""
+
+#: include/objects.h:1300
+msgctxt "spellbook appearance"
+msgid "ragged"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1302
+msgctxt "spell name"
+msgid "cone of cold"
+msgstr ""
+
+#: include/objects.h:1302
+msgctxt "spellbook appearance"
+msgid "dog eared"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1304
+msgctxt "spell name"
+msgid "sleep"
+msgstr ""
+
+#: include/objects.h:1304
+msgctxt "spellbook appearance"
+msgid "mottled"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1306
+msgctxt "spell name"
+msgid "finger of death"
+msgstr ""
+
+#: include/objects.h:1306
+msgctxt "spellbook appearance"
+msgid "stained"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1308
+msgctxt "spell name"
+msgid "light"
+msgstr ""
+
+#: include/objects.h:1308
+msgctxt "spellbook appearance"
+msgid "cloth"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1310
+msgctxt "spell name"
+msgid "detect monsters"
+msgstr ""
+
+#: include/objects.h:1310
+msgctxt "spellbook appearance"
+msgid "leathery"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1313
+msgctxt "spell name"
+msgid "healing"
+msgstr ""
+
+#: include/objects.h:1313
+msgctxt "spellbook appearance"
+msgid "white"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1316
+msgctxt "spell name"
+msgid "knock"
+msgstr ""
+
+#: include/objects.h:1316
+msgctxt "spellbook appearance"
+msgid "pink"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1319
+msgctxt "spell name"
+msgid "force bolt"
+msgstr ""
+
+#: include/objects.h:1319
+msgctxt "spellbook appearance"
+msgid "red"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1322
+msgctxt "spell name"
+msgid "confuse monster"
+msgstr ""
+
+#: include/objects.h:1322
+msgctxt "spellbook appearance"
+msgid "orange"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1325
+msgctxt "spell name"
+msgid "cure blindness"
+msgstr ""
+
+#: include/objects.h:1325
+msgctxt "spellbook appearance"
+msgid "yellow"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1328
+msgctxt "spell name"
+msgid "drain life"
+msgstr ""
+
+#: include/objects.h:1328
+msgctxt "spellbook appearance"
+msgid "velvet"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1331
+msgctxt "spell name"
+msgid "slow monster"
+msgstr ""
+
+#: include/objects.h:1331
+msgctxt "spellbook appearance"
+msgid "light green"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1334
+msgctxt "spell name"
+msgid "wizard lock"
+msgstr ""
+
+#: include/objects.h:1334
+msgctxt "spellbook appearance"
+msgid "dark green"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1337
+msgctxt "spell name"
+msgid "create monster"
+msgstr ""
+
+#: include/objects.h:1337
+msgctxt "spellbook appearance"
+msgid "turquoise"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1340
+msgctxt "spell name"
+msgid "detect food"
+msgstr ""
+
+#: include/objects.h:1340
+msgctxt "spellbook appearance"
+msgid "cyan"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1343
+msgctxt "spell name"
+msgid "cause fear"
+msgstr ""
+
+#: include/objects.h:1343
+msgctxt "spellbook appearance"
+msgid "light blue"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1346
+msgctxt "spell name"
+msgid "clairvoyance"
+msgstr ""
+
+#: include/objects.h:1346
+msgctxt "spellbook appearance"
+msgid "dark blue"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1349
+msgctxt "spell name"
+msgid "cure sickness"
+msgstr ""
+
+#: include/objects.h:1349
+msgctxt "spellbook appearance"
+msgid "indigo"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1352
+msgctxt "spell name"
+msgid "charm monster"
+msgstr ""
+
+#: include/objects.h:1352
+msgctxt "spellbook appearance"
+msgid "magenta"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1355
+msgctxt "spell name"
+msgid "haste self"
+msgstr ""
+
+#: include/objects.h:1355
+msgctxt "spellbook appearance"
+msgid "purple"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1358
+msgctxt "spell name"
+msgid "detect unseen"
+msgstr ""
+
+#: include/objects.h:1358
+msgctxt "spellbook appearance"
+msgid "violet"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1361
+msgctxt "spell name"
+msgid "levitation"
+msgstr ""
+
+#: include/objects.h:1361
+msgctxt "spellbook appearance"
+msgid "tan"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1364
+msgctxt "spell name"
+msgid "extra healing"
+msgstr ""
+
+#: include/objects.h:1364
+msgctxt "spellbook appearance"
+msgid "plaid"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1367
+msgctxt "spell name"
+msgid "restore ability"
+msgstr ""
+
+#: include/objects.h:1367
+msgctxt "spellbook appearance"
+msgid "light brown"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1370
+msgctxt "spell name"
+msgid "invisibility"
+msgstr ""
+
+#: include/objects.h:1370
+msgctxt "spellbook appearance"
+msgid "dark brown"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1373
+msgctxt "spell name"
+msgid "detect treasure"
+msgstr ""
+
+#: include/objects.h:1373
+msgctxt "spellbook appearance"
+msgid "gray"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1376
+msgctxt "spell name"
+msgid "remove curse"
+msgstr ""
+
+#: include/objects.h:1376
+msgctxt "spellbook appearance"
+msgid "wrinkled"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1379
+msgctxt "spell name"
+msgid "magic mapping"
+msgstr ""
+
+#: include/objects.h:1379
+msgctxt "spellbook appearance"
+msgid "dusty"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1382
+msgctxt "spell name"
+msgid "identify"
+msgstr ""
+
+#: include/objects.h:1382
+msgctxt "spellbook appearance"
+msgid "bronze"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1385
+msgctxt "spell name"
+msgid "turn undead"
+msgstr ""
+
+#: include/objects.h:1385
+msgctxt "spellbook appearance"
+msgid "copper"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1388
+msgctxt "spell name"
+msgid "polymorph"
+msgstr ""
+
+#: include/objects.h:1388
+msgctxt "spellbook appearance"
+msgid "silver"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1391
+msgctxt "spell name"
+msgid "teleport away"
+msgstr ""
+
+#: include/objects.h:1391
+msgctxt "spellbook appearance"
+msgid "gold"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1394
+msgctxt "spell name"
+msgid "create familiar"
+msgstr ""
+
+#: include/objects.h:1394
+msgctxt "spellbook appearance"
+msgid "glittering"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1397
+msgctxt "spell name"
+msgid "cancellation"
+msgstr ""
+
+#: include/objects.h:1397
+msgctxt "spellbook appearance"
+msgid "shining"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1400
+msgctxt "spell name"
+msgid "protection"
+msgstr ""
+
+#: include/objects.h:1400
+msgctxt "spellbook appearance"
+msgid "dull"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1403
+msgctxt "spell name"
+msgid "jumping"
+msgstr ""
+
+#: include/objects.h:1403
+msgctxt "spellbook appearance"
+msgid "thin"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1406
+msgctxt "spell name"
+msgid "stone to flesh"
+msgstr ""
+
+#: include/objects.h:1406
+msgctxt "spellbook appearance"
+msgid "thick"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1409
+msgctxt "spell name"
+msgid "chain lightning"
+msgstr ""
+
+#: include/objects.h:1409
+msgctxt "spellbook appearance"
+msgid "checkered"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1416
+msgctxt "spell name"
+msgid "flame sphere"
+msgstr ""
+
+#: include/objects.h:1416
+msgctxt "spellbook appearance"
+msgid "canvas"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1419
+msgctxt "spell name"
+msgid "freeze sphere"
+msgstr ""
+
+#: include/objects.h:1419
+msgctxt "spellbook appearance"
+msgid "hardcover"
+msgstr ""
+
+#. also forms the spellbook name: "spellbook of <name>"
+#: include/objects.h:1425
+msgctxt "spell name"
+msgid "blank paper"
+msgstr ""
+
+#: include/objects.h:1425
+msgctxt "spellbook appearance"
+msgid "plain"
+msgstr ""

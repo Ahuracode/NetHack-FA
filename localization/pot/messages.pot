@@ -2135,174 +2135,174 @@ msgid "Unable to open SYSCF_FILE.\n"
 msgstr ""
 
 #. You_cant()
-#: src/cmd.c:483
+#: src/cmd.c:484
 msgid "You can't do that while you are buried!"
 msgstr ""
 
-#: src/cmd.c:508
+#: src/cmd.c:509
 #, c-format
 msgid "'%s' prefix has no effect for the %s command."
 msgstr ""
 
 #. There()
-#: src/cmd.c:927
+#: src/cmd.c:928
 msgid "There is no fountain here."
 msgstr ""
 
 #. You()
-#: src/cmd.c:933
+#: src/cmd.c:934
 msgid "You shriek."
 msgstr ""
 
-#: src/cmd.c:935
+#: src/cmd.c:936
 msgid "Unfortunately sound does not carry well through rock."
 msgstr ""
 
-#: src/cmd.c:944
+#: src/cmd.c:945
 msgid "Any special ability you may have is purely reflexive."
 msgstr ""
 
 #. You()
-#: src/cmd.c:946
+#: src/cmd.c:947
 msgid "You don't have a special ability in your normal form!"
 msgstr ""
 
 #. You()
-#: src/cmd.c:955
+#: src/cmd.c:956
 msgid "You are already in explore mode."
 msgstr ""
 
 #. You()
-#: src/cmd.c:961
+#: src/cmd.c:962
 msgid "You cannot access explore mode."
 msgstr ""
 
-#: src/cmd.c:965
+#: src/cmd.c:966
 msgid "Note: normally you wouldn't be allowed into explore mode."
 msgstr ""
 
-#: src/cmd.c:969
+#: src/cmd.c:970
 #, c-format
 msgid "Beware!  From explore mode there will be no return to %s,"
 msgstr ""
 
 #. You()
-#: src/cmd.c:976
+#: src/cmd.c:977
 msgid "You are now in non-scoring explore mode."
 msgstr ""
 
-#: src/cmd.c:979
+#: src/cmd.c:980
 #, c-format
 msgid "Continuing with %s."
 msgstr ""
 
 #. You()
-#: src/cmd.c:1297
+#: src/cmd.c:1298
 #, c-format
 msgid "You guess %s to be %s %s."
 msgstr ""
 
 #. You()
-#: src/cmd.c:1302
+#: src/cmd.c:1303
 #, c-format
 msgid "You can't guess the size of %s area."
 msgstr ""
 
-#: src/cmd.c:1381
+#: src/cmd.c:1382
 msgid "Use #optionsfull to set any option instead."
 msgstr ""
 
 #. Norep()
-#: src/cmd.c:1578
+#: src/cmd.c:1579
 #, c-format
 msgid "Double %s prefix, canceled."
 msgstr ""
 
 #. Norep()
-#: src/cmd.c:1593
+#: src/cmd.c:1594
 msgid "Double rush prefix, canceled."
 msgstr ""
 
 #. Norep()
-#: src/cmd.c:1609
+#: src/cmd.c:1610
 msgid "Double run prefix, canceled."
 msgstr ""
 
 #. Norep()
-#: src/cmd.c:1625
+#: src/cmd.c:1626
 msgid "Double fight prefix, canceled."
 msgstr ""
 
 #. Norep()
-#: src/cmd.c:1646
+#: src/cmd.c:1647
 msgid "There is no command available to repeat."
 msgstr ""
 
-#: src/cmd.c:2304 src/cmd.c:2384
+#: src/cmd.c:2305 src/cmd.c:2385
 msgid "Bind which key? "
 msgstr ""
 
-#: src/cmd.c:2395
+#: src/cmd.c:2396
 #, c-format
 msgid "Changed key '%s' from \"%s\" to \"%s\"."
 msgstr ""
 
-#: src/cmd.c:2398
+#: src/cmd.c:2399
 #, c-format
 msgid "Bound key '%s' to \"%s\"."
 msgstr ""
 
-#: src/cmd.c:2402
+#: src/cmd.c:2403
 msgid "Key binding failed?!"
 msgstr ""
 
 #. raw_printf()
-#: src/cmd.c:3289
+#: src/cmd.c:3290
 #, c-format
 msgid "Bad autocomplete: invalid extended command '%s'."
 msgstr ""
 
 #. custompline()
-#: src/cmd.c:3710
+#: src/cmd.c:3711
 #, c-format
 msgid "The %s command does not accept '%s' prefix."
 msgstr ""
 
-#: src/cmd.c:3718
+#: src/cmd.c:3719
 #, c-format
 msgid "The '%s' prefix should be followed by a movement command%s."
 msgstr ""
 
 #. You_cant()
-#: src/cmd.c:3782
+#: src/cmd.c:3783
 msgid "You can't get there from here..."
 msgstr ""
 
 #. custompline()
-#: src/cmd.c:3834
+#: src/cmd.c:3835
 #, c-format
 msgid "Unknown command '%s'."
 msgstr ""
 
-#: src/cmd.c:4109
+#: src/cmd.c:4110
 msgid "What a strange direction!"
 msgstr ""
 
 #. You_cant()
-#: src/cmd.c:4113
+#: src/cmd.c:4114
 msgid "You can't orient yourself that direction."
 msgstr ""
 
-#: src/cmd.c:5333
+#: src/cmd.c:5334
 msgid "Where do you want to travel to?"
 msgstr ""
 
-#: src/cmd.c:5352
+#: src/cmd.c:5353
 msgid "No travel destination set."
 msgstr ""
 
 #. You()
-#: src/cmd.c:5357
+#: src/cmd.c:5358
 msgid "You are already here."
 msgstr ""
 
@@ -13577,12 +13577,12 @@ msgstr ""
 msgid "%sbox is now empty."
 msgstr ""
 
-#: src/pline.c:616
+#: src/pline.c:623
 #, c-format
 msgid "Please report these messages to %s."
 msgstr ""
 
-#: src/pline.c:618
+#: src/pline.c:625
 #, c-format
 msgid "Alternatively, contact local support: %s"
 msgstr ""
@@ -22593,23 +22593,23 @@ msgid "%s welded to your %s!"
 msgstr ""
 
 #. raw_printf()
-#: src/windows.c:296
+#: src/windows.c:297
 msgid "No window types supported?"
 msgstr ""
 
 #. raw_printf()
-#: src/windows.c:361
+#: src/windows.c:362
 #, c-format
 msgid "Window processor %s not recognized.  Choices are:"
 msgstr ""
 
 #. raw_printf()
-#: src/windows.c:389
+#: src/windows.c:390
 msgid "Can't locate processor '-chainin'"
 msgstr ""
 
 #. raw_printf()
-#: src/windows.c:397
+#: src/windows.c:398
 msgid "Can't locate processor '-chainout'"
 msgstr ""
 

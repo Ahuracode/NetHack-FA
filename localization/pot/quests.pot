@@ -27,7 +27,6 @@ msgid "Elbereth"
 msgstr ""
 
 #: dat/quest.lua:37
-#, c-format
 msgid ""
 "%p:\treturn(plname);\n"
 " %c:\treturn(pl_character);\n"
@@ -70,12 +69,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:93
-#, c-format
 msgid "[You are banished from %H for betraying your allegiance to %d.]"
 msgstr ""
 
 #: dat/quest.lua:95
-#, c-format
 msgid ""
 "\"You have betrayed all those who hold allegiance to %d, as you once did.\n"
 "My allegiance to %d holds fast and I cannot condone or accept what you\n"
@@ -90,12 +87,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:136 dat/quest.lua:158
-#, c-format
 msgid "[%dC has chosen you to recover the Amulet of Yendor for %dI.]"
 msgstr ""
 
 #: dat/quest.lua:138
-#, c-format
 msgid ""
 "It is written in the Book of %d:\n"
 "\n"
@@ -117,7 +112,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:160
-#, c-format
 msgid ""
 "It is written in the Book of %d:\n"
 "\n"
@@ -139,7 +133,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:179
-#, c-format
 msgid ""
 "\"The silver bell which was hoarded by %n will be\n"
 "essential in locating the Amulet of Yendor.\""
@@ -162,12 +155,10 @@ msgid "You again sense %l demanding your attendance."
 msgstr ""
 
 #: dat/quest.lua:198
-#, c-format
 msgid "[%nC has stolen %o.  Locate %i, defeat %ni, and return %O.]"
 msgstr ""
 
 #: dat/quest.lua:200
-#, c-format
 msgid ""
 "\"Grave times have befallen the college, for %na has\n"
 "stolen %o.  Without it, the board of directors of\n"
@@ -186,12 +177,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:216
-#, c-format
 msgid "[\"%pC, you have strayed from the %a path.  Purify yourself!\"]"
 msgstr ""
 
 #: dat/quest.lua:218
-#, c-format
 msgid ""
 "\"%pC!  I've heard that you've been using sloppy techniques.  Your\n"
 "results lately can hardly be called suitable for %ra!\n"
@@ -201,12 +190,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:225
-#, c-format
 msgid "[%pC, a mere %r is too inexperienced.]"
 msgstr ""
 
 #: dat/quest.lua:227
-#, c-format
 msgid ""
 "\"%p, you are yet too inexperienced to undertake such a demanding\n"
 "quest.  A mere %r could not possibly face the rigors demanded and\n"
@@ -232,17 +219,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:270 dat/quest.lua:2505 dat/quest.lua:2945
-#, c-format
 msgid "You have returned to %ns lair."
 msgstr ""
 
 #: dat/quest.lua:273
-#, c-format
 msgid "[This strange feeling must be the presence of %o.]"
 msgstr ""
 
 #: dat/quest.lua:275
-#, c-format
 msgid ""
 "A strange feeling washes over you, and you think back to things you\n"
 "learned during the many lectures of %l.\n"
@@ -251,18 +235,15 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:281
-#, c-format
 msgid "The familiar presence of %o is in the ether."
 msgstr ""
 
 #: dat/quest.lua:284
-#, c-format
 msgid ""
 "[The power of %o flows through your body!  You must return it to %l.]"
 msgstr ""
 
 #: dat/quest.lua:286
-#, c-format
 msgid ""
 "The power of %o flows through your body!  You feel\n"
 "as if you could now take on the Wizard of Yendor himself and win, but\n"
@@ -270,13 +251,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:305
-#, c-format
 msgid ""
 "[Take the Amulet to the Astral Plane and sacrifice it at the altar of %d.]"
 msgstr ""
 
 #: dat/quest.lua:307
-#, c-format
 msgid ""
 "\"Congratulations, %p.  I wondered if anyone could prevail against\n"
 "the Wizard and the minions of Moloch.  Now, you must embark on one\n"
@@ -290,17 +269,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:318
-#, c-format
 msgid "The body of %n dissipates in a cloud of noxious fumes."
 msgstr ""
 
 #: dat/quest.lua:321
-#, c-format
 msgid "[\"You have returned, %p, to a difficult task.\"]"
 msgstr ""
 
 #: dat/quest.lua:323
-#, c-format
 msgid ""
 "\"Finally you have returned, %p.  You were always\n"
 "my most promising student.  Allow me to see if you are ready for the\n"
@@ -308,12 +284,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:328
-#, c-format
 msgid "[\"%pC, you have failed us.  Begone!\"]"
 msgstr ""
 
 #: dat/quest.lua:330
-#, c-format
 msgid ""
 "\"%p, you have failed us.  All of my careful training has been in\n"
 "vain.  Begone!  Your tenure at this college has been revoked!\n"
@@ -322,26 +296,22 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:336
-#, c-format
 msgid ""
 "\"Again, %p, you stand before me.\n"
 "Let me see if you have gained experience in the interim.\""
 msgstr ""
 
 #: dat/quest.lua:340
-#, c-format
 msgid ""
 "\"Once more, %p, you have returned from the field.\n"
 "Are you finally ready for the task that must be accomplished?\""
 msgstr ""
 
 #: dat/quest.lua:344
-#, c-format
 msgid "[This foreboding edifice must hide the entrance to %i.]"
 msgstr ""
 
 #: dat/quest.lua:346
-#, c-format
 msgid ""
 "A plain opens before you.  Beyond the plain lies a foreboding edifice.\n"
 "\n"
@@ -350,17 +320,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:352
-#, c-format
 msgid "Once again, you are near the entrance to %i."
 msgstr ""
 
 #: dat/quest.lua:355
-#, c-format
 msgid "[\"Come, %p, I shall destroy you!\"]"
 msgstr ""
 
 #: dat/quest.lua:357
-#, c-format
 msgid ""
 "\"So, %p, you think that you can succeed in recovering\n"
 "%o, when your teacher, %l, has already failed.\n"
@@ -369,12 +336,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:363
-#, c-format
 msgid "[\"Again you try to best me, %p?  You shall never recover %o.\"]"
 msgstr ""
 
 #: dat/quest.lua:365
-#, c-format
 msgid ""
 "\"Again you try to best me, eh %p?  Well, you shall fail again.\n"
 "\n"
@@ -384,12 +349,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:372
-#, c-format
 msgid "\"You persist yet %p!  Good.  Now, you shall die!\""
 msgstr ""
 
 #: dat/quest.lua:375
-#, c-format
 msgid ""
 "\"I shall have %o from you, %p, then feast\n"
 "upon your entrails!\""
@@ -400,12 +363,10 @@ msgid "Once again, you are back at %H."
 msgstr ""
 
 #: dat/quest.lua:382
-#, c-format
 msgid "[%lC instructs you to guard %o from now on.]"
 msgstr ""
 
 #: dat/quest.lua:384
-#, c-format
 msgid ""
 "%lC touches %o briefly, gazes into it,\n"
 "then smiles at you and says:\n"
@@ -426,7 +387,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:399 dat/quest.lua:2848
-#, c-format
 msgid ""
 "\"Careful, %p!  %oC might break, and that would be\n"
 "a tragic loss.  You are its keeper now, and the time has come to\n"
@@ -441,26 +401,22 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:409
-#, c-format
 msgid ""
 "[\"Have you progressed with your quest to regain the Amulet of Yendor for "
 "%d?\"]"
 msgstr ""
 
 #: dat/quest.lua:411
-#, c-format
 msgid ""
 "\"Welcome back, %p.  Have you progressed with your quest to\n"
 "regain the Amulet of Yendor for %d?\""
 msgstr ""
 
 #: dat/quest.lua:417
-#, c-format
 msgid "[\"Find %n, defeat %ni, and return %o to us.\"]"
 msgstr ""
 
 #: dat/quest.lua:419
-#, c-format
 msgid ""
 "\"The world is in great need of your assistance, %p.\n"
 "\n"
@@ -488,14 +444,12 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:444
-#, c-format
 msgid ""
 "[\"You have wandered from the path of the %a.  Come back when you have "
 "atoned.\"]"
 msgstr ""
 
 #: dat/quest.lua:446
-#, c-format
 msgid ""
 "\"%pC!  You have wandered from the path of the %a!\n"
 "If you attempt to overcome %n in this state, he will surely\n"
@@ -508,7 +462,6 @@ msgid "[\"You are too inexperienced.  Come back when you are %Ra.\"]"
 msgstr ""
 
 #: dat/quest.lua:454
-#, c-format
 msgid ""
 "\"%p, I fear that you are as yet too inexperienced to face\n"
 "%n.  Only %Ra with the help of %d could ever hope to\n"
@@ -520,7 +473,6 @@ msgid "[You reach the vicinity of %H, but sense evil magic nearby.]"
 msgstr ""
 
 #: dat/quest.lua:485
-#, c-format
 msgid ""
 "Warily you scan your surroundings, all of your senses alert for signs\n"
 "of possible danger.  Off in the distance, you can %x the familiar shapes\n"
@@ -537,12 +489,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:499
-#, c-format
 msgid "[This is surely the lair of %n.]"
 msgstr ""
 
 #: dat/quest.lua:501
-#, c-format
 msgid ""
 "The hairs on the nape of your neck lift as you sense an energy in the\n"
 "very air around you.  You fight down a primordial panic that seeks to\n"
@@ -555,12 +505,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:509
-#, c-format
 msgid "[You feel the power of %o flowing through your hands.]"
 msgstr ""
 
 #: dat/quest.lua:511
-#, c-format
 msgid ""
 "As you pick up %o, you feel the power of it\n"
 "flowing through your hands.  It seems to be in two or more places\n"
@@ -568,13 +516,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:530 dat/quest.lua:768
-#, c-format
 msgid ""
 "[\"Take the Amulet to the altar of %d on the Astral Plane and offer it.\"]"
 msgstr ""
 
 #: dat/quest.lua:532
-#, c-format
 msgid ""
 "\"This is wondrous, %p.  I feared that you could not possibly\n"
 "succeed in your quest, but here you are in possession of the Amulet\n"
@@ -600,13 +546,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:555
-#, c-format
 msgid ""
 "[%nC curses you, but you feel the overpowering aura of magic fading.]"
 msgstr ""
 
 #: dat/quest.lua:557
-#, c-format
 msgid ""
 "%nC falls to the ground, and utters a last curse at you.  Then %nj\n"
 "body fades slowly, seemingly dispersing into the air around you.  You\n"
@@ -620,7 +564,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:565
-#, c-format
 msgid ""
 "\"Ah, %p.  You have returned at last.  The world is in dire\n"
 "need of your help.  There is a great quest you must undertake.\n"
@@ -629,12 +572,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:571
-#, c-format
 msgid "[\"You have betrayed %d; soon %n will destroy us.  Begone!\"]"
 msgstr ""
 
 #: dat/quest.lua:573
-#, c-format
 msgid ""
 "\"Pah!  You have betrayed the gods, %p.  You will never attain\n"
 "the glory which you aspire to.  Your failure to follow the true path has\n"
@@ -645,40 +586,33 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:581
-#, c-format
 msgid "\"%p, you are back.  Are you ready now for the challenge?\""
 msgstr ""
 
 #: dat/quest.lua:584
-#, c-format
 msgid ""
 "\"Again, you stand before me, %p.  Surely you have prepared yourself.\""
 msgstr ""
 
 #: dat/quest.lua:587
-#, c-format
 msgid "[You have located %i.]"
 msgstr ""
 
 #: dat/quest.lua:589
-#, c-format
 msgid ""
 "The scent of water comes to you in the desert breeze.  You know that\n"
 "you have located %i."
 msgstr ""
 
 #: dat/quest.lua:593
-#, c-format
 msgid "Yet again you have a chance to infiltrate %i."
 msgstr ""
 
 #: dat/quest.lua:596
-#, c-format
 msgid "[%nC boasts that %nh has slain many.  \"Prepare to die, %c.\"]"
 msgstr ""
 
 #: dat/quest.lua:598
-#, c-format
 msgid ""
 "\"So.  This is what that second rate sorcerer %l sends to do %lj bidding.\n"
 "I have slain many before you.  You shall give me little sport.\n"
@@ -691,12 +625,10 @@ msgid "\"I have wasted too much time on you already.  Now, you shall die.\""
 msgstr ""
 
 #: dat/quest.lua:607
-#, c-format
 msgid "\"You return yet again, %c!  Are you prepared for death now?\""
 msgstr ""
 
 #: dat/quest.lua:610
-#, c-format
 msgid ""
 "\"I shall have %o back, you pitiful excuse for %ca.\n"
 "And your life as well.\""
@@ -709,12 +641,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:618
-#, c-format
 msgid "[%lC tells you to guard %o, and to return when you have triumphed.]"
 msgstr ""
 
 #: dat/quest.lua:620
-#, c-format
 msgid ""
 "When %l sees %o, he smiles, and says:\n"
 "\n"
@@ -734,12 +664,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:637
-#, c-format
 msgid "[\"You keep %o.  Return to %Z to search for the Amulet.\"]"
 msgstr ""
 
 #: dat/quest.lua:639
-#, c-format
 msgid ""
 "%l gazes reverently at %o, then back at you.\n"
 "\n"
@@ -755,17 +683,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:650
-#, c-format
 msgid "\"Tell us, %p, have you fared well on your great quest?\""
 msgstr ""
 
 #: dat/quest.lua:655
-#, c-format
 msgid "[Find and defeat %n, recover %o, and return with it.]"
 msgstr ""
 
 #: dat/quest.lua:657
-#, c-format
 msgid ""
 "\"You are indeed ready now, %p.  I shall tell you a tale of\n"
 "great suffering among your people:\n"
@@ -788,13 +713,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:677
-#, c-format
 msgid ""
 "[\"You no longer follow the path of the %a.  Go, and purify yourself.\"]"
 msgstr ""
 
 #: dat/quest.lua:679
-#, c-format
 msgid ""
 "\"%pC!  You have deviated from my teachings.  You no longer follow\n"
 "the path of the %a as you should.  I banish you from these caves, to\n"
@@ -807,7 +730,6 @@ msgid "[\"%rA is too inexperienced.  Come back when you have progressed.\"]"
 msgstr ""
 
 #: dat/quest.lua:687
-#, c-format
 msgid ""
 "\"Alas, %p, you are as yet too inexperienced to embark upon such\n"
 "a difficult quest as that I propose to give you.\n"
@@ -834,12 +756,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:731
-#, c-format
 msgid "[You enter a large cavern.  %nC is present.]"
 msgstr ""
 
 #: dat/quest.lua:733
-#, c-format
 msgid ""
 "You find yourself in a large cavern, with neatly polished walls, that\n"
 "nevertheless show signs of being scorched by fire.\n"
@@ -851,17 +771,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:742
-#, c-format
 msgid "Once again, you find yourself in the lair of %n."
 msgstr ""
 
 #: dat/quest.lua:745
-#, c-format
 msgid "[%oC fills you with a feeling of power.]"
 msgstr ""
 
 #: dat/quest.lua:747
-#, c-format
 msgid ""
 "As you pick up %o it seems heavy at first, but as you\n"
 "hold it strength flows into your arms.\n"
@@ -871,7 +788,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:770
-#, c-format
 msgid ""
 "\"You have been successful, I see, %p.\n"
 "\n"
@@ -885,7 +801,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:781
-#, c-format
 msgid ""
 "%nC sinks to the ground, her heads flailing about.\n"
 "As she dies, a cloud of noxious fumes billows about her."
@@ -896,7 +811,6 @@ msgid "[\"You have returned.  We are in dire need of your help.\"]"
 msgstr ""
 
 #: dat/quest.lua:787
-#, c-format
 msgid ""
 "\"You have returned from your vision quest, %p.  Thank %d.\n"
 "\n"
@@ -911,7 +825,6 @@ msgid "[\"You have betrayed the %L.  Begone!\"]"
 msgstr ""
 
 #: dat/quest.lua:797
-#, c-format
 msgid ""
 "\"%pC!  You have sealed our fate.  You seem unable to reform yourself,\n"
 "so I must select another to take your place.\n"
@@ -923,22 +836,18 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:806
-#, c-format
 msgid "\"Again, you return to us, %p.  Let me see if you are ready now.\""
 msgstr ""
 
 #: dat/quest.lua:809
-#, c-format
 msgid "\"Ah, %p.  Are you finally ready?\""
 msgstr ""
 
 #: dat/quest.lua:812
-#, c-format
 msgid "[You %x many large claw marks, smell carrion, and notice bones.]"
 msgstr ""
 
 #: dat/quest.lua:814
-#, c-format
 msgid ""
 "You %x many large claw marks on the ground.  The tunnels ahead\n"
 "of you are larger than most of those in any cave complex you have\n"
@@ -949,17 +858,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:822
-#, c-format
 msgid "Once again, you approach %i."
 msgstr ""
 
 #: dat/quest.lua:825
-#, c-format
 msgid "[%nC threatens to eat you.]"
 msgstr ""
 
 #: dat/quest.lua:827
-#, c-format
 msgid ""
 "\"So, follower of %l, you seek to invade the lair of\n"
 "%n.  Only my meals are allowed down here.  Prepare\n"
@@ -967,19 +873,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:832
-#, c-format
 msgid ""
 "\"So, again you face me, %c.  No one has ever before escaped me.\n"
 "Now I shall kill you.\""
 msgstr ""
 
 #: dat/quest.lua:836
-#, c-format
 msgid "\"You are getting annoying, %c.  Prepare to die.\""
 msgstr ""
 
 #: dat/quest.lua:839
-#, c-format
 msgid "\"I'll have %o from you, %c.  You shall die.\""
 msgstr ""
 
@@ -988,14 +891,12 @@ msgid "Once again, you arrive back at %H."
 msgstr ""
 
 #: dat/quest.lua:845
-#, c-format
 msgid ""
 "[\"Take %o with you.  It will help in your quest for the Amulet of "
 "Yendor.\"]"
 msgstr ""
 
 #: dat/quest.lua:847
-#, c-format
 msgid ""
 "%lC glimpses %o in your possession.\n"
 "He smiles and says:\n"
@@ -1010,13 +911,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:859
-#, c-format
 msgid ""
 "[\"You are the keeper of %o now.  Return to %Z to search for the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:861
-#, c-format
 msgid ""
 "%l grasps %o proudly for a moment, then looks at you.\n"
 "\n"
@@ -1032,19 +931,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:872
-#, c-format
 msgid ""
 "\"%pC!  Welcome back.\n"
 "How goes your quest to recover the Amulet for %d?\""
 msgstr ""
 
 #: dat/quest.lua:878
-#, c-format
 msgid "[Travel to %i on your way to recover %o from %n.]"
 msgstr ""
 
 #: dat/quest.lua:880
-#, c-format
 msgid ""
 "For the first time, you sense a smile on %ls face.\n"
 "\n"
@@ -1067,12 +963,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:899
-#, c-format
 msgid "[Return when you are more %a.]"
 msgstr ""
 
 #: dat/quest.lua:901
-#, c-format
 msgid ""
 "\"You have learned much of the remedies that benefit, but you must also\n"
 "know which physic for which ail.  That is why %ds teachings are a\n"
@@ -1086,7 +980,6 @@ msgid "[You are too inexperienced.  Return when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:910
-#, c-format
 msgid ""
 "\"Alas, %p, you are yet too inexperienced to deal with the rigors\n"
 "of such a task.  You must be able to draw on the knowledge of botany,\n"
@@ -1101,7 +994,6 @@ msgid "[You arrive back at %H and must find %l.]"
 msgstr ""
 
 #: dat/quest.lua:944
-#, c-format
 msgid ""
 "What sorcery has brought you back to %H?  The smell\n"
 "of fresh funeral pyres tells you that something is amiss with the healing\n"
@@ -1115,12 +1007,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:955
-#, c-format
 msgid "[You have reached the lair of %n.  Take %o away from %ni.]"
 msgstr ""
 
 #: dat/quest.lua:957
-#, c-format
 msgid ""
 "You stand within sight of the infamous Isle of %n.  Even\n"
 "the words of %l had not prepared you for this.\n"
@@ -1131,17 +1021,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:965
-#, c-format
 msgid "Once again, you %x the Isle of %n in the distance."
 msgstr ""
 
 #: dat/quest.lua:968
-#, c-format
 msgid "[You feel the healing power of %o and should return it to %l.]"
 msgstr ""
 
 #: dat/quest.lua:970
-#, c-format
 msgid ""
 "As you pick up %o, you feel its healing begin to\n"
 "warm your soul.  You curse Zeus for taking it from its rightful owner,\n"
@@ -1150,14 +1037,12 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:990
-#, c-format
 msgid ""
 "[\"You have recovered the Amulet.  Travel to the Astral Plane and return it "
 "to %d.\"]"
 msgstr ""
 
 #: dat/quest.lua:992
-#, c-format
 msgid ""
 "\"Ah, you have recovered the Amulet, %p.  Well done!\n"
 "\n"
@@ -1167,12 +1052,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:999 dat/quest.lua:1234 dat/quest.lua:1885 dat/quest.lua:2990
-#, c-format
 msgid "[%nC curses you as %nh dies.]"
 msgstr ""
 
 #: dat/quest.lua:1001
-#, c-format
 msgid ""
 "The battered body of %n slumps to the ground and gasps\n"
 "out one last curse:\n"
@@ -1185,12 +1068,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1011
-#, c-format
 msgid "[%l is weak from the struggle with %n.  %lH wants to examine you.]"
 msgstr ""
 
 #: dat/quest.lua:1013
-#, c-format
 msgid ""
 "Feebly, %l raises %lj head to look at you.\n"
 "\n"
@@ -1208,7 +1089,6 @@ msgid "[You are a failure as a healer.]"
 msgstr ""
 
 #: dat/quest.lua:1026
-#, c-format
 msgid ""
 "\"You have failed us, %p.  You are a quack!  A charlatan!\n"
 "\n"
@@ -1217,7 +1097,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1032
-#, c-format
 msgid ""
 "\"Again you return to me, %p.  I sense that each trip back\n"
 "the pleurisy and maladies of our land begin to infect you.  Let us\n"
@@ -1233,12 +1112,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1043
-#, c-format
 msgid "[You have reached %i but all is not well.]"
 msgstr ""
 
 #: dat/quest.lua:1045
-#, c-format
 msgid ""
 "You stand before the entrance to %i.  Strange\n"
 "scratching noises come from within the building.\n"
@@ -1247,7 +1124,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1051
-#, c-format
 msgid "Once again you stand at the entrance to %i."
 msgstr ""
 
@@ -1256,7 +1132,6 @@ msgid "[\"I will take your life, then defeat %l.\"]"
 msgstr ""
 
 #: dat/quest.lua:1056
-#, c-format
 msgid ""
 "\"They have made a mistake in sending you, %p.\n"
 "\n"
@@ -1265,17 +1140,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1062
-#, c-format
 msgid "\"Unlike your patients, you seem to keep coming back, %p!\""
 msgstr ""
 
 #: dat/quest.lua:1065
-#, c-format
 msgid "\"Which would you like, %p?  Boils, pleurisy, convulsions?\""
 msgstr ""
 
 #: dat/quest.lua:1068
-#, c-format
 msgid ""
 "\"I'll have %o back from you, %r.  You are\n"
 "not going to live to escape this place.\""
@@ -1288,14 +1160,12 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1076
-#, c-format
 msgid ""
 "[%l touches %o and tells %lj %gP to do so too, then tells you to take it "
 "with you.]"
 msgstr ""
 
 #: dat/quest.lua:1078
-#, c-format
 msgid ""
 "As soon as %l sees %o %lh summons %lj\n"
 "%gP.\n"
@@ -1313,12 +1183,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1092
-#, c-format
 msgid "[%l tells you to keep %o and return to %Z to search for the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1094
-#, c-format
 msgid ""
 "%l cautiously handles %o while watching you.\n"
 "\n"
@@ -1328,7 +1196,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1101
-#, c-format
 msgid ""
 "Again, you %x %H in the distance.\n"
 "\n"
@@ -1337,19 +1204,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1107
-#, c-format
 msgid ""
 "\"You have again returned to us, %p.  We have done well in your\n"
 "absence, yes?  How fare you upon your quest for the Amulet?\""
 msgstr ""
 
 #: dat/quest.lua:1113
-#, c-format
 msgid "[Pass through %i to reach %n.  Destroy %ni and return with %o.]"
 msgstr ""
 
 #: dat/quest.lua:1115
-#, c-format
 msgid ""
 "\"Ah, %p.  Thou art truly ready, as no %c before thee hath\n"
 "been.  Hear now Our words:\n"
@@ -1374,12 +1238,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1137
-#, c-format
 msgid "[Go and do penance.  Return when you are truly %a.]"
 msgstr ""
 
 #: dat/quest.lua:1139
-#, c-format
 msgid ""
 "\"Thou dishonourest Us, %p!  Thou hast strayed from the path of\n"
 "chivalry! Go from Our presence and do penance.  Only when thou art again\n"
@@ -1387,12 +1249,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1144
-#, c-format
 msgid "[You are not prepared to face %n.  Return when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:1146
-#, c-format
 msgid ""
 "\"Verily, %p, thou hast done well.  That thou hast survived thus\n"
 "far is a credit to thy valor, but thou art yet unprepared for\n"
@@ -1408,7 +1268,6 @@ msgid "[Signs of battle include long gouges in the walls of %H.]"
 msgstr ""
 
 #: dat/quest.lua:1181
-#, c-format
 msgid ""
 "You materialize in the shadows of %H.  Immediately, you notice\n"
 "that something is wrong.  The fields around the castle are trampled and\n"
@@ -1419,12 +1278,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1189
-#, c-format
 msgid "[You %x the entrance to a cavern inside a hill.]"
 msgstr ""
 
 #: dat/quest.lua:1191
-#, c-format
 msgid ""
 "As you exit the swamps, you %x before you a huge, gaping hole in the\n"
 "side of a hill.  From within, you smell the foul stench of carrion.\n"
@@ -1434,17 +1291,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1198
-#, c-format
 msgid "Again, you stand at the entrance to %ns lair."
 msgstr ""
 
 #: dat/quest.lua:1201
-#, c-format
 msgid "[You feel the magic of %o.]"
 msgstr ""
 
 #: dat/quest.lua:1203
-#, c-format
 msgid ""
 "As you pick up %o, you feel its protective fields\n"
 "form around your body.  You also feel a faint stirring in your mind, as\n"
@@ -1453,12 +1307,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1223 dat/quest.lua:1435
-#, c-format
 msgid "[Take the Amulet to the Astral Plane and deliver it to %d.]"
 msgstr ""
 
 #: dat/quest.lua:1225
-#, c-format
 msgid ""
 "\"Thou hast succeeded, We see, %p!  Now thou art commanded to take\n"
 "the Amulet to be sacrificed to %d in the Plane of the Astral.\n"
@@ -1470,7 +1322,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1236
-#, c-format
 msgid ""
 "As %n sinks to the ground, blood gushing from %nj open mouth, %nh\n"
 "defiantly curses you and %l:\n"
@@ -1487,7 +1338,6 @@ msgid "[%lC checks whether you are ready for a great undertaking.]"
 msgstr ""
 
 #: dat/quest.lua:1248
-#, c-format
 msgid ""
 "\"Ah, %p.  We see thou hast received Our summons.\n"
 "We are in dire need of thy prowess.  But first, We must needs\n"
@@ -1495,12 +1345,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1253
-#, c-format
 msgid "[You are a disgrace as %ca.]"
 msgstr ""
 
 #: dat/quest.lua:1255
-#, c-format
 msgid ""
 "\"Thou disgracest this noble court with thine impure presence.  We have "
 "been\n"
@@ -1510,22 +1358,18 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1261
-#, c-format
 msgid "\"Welcome again, %p.  We hope thou art ready now.\""
 msgstr ""
 
 #: dat/quest.lua:1264
-#, c-format
 msgid "\"Once again, thou standest before Us, %p.  Art thou ready now?\""
 msgstr ""
 
 #: dat/quest.lua:1267
-#, c-format
 msgid "[You have reached %i and can %x a shrine.]"
 msgstr ""
 
 #: dat/quest.lua:1269
-#, c-format
 msgid ""
 "You stand at the foot of %i.  Atop, you can %x a shrine.\n"
 "Strange energies seem to be focused here, and the hair on the back of\n"
@@ -1533,17 +1377,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1274
-#, c-format
 msgid "Again, you stand at the foot of %i."
 msgstr ""
 
 #: dat/quest.lua:1277
-#, c-format
 msgid "[%nC taunts you and issues a threat against %H.]"
 msgstr ""
 
 #: dat/quest.lua:1279
-#, c-format
 msgid ""
 "\"Hah!  Another puny %c seeks death.  I shall dine well tonight,\n"
 "then tomorrow, %H shall fall!\""
@@ -1568,12 +1409,10 @@ msgid "Once again you stand in the shadows of %H."
 msgstr ""
 
 #: dat/quest.lua:1296
-#, c-format
 msgid "[%oC is yours now.  It will aid in your search for the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1298
-#, c-format
 msgid ""
 "As you approach %l, %lh beams at you and says:\n"
 "\n"
@@ -1589,12 +1428,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1311
-#, c-format
 msgid "[You are the keeper of %o.  Return to %Z and find the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1313
-#, c-format
 msgid ""
 "\"Careful, %p!  %oC might break, and that would\n"
 "be a tragic loss.  Thou art its keeper now, and the time hath come\n"
@@ -1609,18 +1446,15 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1323
-#, c-format
 msgid "\"Well met, %p.  How goeth thy search for the Amulet of Yendor?\""
 msgstr ""
 
 #: dat/quest.lua:1328
-#, c-format
 msgid ""
 "[Find %i, then continue to %ns lair.  Defeat %ni and return with %o.]"
 msgstr ""
 
 #: dat/quest.lua:1330
-#, c-format
 msgid ""
 "\"Yes, %p.  You are truly ready now.  Attend to me and I shall\n"
 "tell you of what has transpired:\n"
@@ -1641,12 +1475,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1348
-#, c-format
 msgid "[You must atone.  Come back when you are worthy of %d.]"
 msgstr ""
 
 #: dat/quest.lua:1350 dat/quest.lua:1563
-#, c-format
 msgid ""
 "\"This is terrible, %p.  You have deviated from the true path!\n"
 "You know that %d requires the most strident devotion of this\n"
@@ -1657,12 +1489,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1358
-#, c-format
 msgid "[You are not ready to face %n.  Come back when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:1360
-#, c-format
 msgid ""
 "\"Alas, %p, it is not yet to be.  A mere %r could never\n"
 "withstand the might of %n.  Go forth, again into the world, and\n"
@@ -1695,18 +1525,15 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1406 dat/quest.lua:1620
-#, c-format
 msgid "Again, you have invaded %ns domain."
 msgstr ""
 
 #: dat/quest.lua:1409
-#, c-format
 msgid ""
 "[You feel the essence of %d and realize that you should take %o to %l.]"
 msgstr ""
 
 #: dat/quest.lua:1411
-#, c-format
 msgid ""
 "As you pick up %o, you feel the essence of\n"
 "%d fill your soul.  You know now why %n stole %oi from\n"
@@ -1719,7 +1546,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1437
-#, c-format
 msgid ""
 "\"You have prevailed, %p!  %d is surely with you.  Now,\n"
 "you must take the Amulet, and sacrifice it on %ds altar on\n"
@@ -1728,12 +1554,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1443
-#, c-format
 msgid "[As %n dies, %nh threatens to return.]"
 msgstr ""
 
 #: dat/quest.lua:1445
-#, c-format
 msgid ""
 "%nC gasps:\n"
 "\n"
@@ -1748,7 +1572,6 @@ msgid "[%lC checks whether you are ready for the great challenge.]"
 msgstr ""
 
 #: dat/quest.lua:1455 dat/quest.lua:1674
-#, c-format
 msgid ""
 "\"Ah, %p, my %S.  You have returned to us at last.\n"
 "A great blow has befallen our order; perhaps you can help us.\n"
@@ -1761,7 +1584,6 @@ msgid "[You are a heretic and have failed utterly.]"
 msgstr ""
 
 #: dat/quest.lua:1463 dat/quest.lua:1682
-#, c-format
 msgid ""
 "\"You are a heretic, %p!  How can you, %ra, deviate so from the\n"
 "teachings of %d?  Begone from this temple.  You are no longer\n"
@@ -1775,17 +1597,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1472 dat/quest.lua:1691
-#, c-format
 msgid "\"Once more, %p, you stand within the sanctum.  Are you ready now?\""
 msgstr ""
 
 #: dat/quest.lua:1475
-#, c-format
 msgid "[You have reached %i.  %nC lurks further ahead.]"
 msgstr ""
 
 #: dat/quest.lua:1477
-#, c-format
 msgid ""
 "You remember the descriptions of %i, given\n"
 "to you by %l.  It is ahead that you will find\n"
@@ -1793,17 +1612,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1482 dat/quest.lua:1704
-#, c-format
 msgid "Again, you stand before %i."
 msgstr ""
 
 #: dat/quest.lua:1485
-#, c-format
 msgid "[You are no %g.  You shall never regain %o.]"
 msgstr ""
 
 #: dat/quest.lua:1487
-#, c-format
 msgid ""
 "\"Ah, so %l has sent another %g to retrieve\n"
 "%o.\n"
@@ -1818,12 +1634,10 @@ msgid "\"So, %r.  Again you challenge me.\""
 msgstr ""
 
 #: dat/quest.lua:1498 dat/quest.lua:1720
-#, c-format
 msgid "\"Die now, %r.  %d has no power here to aid you.\""
 msgstr ""
 
 #: dat/quest.lua:1501 dat/quest.lua:1723
-#, c-format
 msgid "\"You shall die, %r, and I will have %o back.\""
 msgstr ""
 
@@ -1832,12 +1646,10 @@ msgid "Once again, you stand before %H."
 msgstr ""
 
 #: dat/quest.lua:1507
-#, c-format
 msgid "[Keep %o.  %oH will help you recover the Amulet of Yendor.]"
 msgstr ""
 
 #: dat/quest.lua:1509
-#, c-format
 msgid ""
 "\"You have returned, %p.  And with %o, I see.\n"
 "Congratulations.\n"
@@ -1851,12 +1663,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1520
-#, c-format
 msgid "[Keep %o and return to %Z to search for the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1522
-#, c-format
 msgid ""
 "%lC studies %o for a moment,\n"
 "then returns his gaze to you.\n"
@@ -1874,17 +1684,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1535 dat/quest.lua:1755
-#, c-format
 msgid "\"Welcome back, %p.  How is your quest for the Amulet going?\""
 msgstr ""
 
 #: dat/quest.lua:1540
-#, c-format
 msgid "[%nC invaded %H and captured %o.  Defeat %ni and retrieve %oh.]"
 msgstr ""
 
 #: dat/quest.lua:1542
-#, c-format
 msgid ""
 "\"Yes, %p.  You are truly ready now.  Attend to me and I shall\n"
 "tell you of what has transpired:\n"
@@ -1911,12 +1718,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1571
-#, c-format
 msgid "[%rA cannot withstand %n.  Come back when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:1573
-#, c-format
 msgid ""
 "\"Alas, %p, it is not yet to be.  A mere %r could never\n"
 "withstand the might of %n.  Go forth, again into the world, and return\n"
@@ -1951,12 +1756,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1623
-#, c-format
 msgid "[You feel %d as you pick up %o; return %oh to %l.]"
 msgstr ""
 
 #: dat/quest.lua:1625
-#, c-format
 msgid ""
 "As you pick up %o, you feel the essence of\n"
 "%d fill your soul.  You know now why %n stole it from\n"
@@ -1969,12 +1772,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1649
-#, c-format
 msgid "[Take the Amulet to the Astral Plane and offer it on %ds altar.]"
 msgstr ""
 
 #: dat/quest.lua:1651
-#, c-format
 msgid ""
 "\"You have prevailed, %p!  %d is surely with you.  Now,\n"
 "you must take the amulet, and sacrifice it on %ds altar on\n"
@@ -1983,12 +1784,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1657
-#, c-format
 msgid "[%nC dies.  Moloch is aware of you and angry at %n.]"
 msgstr ""
 
 #: dat/quest.lua:1659
-#, c-format
 msgid ""
 "You feel a wrenching shift in the ether as %ns body dissolves\n"
 "into a cloud of noxious gas.\n"
@@ -2008,17 +1807,14 @@ msgid "[You have returned and we need your help.  Are you ready?]"
 msgstr ""
 
 #: dat/quest.lua:1680
-#, c-format
 msgid "[You are a heretic who has deviated from the teachings of %d.]"
 msgstr ""
 
 #: dat/quest.lua:1694
-#, c-format
 msgid "[You have found %i.  The trail to %n lies ahead.]"
 msgstr ""
 
 #: dat/quest.lua:1696
-#, c-format
 msgid ""
 "You stand facing a large graveyard.  The sky above is filled with clouds\n"
 "that seem to get thicker closer to the center.  You sense the presence of\n"
@@ -2029,12 +1825,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1707
-#, c-format
 msgid "[%lC has sent you, but you are no %gC.  I shall destroy you.]"
 msgstr ""
 
 #: dat/quest.lua:1709
-#, c-format
 msgid ""
 "\"Ah, so %l has sent another %gC to retrieve\n"
 "%o.\n"
@@ -2045,12 +1839,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1729
-#, c-format
 msgid "[Congratulations, %p.  Keep %o; go and recover the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1731
-#, c-format
 msgid ""
 "\"You have returned, %p.  And with %o, I see.\n"
 "Congratulations.\n"
@@ -2064,12 +1856,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1742
-#, c-format
 msgid "[%oC is yours now.  Return to %Z and find the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1744
-#, c-format
 msgid ""
 "%lC reiterates that %o is yours now.\n"
 "\n"
@@ -2085,12 +1875,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1760
-#, c-format
 msgid "[%nC has stolen %o.  Infiltrate %i and retrieve %oh for us.]"
 msgstr ""
 
 #: dat/quest.lua:1762
-#, c-format
 msgid ""
 "\"You are indeed ready, %p.  I shall tell you what has transpired,\n"
 "and why we so desperately need your help:\n"
@@ -2116,13 +1904,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1785
-#, c-format
 msgid ""
 "[You are not sufficiently %a.  Come back when you have purified yourself.]"
 msgstr ""
 
 #: dat/quest.lua:1787
-#, c-format
 msgid ""
 "\"You have strayed, %p!  You know that %d requires that\n"
 "we maintain a pure devotion to things %a!\n"
@@ -2135,7 +1921,6 @@ msgid "[You are too inexperienced.  Come back when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:1795
-#, c-format
 msgid ""
 "\"%p, you are yet too inexperienced to withstand the demands of that\n"
 "which we need you to do.  %RA might just be able to do this thing.\n"
@@ -2148,7 +1933,6 @@ msgid "[The ancient forest grove is surrounded by centaurs.]"
 msgstr ""
 
 #: dat/quest.lua:1827
-#, c-format
 msgid ""
 "You arrive in familiar surroundings.  In the distance, you %x the\n"
 "ancient forest grove, the place of worship to %d.\n"
@@ -2173,17 +1957,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1844
-#, c-format
 msgid "Once again, you enter the distorted castle of %n."
 msgstr ""
 
 #: dat/quest.lua:1847
-#, c-format
 msgid "[You pick up %o and feel power.  It's time to return %oh to %l.]"
 msgstr ""
 
 #: dat/quest.lua:1849
-#, c-format
 msgid ""
 "As you pick up %o, it seems to glow, and a warmth\n"
 "fills you completely.  You realize that its power is what has protected\n"
@@ -2194,13 +1975,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1871
-#, c-format
 msgid ""
 "[You have the Amulet!  Take it to the Astral Plane and offer it to %d.]"
 msgstr ""
 
 #: dat/quest.lua:1873
-#, c-format
 msgid ""
 "\"You have it!  You have recovered the Amulet of Yendor!\n"
 "Now attend to me, %p, and I will tell you what must be done:\n"
@@ -2215,7 +1994,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1887
-#, c-format
 msgid ""
 "%nC collapses to the ground, cursing you and %l, then says:\n"
 "\n"
@@ -2224,12 +2002,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1893
-#, c-format
 msgid "[You have returned, %p.  We need your help.  Are you ready?]"
 msgstr ""
 
 #: dat/quest.lua:1895
-#, c-format
 msgid ""
 "\"%pC!  You have returned!  Thank %d.\n"
 "\n"
@@ -2238,12 +2014,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1901
-#, c-format
 msgid "[You are not sufficiently %a.  We renounce your %shood.]"
 msgstr ""
 
 #: dat/quest.lua:1903
-#, c-format
 msgid ""
 "\"%pC!  You have doomed us all.  You fairly radiate %L influences\n"
 "and weaken the power we have raised in this grove as a result!\n"
@@ -2252,23 +2026,19 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1909
-#, c-format
 msgid "\"Once again, %p, you stand in our midst.  Are you ready now?\""
 msgstr ""
 
 #: dat/quest.lua:1912
-#, c-format
 msgid ""
 "\"Ah, you are here again, %p.  Allow me to determine your readiness...\""
 msgstr ""
 
 #: dat/quest.lua:1915
-#, c-format
 msgid "[This is %i.  There are bats nearby.  Beware the wumpus!]"
 msgstr ""
 
 #: dat/quest.lua:1917
-#, c-format
 msgid ""
 "This must be %i.\n"
 "\n"
@@ -2284,12 +2054,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1930
-#, c-format
 msgid "[You are in %i.  There are pits.  There are bats nearby.]"
 msgstr ""
 
 #: dat/quest.lua:1932
-#, c-format
 msgid ""
 "Once again, you descend into %i.\n"
 "\n"
@@ -2298,13 +2066,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1938
-#, c-format
 msgid ""
 "[You have come to recover %o, but I shall keep %oh and you shall die.]"
 msgstr ""
 
 #: dat/quest.lua:1940
-#, c-format
 msgid ""
 "\"So, %c.  %lC has sent you to recover %o.\n"
 "\n"
@@ -2312,32 +2078,27 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1945
-#, c-format
 msgid "\"Back again, eh?  Well, a mere %r is no threat to me!  Die, %c!\""
 msgstr ""
 
 #: dat/quest.lua:1948
-#, c-format
 msgid ""
 "\"You haven't learned your lesson, %c.  You can't kill me!  You shall die "
 "now.\""
 msgstr ""
 
 #: dat/quest.lua:1951
-#, c-format
 msgid ""
 "\"I shall have %o from you, %r.  Then I shall\n"
 "kill you.\""
 msgstr ""
 
 #: dat/quest.lua:1958
-#, c-format
 msgid ""
 "[You have succeeded.  Take %o with you as you go to find the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1960
-#, c-format
 msgid ""
 "\"%pC!  You have succeeded!  I feared it was not possible!\n"
 "\n"
@@ -2352,12 +2113,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1972
-#, c-format
 msgid "[You are the keeper of %o now.  Go and find the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:1974
-#, c-format
 msgid ""
 "%l flexes %o reverently.\n"
 "\n"
@@ -2374,19 +2133,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:1986
-#, c-format
 msgid ""
 "\"Welcome, %p.  How have you fared on your quest for the Amulet\n"
 "of Yendor?\""
 msgstr ""
 
 #: dat/quest.lua:1992
-#, c-format
 msgid "[Get %o from %n and bring it to %l.]"
 msgstr ""
 
 #: dat/quest.lua:1994
-#, c-format
 msgid ""
 "\"Will everyone not going to retrieve %o from that\n"
 "jerk, %n, take one step backwards.  Good choice,\n"
@@ -2400,12 +2156,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2005
-#, c-format
 msgid "[Come back when you are really %a.]"
 msgstr ""
 
 #: dat/quest.lua:2007
-#, c-format
 msgid ""
 "\"Maybe I should chain you to my perch here for a while.  Perhaps watching\n"
 "real %a men at work will bring some sense back to you.  I don't\n"
@@ -2418,7 +2172,6 @@ msgid "[%rA is not adequately trained to handle this job.]"
 msgstr ""
 
 #: dat/quest.lua:2015
-#, c-format
 msgid ""
 "\"In the time that you've been gone you've only been able to master the\n"
 "arts of %ra?  I've trained ten times again as many %Rp\n"
@@ -2431,7 +2184,6 @@ msgid "[You are in Ransmannsby, where you trained.  Find %l.]"
 msgstr ""
 
 #: dat/quest.lua:2047
-#, c-format
 msgid ""
 "Unexpectedly, you find yourself back in Ransmannsby, where you trained to\n"
 "be a thief.  Quickly you make the guild sign, hoping that you AND word\n"
@@ -2439,12 +2191,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2052
-#, c-format
 msgid "[You sense %o.]"
 msgstr ""
 
 #: dat/quest.lua:2054
-#, c-format
 msgid ""
 "You feel a great swelling up of courage, sensing the presence of\n"
 "%o.  Or is it fear?"
@@ -2459,12 +2209,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2061
-#, c-format
 msgid "[You pick up %o and know that %l should not have it.]"
 msgstr ""
 
 #: dat/quest.lua:2063
-#, c-format
 msgid ""
 "As you pick up %o, the hairs on the back of your\n"
 "neck fall out.  At once you realize why %n was\n"
@@ -2473,12 +2221,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2083
-#, c-format
 msgid "[Take the Amulet to the Astral Plane and find %ds temple.]"
 msgstr ""
 
 #: dat/quest.lua:2085
-#, c-format
 msgid ""
 "\"I see that with your abilities, and my brains, we could rule this world.\n"
 "\n"
@@ -2488,12 +2234,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2092
-#, c-format
 msgid "[Before dying, %n tells you to use the %o wisely.]"
 msgstr ""
 
 #: dat/quest.lua:2094
-#, c-format
 msgid ""
 "\"I know what you are thinking, %p.  It is not too late for you\n"
 "to use %o wisely.  For the sake of your guild\n"
@@ -2523,7 +2267,6 @@ msgid "[You must go.]"
 msgstr ""
 
 #: dat/quest.lua:2113
-#, c-format
 msgid ""
 "\"Well %gp, it looks like our friend has forgotten who is the boss\n"
 "around here.  Our friend seems to think that %rp have been put in\n"
@@ -2552,17 +2295,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2132
-#, c-format
 msgid "Those damn little hairs tell you that you are nearer to %o."
 msgstr ""
 
 #: dat/quest.lua:2135
-#, c-format
 msgid "Not wanting to face %l without having stolen %o, you continue."
 msgstr ""
 
 #: dat/quest.lua:2138
-#, c-format
 msgid "\"Ah!  You must be %ls ... er, `hero'.  A pleasure to meet you.\""
 msgstr ""
 
@@ -2575,7 +2315,6 @@ msgid "[You cannot trust %l.]"
 msgstr ""
 
 #: dat/quest.lua:2146
-#, c-format
 msgid ""
 "\"Surely, %p, you have learned that you cannot trust any bargains\n"
 "that %l has made.  I can show you how to continue on\n"
@@ -2583,12 +2322,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2151
-#, c-format
 msgid "[%lC should not have %o.]"
 msgstr ""
 
 #: dat/quest.lua:2153
-#, c-format
 msgid ""
 "\"Please, think for a moment about what you are doing.  Do you truly\n"
 "believe that %d would want %l to have\n"
@@ -2602,12 +2339,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2162
-#, c-format
 msgid "[Take %o with you and go.]"
 msgstr ""
 
 #: dat/quest.lua:2164
-#, c-format
 msgid ""
 "\"Well, I'll be damned.  You got it.  I am proud of you, a fine %r\n"
 "you've turned out to be.\n"
@@ -2623,12 +2358,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2176
-#, c-format
 msgid "[Take %o and acquire the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:2178
-#, c-format
 msgid ""
 "%lC seems tempted to swap %o for\n"
 "the mundane one you detect in his pocket, but noticing your alertness,\n"
@@ -2646,12 +2379,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2191
-#, c-format
 msgid "[How about trading %o for something?]"
 msgstr ""
 
 #: dat/quest.lua:2193
-#, c-format
 msgid ""
 "\"Quite the little thief, aren't we, %p.  Can I interest you in a\n"
 "swap for %o?  Look around, anything in the keep\n"
@@ -2659,12 +2390,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2200
-#, c-format
 msgid "[You must enter %i, then regain %o from %n.]"
 msgstr ""
 
 #: dat/quest.lua:2202
-#, c-format
 msgid ""
 "\"Domo %p-san, indeed you are ready.  I can now tell you what\n"
 "it is that I require of you.\n"
@@ -2685,12 +2414,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2220
-#, c-format
 msgid "[When you can think %a and act %a then return.]"
 msgstr ""
 
 #: dat/quest.lua:2222
-#, c-format
 msgid ""
 "\"%p-san, you would do better to join the kyokaku.\n"
 "\n"
@@ -2701,12 +2428,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2229
-#, c-format
 msgid "[\"I require %Ra to defeat %n.  Return when you are ready.\"]"
 msgstr ""
 
 #: dat/quest.lua:2231
-#, c-format
 msgid ""
 "\"%p-san, you have learned well and honored your family.\n"
 "I require the skills of %Ra in order to defeat %n.\n"
@@ -2715,12 +2440,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2261
-#, c-format
 msgid "[The banner of %n flies above town.  What has happened to %l?]"
 msgstr ""
 
 #: dat/quest.lua:2263
-#, c-format
 msgid ""
 "Even before your senses adjust, you recognize the kami of\n"
 "%H.\n"
@@ -2734,18 +2457,15 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2274
-#, c-format
 msgid "As you arrive once again at the home of %n."
 msgstr ""
 
 #: dat/quest.lua:2277
-#, c-format
 msgid ""
 "[You feel the taunts %n, but after offering a prayer to %d, you proceed.]"
 msgstr ""
 
 #: dat/quest.lua:2279
-#, c-format
 msgid ""
 "In your mind, you hear the taunts of %n.\n"
 "\n"
@@ -2755,19 +2475,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2286
-#, c-format
 msgid ""
 "As you arrive once again at the home of %n, your thoughts\n"
 "turn only to %o."
 msgstr ""
 
 #: dat/quest.lua:2290
-#, c-format
 msgid "[You feel the power of %o and are humbled.]"
 msgstr ""
 
 #: dat/quest.lua:2292
-#, c-format
 msgid ""
 "As you pick up %o, you feel the strength of its karma.\n"
 "You realize at once why so many good samurai had to die to defend it.\n"
@@ -2780,7 +2497,6 @@ msgid "[Take the Amulet to the Astral Plane to finish your task.]"
 msgstr ""
 
 #: dat/quest.lua:2314
-#, c-format
 msgid ""
 "\"Ah, %p-sama.  You have wasted your efforts returning home.\n"
 "Now that you are in possession of the Amulet, you are honor-bound to\n"
@@ -2791,12 +2507,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2322
-#, c-format
 msgid "[%nC dies without honor.]"
 msgstr ""
 
 #: dat/quest.lua:2324
-#, c-format
 msgid ""
 "Your healing skills tell you that %ns wounds are mortal.\n"
 "\n"
@@ -2809,12 +2523,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2334
-#, c-format
 msgid "[%lC needs someone to lead %lj samurai against %n.  Are you ready?]"
 msgstr ""
 
 #: dat/quest.lua:2336
-#, c-format
 msgid ""
 "\"Ah, %p-san, it is good to see you again.  I need someone who can\n"
 "lead my samurai against %n.  If you are ready, you will be\n"
@@ -2826,7 +2538,6 @@ msgid "[Leave and do not come back.]"
 msgstr ""
 
 #: dat/quest.lua:2343
-#, c-format
 msgid ""
 "\"You are no longer my samurai, %p.\n"
 "\n"
@@ -2835,7 +2546,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2349
-#, c-format
 msgid ""
 "\"Once again, %p-san, you kneel before me.  Are you yet capable of\n"
 "being my vassal?\""
@@ -2846,7 +2556,6 @@ msgid "[Are you truly a samurai?]"
 msgstr ""
 
 #: dat/quest.lua:2355
-#, c-format
 msgid ""
 "\"You begin to test my matsu, %p-san.\n"
 "If you cannot determine what I want in a samurai, how can I rely on you\n"
@@ -2860,14 +2569,12 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2364
-#, c-format
 msgid ""
 "Thankful that your %sp at %H cannot see\n"
 "your fear, you prepare again to advance."
 msgstr ""
 
 #: dat/quest.lua:2368
-#, c-format
 msgid ""
 "\"Ah, so it is to be you, %p-san.  I offer you seppuku.\n"
 "I will be your second if you wish.\""
@@ -2884,7 +2591,6 @@ msgid "\"After I have dispatched you, I will curse your kami.\""
 msgstr ""
 
 #: dat/quest.lua:2379
-#, c-format
 msgid ""
 "\"You have fought my samurai; surely you must know that you\n"
 "will not be able to take %o back to\n"
@@ -2892,12 +2598,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2387
-#, c-format
 msgid "[The emperor wants you to take %o and recover the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:2389
-#, c-format
 msgid ""
 "As you bow before %l, he welcomes you:\n"
 "\n"
@@ -2919,12 +2623,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2408
-#, c-format
 msgid "[Take %o, return to %Z, and recover the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:2410
-#, c-format
 msgid ""
 "%l holds %o tightly for a moment, then returns\n"
 "his gaze to you.\n"
@@ -2935,12 +2637,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2418
-#, c-format
 msgid "[%HC is threatened by %n.]"
 msgstr ""
 
 #: dat/quest.lua:2420
-#, c-format
 msgid ""
 "You are back at %H.\n"
 "\n"
@@ -2950,17 +2650,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2427
-#, c-format
 msgid "%lC bows.  \"%p-sama, tell us of your search for the Amulet.\""
 msgstr ""
 
 #: dat/quest.lua:2432
-#, c-format
 msgid "[Enter %i and recover %o from %n.]"
 msgstr ""
 
 #: dat/quest.lua:2434
-#, c-format
 msgid ""
 "\"You have indeed proven yourself a worthy %c, %p.\n"
 "\n"
@@ -2979,12 +2676,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2450
-#, c-format
 msgid "[You are not sufficiently %a.  Return when you are.]"
 msgstr ""
 
 #: dat/quest.lua:2452
-#, c-format
 msgid ""
 "\"It would be an affront to %d to have one not true to the\n"
 "%a path undertake her bidding.\n"
@@ -2999,7 +2694,6 @@ msgid "[Return when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:2462
-#, c-format
 msgid ""
 "\"There is still too much that you have to learn before you can undertake\n"
 "the next step.  Return to us as a proven %R, and perhaps then\n"
@@ -3013,7 +2707,6 @@ msgid "[You find yourself back at %H, but the quiet is ominous.]"
 msgstr ""
 
 #: dat/quest.lua:2495
-#, c-format
 msgid ""
 "You breathe a sigh of relief as you find yourself back in the familiar\n"
 "surroundings of %H.\n"
@@ -3026,24 +2719,20 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2508
-#, c-format
 msgid "You sense the presence of %o."
 msgstr ""
 
 #: dat/quest.lua:2511
-#, c-format
 msgid ""
 "You gain confidence, knowing that you may soon be united with\n"
 "%o."
 msgstr ""
 
 #: dat/quest.lua:2515
-#, c-format
 msgid "[You pick up %o and feel relief.  Return it to %l.]"
 msgstr ""
 
 #: dat/quest.lua:2517
-#, c-format
 msgid ""
 "As you pick up %o, you feel a great\n"
 "weight has been lifted from your shoulders.  Your only thoughts are\n"
@@ -3056,7 +2745,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2538
-#, c-format
 msgid ""
 "\"Stand back and let me look at you, %p.\n"
 "Now that you have recovered the Amulet of Yendor, I'm afraid living\n"
@@ -3069,12 +2757,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2548
-#, c-format
 msgid "[%nC curses at you as %nh dies.]"
 msgstr ""
 
 #: dat/quest.lua:2550
-#, c-format
 msgid ""
 "You turn in the direction of %n.  As his earthly body begins\n"
 "to vanish before your eyes, you hear him curse:\n"
@@ -3084,12 +2770,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2557
-#, c-format
 msgid "[Someone must defeat %n.  Are your ready?]"
 msgstr ""
 
 #: dat/quest.lua:2559
-#, c-format
 msgid ""
 "\"Is it really you, %p!  I had given up hope for your return.\n"
 "As you can %x, we are desperately in need of your talents.  Someone must\n"
@@ -3103,14 +2787,12 @@ msgid "[Leave %H and never return.]"
 msgstr ""
 
 #: dat/quest.lua:2568
-#, c-format
 msgid ""
 "\"It is too late, %p.  You are not even worthy to die amongst us.\n"
 "Leave %H and never return.\""
 msgstr ""
 
 #: dat/quest.lua:2572
-#, c-format
 msgid ""
 "\"Things are getting worse, %p.  I hope that this time you are ready.\""
 msgstr ""
@@ -3121,19 +2803,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2578
-#, c-format
 msgid "[You %x the handiwork of %ns henchlings.]"
 msgstr ""
 
 #: dat/quest.lua:2580
-#, c-format
 msgid ""
 "Only your faith in %d keeps you from trembling.  You %x\n"
 "the handiwork of %ns henchlings everywhere."
 msgstr ""
 
 #: dat/quest.lua:2584
-#, c-format
 msgid "You know that this time you must find and destroy %n."
 msgstr ""
 
@@ -3142,7 +2821,6 @@ msgid "[%rA will not defeat me.]"
 msgstr ""
 
 #: dat/quest.lua:2589
-#, c-format
 msgid ""
 "\"So, %p, %l thinks that you can wrest\n"
 "%o from me!\n"
@@ -3154,7 +2832,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2598
-#, c-format
 msgid ""
 "\"I let you live the last time because it gave me pleasure.\n"
 "This time I will destroy you, %p.\""
@@ -3165,7 +2842,6 @@ msgid "[Run away or you will suffer severely.]"
 msgstr ""
 
 #: dat/quest.lua:2604
-#, c-format
 msgid ""
 "\"These meetings come to bore me.  You disturb my workings with\n"
 "%o.\n"
@@ -3175,12 +2851,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2611
-#, c-format
 msgid "[\"Return %o to me and we will rule %H.\"]"
 msgstr ""
 
 #: dat/quest.lua:2613
-#, c-format
 msgid ""
 "\"You fool.  You do not know how to call upon the powers of\n"
 "%o.\n"
@@ -3190,12 +2864,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2623
-#, c-format
 msgid "[Take %o and with %ds guidance, recover the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:2625
-#, c-format
 msgid ""
 "As %l detects the presence of %o,\n"
 "he almost smiles for the first time in many a full moon.\n"
@@ -3209,12 +2881,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2636
-#, c-format
 msgid "[Keep %o and return to %Z through the portal.]"
 msgstr ""
 
 #: dat/quest.lua:2638
-#, c-format
 msgid ""
 "\"%oC is yours now.  %Z\n"
 "await your return through the magic portal that brought you here.\""
@@ -3228,19 +2898,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2647
-#, c-format
 msgid ""
 "\"I could not be more proud than if you were my own %S, %p!\n"
 "Tell me of your adventures in quest of the Amulet of Yendor.\""
 msgstr ""
 
 #: dat/quest.lua:2653
-#, c-format
 msgid "[Find %i; defeat %n; return with %o.]"
 msgstr ""
 
 #: dat/quest.lua:2655
-#, c-format
 msgid ""
 "\"It is not clear, %p, for my sight is limited without our relic.\n"
 "But it is now likely that you can defeat %n, and recover\n"
@@ -3263,13 +2930,11 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2674
-#, c-format
 msgid ""
 "[You have strayed from the %a path.  Return after you purify yourself.]"
 msgstr ""
 
 #: dat/quest.lua:2676
-#, c-format
 msgid ""
 "\"NO!  This is terrible.  I see you becoming an ally of %n, and\n"
 "leading his armies in the final great battles.  This must not come to\n"
@@ -3282,7 +2947,6 @@ msgid "[Come back when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:2684
-#, c-format
 msgid ""
 "\"I see you and %n fighting, %p.  But you are not prepared and\n"
 "shall die at %ns hand if you proceed.  No.  This will not do.\n"
@@ -3295,7 +2959,6 @@ msgid "[You arrive below %H.  Something is wrong; there is lava present.]"
 msgstr ""
 
 #: dat/quest.lua:2716
-#, c-format
 msgid ""
 "You materialize at the base of a snowy hill.  Atop the hill sits\n"
 "a place you know well, %H.  You immediately realize\n"
@@ -3308,12 +2971,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2726
-#, c-format
 msgid "[This is the lair of %n.]"
 msgstr ""
 
 #: dat/quest.lua:2728
-#, c-format
 msgid ""
 "Through clouds of sulphurous gasses, you %x a rock palisade\n"
 "surrounded with a moat of bubbling lava.  You remember the description\n"
@@ -3321,17 +2982,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2733
-#, c-format
 msgid "Once again, you stand in sight of %ns lair."
 msgstr ""
 
 #: dat/quest.lua:2736
-#, c-format
 msgid "[You must return %o to %l.]"
 msgstr ""
 
 #: dat/quest.lua:2738
-#, c-format
 msgid ""
 "As you pick up %o, your mind is suddenly filled with images,\n"
 "and you perceive all of the possibilities of each potential choice you\n"
@@ -3340,12 +2998,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2758
-#, c-format
 msgid "[Take the Amulet to %ds temple on the Astral Plane and offer it.]"
 msgstr ""
 
 #: dat/quest.lua:2760
-#, c-format
 msgid ""
 "\"Excellent, %p.  I see you have recovered the Amulet!\n"
 "\n"
@@ -3357,12 +3013,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2769
-#, c-format
 msgid "[%nC dies.]"
 msgstr ""
 
 #: dat/quest.lua:2771
-#, c-format
 msgid ""
 "A look of surprise and horror appears on %ns face.\n"
 "\n"
@@ -3376,7 +3030,6 @@ msgid "[We need your aid.  Are you ready?]"
 msgstr ""
 
 #: dat/quest.lua:2780
-#, c-format
 msgid ""
 "\"Ah, %p, my %S.  You have returned to %H\n"
 "at last.  We are in dire need of your aid, but I must determine if you\n"
@@ -3390,7 +3043,6 @@ msgid "[\"Begone from my presence and never return.\"]"
 msgstr ""
 
 #: dat/quest.lua:2789
-#, c-format
 msgid ""
 "\"No, %p.  Your fate is sealed.  I must cast about for another\n"
 "champion.  Begone from my presence, and never return.  Know this, that\n"
@@ -3398,7 +3050,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2794
-#, c-format
 msgid ""
 "\"Let me read the future for you now, %p, perhaps you have managed to\n"
 "change it enough...\""
@@ -3411,12 +3062,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2802
-#, c-format
 msgid "[This is the entrance to %i.]"
 msgstr ""
 
 #: dat/quest.lua:2804
-#, c-format
 msgid ""
 "The ice and snow gives way to a valley floor.  You %x ahead of you\n"
 "a huge round hill surrounded by pools of lava.  This then is the entrance\n"
@@ -3425,17 +3074,14 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2810
-#, c-format
 msgid "Once again, you stand before the entrance to %i."
 msgstr ""
 
 #: dat/quest.lua:2813
-#, c-format
 msgid "[\"%oC has shown me that I must kill you.\"]"
 msgstr ""
 
 #: dat/quest.lua:2815
-#, c-format
 msgid ""
 "\"So!  %lC has finally sent %ca to challenge me!\n"
 "\n"
@@ -3449,12 +3095,10 @@ msgid "\"Again you challenge me, %r.  Good.  I will kill you now.\""
 msgstr ""
 
 #: dat/quest.lua:2825
-#, c-format
 msgid "\"Have you not learned yet?  You cannot defeat %n!\""
 msgstr ""
 
 #: dat/quest.lua:2828
-#, c-format
 msgid "\"I will kill you, %c, and wrest %o from your mangled hands.\""
 msgstr ""
 
@@ -3463,12 +3107,10 @@ msgid "Once again, you are near the abode of %l."
 msgstr ""
 
 #: dat/quest.lua:2834
-#, c-format
 msgid "[Take %o.  Search for the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:2836
-#, c-format
 msgid ""
 "As you approach, %l rises and touches %o.\n"
 "\n"
@@ -3481,32 +3123,27 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2846
-#, c-format
 msgid ""
 "[You are %os keeper now.  Return through the portal and find the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:2854
-#, c-format
 msgid ""
 "Again you materialize near %ls abode.  You have a nagging feeling\n"
 "that this may be the last time you come here."
 msgstr ""
 
 #: dat/quest.lua:2858
-#, c-format
 msgid ""
 "\"Greetings, %p.  I have not been able to pay as much attention to\n"
 "your search for the Amulet as I have wished.  How do you fare?\""
 msgstr ""
 
 #: dat/quest.lua:2864
-#, c-format
 msgid "[Travel to %i; overcome %n; return with %o.]"
 msgstr ""
 
 #: dat/quest.lua:2866
-#, c-format
 msgid ""
 "\"Yes, %p, you truly are ready for this dire task.  Listen,\n"
 "carefully, for what I tell you now will be of vital importance.\n"
@@ -3532,12 +3169,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2889
-#, c-format
 msgid "[Go; come back when you are worthy of %d.]"
 msgstr ""
 
 #: dat/quest.lua:2891
-#, c-format
 msgid ""
 "\"You amaze me, %p!  How many times did I tell you that the way of a mage\n"
 "is an exacting one.  One must use the world with care, lest one leave it\n"
@@ -3552,7 +3187,6 @@ msgid "[Go; return when you are %Ra.]"
 msgstr ""
 
 #: dat/quest.lua:2901
-#, c-format
 msgid ""
 "\"Alas, %p, you have not yet shown your proficiency as a worthy\n"
 "spellcaster.  As %ra, you would surely be overcome in the challenge\n"
@@ -3561,7 +3195,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2931
-#, c-format
 msgid "[You have arrived at %ls tower but something is very wrong.]"
 msgstr ""
 
@@ -3580,22 +3213,18 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2948
-#, c-format
 msgid "You feel your mentor's presence; perhaps %o is nearby."
 msgstr ""
 
 #: dat/quest.lua:2951
-#, c-format
 msgid "The aura of %o tingles at the edge of your perception."
 msgstr ""
 
 #: dat/quest.lua:2954
-#, c-format
 msgid "[You feel %os power and know you should return %oh to %l.]"
 msgstr ""
 
 #: dat/quest.lua:2956
-#, c-format
 msgid ""
 "As you touch %o, its comforting power infuses you\n"
 "with new energy.  You feel as if you can detect others' thoughts flowing\n"
@@ -3605,12 +3234,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2977
-#, c-format
 msgid "[Take the Amulet to %ds altar on the Astral Plane.]"
 msgstr ""
 
 #: dat/quest.lua:2979
-#, c-format
 msgid ""
 "\"Congratulations, %p.  I always knew that if anyone could succeed\n"
 "in defeating the Wizard of Yendor and his minions, it would be you.\n"
@@ -3624,7 +3251,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:2992
-#, c-format
 msgid ""
 "%nC, whose body begins to shrivel up, croaks out:\n"
 "\n"
@@ -3640,7 +3266,6 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:3002
-#, c-format
 msgid ""
 "\"Come closer, %p, for my voice falters in my old age.\n"
 "Yes, I see that you have come a long way since you went out into the\n"
@@ -3654,31 +3279,26 @@ msgid "[\"Get out of here!\"]"
 msgstr ""
 
 #: dat/quest.lua:3011
-#, c-format
 msgid ""
 "\"You fool, %p!  Why did I waste all of those years teaching you\n"
 "the esoteric arts?  Get out of here!  I shall find another.\""
 msgstr ""
 
 #: dat/quest.lua:3015
-#, c-format
 msgid "\"Well, %p, you have returned.  Perhaps you are now ready...\""
 msgstr ""
 
 #: dat/quest.lua:3018
-#, c-format
 msgid ""
 "\"This is getting tedious, %p, but perseverance is a sign of a true mage.\n"
 "I certainly hope that you are truly ready this time!\""
 msgstr ""
 
 #: dat/quest.lua:3022
-#, c-format
 msgid "Wisps of fog swirl nearby.  You feel that %ns lair is close."
 msgstr ""
 
 #: dat/quest.lua:3025
-#, c-format
 msgid "You believe that you may once again invade %i."
 msgstr ""
 
@@ -3687,7 +3307,6 @@ msgid "[\"Your destruction should make for good sport.\"]"
 msgstr ""
 
 #: dat/quest.lua:3030
-#, c-format
 msgid ""
 "\"Ah, I recognize you, %p.  So, %l has sent you to steal\n"
 "%o from me, hmmm?  Well, %lh is a fool to send such\n"
@@ -3702,7 +3321,6 @@ msgid "[\"Your soul shall soon be mine to command.\"]"
 msgstr ""
 
 #: dat/quest.lua:3040
-#, c-format
 msgid ""
 "\"How nice of you to return, %p!  I enjoyed our last meeting.  Are you\n"
 "still hungry for more pain?\n"
@@ -3717,19 +3335,16 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:3050
-#, c-format
 msgid ""
 "\"Thief!  %oC belongs to me, now.  I shall feed\n"
 "your living flesh to my minions.\""
 msgstr ""
 
 #: dat/quest.lua:3057
-#, c-format
 msgid "[Take %o with you in your quest for the Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:3059
-#, c-format
 msgid ""
 "%lC notices %o in your possession,\n"
 "beams at you and says:\n"
@@ -3745,12 +3360,10 @@ msgid ""
 msgstr ""
 
 #: dat/quest.lua:3072
-#, c-format
 msgid "[Keep %o, return through the portal to %Z; find the other Amulet.]"
 msgstr ""
 
 #: dat/quest.lua:3074
-#, c-format
 msgid ""
 "\"You are the keeper of %o now.  It is time to\n"
 "recover the /other/ Amulet.  %Z await your return through\n"

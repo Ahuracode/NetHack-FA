@@ -1,0 +1,3982 @@
+# Persian (fa) translation of NetHack 5.0.0 — component: monsters
+# This file is distributed under the same license as NetHack.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: NetHack-FA team\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-NetHack-Component: monsters\n"
+
+#: include/monsters.h:89
+msgctxt "monster name"
+msgid "giant ant"
+msgstr ""
+
+#: include/monsters.h:96
+msgctxt "monster name"
+msgid "killer bee"
+msgstr ""
+
+#: include/monsters.h:103
+msgctxt "monster name"
+msgid "soldier ant"
+msgstr ""
+
+#: include/monsters.h:111
+msgctxt "monster name"
+msgid "fire ant"
+msgstr ""
+
+#: include/monsters.h:119
+msgctxt "monster name"
+msgid "giant beetle"
+msgstr ""
+
+#: include/monsters.h:126
+msgctxt "monster name"
+msgid "queen bee"
+msgstr ""
+
+#: include/monsters.h:137
+msgctxt "monster name"
+msgid "acid blob"
+msgstr ""
+
+#: include/monsters.h:147
+msgctxt "monster name"
+msgid "quivering blob"
+msgstr ""
+
+#: include/monsters.h:155
+msgctxt "monster name"
+msgid "gelatinous cube"
+msgstr ""
+
+#: include/monsters.h:170
+msgctxt "monster name"
+msgid "chickatrice"
+msgstr ""
+
+#: include/monsters.h:178
+msgctxt "monster name"
+msgid "cockatrice"
+msgstr ""
+
+#: include/monsters.h:187
+msgctxt "monster name"
+msgid "pyrolisk"
+msgstr ""
+
+#: include/monsters.h:199
+msgctxt "monster name"
+msgid "jackal"
+msgstr ""
+
+#: include/monsters.h:206
+msgctxt "monster name"
+msgid "fox"
+msgstr ""
+
+#: include/monsters.h:213
+msgctxt "monster name"
+msgid "coyote"
+msgstr ""
+
+#: include/monsters.h:220 include/monsters.h:2618
+msgctxt "monster name"
+msgid "werejackal"
+msgstr ""
+
+#: include/monsters.h:228
+msgctxt "monster name"
+msgid "little dog"
+msgstr ""
+
+#: include/monsters.h:235
+msgctxt "monster name"
+msgid "dingo"
+msgstr ""
+
+#: include/monsters.h:242
+msgctxt "monster name"
+msgid "dog"
+msgstr ""
+
+#: include/monsters.h:249
+msgctxt "monster name"
+msgid "large dog"
+msgstr ""
+
+#: include/monsters.h:257
+msgctxt "monster name"
+msgid "wolf"
+msgstr ""
+
+#: include/monsters.h:267 include/monsters.h:2627
+msgctxt "monster name"
+msgid "werewolf"
+msgstr ""
+
+#: include/monsters.h:275
+msgctxt "monster name"
+msgid "winter wolf cub"
+msgstr ""
+
+#: include/monsters.h:283
+msgctxt "monster name"
+msgid "warg"
+msgstr ""
+
+#: include/monsters.h:290
+msgctxt "monster name"
+msgid "winter wolf"
+msgstr ""
+
+#: include/monsters.h:297
+msgctxt "monster name"
+msgid "hell hound pup"
+msgstr ""
+
+#: include/monsters.h:304
+msgctxt "monster name"
+msgid "hell hound"
+msgstr ""
+
+#: include/monsters.h:312
+msgctxt "monster name"
+msgid "Cerberus"
+msgstr ""
+
+#: include/monsters.h:325
+msgctxt "monster name"
+msgid "gas spore"
+msgstr ""
+
+#: include/monsters.h:333
+msgctxt "monster name"
+msgid "floating eye"
+msgstr ""
+
+#: include/monsters.h:341
+msgctxt "monster name"
+msgid "freezing sphere"
+msgstr ""
+
+#: include/monsters.h:350
+msgctxt "monster name"
+msgid "flaming sphere"
+msgstr ""
+
+#: include/monsters.h:358
+msgctxt "monster name"
+msgid "shocking sphere"
+msgstr ""
+
+#: include/monsters.h:368
+msgctxt "monster name"
+msgid "beholder"
+msgstr ""
+
+#: include/monsters.h:381
+msgctxt "monster name"
+msgid "kitten"
+msgstr ""
+
+#: include/monsters.h:389
+msgctxt "monster name"
+msgid "housecat"
+msgstr ""
+
+#: include/monsters.h:397
+msgctxt "monster name"
+msgid "jaguar"
+msgstr ""
+
+#: include/monsters.h:405
+msgctxt "monster name"
+msgid "lynx"
+msgstr ""
+
+#: include/monsters.h:413
+msgctxt "monster name"
+msgid "panther"
+msgstr ""
+
+#: include/monsters.h:421
+msgctxt "monster name"
+msgid "large cat"
+msgstr ""
+
+#: include/monsters.h:429
+msgctxt "monster name"
+msgid "tiger"
+msgstr ""
+
+#: include/monsters.h:437
+msgctxt "monster name"
+msgid "displacer beast"
+msgstr ""
+
+#: include/monsters.h:448
+msgctxt "monster name"
+msgid "gremlin"
+msgstr ""
+
+#: include/monsters.h:458
+msgctxt "monster name"
+msgid "gargoyle"
+msgstr ""
+
+#: include/monsters.h:466
+msgctxt "monster name"
+msgid "winged gargoyle"
+msgstr ""
+
+#: include/monsters.h:477
+msgctxt "monster name"
+msgid "hobbit"
+msgstr ""
+
+# glossary
+#: include/monsters.h:485
+msgctxt "monster name"
+msgid "dwarf"
+msgstr "کوتوله"
+
+#: include/monsters.h:494
+msgctxt "monster name"
+msgid "bugbear"
+msgstr ""
+
+#: include/monsters.h:502
+msgctxt "monster name (male)"
+msgid "dwarf lord"
+msgstr ""
+
+#: include/monsters.h:502
+msgctxt "monster name (female)"
+msgid "dwarf lady"
+msgstr ""
+
+#: include/monsters.h:502
+msgctxt "monster name (neuter)"
+msgid "dwarf leader"
+msgstr ""
+
+#: include/monsters.h:511
+msgctxt "monster name (male)"
+msgid "dwarf king"
+msgstr ""
+
+#: include/monsters.h:511
+msgctxt "monster name (female)"
+msgid "dwarf queen"
+msgstr ""
+
+#: include/monsters.h:511
+msgctxt "monster name (neuter)"
+msgid "dwarf ruler"
+msgstr ""
+
+#: include/monsters.h:521
+msgctxt "monster name"
+msgid "mind flayer"
+msgstr ""
+
+#: include/monsters.h:531
+msgctxt "monster name"
+msgid "master mind flayer"
+msgstr ""
+
+#: include/monsters.h:544
+msgctxt "monster name"
+msgid "manes"
+msgstr ""
+
+#: include/monsters.h:551
+msgctxt "monster name"
+msgid "homunculus"
+msgstr ""
+
+#: include/monsters.h:559
+msgctxt "monster name"
+msgid "imp"
+msgstr ""
+
+#: include/monsters.h:566
+msgctxt "monster name"
+msgid "lemure"
+msgstr ""
+
+#: include/monsters.h:574
+msgctxt "monster name"
+msgid "quasit"
+msgstr ""
+
+#: include/monsters.h:581
+msgctxt "monster name"
+msgid "tengu"
+msgstr ""
+
+#: include/monsters.h:591
+msgctxt "monster name"
+msgid "blue jelly"
+msgstr ""
+
+#: include/monsters.h:601
+msgctxt "monster name"
+msgid "spotted jelly"
+msgstr ""
+
+#: include/monsters.h:611
+msgctxt "monster name"
+msgid "ochre jelly"
+msgstr ""
+
+#: include/monsters.h:624
+msgctxt "monster name"
+msgid "kobold"
+msgstr ""
+
+#: include/monsters.h:632
+msgctxt "monster name"
+msgid "large kobold"
+msgstr ""
+
+#: include/monsters.h:640
+msgctxt "monster name (male)"
+msgid "kobold lord"
+msgstr ""
+
+#: include/monsters.h:640
+msgctxt "monster name (female)"
+msgid "kobold lady"
+msgstr ""
+
+#: include/monsters.h:640
+msgctxt "monster name (neuter)"
+msgid "kobold leader"
+msgstr ""
+
+#: include/monsters.h:649
+msgctxt "monster name"
+msgid "kobold shaman"
+msgstr ""
+
+#: include/monsters.h:660
+msgctxt "monster name"
+msgid "leprechaun"
+msgstr ""
+
+#: include/monsters.h:670
+msgctxt "monster name"
+msgid "small mimic"
+msgstr ""
+
+#: include/monsters.h:679
+msgctxt "monster name"
+msgid "large mimic"
+msgstr ""
+
+#: include/monsters.h:689
+msgctxt "monster name"
+msgid "giant mimic"
+msgstr ""
+
+#: include/monsters.h:702
+msgctxt "monster name"
+msgid "wood nymph"
+msgstr ""
+
+#: include/monsters.h:709
+msgctxt "monster name"
+msgid "water nymph"
+msgstr ""
+
+#: include/monsters.h:717
+msgctxt "monster name"
+msgid "mountain nymph"
+msgstr ""
+
+#: include/monsters.h:727
+msgctxt "monster name"
+msgid "goblin"
+msgstr ""
+
+#: include/monsters.h:734
+msgctxt "monster name"
+msgid "hobgoblin"
+msgstr ""
+
+# glossary
+#: include/monsters.h:743
+msgctxt "monster name"
+msgid "orc"
+msgstr "اورک"
+
+#: include/monsters.h:752
+msgctxt "monster name"
+msgid "hill orc"
+msgstr ""
+
+#: include/monsters.h:761
+msgctxt "monster name"
+msgid "Mordor orc"
+msgstr ""
+
+#: include/monsters.h:770
+msgctxt "monster name"
+msgid "Uruk-hai"
+msgstr ""
+
+#: include/monsters.h:779
+msgctxt "monster name"
+msgid "orc shaman"
+msgstr ""
+
+#: include/monsters.h:788
+msgctxt "monster name"
+msgid "orc-captain"
+msgstr ""
+
+#: include/monsters.h:800
+msgctxt "monster name"
+msgid "rock piercer"
+msgstr ""
+
+#: include/monsters.h:809
+msgctxt "monster name"
+msgid "iron piercer"
+msgstr ""
+
+#: include/monsters.h:818
+msgctxt "monster name"
+msgid "glass piercer"
+msgstr ""
+
+#: include/monsters.h:831
+msgctxt "monster name"
+msgid "rothe"
+msgstr ""
+
+#: include/monsters.h:838
+msgctxt "monster name"
+msgid "mumak"
+msgstr ""
+
+#: include/monsters.h:846
+msgctxt "monster name"
+msgid "leocrotta"
+msgstr ""
+
+#: include/monsters.h:854
+msgctxt "monster name"
+msgid "wumpus"
+msgstr ""
+
+#: include/monsters.h:862
+msgctxt "monster name"
+msgid "titanothere"
+msgstr ""
+
+#: include/monsters.h:870
+msgctxt "monster name"
+msgid "baluchitherium"
+msgstr ""
+
+#: include/monsters.h:878
+msgctxt "monster name"
+msgid "mastodon"
+msgstr ""
+
+#: include/monsters.h:889
+msgctxt "monster name"
+msgid "sewer rat"
+msgstr ""
+
+#: include/monsters.h:896
+msgctxt "monster name"
+msgid "giant rat"
+msgstr ""
+
+#: include/monsters.h:903
+msgctxt "monster name"
+msgid "rabid rat"
+msgstr ""
+
+#: include/monsters.h:911 include/monsters.h:2609
+msgctxt "monster name"
+msgid "wererat"
+msgstr ""
+
+#: include/monsters.h:919
+msgctxt "monster name"
+msgid "rock mole"
+msgstr ""
+
+#: include/monsters.h:927
+msgctxt "monster name"
+msgid "woodchuck"
+msgstr ""
+
+#: include/monsters.h:940
+msgctxt "monster name"
+msgid "cave spider"
+msgstr ""
+
+#: include/monsters.h:948
+msgctxt "monster name"
+msgid "centipede"
+msgstr ""
+
+#: include/monsters.h:956
+msgctxt "monster name"
+msgid "giant spider"
+msgstr ""
+
+#: include/monsters.h:964
+msgctxt "monster name"
+msgid "scorpion"
+msgstr ""
+
+#: include/monsters.h:981
+msgctxt "monster name"
+msgid "lurker above"
+msgstr ""
+
+#: include/monsters.h:990
+msgctxt "monster name"
+msgid "trapper"
+msgstr ""
+
+#: include/monsters.h:1002
+msgctxt "monster name"
+msgid "pony"
+msgstr ""
+
+#: include/monsters.h:1010
+msgctxt "monster name"
+msgid "white unicorn"
+msgstr ""
+
+#: include/monsters.h:1018
+msgctxt "monster name"
+msgid "gray unicorn"
+msgstr ""
+
+#: include/monsters.h:1026
+msgctxt "monster name"
+msgid "black unicorn"
+msgstr ""
+
+#: include/monsters.h:1034
+msgctxt "monster name"
+msgid "horse"
+msgstr ""
+
+#: include/monsters.h:1042
+msgctxt "monster name"
+msgid "warhorse"
+msgstr ""
+
+#: include/monsters.h:1053
+msgctxt "monster name"
+msgid "fog cloud"
+msgstr ""
+
+#: include/monsters.h:1062
+msgctxt "monster name"
+msgid "dust vortex"
+msgstr ""
+
+#: include/monsters.h:1071
+msgctxt "monster name"
+msgid "ice vortex"
+msgstr ""
+
+#: include/monsters.h:1081
+msgctxt "monster name"
+msgid "energy vortex"
+msgstr ""
+
+#: include/monsters.h:1091
+msgctxt "monster name"
+msgid "steam vortex"
+msgstr ""
+
+#: include/monsters.h:1101
+msgctxt "monster name"
+msgid "fire vortex"
+msgstr ""
+
+#: include/monsters.h:1114
+msgctxt "monster name"
+msgid "baby long worm"
+msgstr ""
+
+#: include/monsters.h:1122
+msgctxt "monster name"
+msgid "baby purple worm"
+msgstr ""
+
+#: include/monsters.h:1129
+msgctxt "monster name"
+msgid "long worm"
+msgstr ""
+
+#: include/monsters.h:1138
+msgctxt "monster name"
+msgid "purple worm"
+msgstr ""
+
+#: include/monsters.h:1149
+msgctxt "monster name"
+msgid "grid bug"
+msgstr ""
+
+#: include/monsters.h:1157
+msgctxt "monster name"
+msgid "xan"
+msgstr ""
+
+#: include/monsters.h:1169
+msgctxt "monster name"
+msgid "yellow light"
+msgstr ""
+
+#: include/monsters.h:1181
+msgctxt "monster name"
+msgid "black light"
+msgstr ""
+
+#: include/monsters.h:1195
+msgctxt "monster name"
+msgid "zruty"
+msgstr ""
+
+#: include/monsters.h:1206
+msgctxt "monster name"
+msgid "couatl"
+msgstr ""
+
+#: include/monsters.h:1215
+msgctxt "monster name"
+msgid "Aleax"
+msgstr ""
+
+#: include/monsters.h:1229
+msgctxt "monster name"
+msgid "Angel"
+msgstr ""
+
+#: include/monsters.h:1244
+msgctxt "monster name"
+msgid "ki-rin"
+msgstr ""
+
+#: include/monsters.h:1254
+msgctxt "monster name"
+msgid "Archon"
+msgstr ""
+
+#: include/monsters.h:1269
+msgctxt "monster name"
+msgid "bat"
+msgstr ""
+
+#: include/monsters.h:1276
+msgctxt "monster name"
+msgid "giant bat"
+msgstr ""
+
+#: include/monsters.h:1284
+msgctxt "monster name"
+msgid "raven"
+msgstr ""
+
+#: include/monsters.h:1291
+msgctxt "monster name"
+msgid "vampire bat"
+msgstr ""
+
+#: include/monsters.h:1301
+msgctxt "monster name"
+msgid "plains centaur"
+msgstr ""
+
+#: include/monsters.h:1308
+msgctxt "monster name"
+msgid "forest centaur"
+msgstr ""
+
+#: include/monsters.h:1316
+msgctxt "monster name"
+msgid "mountain centaur"
+msgstr ""
+
+#: include/monsters.h:1341
+msgctxt "monster name"
+msgid "baby gray dragon"
+msgstr ""
+
+#: include/monsters.h:1349
+msgctxt "monster name"
+msgid "baby gold dragon"
+msgstr ""
+
+#: include/monsters.h:1357
+msgctxt "monster name"
+msgid "baby silver dragon"
+msgstr ""
+
+#: include/monsters.h:1367
+msgctxt "monster name"
+msgid "baby shimmering dragon"
+msgstr ""
+
+#: include/monsters.h:1376
+msgctxt "monster name"
+msgid "baby red dragon"
+msgstr ""
+
+#: include/monsters.h:1384
+msgctxt "monster name"
+msgid "baby white dragon"
+msgstr ""
+
+#: include/monsters.h:1392
+msgctxt "monster name"
+msgid "baby orange dragon"
+msgstr ""
+
+#: include/monsters.h:1400
+msgctxt "monster name"
+msgid "baby black dragon"
+msgstr ""
+
+#: include/monsters.h:1408
+msgctxt "monster name"
+msgid "baby blue dragon"
+msgstr ""
+
+#: include/monsters.h:1416
+msgctxt "monster name"
+msgid "baby green dragon"
+msgstr ""
+
+#: include/monsters.h:1424
+msgctxt "monster name"
+msgid "baby yellow dragon"
+msgstr ""
+
+#: include/monsters.h:1432
+msgctxt "monster name"
+msgid "gray dragon"
+msgstr ""
+
+#: include/monsters.h:1444
+msgctxt "monster name"
+msgid "gold dragon"
+msgstr ""
+
+#: include/monsters.h:1455
+msgctxt "monster name"
+msgid "silver dragon"
+msgstr ""
+
+#: include/monsters.h:1471
+msgctxt "monster name"
+msgid "shimmering dragon"
+msgstr ""
+
+#: include/monsters.h:1484
+msgctxt "monster name"
+msgid "red dragon"
+msgstr ""
+
+#: include/monsters.h:1495
+msgctxt "monster name"
+msgid "white dragon"
+msgstr ""
+
+#: include/monsters.h:1506
+msgctxt "monster name"
+msgid "orange dragon"
+msgstr ""
+
+#: include/monsters.h:1518
+msgctxt "monster name"
+msgid "black dragon"
+msgstr ""
+
+#: include/monsters.h:1529
+msgctxt "monster name"
+msgid "blue dragon"
+msgstr ""
+
+#: include/monsters.h:1540
+msgctxt "monster name"
+msgid "green dragon"
+msgstr ""
+
+#: include/monsters.h:1551
+msgctxt "monster name"
+msgid "yellow dragon"
+msgstr ""
+
+#: include/monsters.h:1566
+msgctxt "monster name"
+msgid "stalker"
+msgstr ""
+
+#: include/monsters.h:1574
+msgctxt "monster name"
+msgid "air elemental"
+msgstr ""
+
+#: include/monsters.h:1583
+msgctxt "monster name"
+msgid "fire elemental"
+msgstr ""
+
+#: include/monsters.h:1592
+msgctxt "monster name"
+msgid "earth elemental"
+msgstr ""
+
+#: include/monsters.h:1602
+msgctxt "monster name"
+msgid "water elemental"
+msgstr ""
+
+#: include/monsters.h:1614
+msgctxt "monster name"
+msgid "lichen"
+msgstr ""
+
+#: include/monsters.h:1623
+msgctxt "monster name"
+msgid "brown mold"
+msgstr ""
+
+#: include/monsters.h:1632
+msgctxt "monster name"
+msgid "yellow mold"
+msgstr ""
+
+#: include/monsters.h:1641
+msgctxt "monster name"
+msgid "green mold"
+msgstr ""
+
+#: include/monsters.h:1651
+msgctxt "monster name"
+msgid "red mold"
+msgstr ""
+
+#: include/monsters.h:1660
+msgctxt "monster name"
+msgid "shrieker"
+msgstr ""
+
+#: include/monsters.h:1668
+msgctxt "monster name"
+msgid "violet fungus"
+msgstr ""
+
+# glossary
+#: include/monsters.h:1681
+msgctxt "monster name"
+msgid "gnome"
+msgstr "گنوم"
+
+#: include/monsters.h:1688
+msgctxt "monster name (male)"
+msgid "gnome lord"
+msgstr ""
+
+#: include/monsters.h:1688
+msgctxt "monster name (female)"
+msgid "gnome lady"
+msgstr ""
+
+#: include/monsters.h:1688
+msgctxt "monster name (neuter)"
+msgid "gnome leader"
+msgstr ""
+
+#: include/monsters.h:1695
+msgctxt "monster name"
+msgid "gnomish wizard"
+msgstr ""
+
+#: include/monsters.h:1702
+msgctxt "monster name (male)"
+msgid "gnome king"
+msgstr ""
+
+#: include/monsters.h:1702
+msgctxt "monster name (female)"
+msgid "gnome queen"
+msgstr ""
+
+#: include/monsters.h:1702
+msgctxt "monster name (neuter)"
+msgid "gnome ruler"
+msgstr ""
+
+#: include/monsters.h:1714
+msgctxt "monster name"
+msgid "giant"
+msgstr ""
+
+#: include/monsters.h:1722
+msgctxt "monster name"
+msgid "stone giant"
+msgstr ""
+
+#: include/monsters.h:1731
+msgctxt "monster name"
+msgid "hill giant"
+msgstr ""
+
+#: include/monsters.h:1740
+msgctxt "monster name"
+msgid "fire giant"
+msgstr ""
+
+#: include/monsters.h:1749
+msgctxt "monster name"
+msgid "frost giant"
+msgstr ""
+
+#: include/monsters.h:1759
+msgctxt "monster name"
+msgid "ettin"
+msgstr ""
+
+#: include/monsters.h:1768
+msgctxt "monster name"
+msgid "storm giant"
+msgstr ""
+
+#: include/monsters.h:1777
+msgctxt "monster name"
+msgid "titan"
+msgstr ""
+
+#: include/monsters.h:1786
+msgctxt "monster name"
+msgid "minotaur"
+msgstr ""
+
+#: include/monsters.h:1806
+msgctxt "monster name"
+msgid "jabberwock"
+msgstr ""
+
+#: include/monsters.h:1816
+msgctxt "monster name"
+msgid "vorpal jabberwock"
+msgstr ""
+
+#: include/monsters.h:1829
+msgctxt "monster name"
+msgid "Keystone Kop"
+msgstr ""
+
+#: include/monsters.h:1837
+msgctxt "monster name"
+msgid "Kop Sergeant"
+msgstr ""
+
+#: include/monsters.h:1845
+msgctxt "monster name"
+msgid "Kop Lieutenant"
+msgstr ""
+
+#: include/monsters.h:1853
+msgctxt "monster name"
+msgid "Kop Kaptain"
+msgstr ""
+
+#: include/monsters.h:1864
+msgctxt "monster name"
+msgid "lich"
+msgstr ""
+
+#: include/monsters.h:1872
+msgctxt "monster name"
+msgid "demilich"
+msgstr ""
+
+#: include/monsters.h:1880
+msgctxt "monster name"
+msgid "master lich"
+msgstr ""
+
+#: include/monsters.h:1889
+msgctxt "monster name"
+msgid "arch-lich"
+msgstr ""
+
+#: include/monsters.h:1901
+msgctxt "monster name"
+msgid "kobold mummy"
+msgstr ""
+
+#: include/monsters.h:1909
+msgctxt "monster name"
+msgid "gnome mummy"
+msgstr ""
+
+#: include/monsters.h:1917
+msgctxt "monster name"
+msgid "orc mummy"
+msgstr ""
+
+#: include/monsters.h:1926
+msgctxt "monster name"
+msgid "dwarf mummy"
+msgstr ""
+
+#: include/monsters.h:1935
+msgctxt "monster name"
+msgid "elf mummy"
+msgstr ""
+
+#: include/monsters.h:1943
+msgctxt "monster name"
+msgid "human mummy"
+msgstr ""
+
+#: include/monsters.h:1952
+msgctxt "monster name"
+msgid "ettin mummy"
+msgstr ""
+
+#: include/monsters.h:1960
+msgctxt "monster name"
+msgid "giant mummy"
+msgstr ""
+
+#: include/monsters.h:1972
+msgctxt "monster name"
+msgid "red naga hatchling"
+msgstr ""
+
+#: include/monsters.h:1980
+msgctxt "monster name"
+msgid "black naga hatchling"
+msgstr ""
+
+#: include/monsters.h:1990
+msgctxt "monster name"
+msgid "golden naga hatchling"
+msgstr ""
+
+#: include/monsters.h:1998
+msgctxt "monster name"
+msgid "guardian naga hatchling"
+msgstr ""
+
+#: include/monsters.h:2006
+msgctxt "monster name"
+msgid "red naga"
+msgstr ""
+
+#: include/monsters.h:2015
+msgctxt "monster name"
+msgid "black naga"
+msgstr ""
+
+#: include/monsters.h:2025
+msgctxt "monster name"
+msgid "golden naga"
+msgstr ""
+
+#: include/monsters.h:2039
+msgctxt "monster name"
+msgid "guardian naga"
+msgstr ""
+
+#: include/monsters.h:2052
+msgctxt "monster name"
+msgid "ogre"
+msgstr ""
+
+#: include/monsters.h:2060
+msgctxt "monster name (male)"
+msgid "ogre lord"
+msgstr ""
+
+#: include/monsters.h:2060
+msgctxt "monster name (female)"
+msgid "ogre lady"
+msgstr ""
+
+#: include/monsters.h:2060
+msgctxt "monster name (neuter)"
+msgid "ogre leader"
+msgstr ""
+
+#: include/monsters.h:2068
+msgctxt "monster name (male)"
+msgid "ogre king"
+msgstr ""
+
+#: include/monsters.h:2068
+msgctxt "monster name (female)"
+msgid "ogre queen"
+msgstr ""
+
+#: include/monsters.h:2068
+msgctxt "monster name (neuter)"
+msgid "ogre tyrant"
+msgstr ""
+
+#: include/monsters.h:2081
+msgctxt "monster name"
+msgid "gray ooze"
+msgstr ""
+
+#: include/monsters.h:2092
+msgctxt "monster name"
+msgid "brown pudding"
+msgstr ""
+
+#: include/monsters.h:2103
+msgctxt "monster name"
+msgid "green slime"
+msgstr ""
+
+#: include/monsters.h:2113
+msgctxt "monster name"
+msgid "black pudding"
+msgstr ""
+
+#: include/monsters.h:2127
+msgctxt "monster name"
+msgid "quantum mechanic"
+msgstr ""
+
+#: include/monsters.h:2136
+msgctxt "monster name"
+msgid "genetic engineer"
+msgstr ""
+
+#: include/monsters.h:2147
+msgctxt "monster name"
+msgid "rust monster"
+msgstr ""
+
+#: include/monsters.h:2155
+msgctxt "monster name"
+msgid "disenchanter"
+msgstr ""
+
+#: include/monsters.h:2167
+msgctxt "monster name"
+msgid "garter snake"
+msgstr ""
+
+#: include/monsters.h:2176
+msgctxt "monster name"
+msgid "snake"
+msgstr ""
+
+#: include/monsters.h:2185
+msgctxt "monster name"
+msgid "water moccasin"
+msgstr ""
+
+#: include/monsters.h:2194
+msgctxt "monster name"
+msgid "python"
+msgstr ""
+
+#: include/monsters.h:2204
+msgctxt "monster name"
+msgid "pit viper"
+msgstr ""
+
+#: include/monsters.h:2213
+msgctxt "monster name"
+msgid "cobra"
+msgstr ""
+
+#: include/monsters.h:2225
+msgctxt "monster name"
+msgid "troll"
+msgstr ""
+
+#: include/monsters.h:2233
+msgctxt "monster name"
+msgid "ice troll"
+msgstr ""
+
+#: include/monsters.h:2241
+msgctxt "monster name"
+msgid "rock troll"
+msgstr ""
+
+#: include/monsters.h:2250
+msgctxt "monster name"
+msgid "water troll"
+msgstr ""
+
+#: include/monsters.h:2258
+msgctxt "monster name"
+msgid "Olog-hai"
+msgstr ""
+
+#: include/monsters.h:2270
+msgctxt "monster name"
+msgid "umber hulk"
+msgstr ""
+
+#: include/monsters.h:2281
+msgctxt "monster name"
+msgid "vampire"
+msgstr ""
+
+#: include/monsters.h:2291
+msgctxt "monster name (male)"
+msgid "vampire lord"
+msgstr ""
+
+#: include/monsters.h:2291
+msgctxt "monster name (female)"
+msgid "vampire lady"
+msgstr ""
+
+#: include/monsters.h:2291
+msgctxt "monster name (neuter)"
+msgid "vampire leader"
+msgstr ""
+
+#: include/monsters.h:2302
+msgctxt "monster name"
+msgid "vampire mage"
+msgstr ""
+
+#: include/monsters.h:2313
+msgctxt "monster name"
+msgid "Vlad the Impaler"
+msgstr ""
+
+#: include/monsters.h:2326
+msgctxt "monster name"
+msgid "barrow wight"
+msgstr ""
+
+#: include/monsters.h:2336
+msgctxt "monster name"
+msgid "wraith"
+msgstr ""
+
+#: include/monsters.h:2345
+msgctxt "monster name"
+msgid "Nazgul"
+msgstr ""
+
+#: include/monsters.h:2357
+msgctxt "monster name"
+msgid "xorn"
+msgstr ""
+
+#: include/monsters.h:2372
+msgctxt "monster name"
+msgid "monkey"
+msgstr ""
+
+#: include/monsters.h:2379
+msgctxt "monster name"
+msgid "ape"
+msgstr ""
+
+#: include/monsters.h:2386
+msgctxt "monster name"
+msgid "owlbear"
+msgstr ""
+
+#: include/monsters.h:2394
+msgctxt "monster name"
+msgid "yeti"
+msgstr ""
+
+#: include/monsters.h:2402
+msgctxt "monster name"
+msgid "carnivorous ape"
+msgstr ""
+
+#: include/monsters.h:2410
+msgctxt "monster name"
+msgid "sasquatch"
+msgstr ""
+
+#: include/monsters.h:2421
+msgctxt "monster name"
+msgid "kobold zombie"
+msgstr ""
+
+#: include/monsters.h:2429
+msgctxt "monster name"
+msgid "gnome zombie"
+msgstr ""
+
+#: include/monsters.h:2437
+msgctxt "monster name"
+msgid "orc zombie"
+msgstr ""
+
+#: include/monsters.h:2445
+msgctxt "monster name"
+msgid "dwarf zombie"
+msgstr ""
+
+#: include/monsters.h:2453
+msgctxt "monster name"
+msgid "elf zombie"
+msgstr ""
+
+#: include/monsters.h:2461
+msgctxt "monster name"
+msgid "human zombie"
+msgstr ""
+
+#: include/monsters.h:2470
+msgctxt "monster name"
+msgid "ettin zombie"
+msgstr ""
+
+#: include/monsters.h:2478
+msgctxt "monster name"
+msgid "ghoul"
+msgstr ""
+
+#: include/monsters.h:2486
+msgctxt "monster name"
+msgid "giant zombie"
+msgstr ""
+
+#: include/monsters.h:2495
+msgctxt "monster name"
+msgid "skeleton"
+msgstr ""
+
+#: include/monsters.h:2509
+msgctxt "monster name"
+msgid "straw golem"
+msgstr ""
+
+#: include/monsters.h:2516
+msgctxt "monster name"
+msgid "paper golem"
+msgstr ""
+
+#: include/monsters.h:2523
+msgctxt "monster name"
+msgid "rope golem"
+msgstr ""
+
+#: include/monsters.h:2530
+msgctxt "monster name"
+msgid "gold golem"
+msgstr ""
+
+#: include/monsters.h:2538
+msgctxt "monster name"
+msgid "leather golem"
+msgstr ""
+
+#: include/monsters.h:2545
+msgctxt "monster name"
+msgid "wood golem"
+msgstr ""
+
+#: include/monsters.h:2553
+msgctxt "monster name"
+msgid "flesh golem"
+msgstr ""
+
+#: include/monsters.h:2562
+msgctxt "monster name"
+msgid "clay golem"
+msgstr ""
+
+#: include/monsters.h:2570
+msgctxt "monster name"
+msgid "stone golem"
+msgstr ""
+
+#: include/monsters.h:2578
+msgctxt "monster name"
+msgid "glass golem"
+msgstr ""
+
+#: include/monsters.h:2586
+msgctxt "monster name"
+msgid "iron golem"
+msgstr ""
+
+# glossary
+#: include/monsters.h:2600
+msgctxt "monster name"
+msgid "human"
+msgstr "انسان"
+
+# glossary
+#: include/monsters.h:2637
+msgctxt "monster name"
+msgid "elf"
+msgstr "اِلف"
+
+#: include/monsters.h:2646
+msgctxt "monster name"
+msgid "Woodland-elf"
+msgstr ""
+
+#: include/monsters.h:2654
+msgctxt "monster name"
+msgid "Green-elf"
+msgstr ""
+
+#: include/monsters.h:2662
+msgctxt "monster name"
+msgid "Grey-elf"
+msgstr ""
+
+#: include/monsters.h:2670
+msgctxt "monster name (male)"
+msgid "elf-lord"
+msgstr ""
+
+#: include/monsters.h:2670
+msgctxt "monster name (female)"
+msgid "elf-lady"
+msgstr ""
+
+#: include/monsters.h:2670
+msgctxt "monster name (neuter)"
+msgid "elf-noble"
+msgstr ""
+
+#: include/monsters.h:2679
+msgctxt "monster name (male)"
+msgid "Elvenking"
+msgstr ""
+
+#: include/monsters.h:2679
+msgctxt "monster name (female)"
+msgid "Elvenqueen"
+msgstr ""
+
+#: include/monsters.h:2679
+msgctxt "monster name (neuter)"
+msgid "elven monarch"
+msgstr ""
+
+#: include/monsters.h:2688
+msgctxt "monster name"
+msgid "doppelganger"
+msgstr ""
+
+# glossary
+#: include/monsters.h:2707
+msgctxt "monster name"
+msgid "shopkeeper"
+msgstr "مغازه‌دار"
+
+#: include/monsters.h:2718
+msgctxt "monster name"
+msgid "guard"
+msgstr ""
+
+#: include/monsters.h:2728
+msgctxt "monster name"
+msgid "prisoner"
+msgstr ""
+
+#: include/monsters.h:2738
+msgctxt "monster name"
+msgid "Oracle"
+msgstr ""
+
+#: include/monsters.h:2749 include/monsters.h:3396
+msgctxt "monster name (male)"
+msgid "priest"
+msgstr ""
+
+#: include/monsters.h:2749 include/monsters.h:3396
+msgctxt "monster name (female)"
+msgid "priestess"
+msgstr ""
+
+#: include/monsters.h:2749
+msgctxt "monster name (neuter)"
+msgid "aligned cleric"
+msgstr ""
+
+#: include/monsters.h:2760
+msgctxt "monster name (male)"
+msgid "high priest"
+msgstr ""
+
+#: include/monsters.h:2760
+msgctxt "monster name (female)"
+msgid "high priestess"
+msgstr ""
+
+#: include/monsters.h:2760
+msgctxt "monster name (neuter)"
+msgid "high cleric"
+msgstr ""
+
+#: include/monsters.h:2772
+msgctxt "monster name"
+msgid "soldier"
+msgstr ""
+
+#: include/monsters.h:2781
+msgctxt "monster name"
+msgid "sergeant"
+msgstr ""
+
+#: include/monsters.h:2790
+msgctxt "monster name"
+msgid "nurse"
+msgstr ""
+
+#: include/monsters.h:2798
+msgctxt "monster name"
+msgid "lieutenant"
+msgstr ""
+
+#: include/monsters.h:2807
+msgctxt "monster name"
+msgid "captain"
+msgstr ""
+
+#: include/monsters.h:2816
+msgctxt "monster name"
+msgid "watchman"
+msgstr ""
+
+#: include/monsters.h:2825
+msgctxt "monster name"
+msgid "watch captain"
+msgstr ""
+
+#: include/monsters.h:2836
+msgctxt "monster name"
+msgid "Medusa"
+msgstr ""
+
+#: include/monsters.h:2847
+msgctxt "monster name"
+msgid "Wizard of Yendor"
+msgstr ""
+
+#: include/monsters.h:2859
+msgctxt "monster name"
+msgid "Croesus"
+msgstr ""
+
+#: include/monsters.h:2871
+msgctxt "monster name"
+msgid "Charon"
+msgstr ""
+
+#: include/monsters.h:2888
+msgctxt "monster name"
+msgid "ghost"
+msgstr ""
+
+#: include/monsters.h:2897
+msgctxt "monster name"
+msgid "shade"
+msgstr ""
+
+#: include/monsters.h:2911
+msgctxt "monster name"
+msgid "water demon"
+msgstr ""
+
+#: include/monsters.h:2931
+msgctxt "monster name (male)"
+msgid "incubus"
+msgstr ""
+
+#: include/monsters.h:2931
+msgctxt "monster name (female)"
+msgid "succubus"
+msgstr ""
+
+#: include/monsters.h:2931
+msgctxt "monster name (neuter)"
+msgid "amorous demon"
+msgstr ""
+
+#: include/monsters.h:2939
+msgctxt "monster name"
+msgid "horned devil"
+msgstr ""
+
+#: include/monsters.h:2950
+msgctxt "monster name"
+msgid "erinys"
+msgstr ""
+
+#: include/monsters.h:2962
+msgctxt "monster name"
+msgid "barbed devil"
+msgstr ""
+
+#: include/monsters.h:2970
+msgctxt "monster name"
+msgid "marilith"
+msgstr ""
+
+#: include/monsters.h:2980
+msgctxt "monster name"
+msgid "vrock"
+msgstr ""
+
+#: include/monsters.h:2989
+msgctxt "monster name"
+msgid "hezrou"
+msgstr ""
+
+#: include/monsters.h:2997
+msgctxt "monster name"
+msgid "bone devil"
+msgstr ""
+
+#: include/monsters.h:3005
+msgctxt "monster name"
+msgid "ice devil"
+msgstr ""
+
+#: include/monsters.h:3015
+msgctxt "monster name"
+msgid "nalfeshnee"
+msgstr ""
+
+#: include/monsters.h:3024
+msgctxt "monster name"
+msgid "pit fiend"
+msgstr ""
+
+#: include/monsters.h:3035
+msgctxt "monster name"
+msgid "sandestin"
+msgstr ""
+
+#: include/monsters.h:3043
+msgctxt "monster name"
+msgid "balrog"
+msgstr ""
+
+#: include/monsters.h:3055
+msgctxt "monster name"
+msgid "Juiblex"
+msgstr ""
+
+#: include/monsters.h:3067
+msgctxt "monster name"
+msgid "Yeenoghu"
+msgstr ""
+
+#: include/monsters.h:3078
+msgctxt "monster name"
+msgid "Orcus"
+msgstr ""
+
+#: include/monsters.h:3090
+msgctxt "monster name"
+msgid "Geryon"
+msgstr ""
+
+#: include/monsters.h:3100
+msgctxt "monster name"
+msgid "Dispater"
+msgstr ""
+
+#: include/monsters.h:3110
+msgctxt "monster name"
+msgid "Baalzebub"
+msgstr ""
+
+#: include/monsters.h:3120
+msgctxt "monster name"
+msgid "Asmodeus"
+msgstr ""
+
+#: include/monsters.h:3130
+msgctxt "monster name"
+msgid "Demogorgon"
+msgstr ""
+
+#: include/monsters.h:3144
+msgctxt "monster name"
+msgid "Death"
+msgstr ""
+
+#: include/monsters.h:3154
+msgctxt "monster name"
+msgid "Pestilence"
+msgstr ""
+
+#: include/monsters.h:3164
+msgctxt "monster name"
+msgid "Famine"
+msgstr ""
+
+#: include/monsters.h:3177
+msgctxt "monster name"
+msgid "mail daemon"
+msgstr ""
+
+#: include/monsters.h:3188
+msgctxt "monster name"
+msgid "djinni"
+msgstr ""
+
+#: include/monsters.h:3205
+msgctxt "monster name"
+msgid "jellyfish"
+msgstr ""
+
+#: include/monsters.h:3213
+msgctxt "monster name"
+msgid "piranha"
+msgstr ""
+
+#: include/monsters.h:3221
+msgctxt "monster name"
+msgid "shark"
+msgstr ""
+
+#: include/monsters.h:3230
+msgctxt "monster name"
+msgid "giant eel"
+msgstr ""
+
+#: include/monsters.h:3239
+msgctxt "monster name"
+msgid "electric eel"
+msgstr ""
+
+#: include/monsters.h:3248
+msgctxt "monster name"
+msgid "kraken"
+msgstr ""
+
+#: include/monsters.h:3260
+msgctxt "monster name"
+msgid "newt"
+msgstr ""
+
+#: include/monsters.h:3268
+msgctxt "monster name"
+msgid "gecko"
+msgstr ""
+
+#: include/monsters.h:3275
+msgctxt "monster name"
+msgid "iguana"
+msgstr ""
+
+#: include/monsters.h:3282
+msgctxt "monster name"
+msgid "baby crocodile"
+msgstr ""
+
+#: include/monsters.h:3292
+msgctxt "monster name"
+msgid "lizard"
+msgstr ""
+
+#: include/monsters.h:3299
+msgctxt "monster name"
+msgid "chameleon"
+msgstr ""
+
+#: include/monsters.h:3307
+msgctxt "monster name"
+msgid "crocodile"
+msgstr ""
+
+#: include/monsters.h:3316
+msgctxt "monster name"
+msgid "salamander"
+msgstr ""
+
+#: include/monsters.h:3330
+msgctxt "monster name"
+msgid "long worm tail"
+msgstr ""
+
+#: include/monsters.h:3345
+msgctxt "monster name"
+msgid "archeologist"
+msgstr ""
+
+#: include/monsters.h:3353
+msgctxt "monster name"
+msgid "barbarian"
+msgstr ""
+
+#: include/monsters.h:3361
+msgctxt "monster name (male)"
+msgid "caveman"
+msgstr ""
+
+#: include/monsters.h:3361
+msgctxt "monster name (female)"
+msgid "cavewoman"
+msgstr ""
+
+#: include/monsters.h:3361
+msgctxt "monster name (neuter)"
+msgid "cave dweller"
+msgstr ""
+
+#: include/monsters.h:3370
+msgctxt "monster name"
+msgid "healer"
+msgstr ""
+
+#: include/monsters.h:3378
+msgctxt "monster name"
+msgid "knight"
+msgstr ""
+
+#: include/monsters.h:3386
+msgctxt "monster name"
+msgid "monk"
+msgstr ""
+
+#: include/monsters.h:3396
+msgctxt "monster name (neuter)"
+msgid "cleric"
+msgstr ""
+
+#: include/monsters.h:3405
+msgctxt "monster name"
+msgid "ranger"
+msgstr ""
+
+#: include/monsters.h:3413
+msgctxt "monster name"
+msgid "rogue"
+msgstr ""
+
+#: include/monsters.h:3422
+msgctxt "monster name"
+msgid "samurai"
+msgstr ""
+
+#: include/monsters.h:3430
+msgctxt "monster name"
+msgid "tourist"
+msgstr ""
+
+#: include/monsters.h:3443
+msgctxt "monster name"
+msgid "valkyrie"
+msgstr ""
+
+#: include/monsters.h:3452
+msgctxt "monster name"
+msgid "wizard"
+msgstr ""
+
+#: include/monsters.h:3464
+msgctxt "monster name"
+msgid "Lord Carnarvon"
+msgstr ""
+
+#: include/monsters.h:3473
+msgctxt "monster name"
+msgid "Pelias"
+msgstr ""
+
+#: include/monsters.h:3482
+msgctxt "monster name"
+msgid "Shaman Karnov"
+msgstr ""
+
+#: include/monsters.h:3494
+msgctxt "monster name"
+msgid "Earendil"
+msgstr ""
+
+#: include/monsters.h:3504
+msgctxt "monster name"
+msgid "Elwing"
+msgstr ""
+
+#: include/monsters.h:3515
+msgctxt "monster name"
+msgid "Hippocrates"
+msgstr ""
+
+#: include/monsters.h:3524
+msgctxt "monster name"
+msgid "King Arthur"
+msgstr ""
+
+#: include/monsters.h:3533
+msgctxt "monster name"
+msgid "Grand Master"
+msgstr ""
+
+#: include/monsters.h:3544
+msgctxt "monster name"
+msgid "Arch Priest"
+msgstr ""
+
+#: include/monsters.h:3555
+msgctxt "monster name"
+msgid "Orion"
+msgstr ""
+
+#: include/monsters.h:3566
+msgctxt "monster name"
+msgid "Master of Thieves"
+msgstr ""
+
+#: include/monsters.h:3576
+msgctxt "monster name"
+msgid "Lord Sato"
+msgstr ""
+
+#: include/monsters.h:3584
+msgctxt "monster name"
+msgid "Twoflower"
+msgstr ""
+
+#: include/monsters.h:3595
+msgctxt "monster name"
+msgid "Norn"
+msgstr ""
+
+#: include/monsters.h:3604
+msgctxt "monster name"
+msgid "Neferet the Green"
+msgstr ""
+
+#: include/monsters.h:3616
+msgctxt "monster name"
+msgid "Minion of Huhetotl"
+msgstr ""
+
+#: include/monsters.h:3627
+msgctxt "monster name"
+msgid "Thoth Amon"
+msgstr ""
+
+#: include/monsters.h:3642
+msgctxt "monster name"
+msgid "Chromatic Dragon"
+msgstr ""
+
+#: include/monsters.h:3658
+msgctxt "monster name"
+msgid "Goblin King"
+msgstr ""
+
+#: include/monsters.h:3669
+msgctxt "monster name"
+msgid "Cyclops"
+msgstr ""
+
+#: include/monsters.h:3679
+msgctxt "monster name"
+msgid "Ixoth"
+msgstr ""
+
+#: include/monsters.h:3691
+msgctxt "monster name"
+msgid "Master Kaen"
+msgstr ""
+
+#: include/monsters.h:3702
+msgctxt "monster name"
+msgid "Nalzok"
+msgstr ""
+
+#: include/monsters.h:3713
+msgctxt "monster name"
+msgid "Scorpius"
+msgstr ""
+
+#: include/monsters.h:3723
+msgctxt "monster name"
+msgid "Master Assassin"
+msgstr ""
+
+#: include/monsters.h:3736
+msgctxt "monster name"
+msgid "Ashikaga Takauji"
+msgstr ""
+
+#: include/monsters.h:3749
+msgctxt "monster name"
+msgid "Lord Surtur"
+msgstr ""
+
+#: include/monsters.h:3759
+msgctxt "monster name"
+msgid "Dark One"
+msgstr ""
+
+#: include/monsters.h:3773
+msgctxt "monster name"
+msgid "student"
+msgstr ""
+
+#: include/monsters.h:3782
+msgctxt "monster name"
+msgid "chieftain"
+msgstr ""
+
+#: include/monsters.h:3791
+msgctxt "monster name"
+msgid "neanderthal"
+msgstr ""
+
+#: include/monsters.h:3801
+msgctxt "monster name"
+msgid "High-elf"
+msgstr ""
+
+#: include/monsters.h:3813
+msgctxt "monster name"
+msgid "attendant"
+msgstr ""
+
+#: include/monsters.h:3822
+msgctxt "monster name"
+msgid "page"
+msgstr ""
+
+#: include/monsters.h:3831
+msgctxt "monster name"
+msgid "abbot"
+msgstr ""
+
+#: include/monsters.h:3840
+msgctxt "monster name"
+msgid "acolyte"
+msgstr ""
+
+#: include/monsters.h:3849
+msgctxt "monster name"
+msgid "hunter"
+msgstr ""
+
+#: include/monsters.h:3858
+msgctxt "monster name"
+msgid "thug"
+msgstr ""
+
+#: include/monsters.h:3867
+msgctxt "monster name"
+msgid "ninja"
+msgstr ""
+
+#: include/monsters.h:3876
+msgctxt "monster name"
+msgid "roshi"
+msgstr ""
+
+#: include/monsters.h:3885
+msgctxt "monster name"
+msgid "guide"
+msgstr ""
+
+#: include/monsters.h:3897
+msgctxt "monster name"
+msgid "warrior"
+msgstr ""
+
+#: include/monsters.h:3906
+msgctxt "monster name"
+msgid "apprentice"
+msgstr ""
+
+#: dat/bogusmon.txt:16
+msgctxt "hallucinatory monster name"
+msgid "jumbo shrimp"
+msgstr ""
+
+#: dat/bogusmon.txt:17
+msgctxt "hallucinatory monster name"
+msgid "giant pigmy"
+msgstr ""
+
+#: dat/bogusmon.txt:18
+msgctxt "hallucinatory monster name"
+msgid "gnu"
+msgstr ""
+
+#: dat/bogusmon.txt:19
+msgctxt "hallucinatory monster name"
+msgid "killer penguin"
+msgstr ""
+
+#: dat/bogusmon.txt:20
+msgctxt "hallucinatory monster name"
+msgid "giant cockroach"
+msgstr ""
+
+#: dat/bogusmon.txt:21
+msgctxt "hallucinatory monster name"
+msgid "giant slug"
+msgstr ""
+
+#: dat/bogusmon.txt:22
+msgctxt "hallucinatory monster name"
+msgid "maggot"
+msgstr ""
+
+#: dat/bogusmon.txt:23
+msgctxt "hallucinatory monster name"
+msgid "pterodactyl"
+msgstr ""
+
+#: dat/bogusmon.txt:24
+msgctxt "hallucinatory monster name"
+msgid "tyrannosaurus rex"
+msgstr ""
+
+#: dat/bogusmon.txt:25
+msgctxt "hallucinatory monster name"
+msgid "basilisk"
+msgstr ""
+
+#: dat/bogusmon.txt:26
+msgctxt "hallucinatory monster name"
+msgid "beholder"
+msgstr ""
+
+#: dat/bogusmon.txt:27
+msgctxt "hallucinatory monster name"
+msgid "nightmare"
+msgstr ""
+
+#: dat/bogusmon.txt:28
+msgctxt "hallucinatory monster name"
+msgid "efreeti"
+msgstr ""
+
+#: dat/bogusmon.txt:29
+msgctxt "hallucinatory monster name"
+msgid "marid"
+msgstr ""
+
+#: dat/bogusmon.txt:30
+msgctxt "hallucinatory monster name"
+msgid "rot grub"
+msgstr ""
+
+#: dat/bogusmon.txt:31
+msgctxt "hallucinatory monster name"
+msgid "bookworm"
+msgstr ""
+
+#: dat/bogusmon.txt:32
+msgctxt "hallucinatory monster name"
+msgid "master lichen"
+msgstr ""
+
+#: dat/bogusmon.txt:33
+msgctxt "hallucinatory monster name"
+msgid "shadow"
+msgstr ""
+
+#: dat/bogusmon.txt:34
+msgctxt "hallucinatory monster name"
+msgid "hologram"
+msgstr ""
+
+#: dat/bogusmon.txt:35
+msgctxt "hallucinatory monster name"
+msgid "jester"
+msgstr ""
+
+#: dat/bogusmon.txt:36
+msgctxt "hallucinatory monster name"
+msgid "attorney"
+msgstr ""
+
+#: dat/bogusmon.txt:37
+msgctxt "hallucinatory monster name"
+msgid "sleazoid"
+msgstr ""
+
+#: dat/bogusmon.txt:38
+msgctxt "hallucinatory monster name"
+msgid "killer tomato"
+msgstr ""
+
+#: dat/bogusmon.txt:39
+msgctxt "hallucinatory monster name"
+msgid "amazon"
+msgstr ""
+
+#: dat/bogusmon.txt:40
+msgctxt "hallucinatory monster name"
+msgid "robot"
+msgstr ""
+
+#: dat/bogusmon.txt:41
+msgctxt "hallucinatory monster name"
+msgid "battlemech"
+msgstr ""
+
+#: dat/bogusmon.txt:42
+msgctxt "hallucinatory monster name"
+msgid "rhinovirus"
+msgstr ""
+
+#: dat/bogusmon.txt:43
+msgctxt "hallucinatory monster name"
+msgid "harpy"
+msgstr ""
+
+#: dat/bogusmon.txt:44
+msgctxt "hallucinatory monster name"
+msgid "lion-dog"
+msgstr ""
+
+#: dat/bogusmon.txt:45
+msgctxt "hallucinatory monster name"
+msgid "rat-ant"
+msgstr ""
+
+#: dat/bogusmon.txt:46
+msgctxt "hallucinatory monster name"
+msgid "Y2K bug"
+msgstr ""
+
+#: dat/bogusmon.txt:47
+msgctxt "hallucinatory monster name"
+msgid "angry mariachi"
+msgstr ""
+
+#: dat/bogusmon.txt:48
+msgctxt "hallucinatory monster name"
+msgid "arch-pedant"
+msgstr ""
+
+#: dat/bogusmon.txt:49
+msgctxt "hallucinatory monster name"
+msgid "bluebird of happiness"
+msgstr ""
+
+#: dat/bogusmon.txt:50
+msgctxt "hallucinatory monster name"
+msgid "cardboard golem"
+msgstr ""
+
+#: dat/bogusmon.txt:51
+msgctxt "hallucinatory monster name"
+msgid "duct tape golem"
+msgstr ""
+
+#: dat/bogusmon.txt:52
+msgctxt "hallucinatory monster name"
+msgid "diagonally moving grid bug"
+msgstr ""
+
+#: dat/bogusmon.txt:53
+msgctxt "hallucinatory monster name"
+msgid "evil overlord"
+msgstr ""
+
+#: dat/bogusmon.txt:54
+msgctxt "hallucinatory monster name"
+msgid "newsgroup troll"
+msgstr ""
+
+#: dat/bogusmon.txt:55
+msgctxt "hallucinatory monster name"
+msgid "ninja pirate zombie robot"
+msgstr ""
+
+#: dat/bogusmon.txt:56
+msgctxt "hallucinatory monster name"
+msgid "octarine dragon"
+msgstr ""
+
+#: dat/bogusmon.txt:57
+msgctxt "hallucinatory monster name"
+msgid "plaid unicorn"
+msgstr ""
+
+#: dat/bogusmon.txt:58
+msgctxt "hallucinatory monster name"
+msgid "gonzo journalist"
+msgstr ""
+
+#: dat/bogusmon.txt:59
+msgctxt "hallucinatory monster name"
+msgid "lag monster"
+msgstr ""
+
+#: dat/bogusmon.txt:60
+msgctxt "hallucinatory monster name"
+msgid "loan shark"
+msgstr ""
+
+#: dat/bogusmon.txt:61
+msgctxt "hallucinatory monster name"
+msgid "possessed waffle iron"
+msgstr ""
+
+#: dat/bogusmon.txt:62
+msgctxt "hallucinatory monster name"
+msgid "poultrygeist"
+msgstr ""
+
+#: dat/bogusmon.txt:63
+msgctxt "hallucinatory monster name"
+msgid "stuffed raccoon puppet"
+msgstr ""
+
+#: dat/bogusmon.txt:64
+msgctxt "hallucinatory monster name"
+msgid "viking"
+msgstr ""
+
+#: dat/bogusmon.txt:65
+msgctxt "hallucinatory monster name"
+msgid "wee green blobbie"
+msgstr ""
+
+#: dat/bogusmon.txt:66
+msgctxt "hallucinatory monster name"
+msgid "wereplatypus"
+msgstr ""
+
+#: dat/bogusmon.txt:67
+msgctxt "hallucinatory monster name"
+msgid "hag of bolding"
+msgstr ""
+
+#: dat/bogusmon.txt:68
+msgctxt "hallucinatory monster name"
+msgid "blancmange"
+msgstr ""
+
+#: dat/bogusmon.txt:69
+msgctxt "hallucinatory monster name"
+msgid "raging nerd"
+msgstr ""
+
+#: dat/bogusmon.txt:70
+msgctxt "hallucinatory monster name"
+msgid "spelling bee"
+msgstr ""
+
+#: dat/bogusmon.txt:71
+msgctxt "hallucinatory monster name"
+msgid "land octopus"
+msgstr ""
+
+#: dat/bogusmon.txt:72
+msgctxt "hallucinatory monster name"
+msgid "frog prince"
+msgstr ""
+
+#: dat/bogusmon.txt:73
+msgctxt "hallucinatory monster name"
+msgid "pigasus"
+msgstr ""
+
+#: dat/bogusmon.txt:74
+msgctxt "hallucinatory monster name"
+msgid "_Semigorgon"
+msgstr ""
+
+#: dat/bogusmon.txt:75
+msgctxt "hallucinatory monster name"
+msgid "conventioneer"
+msgstr ""
+
+#: dat/bogusmon.txt:76
+msgctxt "hallucinatory monster name"
+msgid "large microbat"
+msgstr ""
+
+#: dat/bogusmon.txt:77
+msgctxt "hallucinatory monster name"
+msgid "small megabat"
+msgstr ""
+
+#: dat/bogusmon.txt:78
+msgctxt "hallucinatory monster name"
+msgid "uberhulk"
+msgstr ""
+
+#: dat/bogusmon.txt:79
+msgctxt "hallucinatory monster name"
+msgid "tofurkey"
+msgstr ""
+
+#: dat/bogusmon.txt:80
+msgctxt "hallucinatory monster name"
+msgid "+Dudley"
+msgstr ""
+
+#: dat/bogusmon.txt:81
+msgctxt "hallucinatory monster name"
+msgid "shrinking violet"
+msgstr ""
+
+#: dat/bogusmon.txt:82
+msgctxt "hallucinatory monster name"
+msgid "shallow one"
+msgstr ""
+
+#: dat/bogusmon.txt:83
+msgctxt "hallucinatory monster name"
+msgid "spherical cow"
+msgstr ""
+
+#: dat/bogusmon.txt:84
+msgctxt "hallucinatory monster name"
+msgid "electric giraffe"
+msgstr ""
+
+#: dat/bogusmon.txt:85
+msgctxt "hallucinatory monster name"
+msgid "steam dragon"
+msgstr ""
+
+#: dat/bogusmon.txt:86
+msgctxt "hallucinatory monster name"
+msgid "omnibus"
+msgstr ""
+
+#: dat/bogusmon.txt:87
+msgctxt "hallucinatory monster name"
+msgid "slinky"
+msgstr ""
+
+#: dat/bogusmon.txt:88
+msgctxt "hallucinatory monster name"
+msgid "maxotaur"
+msgstr ""
+
+#: dat/bogusmon.txt:89
+msgctxt "hallucinatory monster name"
+msgid "millitaur"
+msgstr ""
+
+#: dat/bogusmon.txt:90
+msgctxt "hallucinatory monster name"
+msgid "octahedron"
+msgstr ""
+
+#: dat/bogusmon.txt:91
+msgctxt "hallucinatory monster name"
+msgid "dungeon core"
+msgstr ""
+
+#: dat/bogusmon.txt:92
+msgctxt "hallucinatory monster name"
+msgid "quale"
+msgstr ""
+
+#: dat/bogusmon.txt:93
+msgctxt "hallucinatory monster name"
+msgid "holloway"
+msgstr ""
+
+#: dat/bogusmon.txt:94
+msgctxt "hallucinatory monster name"
+msgid "chiasmus"
+msgstr ""
+
+#: dat/bogusmon.txt:95
+msgctxt "hallucinatory monster name"
+msgid "giant tetrapod"
+msgstr ""
+
+#: dat/bogusmon.txt:96
+msgctxt "hallucinatory monster name"
+msgid "voussoir"
+msgstr ""
+
+#: dat/bogusmon.txt:97
+msgctxt "hallucinatory monster name"
+msgid "barking spider"
+msgstr ""
+
+#: dat/bogusmon.txt:98
+msgctxt "hallucinatory monster name"
+msgid "frog cloud"
+msgstr ""
+
+#: dat/bogusmon.txt:99
+msgctxt "hallucinatory monster name"
+msgid "toothsayer"
+msgstr ""
+
+#: dat/bogusmon.txt:100
+msgctxt "hallucinatory monster name"
+msgid "third eye"
+msgstr ""
+
+#: dat/bogusmon.txt:101
+msgctxt "hallucinatory monster name"
+msgid "owlpug"
+msgstr ""
+
+#: dat/bogusmon.txt:102
+msgctxt "hallucinatory monster name"
+msgid "pugasus"
+msgstr ""
+
+#: dat/bogusmon.txt:103
+msgctxt "hallucinatory monster name"
+msgid "acorn"
+msgstr ""
+
+#: dat/bogusmon.txt:104
+msgctxt "hallucinatory monster name"
+msgid "red dot"
+msgstr ""
+
+#: dat/bogusmon.txt:105
+msgctxt "hallucinatory monster name"
+msgid "robot chicken"
+msgstr ""
+
+#: dat/bogusmon.txt:106
+msgctxt "hallucinatory monster name"
+msgid "doozer"
+msgstr ""
+
+#: dat/bogusmon.txt:107
+msgctxt "hallucinatory monster name"
+msgid "poison cackler"
+msgstr ""
+
+#: dat/bogusmon.txt:108
+msgctxt "hallucinatory monster name"
+msgid "lhurgoyf"
+msgstr ""
+
+#: dat/bogusmon.txt:109
+msgctxt "hallucinatory monster name"
+msgid "phelddagrif"
+msgstr ""
+
+#: dat/bogusmon.txt:110
+msgctxt "hallucinatory monster name"
+msgid "tiktaalik"
+msgstr ""
+
+#: dat/bogusmon.txt:111
+msgctxt "hallucinatory monster name"
+msgid "weremoustache"
+msgstr ""
+
+#: dat/bogusmon.txt:112
+msgctxt "hallucinatory monster name"
+msgid "rapier tapir"
+msgstr ""
+
+#: dat/bogusmon.txt:113
+msgctxt "hallucinatory monster name"
+msgid "choplet"
+msgstr ""
+
+#: dat/bogusmon.txt:114
+msgctxt "hallucinatory monster name"
+msgid "pommelbug"
+msgstr ""
+
+#: dat/bogusmon.txt:115
+msgctxt "hallucinatory monster name"
+msgid "quest sprout"
+msgstr ""
+
+#: dat/bogusmon.txt:118
+msgctxt "hallucinatory monster name"
+msgid "grue"
+msgstr ""
+
+#: dat/bogusmon.txt:119
+msgctxt "hallucinatory monster name"
+msgid "Christmas-tree monster"
+msgstr ""
+
+#: dat/bogusmon.txt:120
+msgctxt "hallucinatory monster name"
+msgid "luck sucker"
+msgstr ""
+
+#: dat/bogusmon.txt:121
+msgctxt "hallucinatory monster name"
+msgid "paskald"
+msgstr ""
+
+#: dat/bogusmon.txt:122
+msgctxt "hallucinatory monster name"
+msgid "brogmoid"
+msgstr ""
+
+#: dat/bogusmon.txt:123
+msgctxt "hallucinatory monster name"
+msgid "dornbeast"
+msgstr ""
+
+#: dat/bogusmon.txt:126
+msgctxt "hallucinatory monster name"
+msgid "Ancient Multi-Hued Dragon"
+msgstr ""
+
+#: dat/bogusmon.txt:127
+msgctxt "hallucinatory monster name"
+msgid "+Evil Iggy"
+msgstr ""
+
+#: dat/bogusmon.txt:130
+msgctxt "hallucinatory monster name"
+msgid "rattlesnake"
+msgstr ""
+
+#: dat/bogusmon.txt:131
+msgctxt "hallucinatory monster name"
+msgid "ice monster"
+msgstr ""
+
+#: dat/bogusmon.txt:132
+msgctxt "hallucinatory monster name"
+msgid "phantom"
+msgstr ""
+
+#: dat/bogusmon.txt:133
+msgctxt "hallucinatory monster name"
+msgid "quagga"
+msgstr ""
+
+#: dat/bogusmon.txt:134
+msgctxt "hallucinatory monster name"
+msgid "aquator"
+msgstr ""
+
+#: dat/bogusmon.txt:135
+msgctxt "hallucinatory monster name"
+msgid "griffin"
+msgstr ""
+
+#: dat/bogusmon.txt:136
+msgctxt "hallucinatory monster name"
+msgid "emu"
+msgstr ""
+
+#: dat/bogusmon.txt:137
+msgctxt "hallucinatory monster name"
+msgid "kestrel"
+msgstr ""
+
+#: dat/bogusmon.txt:138
+msgctxt "hallucinatory monster name"
+msgid "xeroc"
+msgstr ""
+
+#: dat/bogusmon.txt:139
+msgctxt "hallucinatory monster name"
+msgid "venus flytrap"
+msgstr ""
+
+#: dat/bogusmon.txt:142
+msgctxt "hallucinatory monster name"
+msgid "creeping coins"
+msgstr ""
+
+#: dat/bogusmon.txt:145
+msgctxt "hallucinatory monster name"
+msgid "hydra"
+msgstr ""
+
+#: dat/bogusmon.txt:146
+msgctxt "hallucinatory monster name"
+msgid "siren"
+msgstr ""
+
+#: dat/bogusmon.txt:149
+msgctxt "hallucinatory monster name"
+msgid "killer bunny"
+msgstr ""
+
+#: dat/bogusmon.txt:152
+msgctxt "hallucinatory monster name"
+msgid "rodent of unusual size"
+msgstr ""
+
+#: dat/bogusmon.txt:155
+msgctxt "hallucinatory monster name"
+msgid "were-rabbit"
+msgstr ""
+
+#: dat/bogusmon.txt:158
+msgctxt "hallucinatory monster name"
+msgid "+Smokey Bear"
+msgstr ""
+
+#: dat/bogusmon.txt:161
+msgctxt "hallucinatory monster name"
+msgid "Luggage"
+msgstr ""
+
+#: dat/bogusmon.txt:162
+msgctxt "hallucinatory monster name"
+msgid "vampiric watermelon"
+msgstr ""
+
+#: dat/bogusmon.txt:165
+msgctxt "hallucinatory monster name"
+msgid "Ent"
+msgstr ""
+
+#: dat/bogusmon.txt:168
+msgctxt "hallucinatory monster name"
+msgid "tangle tree"
+msgstr ""
+
+#: dat/bogusmon.txt:169
+msgctxt "hallucinatory monster name"
+msgid "nickelpede"
+msgstr ""
+
+#: dat/bogusmon.txt:170
+msgctxt "hallucinatory monster name"
+msgid "wiggle"
+msgstr ""
+
+#: dat/bogusmon.txt:173
+msgctxt "hallucinatory monster name"
+msgid "white rabbit"
+msgstr ""
+
+#: dat/bogusmon.txt:174
+msgctxt "hallucinatory monster name"
+msgid "snark"
+msgstr ""
+
+#: dat/bogusmon.txt:177
+msgctxt "hallucinatory monster name"
+msgid "pushmi-pullyu"
+msgstr ""
+
+#: dat/bogusmon.txt:180
+msgctxt "hallucinatory monster name"
+msgid "smurf"
+msgstr ""
+
+#: dat/bogusmon.txt:183
+msgctxt "hallucinatory monster name"
+msgid "tribble"
+msgstr ""
+
+#: dat/bogusmon.txt:184
+msgctxt "hallucinatory monster name"
+msgid "Klingon"
+msgstr ""
+
+#: dat/bogusmon.txt:185
+msgctxt "hallucinatory monster name"
+msgid "Borg"
+msgstr ""
+
+#: dat/bogusmon.txt:188
+msgctxt "hallucinatory monster name"
+msgid "Ewok"
+msgstr ""
+
+#: dat/bogusmon.txt:191
+msgctxt "hallucinatory monster name"
+msgid "Totoro"
+msgstr ""
+
+#: dat/bogusmon.txt:194
+msgctxt "hallucinatory monster name"
+msgid "ohmu"
+msgstr ""
+
+#: dat/bogusmon.txt:197
+msgctxt "hallucinatory monster name"
+msgid "youma"
+msgstr ""
+
+#: dat/bogusmon.txt:200
+msgctxt "hallucinatory monster name"
+msgid "nyaasu"
+msgstr ""
+
+#: dat/bogusmon.txt:203
+msgctxt "hallucinatory monster name"
+msgid "-Godzilla"
+msgstr ""
+
+#: dat/bogusmon.txt:204
+msgctxt "hallucinatory monster name"
+msgid "+King Kong"
+msgstr ""
+
+#: dat/bogusmon.txt:207
+msgctxt "hallucinatory monster name"
+msgid "earthquake beast"
+msgstr ""
+
+#: dat/bogusmon.txt:210
+msgctxt "hallucinatory monster name"
+msgid "Invid"
+msgstr ""
+
+#: dat/bogusmon.txt:213
+msgctxt "hallucinatory monster name"
+msgid "Terminator"
+msgstr ""
+
+#: dat/bogusmon.txt:216
+msgctxt "hallucinatory monster name"
+msgid "boomer"
+msgstr ""
+
+#: dat/bogusmon.txt:219
+msgctxt "hallucinatory monster name"
+msgid "Dalek"
+msgstr ""
+
+#: dat/bogusmon.txt:222
+msgctxt "hallucinatory monster name"
+msgid "microscopic space fleet"
+msgstr ""
+
+#: dat/bogusmon.txt:223
+msgctxt "hallucinatory monster name"
+msgid "Ravenous Bugblatter Beast of Traal"
+msgstr ""
+
+#: dat/bogusmon.txt:226
+msgctxt "hallucinatory monster name"
+msgid "leathery-winged avian"
+msgstr ""
+
+#: dat/bogusmon.txt:229
+msgctxt "hallucinatory monster name"
+msgid "teenage mutant ninja turtle"
+msgstr ""
+
+#: dat/bogusmon.txt:232
+msgctxt "hallucinatory monster name"
+msgid "samurai rabbit"
+msgstr ""
+
+#: dat/bogusmon.txt:235
+msgctxt "hallucinatory monster name"
+msgid "aardvark"
+msgstr ""
+
+#: dat/bogusmon.txt:238
+msgctxt "hallucinatory monster name"
+msgid "=Audrey II"
+msgstr ""
+
+#: dat/bogusmon.txt:241
+msgctxt "hallucinatory monster name"
+msgid "witch doctor"
+msgstr ""
+
+#: dat/bogusmon.txt:242
+msgctxt "hallucinatory monster name"
+msgid "one-eyed one-horned flying purple people eater"
+msgstr ""
+
+#: dat/bogusmon.txt:245
+msgctxt "hallucinatory monster name"
+msgid "+Barney the dinosaur"
+msgstr ""
+
+#: dat/bogusmon.txt:248
+msgctxt "hallucinatory monster name"
+msgid "+Morgoth"
+msgstr ""
+
+#: dat/bogusmon.txt:251
+msgctxt "hallucinatory monster name"
+msgid "Vorlon"
+msgstr ""
+
+#: dat/bogusmon.txt:254
+msgctxt "hallucinatory monster name"
+msgid "questing beast"
+msgstr ""
+
+#: dat/bogusmon.txt:257
+msgctxt "hallucinatory monster name"
+msgid "Predator"
+msgstr ""
+
+#: dat/bogusmon.txt:260
+msgctxt "hallucinatory monster name"
+msgid "dementor"
+msgstr ""
+
+#: dat/bogusmon.txt:263
+msgctxt "hallucinatory monster name"
+msgid "mother-in-law"
+msgstr ""
+
+#: dat/bogusmon.txt:266
+msgctxt "hallucinatory monster name"
+msgid "praying mantis"
+msgstr ""
+
+#: dat/bogusmon.txt:267
+msgctxt "hallucinatory monster name"
+msgid "beluga whale"
+msgstr ""
+
+#: dat/bogusmon.txt:268
+msgctxt "hallucinatory monster name"
+msgid "chicken"
+msgstr ""
+
+#: dat/bogusmon.txt:269
+msgctxt "hallucinatory monster name"
+msgid "coelacanth"
+msgstr ""
+
+#: dat/bogusmon.txt:270
+msgctxt "hallucinatory monster name"
+msgid "star-nosed mole"
+msgstr ""
+
+#: dat/bogusmon.txt:271
+msgctxt "hallucinatory monster name"
+msgid "lungfish"
+msgstr ""
+
+#: dat/bogusmon.txt:272
+msgctxt "hallucinatory monster name"
+msgid "slow loris"
+msgstr ""
+
+#: dat/bogusmon.txt:273
+msgctxt "hallucinatory monster name"
+msgid "sea cucumber"
+msgstr ""
+
+#: dat/bogusmon.txt:274
+msgctxt "hallucinatory monster name"
+msgid "tapeworm"
+msgstr ""
+
+#: dat/bogusmon.txt:275
+msgctxt "hallucinatory monster name"
+msgid "liger"
+msgstr ""
+
+#: dat/bogusmon.txt:276
+msgctxt "hallucinatory monster name"
+msgid "velociraptor"
+msgstr ""
+
+#: dat/bogusmon.txt:277
+msgctxt "hallucinatory monster name"
+msgid "corpulent porpoise"
+msgstr ""
+
+#: dat/bogusmon.txt:278
+msgctxt "hallucinatory monster name"
+msgid "quokka"
+msgstr ""
+
+#: dat/bogusmon.txt:279
+msgctxt "hallucinatory monster name"
+msgid "potoo"
+msgstr ""
+
+#: dat/bogusmon.txt:280
+msgctxt "hallucinatory monster name"
+msgid "lemming"
+msgstr ""
+
+#: dat/bogusmon.txt:281
+msgctxt "hallucinatory monster name"
+msgid "dhole"
+msgstr ""
+
+#: dat/bogusmon.txt:284
+msgctxt "hallucinatory monster name"
+msgid "wolpertinger"
+msgstr ""
+
+#: dat/bogusmon.txt:285
+msgctxt "hallucinatory monster name"
+msgid "elwedritsche"
+msgstr ""
+
+#: dat/bogusmon.txt:286
+msgctxt "hallucinatory monster name"
+msgid "skvader"
+msgstr ""
+
+#: dat/bogusmon.txt:287
+msgctxt "hallucinatory monster name"
+msgid "+Nessie"
+msgstr ""
+
+#: dat/bogusmon.txt:288
+msgctxt "hallucinatory monster name"
+msgid "tatzelwurm"
+msgstr ""
+
+#: dat/bogusmon.txt:289
+msgctxt "hallucinatory monster name"
+msgid "dahu"
+msgstr ""
+
+#: dat/bogusmon.txt:292
+msgctxt "hallucinatory monster name"
+msgid "dropbear"
+msgstr ""
+
+#: dat/bogusmon.txt:293
+msgctxt "hallucinatory monster name"
+msgid "wild haggis"
+msgstr ""
+
+#: dat/bogusmon.txt:294
+msgctxt "hallucinatory monster name"
+msgid "jackalope"
+msgstr ""
+
+#: dat/bogusmon.txt:295
+msgctxt "hallucinatory monster name"
+msgid "flying monkey"
+msgstr ""
+
+#: dat/bogusmon.txt:296
+msgctxt "hallucinatory monster name"
+msgid "flying pig"
+msgstr ""
+
+#: dat/bogusmon.txt:297
+msgctxt "hallucinatory monster name"
+msgid "hippocampus"
+msgstr ""
+
+#: dat/bogusmon.txt:298
+msgctxt "hallucinatory monster name"
+msgid "hippogriff"
+msgstr ""
+
+#: dat/bogusmon.txt:299
+msgctxt "hallucinatory monster name"
+msgid "kelpie"
+msgstr ""
+
+#: dat/bogusmon.txt:300
+msgctxt "hallucinatory monster name"
+msgid "catoblepas"
+msgstr ""
+
+#: dat/bogusmon.txt:301
+msgctxt "hallucinatory monster name"
+msgid "phoenix"
+msgstr ""
+
+#: dat/bogusmon.txt:302
+msgctxt "hallucinatory monster name"
+msgid "amphisbaena"
+msgstr ""
+
+#: dat/bogusmon.txt:305
+msgctxt "hallucinatory monster name"
+msgid "bouncing eye"
+msgstr ""
+
+#: dat/bogusmon.txt:306
+msgctxt "hallucinatory monster name"
+msgid "floating nose"
+msgstr ""
+
+#: dat/bogusmon.txt:307
+msgctxt "hallucinatory monster name"
+msgid "wandering eye"
+msgstr ""
+
+#: dat/bogusmon.txt:310
+msgctxt "hallucinatory monster name"
+msgid "buffer overflow"
+msgstr ""
+
+#: dat/bogusmon.txt:311
+msgctxt "hallucinatory monster name"
+msgid "dangling pointer"
+msgstr ""
+
+#: dat/bogusmon.txt:312
+msgctxt "hallucinatory monster name"
+msgid "walking disk drive"
+msgstr ""
+
+#: dat/bogusmon.txt:313
+msgctxt "hallucinatory monster name"
+msgid "floating point"
+msgstr ""
+
+#: dat/bogusmon.txt:314
+msgctxt "hallucinatory monster name"
+msgid "regex engine"
+msgstr ""
+
+#: dat/bogusmon.txt:315
+msgctxt "hallucinatory monster name"
+msgid "netsplit"
+msgstr ""
+
+#: dat/bogusmon.txt:316
+msgctxt "hallucinatory monster name"
+msgid "wiki"
+msgstr ""
+
+#: dat/bogusmon.txt:317
+msgctxt "hallucinatory monster name"
+msgid "peer"
+msgstr ""
+
+#: dat/bogusmon.txt:318
+msgctxt "hallucinatory monster name"
+msgid "COBOL"
+msgstr ""
+
+#: dat/bogusmon.txt:319
+msgctxt "hallucinatory monster name"
+msgid "wire shark"
+msgstr ""
+
+#: dat/bogusmon.txt:320
+msgctxt "hallucinatory monster name"
+msgid "stray tab"
+msgstr ""
+
+#: dat/bogusmon.txt:323
+msgctxt "hallucinatory monster name"
+msgid "bohrbug"
+msgstr ""
+
+#: dat/bogusmon.txt:324
+msgctxt "hallucinatory monster name"
+msgid "mandelbug"
+msgstr ""
+
+#: dat/bogusmon.txt:325
+msgctxt "hallucinatory monster name"
+msgid "schroedinbug"
+msgstr ""
+
+#: dat/bogusmon.txt:326
+msgctxt "hallucinatory monster name"
+msgid "heisenbug"
+msgstr ""
+
+#: dat/bogusmon.txt:329
+msgctxt "hallucinatory monster name"
+msgid "cacodemon"
+msgstr ""
+
+#: dat/bogusmon.txt:330
+msgctxt "hallucinatory monster name"
+msgid "scrag"
+msgstr ""
+
+#: dat/bogusmon.txt:333
+msgctxt "hallucinatory monster name"
+msgid "+Crow T. Robot"
+msgstr ""
+
+#: dat/bogusmon.txt:336
+msgctxt "hallucinatory monster name"
+msgid "chess pawn"
+msgstr ""
+
+#: dat/bogusmon.txt:337
+msgctxt "hallucinatory monster name"
+msgid "chocolate pudding"
+msgstr ""
+
+#: dat/bogusmon.txt:338
+msgctxt "hallucinatory monster name"
+msgid "ooblecks"
+msgstr ""
+
+#: dat/bogusmon.txt:339
+msgctxt "hallucinatory monster name"
+msgid "terracotta warrior"
+msgstr ""
+
+#: dat/bogusmon.txt:340
+msgctxt "hallucinatory monster name"
+msgid "hearse"
+msgstr ""
+
+#: dat/bogusmon.txt:341
+msgctxt "hallucinatory monster name"
+msgid "roomba"
+msgstr ""
+
+#: dat/bogusmon.txt:342
+msgctxt "hallucinatory monster name"
+msgid "miniature blimp"
+msgstr ""
+
+#: dat/bogusmon.txt:343
+msgctxt "hallucinatory monster name"
+msgid "dust speck"
+msgstr ""
+
+#: dat/bogusmon.txt:346
+msgctxt "hallucinatory monster name"
+msgid "gazebo"
+msgstr ""
+
+#: dat/bogusmon.txt:349
+msgctxt "hallucinatory monster name"
+msgid "gray goo"
+msgstr ""
+
+#: dat/bogusmon.txt:350
+msgctxt "hallucinatory monster name"
+msgid "magnetic monopole"
+msgstr ""
+
+#: dat/bogusmon.txt:351
+msgctxt "hallucinatory monster name"
+msgid "first category perpetual motion device"
+msgstr ""
+
+#: dat/bogusmon.txt:352
+msgctxt "hallucinatory monster name"
+msgid "big dumb object"
+msgstr ""
+
+#: dat/bogusmon.txt:355
+msgctxt "hallucinatory monster name"
+msgid "+Lord British"
+msgstr ""
+
+#: dat/bogusmon.txt:358
+msgctxt "hallucinatory monster name"
+msgid "particle man"
+msgstr ""
+
+#: dat/bogusmon.txt:361
+msgctxt "hallucinatory monster name"
+msgid "kitten prospecting robot"
+msgstr ""
+
+#: dat/bogusmon.txt:364
+msgctxt "hallucinatory monster name"
+msgid "guillemet"
+msgstr ""
+
+#: dat/bogusmon.txt:365
+msgctxt "hallucinatory monster name"
+msgid "solidus"
+msgstr ""
+
+#: dat/bogusmon.txt:366
+msgctxt "hallucinatory monster name"
+msgid "obelus"
+msgstr ""
+
+#: dat/bogusmon.txt:367
+msgctxt "hallucinatory monster name"
+msgid "dingbat"
+msgstr ""
+
+#: dat/bogusmon.txt:368
+msgctxt "hallucinatory monster name"
+msgid "bold face"
+msgstr ""
+
+#: dat/bogusmon.txt:369
+msgctxt "hallucinatory monster name"
+msgid "boustrophedon"
+msgstr ""
+
+#: dat/bogusmon.txt:370
+msgctxt "hallucinatory monster name"
+msgid "ligature"
+msgstr ""
+
+#: dat/bogusmon.txt:371
+msgctxt "hallucinatory monster name"
+msgid "rebus"
+msgstr ""
+
+#: dat/bogusmon.txt:372
+msgctxt "hallucinatory monster name"
+msgid "dinkus"
+msgstr ""
+
+#: dat/bogusmon.txt:375
+msgctxt "hallucinatory monster name"
+msgid "apostrophe golem"
+msgstr ""
+
+#: dat/bogusmon.txt:376
+msgctxt "hallucinatory monster name"
+msgid "voluptuous ampersand"
+msgstr ""
+
+#: dat/bogusmon.txt:379
+msgctxt "hallucinatory monster name"
+msgid "+Bob the angry flower"
+msgstr ""
+
+#: dat/bogusmon.txt:380
+msgctxt "hallucinatory monster name"
+msgid "+Strong Bad"
+msgstr ""
+
+#: dat/bogusmon.txt:381
+msgctxt "hallucinatory monster name"
+msgid "+Magical Trevor"
+msgstr ""
+
+#: dat/bogusmon.txt:384
+msgctxt "hallucinatory monster name"
+msgid "smakken"
+msgstr ""
+
+#: dat/bogusmon.txt:385
+msgctxt "hallucinatory monster name"
+msgid "mimmoth"
+msgstr ""
+
+#: dat/bogusmon.txt:388
+msgctxt "hallucinatory monster name"
+msgid "one-winged dewinged stab-bat"
+msgstr ""
+
+#: dat/bogusmon.txt:391
+msgctxt "hallucinatory monster name"
+msgid "Invisible Pink Unicorn"
+msgstr ""
+
+#: dat/bogusmon.txt:392
+msgctxt "hallucinatory monster name"
+msgid "Flying Spaghetti Monster"
+msgstr ""
+
+#: dat/bogusmon.txt:395
+msgctxt "hallucinatory monster name"
+msgid "three-headed monkey"
+msgstr ""
+
+#: dat/bogusmon.txt:396
+msgctxt "hallucinatory monster name"
+msgid "+El Pollo Diablo"
+msgstr ""
+
+#: dat/bogusmon.txt:399
+msgctxt "hallucinatory monster name"
+msgid "little green man"
+msgstr ""
+
+#: dat/bogusmon.txt:402
+msgctxt "hallucinatory monster name"
+msgid "weighted Companion Cube"
+msgstr ""
+
+#: dat/bogusmon.txt:405
+msgctxt "hallucinatory monster name"
+msgid "manbearpig"
+msgstr ""
+
+#: dat/bogusmon.txt:408
+msgctxt "hallucinatory monster name"
+msgid "bonsai-kitten"
+msgstr ""
+
+#: dat/bogusmon.txt:409
+msgctxt "hallucinatory monster name"
+msgid "tie-thulu"
+msgstr ""
+
+#: dat/bogusmon.txt:410
+msgctxt "hallucinatory monster name"
+msgid "+Domo-kun"
+msgstr ""
+
+#: dat/bogusmon.txt:411
+msgctxt "hallucinatory monster name"
+msgid "looooooooooooong cat"
+msgstr ""
+
+#: dat/bogusmon.txt:412
+msgctxt "hallucinatory monster name"
+msgid "nyan cat"
+msgstr ""
+
+#: dat/bogusmon.txt:415
+msgctxt "hallucinatory monster name"
+msgid "ceiling cat"
+msgstr ""
+
+#: dat/bogusmon.txt:416
+msgctxt "hallucinatory monster name"
+msgid "basement cat"
+msgstr ""
+
+#: dat/bogusmon.txt:417
+msgctxt "hallucinatory monster name"
+msgid "monorail cat"
+msgstr ""
+
+#: dat/bogusmon.txt:420
+msgctxt "hallucinatory monster name"
+msgid "tridude"
+msgstr ""
+
+#: dat/bogusmon.txt:423
+msgctxt "hallucinatory monster name"
+msgid "orcus cosmicus"
+msgstr ""
+
+#: dat/bogusmon.txt:426
+msgctxt "hallucinatory monster name"
+msgid "yeek"
+msgstr ""
+
+#: dat/bogusmon.txt:427
+msgctxt "hallucinatory monster name"
+msgid "quylthulg"
+msgstr ""
+
+#: dat/bogusmon.txt:428
+msgctxt "hallucinatory monster name"
+msgid "Greater Hell Beast"
+msgstr ""
+
+#: dat/bogusmon.txt:431
+msgctxt "hallucinatory monster name"
+msgid "+Vendor of Yizard"
+msgstr ""
+
+#: dat/bogusmon.txt:434
+msgctxt "hallucinatory monster name"
+msgid "+Sigmund"
+msgstr ""
+
+#: dat/bogusmon.txt:435
+msgctxt "hallucinatory monster name"
+msgid "lernaean hydra"
+msgstr ""
+
+#: dat/bogusmon.txt:436
+msgctxt "hallucinatory monster name"
+msgid "-Ijyb"
+msgstr ""
+
+#: dat/bogusmon.txt:437
+msgctxt "hallucinatory monster name"
+msgid "=Gloorx Vloq"
+msgstr ""
+
+#: dat/bogusmon.txt:438
+msgctxt "hallucinatory monster name"
+msgid "+Blork the orc"
+msgstr ""
+
+#: dat/bogusmon.txt:441
+msgctxt "hallucinatory monster name"
+msgid "unicorn pegasus kitten"
+msgstr ""
+
+#: dat/bogusmon.txt:444
+msgctxt "hallucinatory monster name"
+msgid "enderman"
+msgstr ""
+
+#: dat/bogusmon.txt:447
+msgctxt "hallucinatory monster name"
+msgid "wight supremacist"
+msgstr ""
+
+#: dat/bogusmon.txt:450
+msgctxt "hallucinatory monster name"
+msgid "zergling"
+msgstr ""
+
+#: dat/bogusmon.txt:453
+msgctxt "hallucinatory monster name"
+msgid "existential angst"
+msgstr ""
+
+#: dat/bogusmon.txt:454
+msgctxt "hallucinatory monster name"
+msgid "figment of your imagination"
+msgstr ""
+
+#: dat/bogusmon.txt:455
+msgctxt "hallucinatory monster name"
+msgid "flash of insight"
+msgstr ""
+
+#: dat/bogusmon.txt:458
+msgctxt "hallucinatory monster name"
+msgid "ghoti"
+msgstr ""
+
+#: dat/bogusmon.txt:461
+msgctxt "hallucinatory monster name"
+msgid "vermicious knid"
+msgstr ""
+
+#: dat/bogusmon.txt:464
+msgctxt "hallucinatory monster name"
+msgid "meeple"
+msgstr ""
+
+#: dat/bogusmon.txt:467
+msgctxt "hallucinatory monster name"
+msgid "womble"
+msgstr ""
+
+#: dat/bogusmon.txt:470
+msgctxt "hallucinatory monster name"
+msgid "fraggle"
+msgstr ""
+
+#: dat/bogusmon.txt:473
+msgctxt "hallucinatory monster name"
+msgid "stainless steel rat"
+msgstr ""
+
+#: dat/bogusmon.txt:476
+msgctxt "hallucinatory monster name"
+msgid "antagonistic undecagonstring"
+msgstr ""
+
+#: dat/bogusmon.txt:479
+msgctxt "hallucinatory monster name"
+msgid "mock role"
+msgstr ""
+
+#: dat/bogusmon.txt:482
+msgctxt "hallucinatory monster name"
+msgid "clown"
+msgstr ""
+
+#: dat/bogusmon.txt:483
+msgctxt "hallucinatory monster name"
+msgid "mime"
+msgstr ""
+
+#: dat/bogusmon.txt:484
+msgctxt "hallucinatory monster name"
+msgid "peddler"
+msgstr ""
+
+#: dat/bogusmon.txt:485
+msgctxt "hallucinatory monster name"
+msgid "haggler"
+msgstr ""
+
+#: dat/bogusmon.txt:488
+msgctxt "hallucinatory monster name"
+msgid "gloating eye"
+msgstr ""
+
+#: dat/bogusmon.txt:489
+msgctxt "hallucinatory monster name"
+msgid "flush golem"
+msgstr ""
+
+#: dat/bogusmon.txt:490
+msgctxt "hallucinatory monster name"
+msgid "martyr orc"
+msgstr ""
+
+#: dat/bogusmon.txt:491
+msgctxt "hallucinatory monster name"
+msgid "mortar orc"
+msgstr ""
+
+#: dat/bogusmon.txt:492
+msgctxt "hallucinatory monster name"
+msgid "acid blog"
+msgstr ""
+
+#: dat/bogusmon.txt:493
+msgctxt "hallucinatory monster name"
+msgid "acute blob"
+msgstr ""
+
+#: dat/bogusmon.txt:494
+msgctxt "hallucinatory monster name"
+msgid "aria elemental"
+msgstr ""
+
+#: dat/bogusmon.txt:495
+msgctxt "hallucinatory monster name"
+msgid "aliasing priest"
+msgstr ""
+
+#: dat/bogusmon.txt:496
+msgctxt "hallucinatory monster name"
+msgid "aligned parasite"
+msgstr ""
+
+#: dat/bogusmon.txt:497
+msgctxt "hallucinatory monster name"
+msgid "aligned parquet"
+msgstr ""
+
+#: dat/bogusmon.txt:498
+msgctxt "hallucinatory monster name"
+msgid "aligned proctor"
+msgstr ""
+
+#: dat/bogusmon.txt:499
+msgctxt "hallucinatory monster name"
+msgid "baby balky dragon"
+msgstr ""
+
+#: dat/bogusmon.txt:500
+msgctxt "hallucinatory monster name"
+msgid "baby blues dragon"
+msgstr ""
+
+#: dat/bogusmon.txt:501
+msgctxt "hallucinatory monster name"
+msgid "baby caricature"
+msgstr ""
+
+#: dat/bogusmon.txt:502
+msgctxt "hallucinatory monster name"
+msgid "baby crochet"
+msgstr ""
+
+#: dat/bogusmon.txt:503
+msgctxt "hallucinatory monster name"
+msgid "baby grainy dragon"
+msgstr ""
+
+#: dat/bogusmon.txt:504
+msgctxt "hallucinatory monster name"
+msgid "baby bong worm"
+msgstr ""
+
+#: dat/bogusmon.txt:505
+msgctxt "hallucinatory monster name"
+msgid "baby long word"
+msgstr ""
+
+#: dat/bogusmon.txt:506
+msgctxt "hallucinatory monster name"
+msgid "baby parable worm"
+msgstr ""
+
+#: dat/bogusmon.txt:507
+msgctxt "hallucinatory monster name"
+msgid "barfed devil"
+msgstr ""
+
+#: dat/bogusmon.txt:508
+msgctxt "hallucinatory monster name"
+msgid "beer wight"
+msgstr ""
+
+#: dat/bogusmon.txt:509
+msgctxt "hallucinatory monster name"
+msgid "boor wight"
+msgstr ""
+
+#: dat/bogusmon.txt:510
+msgctxt "hallucinatory monster name"
+msgid "brawny mold"
+msgstr ""
+
+#: dat/bogusmon.txt:511
+msgctxt "hallucinatory monster name"
+msgid "rave spider"
+msgstr ""
+
+#: dat/bogusmon.txt:512
+msgctxt "hallucinatory monster name"
+msgid "clue golem"
+msgstr ""
+
+#: dat/bogusmon.txt:513
+msgctxt "hallucinatory monster name"
+msgid "bust vortex"
+msgstr ""
+
+#: dat/bogusmon.txt:514
+msgctxt "hallucinatory monster name"
+msgid "errata elemental"
+msgstr ""
+
+#: dat/bogusmon.txt:515
+msgctxt "hallucinatory monster name"
+msgid "elastic eel"
+msgstr ""
+
+#: dat/bogusmon.txt:516
+msgctxt "hallucinatory monster name"
+msgid "electrocardiogram eel"
+msgstr ""
+
+#: dat/bogusmon.txt:517
+msgctxt "hallucinatory monster name"
+msgid "fir elemental"
+msgstr ""
+
+#: dat/bogusmon.txt:518
+msgctxt "hallucinatory monster name"
+msgid "tire elemental"
+msgstr ""
+
+#: dat/bogusmon.txt:519
+msgctxt "hallucinatory monster name"
+msgid "flamingo sphere"
+msgstr ""
+
+#: dat/bogusmon.txt:520
+msgctxt "hallucinatory monster name"
+msgid "fallacy golem"
+msgstr ""
+
+#: dat/bogusmon.txt:521
+msgctxt "hallucinatory monster name"
+msgid "frizzed centaur"
+msgstr ""
+
+#: dat/bogusmon.txt:522
+msgctxt "hallucinatory monster name"
+msgid "forest centerfold"
+msgstr ""
+
+#: dat/bogusmon.txt:523
+msgctxt "hallucinatory monster name"
+msgid "fierceness sphere"
+msgstr ""
+
+#: dat/bogusmon.txt:524
+msgctxt "hallucinatory monster name"
+msgid "frosted giant"
+msgstr ""
+
+#: dat/bogusmon.txt:525
+msgctxt "hallucinatory monster name"
+msgid "geriatric snake"
+msgstr ""
+
+#: dat/bogusmon.txt:526
+msgctxt "hallucinatory monster name"
+msgid "gnat ant"
+msgstr ""
+
+#: dat/bogusmon.txt:527
+msgctxt "hallucinatory monster name"
+msgid "giant bath"
+msgstr ""
+
+#: dat/bogusmon.txt:528
+msgctxt "hallucinatory monster name"
+msgid "grant beetle"
+msgstr ""
+
+#: dat/bogusmon.txt:529
+msgctxt "hallucinatory monster name"
+msgid "greater snake"
+msgstr ""
+
+#: dat/bogusmon.txt:530
+msgctxt "hallucinatory monster name"
+msgid "grind bug"
+msgstr ""
+
+#: dat/bogusmon.txt:531
+msgctxt "hallucinatory monster name"
+msgid "giant mango"
+msgstr ""
+
+#: dat/bogusmon.txt:532
+msgctxt "hallucinatory monster name"
+msgid "glossy golem"
+msgstr ""
+
+#: dat/bogusmon.txt:533
+msgctxt "hallucinatory monster name"
+msgid "gnome laureate"
+msgstr ""
+
+#: dat/bogusmon.txt:534
+msgctxt "hallucinatory monster name"
+msgid "gnome dummy"
+msgstr ""
+
+#: dat/bogusmon.txt:535
+msgctxt "hallucinatory monster name"
+msgid "gooier ooze"
+msgstr ""
+
+#: dat/bogusmon.txt:536
+msgctxt "hallucinatory monster name"
+msgid "green slide"
+msgstr ""
+
+#: dat/bogusmon.txt:537
+msgctxt "hallucinatory monster name"
+msgid "guardian nacho"
+msgstr ""
+
+#: dat/bogusmon.txt:538
+msgctxt "hallucinatory monster name"
+msgid "hell hound pun"
+msgstr ""
+
+#: dat/bogusmon.txt:539
+msgctxt "hallucinatory monster name"
+msgid "high purist"
+msgstr ""
+
+#: dat/bogusmon.txt:540
+msgctxt "hallucinatory monster name"
+msgid "hairnet devil"
+msgstr ""
+
+#: dat/bogusmon.txt:541
+msgctxt "hallucinatory monster name"
+msgid "ice trowel"
+msgstr ""
+
+#: dat/bogusmon.txt:542
+msgctxt "hallucinatory monster name"
+msgid "killer beet"
+msgstr ""
+
+#: dat/bogusmon.txt:543
+msgctxt "hallucinatory monster name"
+msgid "feather golem"
+msgstr ""
+
+#: dat/bogusmon.txt:544
+msgctxt "hallucinatory monster name"
+msgid "lounge worm"
+msgstr ""
+
+#: dat/bogusmon.txt:545
+msgctxt "hallucinatory monster name"
+msgid "mountain lymph"
+msgstr ""
+
+#: dat/bogusmon.txt:546
+msgctxt "hallucinatory monster name"
+msgid "pager golem"
+msgstr ""
+
+#: dat/bogusmon.txt:547
+msgctxt "hallucinatory monster name"
+msgid "pie fiend"
+msgstr ""
+
+#: dat/bogusmon.txt:548
+msgctxt "hallucinatory monster name"
+msgid "prophylactic worm"
+msgstr ""
+
+#: dat/bogusmon.txt:549
+msgctxt "hallucinatory monster name"
+msgid "sock mole"
+msgstr ""
+
+#: dat/bogusmon.txt:550
+msgctxt "hallucinatory monster name"
+msgid "rogue piercer"
+msgstr ""
+
+#: dat/bogusmon.txt:551
+msgctxt "hallucinatory monster name"
+msgid "seesawing sphere"
+msgstr ""
+
+#: dat/bogusmon.txt:552
+msgctxt "hallucinatory monster name"
+msgid "simile mimic"
+msgstr ""
+
+#: dat/bogusmon.txt:553
+msgctxt "hallucinatory monster name"
+msgid "moldier ant"
+msgstr ""
+
+#: dat/bogusmon.txt:554
+msgctxt "hallucinatory monster name"
+msgid "stain vortex"
+msgstr ""
+
+#: dat/bogusmon.txt:555
+msgctxt "hallucinatory monster name"
+msgid "scone giant"
+msgstr ""
+
+#: dat/bogusmon.txt:556
+msgctxt "hallucinatory monster name"
+msgid "umbrella hulk"
+msgstr ""
+
+#: dat/bogusmon.txt:557
+msgctxt "hallucinatory monster name"
+msgid "vampire mace"
+msgstr ""
+
+#: dat/bogusmon.txt:558
+msgctxt "hallucinatory monster name"
+msgid "verbal jabberwock"
+msgstr ""
+
+#: dat/bogusmon.txt:559
+msgctxt "hallucinatory monster name"
+msgid "water lemon"
+msgstr ""
+
+#: dat/bogusmon.txt:560
+msgctxt "hallucinatory monster name"
+msgid "water melon"
+msgstr ""
+
+#: dat/bogusmon.txt:561
+msgctxt "hallucinatory monster name"
+msgid "winged grizzly"
+msgstr ""
+
+#: dat/bogusmon.txt:562
+msgctxt "hallucinatory monster name"
+msgid "yellow wight"
+msgstr ""

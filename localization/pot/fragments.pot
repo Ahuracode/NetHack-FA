@@ -130,7 +130,7 @@ msgstr ""
 #. fragment: Sprintf()
 #. expression: <expr>()
 #. other-call: safe_qbuf()
-#: src/apply.c:277 src/cmd.c:1298 src/cmd.c:1303 src/do_name.c:303
+#: src/apply.c:277 src/cmd.c:1299 src/cmd.c:1304 src/do_name.c:303
 #: src/iactions.c:296 src/iactions.c:354 src/iactions.c:374 src/iactions.c:426
 #: src/iactions.c:454 src/iactions.c:694 src/lock.c:475 src/trap.c:5989
 msgid "this"
@@ -143,7 +143,7 @@ msgstr ""
 #. expression: <expr>()
 #. fragment: Snprintf()
 #. fragment: Sprintf()
-#: src/apply.c:277 src/cmd.c:1298 src/cmd.c:1303 src/do_name.c:749
+#: src/apply.c:277 src/cmd.c:1299 src/cmd.c:1304 src/do_name.c:749
 #: src/do_wear.c:15 src/eat.c:3113 src/invent.c:2120 src/invent.c:5457
 #: src/mkobj.c:789 src/pager.c:1663 src/shk.c:2271 src/shk.c:4059
 #: src/shk.c:4155 src/trap.c:5989 src/wield.c:431 src/wield.c:597
@@ -2246,7 +2246,7 @@ msgstr ""
 #. other-call: YouMessage()
 #. expression: <expr>()
 #: src/attrib.c:335 src/botl.c:471 src/eat.c:2004 src/end.c:930
-#: src/mkobj.c:1657 src/pline.c:420 src/stairs.c:232 src/wield.c:197
+#: src/mkobj.c:1657 src/pline.c:427 src/stairs.c:232 src/wield.c:197
 msgid "The "
 msgstr ""
 
@@ -2570,67 +2570,67 @@ msgid "  Lawful"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:174 src/windows.c:993
+#: src/botl.c:174 src/windows.c:994
 msgid " Stone"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:176 src/windows.c:995
+#: src/botl.c:176 src/windows.c:996
 msgid " Slime"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:178 src/windows.c:997
+#: src/botl.c:178 src/windows.c:998
 msgid " Strngl"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:181 src/windows.c:999
+#: src/botl.c:181 src/windows.c:1000
 msgid " FoodPois"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:183 src/windows.c:1001
+#: src/botl.c:183 src/windows.c:1002
 msgid " TermIll"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:190 src/windows.c:1003
+#: src/botl.c:190 src/windows.c:1004
 msgid " Blind"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:192 src/windows.c:1005
+#: src/botl.c:192 src/windows.c:1006
 msgid " Deaf"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:194 src/windows.c:1007
+#: src/botl.c:194 src/windows.c:1008
 msgid " Stun"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:196 src/windows.c:1009
+#: src/botl.c:196 src/windows.c:1010
 msgid " Conf"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:198 src/windows.c:1011
+#: src/botl.c:198 src/windows.c:1012
 msgid " Hallu"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:201 src/windows.c:1013
+#: src/botl.c:201 src/windows.c:1014
 msgid " Lev"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:203 src/windows.c:1015
+#: src/botl.c:203 src/windows.c:1016
 msgid " Fly"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:205 src/windows.c:1017
+#: src/botl.c:205 src/windows.c:1018
 msgid " Ride"
 msgstr ""
 
@@ -3482,103 +3482,103 @@ msgid "command line"
 msgstr ""
 
 #. other-call: nhl_pcall_handle()
-#: src/cmd.c:471
+#: src/cmd.c:472
 msgid "can_do_extcmd"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:536
+#: src/cmd.c:537
 #, c-format
 msgid "[m] Command accepts '%s' prefix"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:587
+#: src/cmd.c:588
 #, c-format
 msgid "Switch to %s commands that don't autocomplete"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:588
+#: src/cmd.c:589
 msgid "including"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:588
+#: src/cmd.c:589
 msgid "excluding"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/cmd.c:604
+#: src/cmd.c:605
 msgid "Switch back from search"
 msgstr ""
 
 #. other-call: strsubst()
-#: src/cmd.c:655
+#: src/cmd.c:656
 msgid " been genocided or become extinct"
 msgstr ""
 
 #. other-call: strsubst()
-#: src/cmd.c:656
+#: src/cmd.c:657
 msgid " been genocided"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/cmd.c:721
+#: src/cmd.c:722
 msgid "Extended command list search phrase"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/cmd.c:856
+#: src/cmd.c:857
 #, c-format
 msgid "Extended Command: %s"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:957
+#: src/cmd.c:958
 msgid "normal game"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:957
+#: src/cmd.c:958
 msgid "debug mode"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:995
+#: src/cmd.c:996
 #, c-format
 msgid "%s achievement revoked."
 msgstr ""
 
 #. fragment: pline()
-#: src/cmd.c:1002
+#: src/cmd.c:1003
 msgid "Mine's-end"
 msgstr ""
 
 #. fragment: pline()
-#: src/cmd.c:1006
+#: src/cmd.c:1007
 msgid "Soko-prize"
 msgstr ""
 
 #. fragment: You()
-#: src/cmd.c:1292
+#: src/cmd.c:1293
 msgid "are in"
 msgstr ""
 
 #. fragment: You()
-#: src/cmd.c:1293
+#: src/cmd.c:1294
 msgid "remember this as"
 msgstr ""
 
 #. fragment: You()
-#: src/cmd.c:1293
+#: src/cmd.c:1294
 msgid "remember that as"
 msgstr ""
 
 #. fragment: You()
 #. table: initializer()
 #. other-call: BSTRCMPI()
-#: src/cmd.c:1295 src/cmd.c:1300 src/nhlsel.c:1004 src/objnam.c:3846
+#: src/cmd.c:1296 src/cmd.c:1301 src/nhlsel.c:1004 src/objnam.c:3846
 #: src/sp_lev.c:6396
 msgid "room"
 msgstr ""
@@ -3587,75 +3587,75 @@ msgstr ""
 #. other-call: strsubst()
 #. table: initializer()
 #. fragment: Sprintf()
-#: src/cmd.c:1295 src/cmd.c:1300 src/getpos.c:154 src/nhlsel.c:994
+#: src/cmd.c:1296 src/cmd.c:1301 src/getpos.c:154 src/nhlsel.c:994
 #: src/options.c:4786
 msgid "area"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2254
+#: src/cmd.c:2255
 #, c-format
 msgid "BIND=%s:%s(%s)%s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2259
+#: src/cmd.c:2260
 #, c-format
 msgid "BIND=%s:%s%s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2275
+#: src/cmd.c:2276
 #, c-format
 msgid "BIND=%s:nothing%s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2319
+#: src/cmd.c:2320
 #, c-format
 msgid "Key '%s' is currently bound to \"%s\"."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2322
+#: src/cmd.c:2323
 #, c-format
 msgid "Key '%s' is not bound to anything."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2348
+#: src/cmd.c:2349
 #, c-format
 msgid "Bind '%s' to what command?"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2350
+#: src/cmd.c:2351
 msgid "Bind what command?"
 msgstr ""
 
 #. fragment: Strcat()
 #. expression: <expr>()
 #. fragment: Sprintf()
-#: src/cmd.c:2363 src/display.c:1910 src/dokick.c:801 src/hack.c:2297
+#: src/cmd.c:2364 src/display.c:1910 src/dokick.c:801 src/hack.c:2297
 msgid "nothing"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2373
+#: src/cmd.c:2374
 #, c-format
 msgid "Command %s requires a parameter:"
 msgstr ""
 
 #. fragment: Strcpy()
 #. other-call: locomotion()
-#: src/cmd.c:2574 src/monmove.c:42 src/muse.c:3136
+#: src/cmd.c:2575 src/monmove.c:42 src/muse.c:3136
 msgid "move"
 msgstr ""
 
 #. fragment: Strcpy()
 #. fragment: Sprintf()
 #. other-call: bind_key()
-#: src/cmd.c:2576 src/cmd.c:2585 src/cmd.c:2771
+#: src/cmd.c:2577 src/cmd.c:2586 src/cmd.c:2772
 msgid "rush"
 msgstr ""
 
@@ -3664,56 +3664,56 @@ msgstr ""
 #. other-call: bind_key()
 #. table: initializer()
 #. other-call: locomotion()
-#: src/cmd.c:2578 src/cmd.c:2585 src/cmd.c:2770 src/options.c:218
+#: src/cmd.c:2579 src/cmd.c:2586 src/cmd.c:2771 src/options.c:218
 #: src/uhitm.c:4687
 msgid "run"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/cmd.c:2582
+#: src/cmd.c:2583
 msgid "start of, or continuation of, a count"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2584
+#: src/cmd.c:2585
 #, c-format
 msgid "%s prefix"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/cmd.c:2587
+#: src/cmd.c:2588
 msgid "synonym for 'i'"
 msgstr ""
 
 #. other-call: strsubst()
-#: src/cmd.c:2609
+#: src/cmd.c:2610
 msgid "prefix:"
 msgstr ""
 
 #. other-call: strsubst()
-#: src/cmd.c:2611
+#: src/cmd.c:2612
 msgid ""
 "movement prefix: move without autopickup and without attacking\n"
 "non-movement prefix:"
 msgstr ""
 
 #. other-call: bind_mousebtn()
-#: src/cmd.c:2758
+#: src/cmd.c:2759
 msgid "therecmdmenu"
 msgstr ""
 
 #. other-call: bind_mousebtn()
-#: src/cmd.c:2759
+#: src/cmd.c:2760
 msgid "clicklook"
 msgstr ""
 
 #. other-call: bind_key()
-#: src/cmd.c:2762
+#: src/cmd.c:2763
 msgid "redraw"
 msgstr ""
 
 #. other-call: bind_key()
-#: src/cmd.c:2763
+#: src/cmd.c:2764
 msgid "help"
 msgstr ""
 
@@ -3721,7 +3721,7 @@ msgstr ""
 #. other-call: u_locomotion()
 #. other-call: you_can()
 #. other-call: locomotion()
-#: src/cmd.c:2764 src/do.c:1258 src/insight.c:1684 src/mon.c:3370
+#: src/cmd.c:2765 src/do.c:1258 src/insight.c:1684 src/mon.c:3370
 #: src/muse.c:1048 src/muse.c:1145 src/muse.c:2526 src/teleport.c:1066
 msgid "jump"
 msgstr ""
@@ -3729,19 +3729,19 @@ msgstr ""
 #. other-call: bind_key()
 #. table: initializer()
 #. expression: <expr>()
-#: src/cmd.c:2765 src/options.c:210 src/uhitm.c:5621
+#: src/cmd.c:2766 src/options.c:210 src/uhitm.c:5621
 msgid "kick"
 msgstr ""
 
 #. other-call: bind_key()
 #. table: initializer()
 #. expression: <expr>()
-#: src/cmd.c:2766 src/options.c:221 src/pickup.c:2045
+#: src/cmd.c:2767 src/options.c:221 src/pickup.c:2045
 msgid "loot"
 msgstr ""
 
 #. other-call: bind_key()
-#: src/cmd.c:2767
+#: src/cmd.c:2768
 msgid "annotate"
 msgstr ""
 
@@ -3749,246 +3749,246 @@ msgstr ""
 #. fragment: pline()
 #. fragment: Sprintf()
 #. expression: <expr>()
-#: src/cmd.c:2768 src/cmd.c:2777 src/do_name.c:168 src/options.c:4524
+#: src/cmd.c:2769 src/cmd.c:2778 src/do_name.c:168 src/options.c:4524
 #: src/role.c:1835
 msgid "name"
 msgstr ""
 
 #. other-call: bind_key()
 #. table: initializer()
-#: src/cmd.c:2769 src/options.c:208
+#: src/cmd.c:2770 src/options.c:208
 msgid "untrap"
 msgstr ""
 
 #. other-call: bind_key()
-#: src/cmd.c:2772
+#: src/cmd.c:2773
 msgid "fight"
 msgstr ""
 
 #. other-call: bind_key()
 #. table: initializer()
-#: src/cmd.c:2775 src/options.c:5685
+#: src/cmd.c:2776 src/options.c:5685
 msgid "overview"
 msgstr ""
 
 #. other-call: bind_key()
-#: src/cmd.c:2776
+#: src/cmd.c:2777
 msgid "twoweapon"
 msgstr ""
 
 #. other-call: bind_key()
-#: src/cmd.c:2780
+#: src/cmd.c:2781
 msgid "wait"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2906
+#: src/cmd.c:2907
 msgid "    Full Current Key Bindings List"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2911
+#: src/cmd.c:2912
 msgid "(also commands with no key assignment)"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2925
+#: src/cmd.c:2926
 msgid "interesting is seen."
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/cmd.c:2927
+#: src/cmd.c:2928
 msgid "Shift"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/cmd.c:2931
+#: src/cmd.c:2932
 msgid "Meta"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/cmd.c:2934
+#: src/cmd.c:2935
 msgid "+<direction> will run in specified direction until you encounter"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:2936
+#: src/cmd.c:2937
 msgid "an obstacle."
 msgstr ""
 
 #. fragment: Strcat()
-#: src/cmd.c:2962
+#: src/cmd.c:2963
 msgid " interrupt: break out of NetHack (SIGINT)"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:3215 src/spell.c:846
+#: src/cmd.c:3216 src/spell.c:846
 msgid "escape"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:3230
+#: src/cmd.c:3231
 msgid "<space>"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:3232
+#: src/cmd.c:3233
 msgid "<esc>"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:3234
+#: src/cmd.c:3235
 msgid "<enter>"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:3236
+#: src/cmd.c:3237
 msgid "<del>"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:3303
+#: src/cmd.c:3304
 #, c-format
 msgid "AUTOCOMPLETE=%s%s\n"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:3346
+#: src/cmd.c:3347
 msgid "hykulnjb><"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:3347
+#: src/cmd.c:3348
 msgid "hzkulnjb><"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:3699
+#: src/cmd.c:3700
 msgid "move-no-pickup or request-menu"
 msgstr ""
 
 #. fragment: pline()
-#: src/cmd.c:3720
+#: src/cmd.c:3721
 msgid " other than up or down"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4048
+#: src/cmd.c:4049
 #, c-format
 msgid "desired location, then type '%s' for left click, '%s' for right"
 msgstr ""
 
 #. other-call: help_dir()
-#: src/cmd.c:4104
+#: src/cmd.c:4105
 msgid "Invalid direction key!"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:4176
+#: src/cmd.c:4177
 msgid "EFGIVW"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:4191
+#: src/cmd.c:4192
 msgid "do that"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4203
+#: src/cmd.c:4204
 #, c-format
 msgid "You can't %s%s yourself."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4206
+#: src/cmd.c:4207
 #, c-format
 msgid "You can't %s %s."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4209
+#: src/cmd.c:4210
 msgid "upward"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4209
+#: src/cmd.c:4210
 msgid "downward"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4217
+#: src/cmd.c:4218
 #, c-format
 msgid "Invalid direction for '%s' prefix."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4238
+#: src/cmd.c:4239
 #, c-format
 msgid "cmdassist: %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4249
+#: src/cmd.c:4250
 #, c-format
 msgid "Are you trying to use ^%c%s?"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4251
+#: src/cmd.c:4252
 msgid " as specified in the Guidebook"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4258
+#: src/cmd.c:4259
 #, c-format
 msgid "and press the <%c> key."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4264
+#: src/cmd.c:4265
 #, c-format
 msgid "Valid direction keys%s%s%s are:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4266
+#: src/cmd.c:4267
 msgid " in your current form"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4281
+#: src/cmd.c:4282
 #, c-format
 msgid "       %4s  direct at yourself"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:4321 src/display.c:1908
+#: src/cmd.c:4322 src/display.c:1908
 msgid "invalid"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4447
+#: src/cmd.c:4448
 #, c-format
 msgid "Drink from the %s"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4452
+#: src/cmd.c:4453
 msgid "Dip something into the fountain"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4454
+#: src/cmd.c:4455
 msgid "Sit on the throne"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4456
+#: src/cmd.c:4457
 msgid "Sacrifice something on the altar"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4459
+#: src/cmd.c:4460
 #, c-format
 msgid "Go up the %s"
 msgstr ""
@@ -4001,7 +4001,7 @@ msgstr ""
 #. fragment: You()
 #. table: initializer()
 #. expression: <expr>()
-#: src/cmd.c:4460 src/cmd.c:4465 src/dig.c:1591 src/do.c:1199 src/do.c:1327
+#: src/cmd.c:4461 src/cmd.c:4466 src/dig.c:1591 src/do.c:1199 src/do.c:1327
 #: src/do.c:1764 src/do.c:1782 src/polyself.c:1609 src/sit.c:538
 #: src/sp_lev.c:6389 src/stairs.c:198
 msgid "ladder"
@@ -4014,280 +4014,280 @@ msgstr ""
 #. fragment: Your()
 #. fragment: pline()
 #. fragment: You()
-#: src/cmd.c:4460 src/cmd.c:4465 src/dig.c:1591 src/dig.c:1826 src/do.c:1198
+#: src/cmd.c:4461 src/cmd.c:4466 src/dig.c:1591 src/dig.c:1826 src/do.c:1198
 #: src/do.c:1327 src/do.c:1764 src/do.c:1782 src/dungeon.c:1779
 #: src/polyself.c:1609 src/sit.c:536 src/stairs.c:198
 msgid "stairs"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4464
+#: src/cmd.c:4465
 #, c-format
 msgid "Go down the %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4469
+#: src/cmd.c:4470
 #, c-format
 msgid "Dismount %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4477
+#: src/cmd.c:4478
 #, c-format
 msgid "Use %s special ability"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4486
+#: src/cmd.c:4487
 #, c-format
 msgid "Pick up %s"
 msgstr ""
 
 #. fragment: Sprintf()
 #. fragment: You()
-#: src/cmd.c:4486 src/o_init.c:993
+#: src/cmd.c:4487 src/o_init.c:993
 msgid "items"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4490
+#: src/cmd.c:4491
 #, c-format
 msgid "Loot %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4493
+#: src/cmd.c:4494
 #, c-format
 msgid "Tip %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4497 src/iactions.c:426
+#: src/cmd.c:4498 src/iactions.c:426
 #, c-format
 msgid "Eat %s"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4504
+#: src/cmd.c:4505
 msgid "Inventory"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4505
+#: src/cmd.c:4506
 msgid "Drop items"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4507
+#: src/cmd.c:4508
 msgid "Rest one turn"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4508
+#: src/cmd.c:4509
 msgid "Search around you"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4509
+#: src/cmd.c:4510
 msgid "Look at what is here"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4512
+#: src/cmd.c:4513
 msgid "Cast a spell"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4517 src/cmd.c:4572
+#: src/cmd.c:4518 src/cmd.c:4573
 msgid "Attempt to disarm trap"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4544
+#: src/cmd.c:4545
 msgid "Open the door"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4550
+#: src/cmd.c:4551
 #, c-format
 msgid "%sunlock the door"
 msgstr ""
 
 #. fragment: Sprintf()
 #. fragment: You_cant()
-#: src/cmd.c:4551 src/lock.c:409
+#: src/cmd.c:4552 src/lock.c:409
 msgid "lock or "
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4557
+#: src/cmd.c:4558
 msgid "Search the door for a trap"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4559
+#: src/cmd.c:4560
 msgid "Kick the door"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4561
+#: src/cmd.c:4562
 msgid "Close the door"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4566
+#: src/cmd.c:4567
 msgid "Search for secret doors"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4569
+#: src/cmd.c:4570
 msgid "Examine trap"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4573
+#: src/cmd.c:4574
 msgid "Move on the trap"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4577
+#: src/cmd.c:4578
 msgid "Push the boulder"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4587
+#: src/cmd.c:4588
 #, c-format
 msgid "Ride %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4590
+#: src/cmd.c:4591
 #, c-format
 msgid "Remove saddle from %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4595
+#: src/cmd.c:4596
 #, c-format
 msgid "Put saddle on %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4599
+#: src/cmd.c:4600
 #, c-format
 msgid "Talk to %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4602
+#: src/cmd.c:4603
 #, c-format
 msgid "Swap places with %s"
 msgstr ""
 
 #. fragment: Sprintf()
 #. expression: <expr>()
-#: src/cmd.c:4606 src/iactions.c:52 src/spell.c:2105
+#: src/cmd.c:4607 src/iactions.c:52 src/spell.c:2105
 msgid "Name"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4606
+#: src/cmd.c:4607
 msgid "Rename"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:4613
+#: src/cmd.c:4614
 #, c-format
 msgid "Attack %s"
 msgstr ""
 
 #. fragment: Sprintf()
 #. table: initializer()
-#: src/cmd.c:4613 src/pager.c:64
+#: src/cmd.c:4614 src/pager.c:64
 msgid "unseen creature"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4631
+#: src/cmd.c:4632
 msgid "Throw something"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4633
+#: src/cmd.c:4634
 msgid "Travel here"
 msgstr ""
 
 #. other-call: mcmd_addmenu()
-#: src/cmd.c:4651
+#: src/cmd.c:4652
 msgid "Look at map symbol"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:5073
+#: src/cmd.c:5074
 msgid "Count: "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:5075
+#: src/cmd.c:5076
 #, c-format
 msgid "Count: %ld"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/cmd.c:5084
+#: src/cmd.c:5085
 #, c-format
 msgid "Count: %ld "
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
-#: src/cmd.c:5433
+#: src/cmd.c:5434
 msgid "Right"
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
 #. fragment: Sprintf()
-#: src/cmd.c:5434 src/options.c:9156
+#: src/cmd.c:5435 src/options.c:9156
 msgid "Left"
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
-#: src/cmd.c:5436
+#: src/cmd.c:5437
 msgid "Hide"
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
-#: src/cmd.c:5437
+#: src/cmd.c:5438
 msgid "Spin a web"
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
-#: src/cmd.c:5439
+#: src/cmd.c:5440
 msgid "Yes"
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
-#: src/cmd.c:5443
+#: src/cmd.c:5444
 msgid "All"
 msgstr ""
 
 #. other-call: yn_func_menu_opt()
-#: src/cmd.c:5445
+#: src/cmd.c:5446
 msgid "Quit"
 msgstr ""
 
 #. expression: <expr>()
-#: src/cmd.c:5637
+#: src/cmd.c:5641
 msgid "\"Yes\" or \"No\": "
 msgstr ""
 
 #. fragment: Norep()
-#: src/cmd.c:5676
+#: src/cmd.c:5680
 msgid "#suspend"
 msgstr ""
 
 #. fragment: Norep()
-#: src/cmd.c:5693
+#: src/cmd.c:5697
 msgid "#shell"
 msgstr ""
 
@@ -6859,7 +6859,7 @@ msgstr ""
 #: src/getpos.c:694 src/insight.c:214 src/insight.c:3199 src/options.c:4103
 #: src/options.c:8620 src/options.c:9026 src/options.c:9056 src/pager.c:734
 #: src/pager.c:786 src/report.c:169 src/sp_lev.c:4000 src/timeout.c:2010
-#: src/windows.c:1198 src/wizcmds.c:821
+#: src/windows.c:1199 src/wizcmds.c:821
 msgid "unknown"
 msgstr ""
 
@@ -15144,7 +15144,7 @@ msgstr ""
 #. table: initializer()
 #. other-call: enl_msg()
 #. other-call: YouMessage()
-#: src/insight.c:44 src/insight.c:1186 src/pline.c:372
+#: src/insight.c:44 src/insight.c:1186 src/pline.c:379
 msgid "You "
 msgstr ""
 
@@ -15757,7 +15757,7 @@ msgstr ""
 
 #. other-call: enl_msg()
 #. other-call: YouMessage()
-#: src/insight.c:670 src/pline.c:431
+#: src/insight.c:670 src/pline.c:438
 msgid "There "
 msgstr ""
 
@@ -19811,7 +19811,7 @@ msgstr ""
 #. table: initializer()
 #. expression: <expr>()
 #. other-call: win_choices_find()
-#: src/mdlib.c:114 src/mdlib.c:678 src/windows.c:233 src/windows.c:243
+#: src/mdlib.c:114 src/mdlib.c:678 src/windows.c:234 src/windows.c:244
 msgid "tty"
 msgstr ""
 
@@ -30098,72 +30098,72 @@ msgid "tipping a container"
 msgstr ""
 
 #. other-call: YouMessage()
-#: src/pline.c:383
+#: src/pline.c:390
 msgid "Your "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:395
+#: src/pline.c:402
 msgid "You dream that you feel "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:397
+#: src/pline.c:404
 msgid "You feel "
 msgstr ""
 
 #. other-call: YouMessage()
-#: src/pline.c:409
+#: src/pline.c:416
 msgid "You can't "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:445
+#: src/pline.c:452
 msgid "You barely hear "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:447
+#: src/pline.c:454
 msgid "You dream that you hear "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:449
+#: src/pline.c:456
 msgid "You hear "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:462
+#: src/pline.c:469
 msgid "You dream that you see "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:464
+#: src/pline.c:471
 msgid "You sense "
 msgstr ""
 
 #. other-call: YouPrefix()
-#: src/pline.c:466
+#: src/pline.c:473
 msgid "You see "
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/pline.c:612
+#: src/pline.c:619
 msgid "Program in disorder!"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/pline.c:614
+#: src/pline.c:621
 msgid "  (Saving and reloading may fix this problem.)"
 msgstr ""
 
 #. other-call: submit_web_report()
-#: src/pline.c:628
+#: src/pline.c:635
 msgid "Impossible"
 msgstr ""
 
 #. fragment: pline()
-#: src/pline.c:670
+#: src/pline.c:677
 msgid "Fork to message handler failed."
 msgstr ""
 
@@ -44214,47 +44214,47 @@ msgid "flin"
 msgstr ""
 
 #. other-call: win_choices_find()
-#: src/windows.c:387
+#: src/windows.c:388
 msgid "-chainin"
 msgstr ""
 
 #. other-call: win_choices_find()
-#: src/windows.c:395
+#: src/windows.c:396
 msgid "-chainout"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/windows.c:1168
+#: src/windows.c:1169
 msgid "{game start cookie}"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/windows.c:1174
+#: src/windows.c:1175
 msgid "{current time cookie}"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/windows.c:1181
+#: src/windows.c:1182
 msgid "{game start date+time}"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/windows.c:1187
+#: src/windows.c:1188
 msgid "{current date+time}"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/windows.c:1200
+#: src/windows.c:1201
 msgid "{hero name}"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/windows.c:1206
+#: src/windows.c:1207
 msgid "{hero initial}"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/windows.c:1720
+#: src/windows.c:1721
 msgid "All classes of objects"
 msgstr ""
 

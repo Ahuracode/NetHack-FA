@@ -1,0 +1,990 @@
+{
+ "meta": {
+  "language": "fa",
+  "description": "NetHack-FA core terminology. Translators must use these renderings; change them only by editing tools/l10n/make_glossary.py and regenerating.",
+  "orthography": "Persian YEH U+06CC and KAF U+06A9; ZWNJ U+200C inside compounds; no Arabic YEH/KAF.",
+  "terms": 181
+ },
+ "terms": [
+  {
+   "en": "Archeologist",
+   "fa": "باستان‌شناس",
+   "category": "role"
+  },
+  {
+   "en": "Barbarian",
+   "fa": "بربر",
+   "category": "role"
+  },
+  {
+   "en": "Caveman",
+   "fa": "مرد غارنشین",
+   "category": "role",
+   "note": "female form: Cavewoman"
+  },
+  {
+   "en": "Cavewoman",
+   "fa": "زن غارنشین",
+   "category": "role"
+  },
+  {
+   "en": "Healer",
+   "fa": "شفاگر",
+   "category": "role"
+  },
+  {
+   "en": "Knight",
+   "fa": "شوالیه",
+   "category": "role"
+  },
+  {
+   "en": "Monk",
+   "fa": "راهب",
+   "category": "role"
+  },
+  {
+   "en": "Priest",
+   "fa": "روحانی",
+   "category": "role",
+   "note": "gender-neutral in Persian; same for Priestess"
+  },
+  {
+   "en": "Priestess",
+   "fa": "روحانی",
+   "category": "role",
+   "note": "زن روحانی only where gender must be explicit"
+  },
+  {
+   "en": "Rogue",
+   "fa": "دزد",
+   "category": "role",
+   "note": "the role, not the adjective"
+  },
+  {
+   "en": "Ranger",
+   "fa": "تکاور",
+   "category": "role"
+  },
+  {
+   "en": "Samurai",
+   "fa": "سامورایی",
+   "category": "role"
+  },
+  {
+   "en": "Tourist",
+   "fa": "گردشگر",
+   "category": "role"
+  },
+  {
+   "en": "Valkyrie",
+   "fa": "والکیری",
+   "category": "role"
+  },
+  {
+   "en": "Wizard",
+   "fa": "جادوگر",
+   "category": "role",
+   "note": "also the Wizard of Yendor: «جادوگر یندور»"
+  },
+  {
+   "en": "human",
+   "fa": "انسان",
+   "category": "race",
+   "note": "adjective form: انسان"
+  },
+  {
+   "en": "elf",
+   "fa": "اِلف",
+   "category": "race",
+   "note": "Tolkien-tradition Persian; plural اِلف‌ها"
+  },
+  {
+   "en": "dwarf",
+   "fa": "کوتوله",
+   "category": "race",
+   "note": "plural کوتوله‌ها"
+  },
+  {
+   "en": "gnome",
+   "fa": "گنوم",
+   "category": "race",
+   "note": "plural گنوم‌ها"
+  },
+  {
+   "en": "orc",
+   "fa": "اورک",
+   "category": "race",
+   "note": "plural اورک‌ها"
+  },
+  {
+   "en": "elven",
+   "fa": "اِلفی",
+   "category": "race",
+   "note": "adjective"
+  },
+  {
+   "en": "dwarvish",
+   "fa": "کوتوله‌ای",
+   "category": "race",
+   "note": "adjective"
+  },
+  {
+   "en": "gnomish",
+   "fa": "گنومی",
+   "category": "race",
+   "note": "adjective"
+  },
+  {
+   "en": "orcish",
+   "fa": "اورکی",
+   "category": "race",
+   "note": "adjective"
+  },
+  {
+   "en": "male",
+   "fa": "مرد",
+   "category": "gender",
+   "note": "for animals/monsters: نر"
+  },
+  {
+   "en": "female",
+   "fa": "زن",
+   "category": "gender",
+   "note": "for animals/monsters: ماده"
+  },
+  {
+   "en": "neuter",
+   "fa": "خنثی",
+   "category": "gender"
+  },
+  {
+   "en": "lawful",
+   "fa": "قانون‌مدار",
+   "category": "alignment"
+  },
+  {
+   "en": "neutral",
+   "fa": "بی‌طرف",
+   "category": "alignment"
+  },
+  {
+   "en": "chaotic",
+   "fa": "آشوب‌گرا",
+   "category": "alignment"
+  },
+  {
+   "en": "unaligned",
+   "fa": "بی‌گرایش",
+   "category": "alignment"
+  },
+  {
+   "en": "alignment",
+   "fa": "گرایش",
+   "category": "alignment"
+  },
+  {
+   "en": "Strength",
+   "fa": "قدرت",
+   "category": "attribute",
+   "note": "status abbreviation St: → قدرت:"
+  },
+  {
+   "en": "Dexterity",
+   "fa": "چابکی",
+   "category": "attribute"
+  },
+  {
+   "en": "Constitution",
+   "fa": "بنیه",
+   "category": "attribute"
+  },
+  {
+   "en": "Intelligence",
+   "fa": "هوش",
+   "category": "attribute"
+  },
+  {
+   "en": "Wisdom",
+   "fa": "خرد",
+   "category": "attribute"
+  },
+  {
+   "en": "Charisma",
+   "fa": "جذابیت",
+   "category": "attribute"
+  },
+  {
+   "en": "hit points",
+   "fa": "جان",
+   "category": "status",
+   "note": "HP"
+  },
+  {
+   "en": "power",
+   "fa": "توان",
+   "category": "status",
+   "note": "Pw (spell energy)"
+  },
+  {
+   "en": "energy",
+   "fa": "انرژی",
+   "category": "status"
+  },
+  {
+   "en": "armor class",
+   "fa": "ردهٔ زره",
+   "category": "status",
+   "note": "AC"
+  },
+  {
+   "en": "experience level",
+   "fa": "سطح تجربه",
+   "category": "status",
+   "note": "Xp"
+  },
+  {
+   "en": "experience points",
+   "fa": "امتیاز تجربه",
+   "category": "status",
+   "note": "Exp"
+  },
+  {
+   "en": "dungeon level",
+   "fa": "طبقه",
+   "category": "status",
+   "note": "Dlvl"
+  },
+  {
+   "en": "turn",
+   "fa": "نوبت",
+   "category": "status",
+   "note": "T:"
+  },
+  {
+   "en": "score",
+   "fa": "امتیاز",
+   "category": "status"
+  },
+  {
+   "en": "gold",
+   "fa": "طلا",
+   "category": "status",
+   "note": "$"
+  },
+  {
+   "en": "Hungry",
+   "fa": "گرسنه",
+   "category": "status"
+  },
+  {
+   "en": "Weak",
+   "fa": "ضعیف",
+   "category": "status",
+   "note": "from hunger"
+  },
+  {
+   "en": "Fainting",
+   "fa": "در حال غش",
+   "category": "status"
+  },
+  {
+   "en": "Satiated",
+   "fa": "سیر",
+   "category": "status"
+  },
+  {
+   "en": "Burdened",
+   "fa": "سنگین‌بار",
+   "category": "status",
+   "note": "encumbrance 1"
+  },
+  {
+   "en": "Stressed",
+   "fa": "تحت فشار",
+   "category": "status",
+   "note": "encumbrance 2"
+  },
+  {
+   "en": "Strained",
+   "fa": "در تقلا",
+   "category": "status",
+   "note": "encumbrance 3"
+  },
+  {
+   "en": "Overtaxed",
+   "fa": "از پا افتاده",
+   "category": "status",
+   "note": "encumbrance 4"
+  },
+  {
+   "en": "Overloaded",
+   "fa": "بیش از حد بار",
+   "category": "status",
+   "note": "encumbrance 5"
+  },
+  {
+   "en": "Confused",
+   "fa": "گیج",
+   "category": "status",
+   "note": "Conf"
+  },
+  {
+   "en": "Stunned",
+   "fa": "منگ",
+   "category": "status",
+   "note": "Stun"
+  },
+  {
+   "en": "Blind",
+   "fa": "کور",
+   "category": "status"
+  },
+  {
+   "en": "Deaf",
+   "fa": "ناشنوا",
+   "category": "status"
+  },
+  {
+   "en": "Hallucinating",
+   "fa": "دچار توهم",
+   "category": "status",
+   "note": "Hallu"
+  },
+  {
+   "en": "Food Poisoning",
+   "fa": "مسمومیت غذایی",
+   "category": "status",
+   "note": "FoodPois"
+  },
+  {
+   "en": "Ill",
+   "fa": "بیمار",
+   "category": "status",
+   "note": "TermIll"
+  },
+  {
+   "en": "Slimed",
+   "fa": "لجنی",
+   "category": "status",
+   "note": "turning into green slime"
+  },
+  {
+   "en": "Stoned",
+   "fa": "در حال سنگ شدن",
+   "category": "status",
+   "note": "petrification in progress"
+  },
+  {
+   "en": "Strangled",
+   "fa": "در حال خفگی",
+   "category": "status",
+   "note": "Strngl"
+  },
+  {
+   "en": "Levitation",
+   "fa": "معلق‌ماندن",
+   "category": "status",
+   "note": "Lev"
+  },
+  {
+   "en": "Flying",
+   "fa": "پرواز",
+   "category": "status",
+   "note": "Fly"
+  },
+  {
+   "en": "Riding",
+   "fa": "سواری",
+   "category": "status",
+   "note": "Ride"
+  },
+  {
+   "en": "Weapons",
+   "fa": "سلاح‌ها",
+   "category": "object class"
+  },
+  {
+   "en": "Armor",
+   "fa": "زره‌ها",
+   "category": "object class",
+   "note": "singular: زره"
+  },
+  {
+   "en": "Rings",
+   "fa": "انگشترها",
+   "category": "object class"
+  },
+  {
+   "en": "Amulets",
+   "fa": "گردن‌آویزها",
+   "category": "object class"
+  },
+  {
+   "en": "Tools",
+   "fa": "ابزارها",
+   "category": "object class"
+  },
+  {
+   "en": "Comestibles",
+   "fa": "خوراکی‌ها",
+   "category": "object class"
+  },
+  {
+   "en": "Potions",
+   "fa": "معجون‌ها",
+   "category": "object class"
+  },
+  {
+   "en": "Scrolls",
+   "fa": "طومارها",
+   "category": "object class"
+  },
+  {
+   "en": "Spellbooks",
+   "fa": "کتاب‌های افسون",
+   "category": "object class"
+  },
+  {
+   "en": "Wands",
+   "fa": "چوبدستی‌ها",
+   "category": "object class",
+   "note": "magic wand = چوبدستی جادویی"
+  },
+  {
+   "en": "Coins",
+   "fa": "سکه‌ها",
+   "category": "object class"
+  },
+  {
+   "en": "Gems/Stones",
+   "fa": "گوهرها/سنگ‌ها",
+   "category": "object class"
+  },
+  {
+   "en": "Boulders/Statues",
+   "fa": "تخته‌سنگ‌ها/تندیس‌ها",
+   "category": "object class"
+  },
+  {
+   "en": "Iron balls",
+   "fa": "گوی‌های آهنی",
+   "category": "object class"
+  },
+  {
+   "en": "Chains",
+   "fa": "زنجیرها",
+   "category": "object class"
+  },
+  {
+   "en": "Venoms",
+   "fa": "زهرها",
+   "category": "object class"
+  },
+  {
+   "en": "blessed",
+   "fa": "متبرک",
+   "category": "object state"
+  },
+  {
+   "en": "uncursed",
+   "fa": "بی‌نفرین",
+   "category": "object state"
+  },
+  {
+   "en": "cursed",
+   "fa": "نفرین‌شده",
+   "category": "object state"
+  },
+  {
+   "en": "identified",
+   "fa": "شناسایی‌شده",
+   "category": "object state"
+  },
+  {
+   "en": "unidentified",
+   "fa": "ناشناخته",
+   "category": "object state"
+  },
+  {
+   "en": "rusty",
+   "fa": "زنگ‌زده",
+   "category": "object state",
+   "note": "erosion"
+  },
+  {
+   "en": "corroded",
+   "fa": "خورده‌شده",
+   "category": "object state",
+   "note": "erosion"
+  },
+  {
+   "en": "burnt",
+   "fa": "سوخته",
+   "category": "object state",
+   "note": "erosion"
+  },
+  {
+   "en": "rotted",
+   "fa": "پوسیده",
+   "category": "object state",
+   "note": "erosion"
+  },
+  {
+   "en": "fixed",
+   "fa": "ضدزنگ",
+   "category": "object state",
+   "note": "erodeproof (rustproof etc.)"
+  },
+  {
+   "en": "dungeon",
+   "fa": "سیاه‌چال",
+   "category": "world",
+   "note": "the Dungeons of Doom = سیاه‌چال‌های نابودی"
+  },
+  {
+   "en": "level",
+   "fa": "طبقه",
+   "category": "world",
+   "note": "dungeon level; character level = سطح"
+  },
+  {
+   "en": "Amulet of Yendor",
+   "fa": "گردن‌آویز یندور",
+   "category": "world",
+   "note": "proper name, keep «یندور»"
+  },
+  {
+   "en": "Gnomish Mines",
+   "fa": "معدن‌های گنوم‌ها",
+   "category": "world",
+   "note": "display only; never change dungeon.lua keys"
+  },
+  {
+   "en": "Minetown",
+   "fa": "شهرک معدن",
+   "category": "world"
+  },
+  {
+   "en": "Sokoban",
+   "fa": "سوکوبان",
+   "category": "world"
+  },
+  {
+   "en": "Oracle",
+   "fa": "پیشگو",
+   "category": "world",
+   "note": "the Oracle of Delphi = پیشگوی دلفی"
+  },
+  {
+   "en": "Quest",
+   "fa": "مأموریت",
+   "category": "world",
+   "note": "the role quest; display only (dungeon key stays English)"
+  },
+  {
+   "en": "Fort Ludios",
+   "fa": "دژ لودیوس",
+   "category": "world"
+  },
+  {
+   "en": "Gehennom",
+   "fa": "گهنوم",
+   "category": "world",
+   "note": "proper name, transliterated"
+  },
+  {
+   "en": "Astral Plane",
+   "fa": "سطح اختری",
+   "category": "world"
+  },
+  {
+   "en": "Elemental Planes",
+   "fa": "سطوح عنصری",
+   "category": "world"
+  },
+  {
+   "en": "altar",
+   "fa": "محراب",
+   "category": "feature"
+  },
+  {
+   "en": "temple",
+   "fa": "معبد",
+   "category": "feature"
+  },
+  {
+   "en": "shop",
+   "fa": "مغازه",
+   "category": "feature"
+  },
+  {
+   "en": "shopkeeper",
+   "fa": "مغازه‌دار",
+   "category": "monster"
+  },
+  {
+   "en": "fountain",
+   "fa": "چشمه",
+   "category": "feature"
+  },
+  {
+   "en": "sink",
+   "fa": "سینک",
+   "category": "feature",
+   "note": "kitchen sink"
+  },
+  {
+   "en": "throne",
+   "fa": "تخت پادشاهی",
+   "category": "feature"
+  },
+  {
+   "en": "grave",
+   "fa": "گور",
+   "category": "feature"
+  },
+  {
+   "en": "trap",
+   "fa": "تله",
+   "category": "feature"
+  },
+  {
+   "en": "door",
+   "fa": "در",
+   "category": "feature"
+  },
+  {
+   "en": "staircase",
+   "fa": "پلکان",
+   "category": "feature",
+   "note": "up/down stairs: پله‌های بالا/پایین"
+  },
+  {
+   "en": "ladder",
+   "fa": "نردبان",
+   "category": "feature"
+  },
+  {
+   "en": "boulder",
+   "fa": "تخته‌سنگ",
+   "category": "object"
+  },
+  {
+   "en": "corpse",
+   "fa": "جسد",
+   "category": "object"
+  },
+  {
+   "en": "pet",
+   "fa": "حیوان همراه",
+   "category": "monster"
+  },
+  {
+   "en": "god",
+   "fa": "خدا",
+   "category": "religion"
+  },
+  {
+   "en": "goddess",
+   "fa": "الهه",
+   "category": "religion"
+  },
+  {
+   "en": "prayer",
+   "fa": "دعا",
+   "category": "religion"
+  },
+  {
+   "en": "luck",
+   "fa": "بخت",
+   "category": "mechanic"
+  },
+  {
+   "en": "spell",
+   "fa": "افسون",
+   "category": "magic",
+   "note": "to cast a spell = افسون خواندن"
+  },
+  {
+   "en": "Elbereth",
+   "fa": "Elbereth",
+   "category": "magic",
+   "note": "engraving keyword: must stay Latin, the game matches it literally"
+  },
+  {
+   "en": "apply",
+   "fa": "به‌کار بردن",
+   "category": "command"
+  },
+  {
+   "en": "eat",
+   "fa": "خوردن",
+   "category": "command"
+  },
+  {
+   "en": "drink",
+   "fa": "نوشیدن",
+   "category": "command",
+   "note": "quaff"
+  },
+  {
+   "en": "read",
+   "fa": "خواندن",
+   "category": "command"
+  },
+  {
+   "en": "zap",
+   "fa": "به‌کار انداختن چوبدستی",
+   "category": "command"
+  },
+  {
+   "en": "wield",
+   "fa": "به دست گرفتن",
+   "category": "command"
+  },
+  {
+   "en": "wear",
+   "fa": "پوشیدن",
+   "category": "command"
+  },
+  {
+   "en": "take off",
+   "fa": "درآوردن",
+   "category": "command"
+  },
+  {
+   "en": "put on",
+   "fa": "به تن کردن",
+   "category": "command",
+   "note": "rings/amulets/accessories: انداختن"
+  },
+  {
+   "en": "remove",
+   "fa": "برداشتن",
+   "category": "command",
+   "note": "accessories"
+  },
+  {
+   "en": "drop",
+   "fa": "انداختن",
+   "category": "command"
+  },
+  {
+   "en": "pick up",
+   "fa": "برداشتن",
+   "category": "command"
+  },
+  {
+   "en": "throw",
+   "fa": "پرتاب کردن",
+   "category": "command"
+  },
+  {
+   "en": "fire",
+   "fa": "شلیک کردن",
+   "category": "command"
+  },
+  {
+   "en": "search",
+   "fa": "جست‌وجو",
+   "category": "command"
+  },
+  {
+   "en": "kick",
+   "fa": "لگد زدن",
+   "category": "command"
+  },
+  {
+   "en": "pray",
+   "fa": "دعا کردن",
+   "category": "command"
+  },
+  {
+   "en": "offer",
+   "fa": "قربانی کردن",
+   "category": "command",
+   "note": "#offer at an altar"
+  },
+  {
+   "en": "engrave",
+   "fa": "حک کردن",
+   "category": "command"
+  },
+  {
+   "en": "loot",
+   "fa": "غارت کردن",
+   "category": "command"
+  },
+  {
+   "en": "open",
+   "fa": "باز کردن",
+   "category": "command"
+  },
+  {
+   "en": "close",
+   "fa": "بستن",
+   "category": "command"
+  },
+  {
+   "en": "chat",
+   "fa": "گفت‌وگو",
+   "category": "command"
+  },
+  {
+   "en": "ride",
+   "fa": "سوار شدن",
+   "category": "command"
+  },
+  {
+   "en": "jump",
+   "fa": "پریدن",
+   "category": "command"
+  },
+  {
+   "en": "cast",
+   "fa": "افسون خواندن",
+   "category": "command"
+  },
+  {
+   "en": "inventory",
+   "fa": "کوله‌بار",
+   "category": "ui",
+   "note": "the player's carried items"
+  },
+  {
+   "en": "pack",
+   "fa": "کوله‌پشتی",
+   "category": "ui",
+   "note": "\"from your pack\""
+  },
+  {
+   "en": "Yes",
+   "fa": "بله",
+   "category": "ui"
+  },
+  {
+   "en": "No",
+   "fa": "نه",
+   "category": "ui"
+  },
+  {
+   "en": "Quit",
+   "fa": "خروج",
+   "category": "ui"
+  },
+  {
+   "en": "Save",
+   "fa": "ذخیره",
+   "category": "ui"
+  },
+  {
+   "en": "Options",
+   "fa": "گزینه‌ها",
+   "category": "ui"
+  },
+  {
+   "en": "Help",
+   "fa": "راهنما",
+   "category": "ui"
+  },
+  {
+   "en": "Cancel",
+   "fa": "لغو",
+   "category": "ui"
+  },
+  {
+   "en": "OK",
+   "fa": "تأیید",
+   "category": "ui"
+  },
+  {
+   "en": "--More--",
+   "fa": "--ادامه--",
+   "category": "ui",
+   "note": "tty/Windows message continuation marker"
+  },
+  {
+   "en": "Select all",
+   "fa": "انتخاب همه",
+   "category": "ui"
+  },
+  {
+   "en": "menu",
+   "fa": "فهرست",
+   "category": "ui"
+  },
+  {
+   "en": "message",
+   "fa": "پیام",
+   "category": "ui"
+  },
+  {
+   "en": "Messages",
+   "fa": "پیام‌ها",
+   "category": "ui",
+   "note": "window title"
+  },
+  {
+   "en": "Status",
+   "fa": "وضعیت",
+   "category": "ui",
+   "note": "window title"
+  },
+  {
+   "en": "Map",
+   "fa": "نقشه",
+   "category": "ui",
+   "note": "window title"
+  },
+  {
+   "en": "Text",
+   "fa": "متن",
+   "category": "ui",
+   "note": "window title"
+  },
+  {
+   "en": "You die...",
+   "fa": "مُردی...",
+   "category": "ui",
+   "note": "death message"
+  },
+  {
+   "en": "Who are you?",
+   "fa": "تو کیستی؟",
+   "category": "ui",
+   "note": "name prompt"
+  },
+  {
+   "en": "Shall I pick character's race, role, gender and alignment for you?",
+   "fa": "نژاد، حرفه، جنسیت و گرایش شخصیتت را من انتخاب کنم؟",
+   "category": "ui",
+   "note": "character selection"
+  },
+  {
+   "en": "role",
+   "fa": "حرفه",
+   "category": "ui",
+   "note": "character class"
+  },
+  {
+   "en": "race",
+   "fa": "نژاد",
+   "category": "ui"
+  },
+  {
+   "en": "gender",
+   "fa": "جنسیت",
+   "category": "ui"
+  },
+  {
+   "en": "character",
+   "fa": "شخصیت",
+   "category": "ui"
+  },
+  {
+   "en": "tutorial",
+   "fa": "آموزش",
+   "category": "ui"
+  }
+ ]
+}

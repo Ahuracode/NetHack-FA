@@ -16436,7 +16436,6 @@ msgid "You arrive on the Astral Plane!"
 msgstr ""
 
 #: dat/astral.lua:11
-#, c-format
 msgid "Here the High Temple of %d is located."
 msgstr ""
 
