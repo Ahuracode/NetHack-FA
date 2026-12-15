@@ -1407,6 +1407,13 @@ nhfa_rank(const char *en)
         return en;
     if ((t = nhl10n_pgettext_opt("rank title", en)) != 0)
         return t;
+    if ((t = nhl10n_pgettext_opt((char *) 0, en)) == 0 && strlen(en) < 60) {
+        char ub[64]; /* goddesses are "_Name" in role.c */
+
+        Sprintf(ub, "_%s", en);
+        if ((t = nhl10n_gettext(ub)) != ub)
+            return t;
+    }
     return nhl10n_gettext(en);
 }
 
@@ -1416,6 +1423,30 @@ nhfa_self(int pronoun)
 {
     (void) pronoun; /* Persian has no gender here */
     return NHL_P("monster phrase", "itself");
+}
+
+/* status line words (hunger, encumbrance, conditions) */
+const char *
+nhfa_status(const char *en)
+{
+    const char *t;
+
+    if (!en || !*en || !nhfa_on())
+        return en;
+    t = nhl10n_pgettext_opt("status", en);
+    return t ? t : en;
+}
+
+/* status field format (" St:%s"), used only if argument-compatible */
+const char *
+nhfa_status_fmt(const char *fmt)
+{
+    const char *t;
+
+    if (!fmt || !nhfa_on())
+        return fmt;
+    t = nhl10n_pgettext_opt("status field", fmt);
+    return (t && nhl10n_formats_compatible(fmt, t)) ? t : fmt;
 }
 
 /* spell name for menus and messages */

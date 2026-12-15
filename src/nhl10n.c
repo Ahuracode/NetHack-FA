@@ -501,7 +501,8 @@ nhl10n_pgettext(const char *ctx, const char *msgid)
 const char *
 nhl10n_pgettext_opt(const char *ctx, const char *msgid)
 {
-    const char *t = nhl10n_pgettext(ctx, msgid);
+    const char *t = ctx ? nhl10n_pgettext(ctx, msgid)
+                        : nhl10n_gettext(msgid);
 
     return (t == msgid) ? (const char *) 0 : t;
 }

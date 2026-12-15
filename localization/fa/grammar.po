@@ -15,6 +15,37 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-NetHack-Component: grammar\n"
 
+#: src/botl.c:466
+msgctxt "status"
+msgid "Tutorial"
+msgstr "آموزش"
+
+#: src/botl.c:467
+msgctxt "status"
+msgid "Dlvl"
+msgstr "طبقه"
+
+#: src/botl.c:1008
+#, c-format
+msgctxt "status"
+msgid "%s the %s"
+msgstr "%s، %s"
+
+#: src/botl.c:1045
+msgctxt "status"
+msgid "Chaotic"
+msgstr "آشوب‌گرا"
+
+#: src/botl.c:1047
+msgctxt "status"
+msgid "Neutral"
+msgstr "بی‌طرف"
+
+#: src/botl.c:1048
+msgctxt "status"
+msgid "Lawful"
+msgstr "قانون‌مدار"
+
 #: src/do_name.c:1192 src/priest.c:327
 msgctxt "monster phrase"
 msgid "high priest"
@@ -2661,3 +2692,340 @@ msgstr "بال"
 msgctxt "body part"
 msgid "winged"
 msgstr "بالدار"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Satiated"
+msgstr "سیر"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Hungry  "
+msgstr "گرسنه  "
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Weak    "
+msgstr "ضعیف    "
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Fainting"
+msgstr "در حال غش"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Fainted "
+msgstr "غش‌کرده "
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Starved "
+msgstr "ازگرسنگی‌مرده "
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Burdened"
+msgstr "سنگین‌بار"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Stressed"
+msgstr "تحت فشار"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Strained"
+msgstr "در تقلا"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Overtaxed"
+msgstr "از پا افتاده"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Overloaded"
+msgstr "بیش از حد بار"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Bare"
+msgstr "دست‌خالی"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Blind"
+msgstr "کور"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Busy"
+msgstr "مشغول"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Conf"
+msgstr "گیج"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Deaf"
+msgstr "ناشنوا"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Iron"
+msgstr "آهن"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Fly"
+msgstr "پرواز"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "FoodPois"
+msgstr "مسمومیت غذایی"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Glow"
+msgstr "دست درخشان"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Grab"
+msgstr "گرفتار"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Hallu"
+msgstr "توهم"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Held"
+msgstr "در چنگ"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Icy"
+msgstr "یخ"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Lava"
+msgstr "گدازه"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Lev"
+msgstr "معلق"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Parlyz"
+msgstr "فلج"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Ride"
+msgstr "سواری"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Zzz"
+msgstr "خواب"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Slime"
+msgstr "لجنی"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Slip"
+msgstr "لیز"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Stone"
+msgstr "سنگ‌شدن"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Strngl"
+msgstr "خفگی"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Stun"
+msgstr "منگ"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Sub"
+msgstr "زیر آب"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "TermIll"
+msgstr "بیماری مهلک"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Teth"
+msgstr "بسته"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Trap"
+msgstr "در تله"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Out"
+msgstr "بیهوش"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Legs"
+msgstr "پای زخمی"
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Uhold"
+msgstr "نگه‌داشتن"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " St:%s"
+msgstr " قدرت:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Dx:%s"
+msgstr " چابکی:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Co:%s"
+msgstr " بنیه:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " In:%s"
+msgstr " هوش:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Wi:%s"
+msgstr " خرد:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Ch:%s"
+msgstr " جذابیت:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " S:%s"
+msgstr " امتیاز:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Pw:%s"
+msgstr " توان:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Xp:%s"
+msgstr " سطح:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " AC:%s"
+msgstr " زره:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " HD:%s"
+msgstr " تاس جان:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " T:%s"
+msgstr " نوبت:%s"
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " HP:%s"
+msgstr " جان:%s"

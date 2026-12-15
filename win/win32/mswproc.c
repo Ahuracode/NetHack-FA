@@ -3219,7 +3219,13 @@ mswin_status_update(int idx, genericptr_t ptr, int chg, int percent,
                 status_string = &_condition_strings[ci];
 
                 if (condition_field->mask & cond) {
+#ifdef NH_L10N
+                    /* NetHack-FA: condition names from the catalog */
+                    status_string->str =
+                        nhl10n_pgettext("status", condition_field->name);
+#else
                     status_string->str = condition_field->name;
+#endif
                     status_string->space_in_front = TRUE;
                     status_string->color = mswin_condcolor(condition_field->mask, condmasks);
                     status_string->attribute = mswin_condattr(condition_field->mask, condmasks);

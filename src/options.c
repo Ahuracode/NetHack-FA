@@ -5,6 +5,7 @@
 
 #ifndef OPTION_LISTS_ONLY
 #include "hack.h"
+#include "nhl10n.h"
 #include "tcap.h"
 #else /* OPTION_LISTS_ONLY: (AMIGA) external program for opt lists */
 #include "config.h"
@@ -8633,7 +8634,8 @@ doset_simple_menu(void)
             add_menu(tmpwin, &nul_glyphinfo, &any, 0, 0,
                      ATR_NONE, NO_COLOR, buf, MENU_ITEMFLAGS_NONE);
             if (gs.simple_options_help && allopt[i].descr) {
-                Sprintf(buf, "    %s", allopt[i].descr);
+                Sprintf(buf, "    %s",
+                        NHL_P("option description", allopt[i].descr));
                 add_menu_str(tmpwin, buf);
                 add_menu_str(tmpwin, "");
             }
@@ -9503,7 +9505,8 @@ option_help(void)
             || (is_wc2_option(optname) && !wc2_supported(optname)))
             continue;
         Sprintf(buf2, "`%s'", optname);
-        Snprintf(buf, sizeof(buf), "%-20s - %s%c", buf2, allopt[i].descr,
+        Snprintf(buf, sizeof(buf), "%-20s - %s%c", buf2,
+                 NHL_P("option description", allopt[i].descr),
                  allopt[i + 1].name ? ',' : '.');
         putstr(datawin, 0, buf);
     }

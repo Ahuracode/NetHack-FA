@@ -4,6 +4,8 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 extern const char *const hu_stat[]; /* defined in eat.c */
 
@@ -461,7 +463,9 @@ describe_level(
         /* ports with more room may expand this one */
         if (!addbranch)
             Sprintf(buf, "%s:%-2d", /* "Dlvl:n" (grep fodder) */
-                    In_tutorial(&u.uz) ? "Tutorial" : "Dlvl", depth(&u.uz));
+                    In_tutorial(&u.uz) ? NHL_P("status", "Tutorial")
+                                       : NHL_P("status", "Dlvl"),
+                    depth(&u.uz));
         else
             Sprintf(buf, "level %d", depth(&u.uz));
         ret = 0;
@@ -997,6 +1001,20 @@ bot_via_windowport(void)
         i = 30 - (int) (sizeof " the " + strlen(titl) - sizeof "");
         nb[max(i, BOTL_NSIZ)] = '\0';
     }
+#ifdef NH_L10N
+    if (nhfa_on()) { /* NetHack-FA: «Agent، نوجوان» */
+        char tbuf[BUFSZ];
+
+        (void) nhfa_fill(tbuf, sizeof tbuf, NHL_P("status", "%s the %s"),
+                         buf, !Upolyd ? nhfa_rank(titl)
+                                      : nhfa_pmname(&mons[u.umonnum], Ugender),
+                         0);
+        Strcpy(buf, tbuf);
+        Sprintf(gb.blstats[idx][BL_TITLE].val, "%s", buf);
+        gv.valset[BL_TITLE] = TRUE;
+        goto fa_title_done;
+    }
+#endif
     Strcpy(nb = eos(nb), " the ");
     Strcpy(nb = eos(nb), titl);
     if (Upolyd) { /* when poly'd, capitalize monster name */
@@ -1006,6 +1024,9 @@ bot_via_windowport(void)
     }
     Sprintf(gb.blstats[idx][BL_TITLE].val, "%-30s", buf);
     gv.valset[BL_TITLE] = TRUE; /* indicate val already set */
+#ifdef NH_L10N
+ fa_title_done:
+#endif
 
     /* Strength */
     gb.blstats[idx][BL_STR].a.a_int = ACURR(A_STR);
@@ -1021,10 +1042,10 @@ bot_via_windowport(void)
 
     /* Alignment */
     Strcpy(gb.blstats[idx][BL_ALIGN].val, (u.ualign.type == A_CHAOTIC)
-                                          ? "Chaotic"
+                                          ? NHL_P("status", "Chaotic")
                                           : (u.ualign.type == A_NEUTRAL)
-                                               ? "Neutral"
-                                               : "Lawful");
+                                               ? NHL_P("status", "Neutral")
+                                               : NHL_P("status", "Lawful"));
 
     /* Score */
     gb.blstats[idx][BL_SCORE].a.a_long =
@@ -1099,14 +1120,14 @@ bot_via_windowport(void)
        not need ANY_UINT handling at all */
     gb.blstats[idx][BL_HUNGER].a.a_int = (int) u.uhs;
     Strcpy(gb.blstats[idx][BL_HUNGER].val,
-           (u.uhs != NOT_HUNGRY) ? hu_stat[u.uhs] : "");
+           (u.uhs != NOT_HUNGRY) ? nhfa_status(hu_stat[u.uhs]) : "");
     gv.valset[BL_HUNGER] = TRUE;
 
     /* Carrying capacity */
     cap = near_capacity();
     gb.blstats[idx][BL_CAP].a.a_int = cap;
     Strcpy(gb.blstats[idx][BL_CAP].val,
-           (cap > UNENCUMBERED) ? enc_stat[cap] : "");
+           (cap > UNENCUMBERED) ? nhfa_status(enc_stat[cap]) : "");
     gv.valset[BL_CAP] = TRUE;
 
     /* Version; unchanging unless player toggles 'showvers' option or
@@ -1713,6 +1734,10 @@ status_initialize(
         fieldname = initblstats[i].fldname;
         fieldfmt = (fld == BL_TITLE && iflags.wc2_hitpointbar) ? "%-30.30s"
                    : initblstats[i].fldfmt;
+#ifdef NH_L10N
+        if (fld != BL_TITLE)
+            fieldfmt = nhfa_status_fmt(fieldfmt); /* NetHack-FA */
+#endif
         status_enablefield(fld, fieldname, fieldfmt, fldenabl);
     }
     gu.update_all = TRUE;

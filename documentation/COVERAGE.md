@@ -6,21 +6,22 @@ Translated = non-empty, non-fuzzy `msgstr`. Fuzzy = glossary suggestions awaitin
 
 | Component | Entries | Translated | % entries | Words | Translated words | % words | Fuzzy |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Interface | 1500 | 0 | 0.0% | 5088 | 0 | 0.0% | 76 |
+| Interface | 1500 | 1021 | 68.1% | 5088 | 3791 | 74.5% | 43 |
 | Messages | 6402 | 0 | 0.0% | 95165 | 0 | 0.0% | 2 |
-| Monsters | 792 | 6 | 0.8% | 1313 | 6 | 0.5% | 0 |
-| Objects | 652 | 2 | 0.3% | 1227 | 2 | 0.2% | 0 |
-| Spells | 163 | 0 | 0.0% | 616 | 0 | 0.0% | 0 |
+| Monsters | 792 | 792 | 100.0% | 1313 | 1313 | 100.0% | 0 |
+| Objects | 652 | 652 | 100.0% | 1227 | 1227 | 100.0% | 0 |
+| Grammar | 516 | 516 | 100.0% | 856 | 856 | 100.0% | 0 |
+| Spells | 163 | 163 | 100.0% | 616 | 616 | 100.0% | 0 |
 | Quests | 488 | 0 | 0.0% | 13311 | 0 | 0.0% | 1 |
 | Help | 937 | 0 | 0.0% | 59739 | 0 | 0.0% | 0 |
 | Documentation | 1420 | 0 | 0.0% | 40965 | 0 | 0.0% | 0 |
-| **Total** | **12354** | **8** | **0.1%** | **217424** | **8** | **0.0%** | **79** |
+| **Total** | **12870** | **3144** | **24.4%** | **218280** | **7803** | **3.6%** | **46** |
 
 Not included in the total (needs triage first):
 
 | Bucket | Entries | Translated | Words |
 |---|---:|---:|---:|
-| Fragments (untriaged) | 8610 | 0 | 21240 |
+| Fragments (untriaged) | 8604 | 0 | 21234 |
 
 ## What each component contains
 
@@ -28,6 +29,7 @@ Not included in the total (needs triage first):
 - **Messages** (`messages.pot`, `messages-dat.pot`): pline-family messages (C) + rumors, oracles, epitaphs, engravings, tribute, level messages (dat/Lua)
 - **Monsters** (`monsters.pot`): monster names (monsters.h) + hallucinatory names (bogusmon.txt)
 - **Objects** (`objects.pot`): object names/appearances (objects.h) + artifact names (artilist.h)
+- **Grammar** (`grammar.pot`): noun-phrase templates and words for Persian object/monster names (src/nhl10n_fa.c)
 - **Spells** (`spells.pot`): spell names/spellbook appearances + spell.c messages and menus
 - **Quests** (`quests.pot`): quest text (dat/quest.lua) and quest level messages
 - **Help** (`help.pot`): dat/help, hh, cmdhelp, keyhelp, opthelp, optmenu, usagehlp, wizhelp, history, tutorial, data.base

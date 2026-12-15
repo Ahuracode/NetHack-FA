@@ -1807,6 +1807,9 @@ add_menu(
     }
     /* this is the only function that cared about this flag; remove it now */
     itemflags &= ~MENU_ITEMFLAGS_SKIPMENUCOLORS;
+#ifdef NH_L10N
+    str = nhl10n_gettext(str); /* NetHack-FA: literal menu lines */
+#endif
 
     (*windowprocs.win_add_menu)(window, glyphinfo, identifier,
                                 ch, gch, attr, color, str, itemflags);

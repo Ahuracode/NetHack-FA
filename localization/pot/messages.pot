@@ -2035,44 +2035,44 @@ msgstr ""
 msgid "You make adjustments to %s to suit your %s hand."
 msgstr ""
 
-#: src/botl.c:3937
+#: src/botl.c:3962
 msgid "That's enough tries."
 msgstr ""
 
-#: src/botl.c:3987
+#: src/botl.c:4012
 msgid "Not expecting a percentage."
 msgstr ""
 
-#: src/botl.c:3993
+#: src/botl.c:4018
 #, c-format
 msgid "\"%s\" is not a recognized number."
 msgstr ""
 
-#: src/botl.c:3997
+#: src/botl.c:4022
 msgid "Is that an invisible number?"
 msgstr ""
 
-#: src/botl.c:4014
+#: src/botl.c:4039
 #, c-format
 msgid "Field '%s' does not support percentage values."
 msgstr ""
 
-#: src/botl.c:4028
+#: src/botl.c:4053
 #, c-format
 msgid "'%s%d%%' is not a valid percent value."
 msgstr ""
 
-#: src/botl.c:4046
+#: src/botl.c:4071
 #, c-format
 msgid "%s'%s%ld'%s"
 msgstr ""
 
-#: src/botl.c:4275
+#: src/botl.c:4300
 #, c-format
 msgid "Added hilite condition/%s/%s"
 msgstr ""
 
-#: src/botl.c:4289 src/botl.c:4298
+#: src/botl.c:4314 src/botl.c:4323
 #, c-format
 msgid "Added hilite %s"
 msgstr ""

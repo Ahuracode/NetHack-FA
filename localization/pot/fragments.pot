@@ -344,7 +344,7 @@ msgstr ""
 #. table: initializer()
 #. fragment: pline()
 #. fragment: You_feel()
-#: src/apply.c:508 src/artifact.c:2224 src/botl.c:3378 src/coloratt.c:56
+#: src/apply.c:508 src/artifact.c:2224 src/botl.c:3403 src/coloratt.c:56
 #: src/dbridge.c:426 src/eat.c:2318 src/muse.c:2456 src/options.c:3500
 #: src/potion.c:295 src/potion.c:321 src/potion.c:409 src/potion.c:630
 #: src/potion.c:1320 src/potion.c:1465 src/potion.c:1690 src/timeout.c:880
@@ -2055,37 +2055,37 @@ msgstr ""
 
 #. table: initializer()
 #. other-call: INIT_BLSTAT()
-#: src/attrib.c:20 src/botl.c:705
+#: src/attrib.c:20 src/botl.c:709
 msgid "strength"
 msgstr ""
 
 #. table: initializer()
 #. other-call: INIT_BLSTAT()
-#: src/attrib.c:20 src/botl.c:708
+#: src/attrib.c:20 src/botl.c:712
 msgid "intelligence"
 msgstr ""
 
 #. table: initializer()
 #. other-call: INIT_BLSTAT()
-#: src/attrib.c:20 src/botl.c:709
+#: src/attrib.c:20 src/botl.c:713
 msgid "wisdom"
 msgstr ""
 
 #. table: initializer()
 #. other-call: INIT_BLSTAT()
-#: src/attrib.c:21 src/botl.c:706
+#: src/attrib.c:21 src/botl.c:710
 msgid "dexterity"
 msgstr ""
 
 #. table: initializer()
 #. other-call: INIT_BLSTAT()
-#: src/attrib.c:21 src/botl.c:707
+#: src/attrib.c:21 src/botl.c:711
 msgid "constitution"
 msgstr ""
 
 #. table: initializer()
 #. other-call: INIT_BLSTAT()
-#: src/attrib.c:21 src/botl.c:710
+#: src/attrib.c:21 src/botl.c:714
 msgid "charisma"
 msgstr ""
 
@@ -2245,7 +2245,7 @@ msgstr ""
 #. fragment: Sprintf()
 #. other-call: YouMessage()
 #. expression: <expr>()
-#: src/attrib.c:335 src/botl.c:471 src/eat.c:2015 src/end.c:930
+#: src/attrib.c:335 src/botl.c:475 src/eat.c:2015 src/end.c:930
 #: src/mkobj.c:1657 src/pline.c:432 src/stairs.c:232 src/wield.c:197
 msgid "The "
 msgstr ""
@@ -2549,119 +2549,109 @@ msgstr ""
 #. expression: <expr>()
 #. fragment: Strcat()
 #. other-call: strstr()
-#: src/botl.c:61 src/botl.c:1000 src/botl.c:2538 src/do_name.c:939
+#: src/botl.c:63 src/botl.c:1018 src/botl.c:2563 src/do_name.c:939
 #: src/mon.c:5353 src/mplayer.c:89
 msgid " the "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:90
+#: src/botl.c:92
 msgid "  Chaotic"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:91
+#: src/botl.c:93
 msgid "  Neutral"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:92
+#: src/botl.c:94
 msgid "  Lawful"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:174 src/windows.c:994
+#: src/botl.c:176 src/windows.c:994
 msgid " Stone"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:176 src/windows.c:996
+#: src/botl.c:178 src/windows.c:996
 msgid " Slime"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:178 src/windows.c:998
+#: src/botl.c:180 src/windows.c:998
 msgid " Strngl"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:181 src/windows.c:1000
+#: src/botl.c:183 src/windows.c:1000
 msgid " FoodPois"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:183 src/windows.c:1002
+#: src/botl.c:185 src/windows.c:1002
 msgid " TermIll"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:190 src/windows.c:1004
+#: src/botl.c:192 src/windows.c:1004
 msgid " Blind"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:192 src/windows.c:1006
+#: src/botl.c:194 src/windows.c:1006
 msgid " Deaf"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:194 src/windows.c:1008
+#: src/botl.c:196 src/windows.c:1008
 msgid " Stun"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:196 src/windows.c:1010
+#: src/botl.c:198 src/windows.c:1010
 msgid " Conf"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:198 src/windows.c:1012
+#: src/botl.c:200 src/windows.c:1012
 msgid " Hallu"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:201 src/windows.c:1014
+#: src/botl.c:203 src/windows.c:1014
 msgid " Lev"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:203 src/windows.c:1016
+#: src/botl.c:205 src/windows.c:1016
 msgid " Fly"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:205 src/windows.c:1018
+#: src/botl.c:207 src/windows.c:1018
 msgid " Ride"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:357 src/nhlua.c:1403
+#: src/botl.c:359 src/nhlua.c:1403
 msgid "Player"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:453
+#: src/botl.c:455
 #, c-format
 msgid "Home %d"
 msgstr ""
 
 #. other-call: strsubst()
-#: src/botl.c:458
+#: src/botl.c:460
 msgid "Plane of "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:464
-msgid "Tutorial"
-msgstr ""
-
-#. fragment: Sprintf()
-#: src/botl.c:464
-msgid "Dlvl"
-msgstr ""
-
-#. fragment: Sprintf()
-#: src/botl.c:466 src/insight.c:621
+#: src/botl.c:470 src/insight.c:621
 #, c-format
 msgid "level %d"
 msgstr ""
@@ -2674,7 +2664,7 @@ msgstr ""
 #. fragment: Snprintf()
 #. fragment: You()
 #. expression: <expr>()
-#: src/botl.c:471 src/do_name.c:933 src/do_name.c:1026 src/do_name.c:1196
+#: src/botl.c:475 src/do_name.c:933 src/do_name.c:1026 src/do_name.c:1196
 #: src/dokick.c:1600 src/end.c:204 src/end.c:214 src/insight.c:2890
 #: src/invent.c:5435 src/mcastu.c:377 src/objnam.c:823 src/objnam.c:1364
 #: src/objnam.c:1951 src/objnam.c:2330 src/priest.c:369 src/questpgr.c:54
@@ -2684,79 +2674,79 @@ msgid "the "
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:489
+#: src/botl.c:493
 msgid "Empty-hnd"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:490
+#: src/botl.c:494
 msgid "Bare-hnds"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:491
+#: src/botl.c:495
 msgid "No-weapon"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:495
+#: src/botl.c:499
 msgid "Dual-weps"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:499
+#: src/botl.c:503
 msgid "Dual+joust"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:509
+#: src/botl.c:513
 msgid "joust"
 msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/botl.c:515 src/objnam.c:2726
+#: src/botl.c:519 src/objnam.c:2726
 msgid "aklys"
 msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
 #. fragment: You()
-#: src/botl.c:519 src/do_wear.c:14 src/objnam.c:3546 src/polyself.c:1323
+#: src/botl.c:523 src/do_wear.c:14 src/objnam.c:3546 src/polyself.c:1323
 #: src/polyself.c:1326 src/wield.c:188
 msgid "sword"
 msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/botl.c:524 src/objnam.c:2858
+#: src/botl.c:528 src/objnam.c:2858
 msgid "staff"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:527
+#: src/botl.c:531
 msgid "mrng-star"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:530
+#: src/botl.c:534
 msgid "pole"
 msgstr ""
 
 #. expression: <expr>()
-#: src/botl.c:533
+#: src/botl.c:537
 msgid "unihorn"
 msgstr ""
 
 #. expression: <expr>()
 #. fragment: the()
 #. table: initializer()
-#: src/botl.c:539 src/mthrowu.c:482 src/objnam.c:3591
+#: src/botl.c:543 src/mthrowu.c:482 src/objnam.c:3591
 msgid "pie"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/botl.c:568
+#: src/botl.c:572
 msgid "naked"
 msgstr ""
 
@@ -2767,7 +2757,7 @@ msgstr ""
 #. other-call: strsubst()
 #. other-call: erode_obj()
 #. other-call: burn_dmg()
-#: src/botl.c:570 src/do_wear.c:12 src/mhitu.c:2027 src/mhitu.c:2058
+#: src/botl.c:574 src/do_wear.c:12 src/mhitu.c:2027 src/mhitu.c:2058
 #: src/mhitu.c:2124 src/mkobj.c:3524 src/objnam.c:2865 src/objnam.c:3476
 #: src/objnam.c:3536 src/objnam.c:5728 src/spell.c:160 src/trap.c:146
 #: src/worn.c:22
@@ -2777,7 +2767,7 @@ msgstr ""
 #. fragment: Strcpy()
 #. table: initializer()
 #. expression: <expr>()
-#: src/botl.c:571 src/do_wear.c:11 src/mkobj.c:3512 src/objnam.c:3540
+#: src/botl.c:575 src/do_wear.c:11 src/mkobj.c:3512 src/objnam.c:3540
 #: src/objnam.c:5690 src/worn.c:19
 msgid "cloak"
 msgstr ""
@@ -2785,7 +2775,7 @@ msgstr ""
 #. fragment: Strcpy()
 #. table: initializer()
 #. expression: <expr>()
-#: src/botl.c:572 src/do_wear.c:10 src/mkobj.c:3508 src/objnam.c:5670
+#: src/botl.c:576 src/do_wear.c:10 src/mkobj.c:3508 src/objnam.c:5670
 #: src/worn.c:18
 msgid "suit"
 msgstr ""
@@ -2796,7 +2786,7 @@ msgstr ""
 #. expression: <expr>()
 #. other-call: burn_dmg()
 #. other-call: water_damage()
-#: src/botl.c:573 src/do_wear.c:11 src/mhitu.c:2128 src/mkobj.c:3532
+#: src/botl.c:577 src/do_wear.c:11 src/mhitu.c:2128 src/mkobj.c:3532
 #: src/objnam.c:3541 src/objnam.c:5784 src/trap.c:137 src/trap.c:1643
 #: src/trap.c:1709 src/worn.c:24
 msgid "shirt"
@@ -2807,7 +2797,7 @@ msgstr ""
 #. other-call: mayberem()
 #. expression: <expr>()
 #. other-call: burn_dmg()
-#: src/botl.c:575 src/do_wear.c:12 src/mhitu.c:2122 src/mkobj.c:3528
+#: src/botl.c:579 src/do_wear.c:12 src/mhitu.c:2122 src/mkobj.c:3528
 #: src/objnam.c:2865 src/objnam.c:3538 src/objnam.c:5747 src/trap.c:151
 #: src/worn.c:23
 msgid "boots"
@@ -2819,7 +2809,7 @@ msgstr ""
 #. expression: <expr>()
 #. fragment: pline()
 #. other-call: water_damage()
-#: src/botl.c:576 src/do_wear.c:13 src/mhitu.c:2125 src/mkobj.c:3520
+#: src/botl.c:580 src/do_wear.c:13 src/mhitu.c:2125 src/mkobj.c:3520
 #: src/muse.c:2803 src/muse.c:2841 src/objnam.c:741 src/objnam.c:3533
 #: src/objnam.c:5777 src/read.c:1149 src/read.c:1652 src/trap.c:1617
 #: src/trap.c:1678 src/worn.c:21
@@ -2828,24 +2818,24 @@ msgstr ""
 
 #. other-call: INIT_BLSTAT()
 #. fragment: pline()
-#: src/botl.c:704 src/do_name.c:170
+#: src/botl.c:708 src/do_name.c:170
 msgid "title"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
 #. fragment: Strcat()
 #. expression: <expr>()
-#: src/botl.c:711 src/role.c:1651 src/role.c:1891 src/role.c:1921
+#: src/botl.c:715 src/role.c:1651 src/role.c:1891 src/role.c:1921
 msgid "alignment"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:712
+#: src/botl.c:716
 msgid "score"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:713
+#: src/botl.c:717
 msgid "carrying-capacity"
 msgstr ""
 
@@ -2854,72 +2844,72 @@ msgstr ""
 #. other-call: browse_map()
 #. fragment: pline_mon()
 #. expression: <expr>()
-#: src/botl.c:714 src/coloratt.c:102 src/decl.c:93 src/detect.c:471
+#: src/botl.c:718 src/coloratt.c:102 src/decl.c:93 src/detect.c:471
 #: src/detect.c:1000 src/eat.c:2504 src/mon.c:1839 src/objnam.c:5792
 #: src/options.c:228 src/sp_lev.c:6399
 msgid "gold"
 msgstr ""
 
 #. other-call: INIT_BLSTATP()
-#: src/botl.c:715
+#: src/botl.c:719
 msgid "power"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:716
+#: src/botl.c:720
 msgid "power-max"
 msgstr ""
 
 #. other-call: INIT_BLSTATP()
-#: src/botl.c:717
+#: src/botl.c:721
 msgid "experience-level"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:718
+#: src/botl.c:722
 msgid "armor-class"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
 #. table: initializer()
-#: src/botl.c:720 src/nhlua.c:2588
+#: src/botl.c:724 src/nhlua.c:2588
 msgid "time"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
 #. other-call: enl_msg()
-#: src/botl.c:722 src/insight.c:1192
+#: src/botl.c:726 src/insight.c:1192
 msgid "hunger"
 msgstr ""
 
 #. other-call: INIT_BLSTATP()
-#: src/botl.c:723
+#: src/botl.c:727
 msgid "hitpoints"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:724
+#: src/botl.c:728
 msgid "hitpoints-max"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:725
+#: src/botl.c:729
 msgid "dungeon-level"
 msgstr ""
 
 #. other-call: INIT_BLSTATP()
-#: src/botl.c:726
+#: src/botl.c:730
 msgid "experience"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
-#: src/botl.c:727
+#: src/botl.c:731
 msgid "condition"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
 #. table: initializer()
-#: src/botl.c:732 src/earlyarg.c:38
+#: src/botl.c:736 src/earlyarg.c:38
 msgid "version"
 msgstr ""
 
@@ -2928,7 +2918,7 @@ msgstr ""
 #. expression: <expr>()
 #. fragment: pline()
 #. fragment: You()
-#: src/botl.c:735 src/do_wear.c:14 src/iactions.c:298 src/mhitu.c:153
+#: src/botl.c:739 src/do_wear.c:14 src/iactions.c:298 src/mhitu.c:153
 #: src/mkobj.c:3600 src/muse.c:2810 src/muse.c:2848 src/objnam.c:2695
 #: src/polyself.c:1328 src/wield.c:189 src/wield.c:726 src/worn.c:27
 msgid "weapon"
@@ -2939,145 +2929,130 @@ msgstr ""
 #. expression: <expr>()
 #. fragment: pline()
 #. other-call: water_damage()
-#: src/botl.c:736 src/do_wear.c:10 src/mkobj.c:3586 src/muse.c:2823
+#: src/botl.c:740 src/do_wear.c:10 src/mkobj.c:3586 src/muse.c:2823
 #: src/muse.c:2858 src/objnam.c:2695 src/sit.c:522 src/sit.c:524
 msgid "armor"
 msgstr ""
 
 #. other-call: INIT_BLSTAT()
 #. table: initializer()
-#: src/botl.c:740 src/sp_lev.c:6394
+#: src/botl.c:744 src/sp_lev.c:6394
 msgid "terrain"
 msgstr ""
 
-#. fragment: Strcpy()
-#: src/botl.c:1024
-msgid "Chaotic"
-msgstr ""
-
-#. fragment: Strcpy()
-#: src/botl.c:1026
-msgid "Neutral"
-msgstr ""
-
-#. fragment: Strcpy()
-#: src/botl.c:1027
-msgid "Lawful"
-msgstr ""
-
 #. expression: <expr>()
-#: src/botl.c:1357
+#: src/botl.c:1378
 msgid "cond_"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:1404
+#: src/botl.c:1425
 #, c-format
 msgid "change sort order from \"%s\" to \"%s\""
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:1410
+#: src/botl.c:1431
 #, c-format
 msgid "sorted %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:1414
+#: src/botl.c:1435
 #, c-format
 msgid "cond_%-14s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:1486
+#: src/botl.c:1507
 #, c-format
 msgid "%scond_%s"
 msgstr ""
 
 #. other-call: fuzzymatch()
-#: src/botl.c:2338
+#: src/botl.c:2363
 msgid "none of the above"
 msgstr ""
 
 #. other-call: fuzzymatch()
-#: src/botl.c:2339
+#: src/botl.c:2364
 msgid "(polymorphed)"
 msgstr ""
 
 #. other-call: fuzzymatch()
-#: src/botl.c:2340
+#: src/botl.c:2365
 msgid "none of the above (polymorphed)"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/botl.c:3383
+#: src/botl.c:3408
 msgid "+bold"
 msgstr ""
 
 #. fragment: Strcat()
 #. table: initializer()
-#: src/botl.c:3383 src/coloratt.c:49
+#: src/botl.c:3408 src/coloratt.c:49
 msgid "bold"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/botl.c:3385
+#: src/botl.c:3410
 msgid "+dim"
 msgstr ""
 
 #. fragment: Strcat()
 #. table: initializer()
 #. fragment: Your()
-#: src/botl.c:3385 src/coloratt.c:50 src/potion.c:321
+#: src/botl.c:3410 src/coloratt.c:50 src/potion.c:321
 msgid "dim"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/botl.c:3387
+#: src/botl.c:3412
 msgid "+italic"
 msgstr ""
 
 #. fragment: Strcat()
 #. table: initializer()
-#: src/botl.c:3387 src/coloratt.c:51
+#: src/botl.c:3412 src/coloratt.c:51
 msgid "italic"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/botl.c:3389
+#: src/botl.c:3414
 msgid "+underline"
 msgstr ""
 
 #. fragment: Strcat()
 #. table: initializer()
-#: src/botl.c:3389 src/coloratt.c:52
+#: src/botl.c:3414 src/coloratt.c:52
 msgid "underline"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/botl.c:3391
+#: src/botl.c:3416
 msgid "+blink"
 msgstr ""
 
 #. fragment: Strcat()
 #. table: initializer()
-#: src/botl.c:3391 src/coloratt.c:53
+#: src/botl.c:3416 src/coloratt.c:53
 msgid "blink"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/botl.c:3393
+#: src/botl.c:3418
 msgid "+inverse"
 msgstr ""
 
 #. fragment: Strcat()
 #. table: initializer()
-#: src/botl.c:3393 src/coloratt.c:54
+#: src/botl.c:3418 src/coloratt.c:54
 msgid "inverse"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/botl.c:3561
+#: src/botl.c:3586
 #, c-format
 msgid "condition/%s/%s"
 msgstr ""
@@ -3088,288 +3063,288 @@ msgstr ""
 #. table: initializer()
 #. fragment: pline_mon()
 #. fragment: pline()
-#: src/botl.c:3621 src/do.c:1221 src/do.c:1257 src/dungeon.c:872
+#: src/botl.c:3646 src/do.c:1221 src/do.c:1257 src/dungeon.c:872
 #: src/muse.c:1132 src/sounds.c:1306 src/sounds.c:1458 src/sp_lev.c:4149
 #: src/sp_lev.c:5445 src/stairs.c:199
 msgid "down"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3625
+#: src/botl.c:3650
 msgid "changed"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3648
+#: src/botl.c:3673
 msgid "always"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3651
+#: src/botl.c:3676
 msgid "criticalhp"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3729
+#: src/botl.c:3754
 #, c-format
 msgid "Always highlight %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3746
+#: src/botl.c:3771
 #, c-format
 msgid "%s value changes"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3772
+#: src/botl.c:3797
 #, c-format
 msgid "Highlight critically low %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3783
+#: src/botl.c:3808
 #, c-format
 msgid "%s text match"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3789
+#: src/botl.c:3814
 #, c-format
 msgid "Select %s field hilite behavior:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3828 src/botl.c:3867
+#: src/botl.c:3853 src/botl.c:3892
 #, c-format
 msgid "%s than %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3829
+#: src/botl.c:3854
 msgid "Better (lower)"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3829
+#: src/botl.c:3854
 msgid "Less"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3831
+#: src/botl.c:3856
 msgid "Value goes down"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3839
+#: src/botl.c:3864
 msgid "better (lower)"
 msgstr ""
 
 #. fragment: Sprintf()
 #. fragment: pline_The()
-#: src/botl.c:3839 src/do.c:545
+#: src/botl.c:3864 src/do.c:545
 msgid "less"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3848
+#: src/botl.c:3873
 #, c-format
 msgid "Exactly %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3850
+#: src/botl.c:3875
 msgid "Value changes"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3859
+#: src/botl.c:3884
 msgid "worse (higher)"
 msgstr ""
 
 #. fragment: Sprintf()
 #. table: initializer()
 #. fragment: You()
-#: src/botl.c:3859 src/insight.c:799 src/invent.c:4526 src/options.c:7685
+#: src/botl.c:3884 src/insight.c:799 src/invent.c:4526 src/options.c:7685
 #: src/pickup.c:1732 src/weapon.c:1205
 msgid "more"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3868
+#: src/botl.c:3893
 msgid "Worse (higher)"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3868
+#: src/botl.c:3893
 msgid "More"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3870
+#: src/botl.c:3895
 msgid "Value goes up"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3876
+#: src/botl.c:3901
 #, c-format
 msgid "Select field %s value:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3951
+#: src/botl.c:3976
 #, c-format
 msgid "Enter %svalue for %s threshold:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:3952
+#: src/botl.c:3977
 msgid "percentage "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4063
+#: src/botl.c:4088
 #, c-format
 msgid "Choose a color for when %s is %s%s%s:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4065 src/botl.c:4074
+#: src/botl.c:4090 src/botl.c:4099
 msgid "less than "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4066 src/botl.c:4075
+#: src/botl.c:4091 src/botl.c:4100
 msgid "more than "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4069 src/botl.c:4078
+#: src/botl.c:4094 src/botl.c:4103
 msgid " or less"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4070 src/botl.c:4079
+#: src/botl.c:4095 src/botl.c:4104
 msgid " or more"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4072
+#: src/botl.c:4097
 #, c-format
 msgid "Choose attribute for when %s is %s%s%s:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4101
+#: src/botl.c:4126
 #, c-format
 msgid "Choose a color for when %s %s:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4103 src/botl.c:4108
+#: src/botl.c:4128 src/botl.c:4133
 msgid "changes"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4104 src/botl.c:4109
+#: src/botl.c:4129 src/botl.c:4134
 msgid "decreases"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4105 src/botl.c:4110
+#: src/botl.c:4130 src/botl.c:4135
 msgid "increases"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4106
+#: src/botl.c:4131
 #, c-format
 msgid "Choose attribute for when %s %s:"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/botl.c:4120
+#: src/botl.c:4145
 #, c-format
 msgid "Choose a color for conditions %s:"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/botl.c:4123
+#: src/botl.c:4148
 #, c-format
 msgid "Choose attribute for conditions %s:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4128
+#: src/botl.c:4153
 #, c-format
 msgid "%s %s text value to match:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4132
+#: src/botl.c:4157
 msgid "Choose"
 msgstr ""
 
 #. fragment: Sprintf()
 #. table: initializer()
-#: src/botl.c:4132 src/options.c:9077
+#: src/botl.c:4157 src/options.c:9077
 msgid "Enter"
 msgstr ""
 
 #. other-call: dupstr()
-#: src/botl.c:4197
+#: src/botl.c:4222
 msgid "\"none of the above (polymorphed)\""
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4222
+#: src/botl.c:4247
 #, c-format
 msgid "Choose a color for when %s is '%s':"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4224
+#: src/botl.c:4249
 #, c-format
 msgid "Choose attribute for when %s is '%s':"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4227
+#: src/botl.c:4252
 #, c-format
 msgid "Choose a color to always hilite %s:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4229
+#: src/botl.c:4254
 #, c-format
 msgid "Choose attribute to always hilite %s:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4393
+#: src/botl.c:4418
 #, c-format
 msgid "No current hilites for %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4423
+#: src/botl.c:4448
 #, c-format
 msgid "Current %s hilites:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4465
+#: src/botl.c:4490
 #, c-format
 msgid "OPTIONS=hilite_status: %.*s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4488
+#: src/botl.c:4513
 #, c-format
 msgid "OPTIONS=hilite_status: %.*s\n"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/botl.c:4544
+#: src/botl.c:4569
 #, c-format
 msgid " (%d defined)"
 msgstr ""

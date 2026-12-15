@@ -96,752 +96,752 @@ msgid "Unlink bones?"
 msgstr ""
 
 #. table
-#: src/botl.c:12
+#: src/botl.c:14
 msgid "Burdened"
 msgstr ""
 
 #. table
-#: src/botl.c:12
+#: src/botl.c:14
 msgid "Stressed"
 msgstr ""
 
 #. table
-#: src/botl.c:13
+#: src/botl.c:15
 msgid "Strained"
 msgstr ""
 
 #. table
-#: src/botl.c:13
+#: src/botl.c:15
 msgid "Overtaxed"
 msgstr ""
 
 #. table
-#: src/botl.c:13
+#: src/botl.c:15
 msgid "Overloaded"
 msgstr ""
 
 #. table
-#: src/botl.c:750
+#: src/botl.c:754
 msgid "strangled"
 msgstr ""
 
 #. table
-#: src/botl.c:762
+#: src/botl.c:766
 msgid "major_troubles"
 msgstr ""
 
 #. table
-#: src/botl.c:765
+#: src/botl.c:769
 msgid "minor_troubles"
 msgstr ""
 
 #. table
-#: src/botl.c:768
+#: src/botl.c:772
 msgid "movement"
 msgstr ""
 
 #. table
-#: src/botl.c:769
+#: src/botl.c:773
 msgid "opt_in"
 msgstr ""
 
 #. table
-#: src/botl.c:783
+#: src/botl.c:787
 msgid "Bare"
 msgstr ""
 
 #. table
-#: src/botl.c:784
+#: src/botl.c:788
 msgid "Blind"
 msgstr ""
 
 #. table
-#: src/botl.c:784
+#: src/botl.c:788
 msgid "Blnd"
 msgstr ""
 
 #. table
-#: src/botl.c:785
+#: src/botl.c:789
 msgid "Busy"
 msgstr ""
 
 #. table
-#: src/botl.c:786
+#: src/botl.c:790
 msgid "Conf"
 msgstr ""
 
 #. table
-#: src/botl.c:787
+#: src/botl.c:791
 msgid "Deaf"
 msgstr ""
 
 #. table
-#: src/botl.c:788
+#: src/botl.c:792
 msgid "Iron"
 msgstr ""
 
 #. table
-#: src/botl.c:790
+#: src/botl.c:794
 msgid "FoodPois"
 msgstr ""
 
 #. table
-#: src/botl.c:790
+#: src/botl.c:794
 msgid "Fpois"
 msgstr ""
 
 #. table
-#: src/botl.c:791
+#: src/botl.c:795
 msgid "Glow"
 msgstr ""
 
 #. table
-#: src/botl.c:792
+#: src/botl.c:796
 msgid "Grab"
 msgstr ""
 
 #. table
-#: src/botl.c:793
+#: src/botl.c:797
 msgid "Hallu"
 msgstr ""
 
 #. table
-#: src/botl.c:794
+#: src/botl.c:798
 msgid "Held"
 msgstr ""
 
 #. table
-#: src/botl.c:796
+#: src/botl.c:800
 msgid "InLava"
 msgstr ""
 
 #. table
-#: src/botl.c:798
+#: src/botl.c:802
 msgid "Parlyz"
 msgstr ""
 
 #. table
-#: src/botl.c:798
+#: src/botl.c:802
 msgid "Para"
 msgstr ""
 
 #. table
-#: src/botl.c:799
+#: src/botl.c:803
 msgid "Ride"
 msgstr ""
 
 #. table
-#: src/botl.c:801
+#: src/botl.c:805
 msgid "Slime"
 msgstr ""
 
 #. table
-#: src/botl.c:801
+#: src/botl.c:805
 msgid "Slim"
 msgstr ""
 
 #. table
-#: src/botl.c:802
+#: src/botl.c:806
 msgid "Slip"
 msgstr ""
 
 #. table
-#: src/botl.c:803 src/botl.c:864 src/botl.c:879
+#: src/botl.c:807 src/botl.c:868 src/botl.c:883
 msgid "Stone"
 msgstr ""
 
 #. table
-#: src/botl.c:803
+#: src/botl.c:807
 msgid "Ston"
 msgstr ""
 
 #. table
-#: src/botl.c:804
+#: src/botl.c:808
 msgid "Strngl"
 msgstr ""
 
 #. table
-#: src/botl.c:804
+#: src/botl.c:808
 msgid "Stngl"
 msgstr ""
 
 #. table
-#: src/botl.c:805
+#: src/botl.c:809
 msgid "Stun"
 msgstr ""
 
 #. table
-#: src/botl.c:806
+#: src/botl.c:810
 msgid "Submrg"
 msgstr ""
 
 #. table
-#: src/botl.c:806
+#: src/botl.c:810
 msgid "Subm"
 msgstr ""
 
 #. table
-#: src/botl.c:807
+#: src/botl.c:811
 msgid "TermIll"
 msgstr ""
 
 #. table
-#: src/botl.c:808
+#: src/botl.c:812
 msgid "Teth"
 msgstr ""
 
 #. table
-#: src/botl.c:809
+#: src/botl.c:813
 msgid "Trap"
 msgstr ""
 
 #. table
-#: src/botl.c:811
+#: src/botl.c:815
 msgid "WLegs"
 msgstr ""
 
 #. table
-#: src/botl.c:812
+#: src/botl.c:816
 msgid "UHold"
 msgstr ""
 
 #. table
-#: src/botl.c:812
+#: src/botl.c:816
 msgid "UHld"
 msgstr ""
 
 #. table
-#: src/botl.c:820
+#: src/botl.c:824
 msgid "barehanded"
 msgstr ""
 
 #. table
-#: src/botl.c:821
+#: src/botl.c:825
 msgid "blind"
 msgstr ""
 
 #. table
-#: src/botl.c:822
+#: src/botl.c:826
 msgid "busy"
 msgstr ""
 
 #. table
-#: src/botl.c:823
+#: src/botl.c:827
 msgid "conf"
 msgstr ""
 
 #. table
-#: src/botl.c:824
+#: src/botl.c:828
 msgid "deaf"
 msgstr ""
 
 #. table
-#: src/botl.c:825
+#: src/botl.c:829
 msgid "iron"
 msgstr ""
 
 #. table
-#: src/botl.c:827
+#: src/botl.c:831
 msgid "foodPois"
 msgstr ""
 
 #. table
-#: src/botl.c:828
+#: src/botl.c:832
 msgid "glowhands"
 msgstr ""
 
 #. table
-#: src/botl.c:829
+#: src/botl.c:833
 msgid "grab"
 msgstr ""
 
 #. table
-#: src/botl.c:830
+#: src/botl.c:834
 msgid "hallucinat"
 msgstr ""
 
 #. table
-#: src/botl.c:831
+#: src/botl.c:835
 msgid "held"
 msgstr ""
 
 #. table
-#: src/botl.c:833
+#: src/botl.c:837
 msgid "lava"
 msgstr ""
 
 #. table
-#: src/botl.c:834
+#: src/botl.c:838
 msgid "levitate"
 msgstr ""
 
 #. table
-#: src/botl.c:835
+#: src/botl.c:839
 msgid "paralyzed"
 msgstr ""
 
 #. table
-#: src/botl.c:836 src/cmd.c:1834
+#: src/botl.c:840 src/cmd.c:1834
 msgid "ride"
 msgstr ""
 
 #. table
-#: src/botl.c:837
+#: src/botl.c:841
 msgid "sleep"
 msgstr ""
 
 #. table
-#: src/botl.c:838
+#: src/botl.c:842
 msgid "slime"
 msgstr ""
 
 #. table
-#: src/botl.c:839
+#: src/botl.c:843
 msgid "slip"
 msgstr ""
 
 #. table
-#: src/botl.c:840 src/cmd.c:1074
+#: src/botl.c:844 src/cmd.c:1074
 msgid "stone"
 msgstr ""
 
 #. table
-#: src/botl.c:841
+#: src/botl.c:845
 msgid "strngl"
 msgstr ""
 
 #. table
-#: src/botl.c:842
+#: src/botl.c:846
 msgid "stun"
 msgstr ""
 
 #. table
-#: src/botl.c:843
+#: src/botl.c:847
 msgid "submerged"
 msgstr ""
 
 #. table
-#: src/botl.c:844
+#: src/botl.c:848
 msgid "termIll"
 msgstr ""
 
 #. table
-#: src/botl.c:845
+#: src/botl.c:849
 msgid "tethered"
 msgstr ""
 
 #. table
-#: src/botl.c:846
+#: src/botl.c:850
 msgid "trap"
 msgstr ""
 
 #. table
-#: src/botl.c:847
+#: src/botl.c:851
 msgid "unconscious"
 msgstr ""
 
 #. table
-#: src/botl.c:848
+#: src/botl.c:852
 msgid "woundedlegs"
 msgstr ""
 
 #. table
-#: src/botl.c:849
+#: src/botl.c:853
 msgid "holding"
 msgstr ""
 
 #. table
-#: src/botl.c:854
+#: src/botl.c:858
 msgid "Wall"
 msgstr ""
 
 #. table
-#: src/botl.c:876
+#: src/botl.c:880
 msgid "Portcullis"
 msgstr ""
 
 #. table
-#: src/botl.c:877
+#: src/botl.c:881
 msgid "Tree"
 msgstr ""
 
 #. table
-#: src/botl.c:880
+#: src/botl.c:884
 msgid "Pool"
 msgstr ""
 
 #. table
-#: src/botl.c:881
+#: src/botl.c:885
 msgid "Moat"
 msgstr ""
 
 #. table
-#: src/botl.c:882
+#: src/botl.c:886
 msgid "Water"
 msgstr ""
 
 #. table
-#: src/botl.c:883
+#: src/botl.c:887
 msgid "(gap)"
 msgstr ""
 
 #. table
-#: src/botl.c:884
+#: src/botl.c:888
 msgid "Lava"
 msgstr ""
 
 #. table
-#: src/botl.c:885
+#: src/botl.c:889
 msgid "LavaWall"
 msgstr ""
 
 #. table
-#: src/botl.c:886
+#: src/botl.c:890
 msgid "Bars"
 msgstr ""
 
 #. table
-#: src/botl.c:887
+#: src/botl.c:891
 msgid "Doorway"
 msgstr ""
 
 #. table
-#: src/botl.c:888
+#: src/botl.c:892
 msgid "Corridor"
 msgstr ""
 
 #. table
-#: src/botl.c:889
+#: src/botl.c:893
 msgid "Room"
 msgstr ""
 
 #. table
-#: src/botl.c:890
+#: src/botl.c:894
 msgid "Stairs"
 msgstr ""
 
 #. table
-#: src/botl.c:891
+#: src/botl.c:895
 msgid "Ladder"
 msgstr ""
 
 #. table
-#: src/botl.c:892
+#: src/botl.c:896
 msgid "Fountain"
 msgstr ""
 
 #. table
-#: src/botl.c:893
+#: src/botl.c:897
 msgid "Throne"
 msgstr ""
 
 #. table
-#: src/botl.c:894
+#: src/botl.c:898
 msgid "Sink"
 msgstr ""
 
 #. table
-#: src/botl.c:895
+#: src/botl.c:899
 msgid "Grave"
 msgstr ""
 
 #. table
-#: src/botl.c:896
+#: src/botl.c:900
 msgid "Altar"
 msgstr ""
 
 #. table
-#: src/botl.c:898
+#: src/botl.c:902
 msgid "Bridge"
 msgstr ""
 
 #. table
-#: src/botl.c:900
+#: src/botl.c:904
 msgid "Cloud"
 msgstr ""
 
 #. table
-#: src/botl.c:908
+#: src/botl.c:912
 msgid "Floor"
 msgstr ""
 
 #. table
-#: src/botl.c:909
+#: src/botl.c:913
 msgid "Ground"
 msgstr ""
 
 #. table
-#: src/botl.c:910
+#: src/botl.c:914
 msgid "Open-door"
 msgstr ""
 
 #. table
-#: src/botl.c:911
+#: src/botl.c:915
 msgid "Shut-door"
 msgstr ""
 
 #. table
-#: src/botl.c:912
+#: src/botl.c:916
 msgid "Swamp"
 msgstr ""
 
 #. table
-#: src/botl.c:913
+#: src/botl.c:917
 msgid "Submerged"
 msgstr ""
 
 #. table
-#: src/botl.c:915
+#: src/botl.c:919
 msgid "WaterWall"
 msgstr ""
 
 #. table
-#: src/botl.c:992 src/botl.c:997
+#: src/botl.c:996 src/botl.c:1001
 msgid " the "
 msgstr ""
 
 #. table
-#: src/botl.c:1379
+#: src/botl.c:1400
 msgid "alphabetically"
 msgstr ""
 
 #. table
-#: src/botl.c:1379
+#: src/botl.c:1400
 msgid "by ranking"
 msgstr ""
 
 #. end_menu() menu
-#: src/botl.c:1423
+#: src/botl.c:1444
 msgid "Choose status conditions to toggle"
 msgstr ""
 
 #. table
-#: src/botl.c:2190
+#: src/botl.c:2215
 msgid "characteristics"
 msgstr ""
 
 #. table
-#: src/botl.c:2191
+#: src/botl.c:2216
 msgid "encumbrance"
 msgstr ""
 
 #. table
-#: src/botl.c:2192
+#: src/botl.c:2217
 msgid "experience-points"
 msgstr ""
 
 #. table
-#: src/botl.c:2196
+#: src/botl.c:2221
 msgid "points"
 msgstr ""
 
 #. table
-#: src/botl.c:2199
+#: src/botl.c:2224
 msgid "pw-max"
 msgstr ""
 
 #. table
-#: src/botl.c:2201
+#: src/botl.c:2226
 msgid "xplvl"
 msgstr ""
 
 #. table
-#: src/botl.c:2203
+#: src/botl.c:2228
 msgid "hit-dice"
 msgstr ""
 
 #. table
-#: src/botl.c:2204
+#: src/botl.c:2229
 msgid "turns"
 msgstr ""
 
 #. table
-#: src/botl.c:2206
+#: src/botl.c:2231
 msgid "hp-max"
 msgstr ""
 
 #. table
-#: src/botl.c:2210
+#: src/botl.c:2235
 msgid "flags"
 msgstr ""
 
 #. table
-#: src/botl.c:2215
+#: src/botl.c:2240
 msgid "hilite_status threshold "
 msgstr ""
 
 #. table
-#: src/botl.c:2216
+#: src/botl.c:2241
 msgid " is out of range"
 msgstr ""
 
 #. table
-#: src/botl.c:2816 src/botl.c:4146 src/role.c:700
+#: src/botl.c:2841 src/botl.c:4171 src/role.c:700
 msgid "chaotic"
 msgstr ""
 
 #. table
-#: src/botl.c:2816 src/botl.c:4146 src/role.c:699
+#: src/botl.c:2841 src/botl.c:4171 src/role.c:699
 msgid "neutral"
 msgstr ""
 
 #. table
-#: src/botl.c:2816 src/botl.c:4146 src/role.c:698
+#: src/botl.c:2841 src/botl.c:4171 src/role.c:698
 msgid "lawful"
 msgstr ""
 
 #. table
-#: src/botl.c:2820 src/botl.c:4158
+#: src/botl.c:2845 src/botl.c:4183
 msgid "Satiated"
 msgstr ""
 
 #. table
-#: src/botl.c:2820 src/botl.c:4158
+#: src/botl.c:2845 src/botl.c:4183
 msgid "Hungry"
 msgstr ""
 
 #. table
-#: src/botl.c:2820 src/botl.c:4158
+#: src/botl.c:2845 src/botl.c:4183
 msgid "Weak"
 msgstr ""
 
 #. table
-#: src/botl.c:2820 src/botl.c:4159
+#: src/botl.c:2845 src/botl.c:4184
 msgid "Fainting"
 msgstr ""
 
 #. table
-#: src/botl.c:2820 src/botl.c:4159
+#: src/botl.c:2845 src/botl.c:4184
 msgid "Fainted"
 msgstr ""
 
 #. table
-#: src/botl.c:2820 src/botl.c:4159
+#: src/botl.c:2845 src/botl.c:4184
 msgid "Starved"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:2859
+#: src/botl.c:2884
 #, c-format
 msgid "Unknown status field '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:2961
+#: src/botl.c:2986
 #, c-format
 msgid "%s'%s%ld'%s"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:2970
+#: src/botl.c:2995
 #, c-format
 msgid "Wrong format '%s', expected a threshold number or percent"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:2971
+#: src/botl.c:2996
 #, c-format
 msgid "Unknown behavior '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:2993
+#: src/botl.c:3018
 #, c-format
 msgid "Field '%s' does not support numeric values"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3000
+#: src/botl.c:3025
 #, c-format
 msgid "Cannot use percent with '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3014
+#: src/botl.c:3039
 #, c-format
 msgid "hilite_status: invalid percentage value '%s%d%%'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3062
+#: src/botl.c:3087
 #, c-format
 msgid "bad color '%d %d'"
 msgstr ""
 
 #. end_menu() menu
-#: src/botl.c:3128
+#: src/botl.c:3153
 msgid "Choose status conditions"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3224
+#: src/botl.c:3249
 #, c-format
 msgid "Unknown condition '%s'"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3258
+#: src/botl.c:3283
 msgid "Missing condition(s)"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3287
+#: src/botl.c:3312
 msgid "Missing color+attribute"
 msgstr ""
 
 #. config_error_add() prompt
-#: src/botl.c:3334
+#: src/botl.c:3359
 #, c-format
 msgid "bad color %d"
 msgstr ""
 
 #. end_menu() menu
-#: src/botl.c:3695
+#: src/botl.c:3720
 msgid "Select a hilite field:"
 msgstr ""
 
 #. add_menu() menu
-#: src/botl.c:3739
+#: src/botl.c:3764
 msgid "Bitmask of conditions"
 msgstr ""
 
 #. add_menu() menu
-#: src/botl.c:3757
+#: src/botl.c:3782
 msgid "Number threshold"
 msgstr ""
 
 #. add_menu() menu
-#: src/botl.c:3765
+#: src/botl.c:3790
 msgid "Percentage threshold"
 msgstr ""
 
 #. add_menu() menu
-#: src/botl.c:4404
+#: src/botl.c:4429
 msgid "Remove selected hilites"
 msgstr ""
 
 #. add_menu() menu
-#: src/botl.c:4420
+#: src/botl.c:4445
 msgid "Add new hilites"
 msgstr ""
 
 #. table
-#: src/botl.c:4466
+#: src/botl.c:4491
 msgid "OPTIONS=hilite_status: "
 msgstr ""
 
 #. table
-#: src/botl.c:4489
+#: src/botl.c:4514
 msgid "OPTIONS=hilite_status:  "
 msgstr ""
 
 #. add_menu() menu
-#: src/botl.c:4520
+#: src/botl.c:4545
 msgid "View all hilites in config format"
 msgstr ""
 
 #. end_menu() menu
-#: src/botl.c:4549
+#: src/botl.c:4574
 msgid "Status hilites:"
 msgstr ""
 

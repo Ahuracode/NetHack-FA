@@ -17,6 +17,37 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-NetHack-Component: grammar\n"
 
+#: src/botl.c:466
+msgctxt "status"
+msgid "Tutorial"
+msgstr ""
+
+#: src/botl.c:467
+msgctxt "status"
+msgid "Dlvl"
+msgstr ""
+
+#: src/botl.c:1008
+#, c-format
+msgctxt "status"
+msgid "%s the %s"
+msgstr ""
+
+#: src/botl.c:1045
+msgctxt "status"
+msgid "Chaotic"
+msgstr ""
+
+#: src/botl.c:1047
+msgctxt "status"
+msgid "Neutral"
+msgstr ""
+
+#: src/botl.c:1048
+msgctxt "status"
+msgid "Lawful"
+msgstr ""
+
 #: src/do_name.c:1192 src/priest.c:327
 msgctxt "monster phrase"
 msgid "high priest"
@@ -2662,4 +2693,341 @@ msgstr ""
 #: tools/l10n/grammar_terms.py
 msgctxt "body part"
 msgid "winged"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Satiated"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Hungry  "
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Weak    "
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Fainting"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Fainted "
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Starved "
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Burdened"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Stressed"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Strained"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Overtaxed"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Overloaded"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Bare"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Blind"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Busy"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Conf"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Deaf"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Iron"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Fly"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "FoodPois"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Glow"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Grab"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Hallu"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Held"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Icy"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Lava"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Lev"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Parlyz"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Ride"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Zzz"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Slime"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Slip"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Stone"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Strngl"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Stun"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Sub"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "TermIll"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Teth"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Trap"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Out"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Legs"
+msgstr ""
+
+#. status line word; keep it short
+#: tools/l10n/grammar_terms.py
+msgctxt "status"
+msgid "Uhold"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " St:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Dx:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Co:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " In:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Wi:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Ch:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " S:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Pw:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " Xp:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " AC:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " HD:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " T:%s"
+msgstr ""
+
+#. status field format; keep %s and the leading space
+#: tools/l10n/grammar_terms.py
+#, c-format
+msgctxt "status field"
+msgid " HP:%s"
 msgstr ""

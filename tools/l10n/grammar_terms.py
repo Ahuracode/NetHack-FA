@@ -204,3 +204,20 @@ TERMS += [("body part", w, _BP) for w in (
     "wing",
     "winged",
     )]
+
+# status line words passed through nhfa_status() / the win32 condition
+# fields; keep them short (the status line is narrow)
+_ST = "status line word; keep it short"
+TERMS += [("status", w, _ST) for w in (
+    "Satiated", "Hungry  ", "Weak    ", "Fainting", "Fainted ", "Starved ",
+    "Burdened", "Stressed", "Strained", "Overtaxed", "Overloaded",
+    "Bare", "Blind", "Busy", "Conf", "Deaf", "Iron", "Fly", "FoodPois",
+    "Glow", "Grab", "Hallu", "Held", "Icy", "Lava", "Lev", "Parlyz", "Ride",
+    "Zzz", "Slime", "Slip", "Stone", "Strngl", "Stun", "Sub", "TermIll",
+    "Teth", "Trap", "Out", "Legs", "Uhold")]
+
+# status field formats (botl.c initblstats[]); the value replaces %s
+_SF = "status field format; keep %s and the leading space"
+TERMS += [("status field", w, _SF) for w in (
+    " St:%s", " Dx:%s", " Co:%s", " In:%s", " Wi:%s", " Ch:%s", " S:%s",
+    " Pw:%s", " Xp:%s", " AC:%s", " HD:%s", " T:%s", " HP:%s")]

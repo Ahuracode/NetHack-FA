@@ -122,11 +122,21 @@ extern
 #define display_nhwindow (*windowprocs.win_display_nhwindow)
 #define destroy_nhwindow (*windowprocs.win_destroy_nhwindow)
 #define curs (*windowprocs.win_curs)
+#ifdef NH_L10N
+/* NetHack-FA: literal menu prompts and text-window lines are looked up
+   in the message catalog (exact match; anything else passes through) */
+#include "nhl10n.h"
+#define putstr(w, a, s) (*windowprocs.win_putstr)((w), (a), nhl10n_gettext(s))
+#define putmixed(w, a, s) \
+    (*windowprocs.win_putmixed)((w), (a), nhl10n_gettext(s))
+#define end_menu(w, p) (*windowprocs.win_end_menu)((w), nhl10n_gettext(p))
+#else
 #define putstr (*windowprocs.win_putstr)
 #define putmixed (*windowprocs.win_putmixed)
+#define end_menu (*windowprocs.win_end_menu)
+#endif
 #define display_file (*windowprocs.win_display_file)
 #define start_menu (*windowprocs.win_start_menu)
-#define end_menu (*windowprocs.win_end_menu)
 /* 5.0: There are real add_menu() and select_menu in the core now.
  *      add_menu does some common activities, such as menu_colors.
  *      select_menu does some before and after activities.
