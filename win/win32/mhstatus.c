@@ -277,6 +277,91 @@ StatusWndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam)
     return 0;
 }
 
+#ifdef NH_L10N
+static void
+status_paint_lines(PNHStatusWindow data, HDC hdc, int width)
+{
+    int y = 0;
+    cached_font *base = mswin_get_font(NHW_STATUS, ATR_NONE, hdc, FALSE);
+    TEXTMETRIC tm;
+
+    SelectObject(hdc, base->hFont);
+    GetTextMetrics(hdc, &tm);
+    for (int line = 0; line < NHSW_LINES; line++) {
+        mswin_status_line *status_line = &data->status_lines->lines[line];
+        char text[MSWIN_MAX_LINE_STRINGS * 64 + BUFSZ];
+        nhdw_span spans[MSWIN_MAX_LINE_STRINGS];
+        int pos = 0, n = 0;
+        RECT lr;
+
+        text[0] = '\0';
+        for (int i = 0; i < status_line->status_strings.count; i++) {
+            mswin_status_string *ss =
+                status_line->status_strings.status_strings[i];
+            int clr, atr, l;
+            COLORREF nFg, nBg;
+            nhdw_span *sp;
+
+            if (ss->str == NULL || ss->str[0] == '\0')
+                continue;
+            clr = ss->color;
+            atr = ss->attribute;
+            if ((atr & HL_BLINK) && !(atr & (HL_BOLD | HL_INVERSE | HL_ULINE))) {
+                data->has_blink_fields = TRUE;
+                if (data->blink_state)
+                    atr |= HL_INVERSE;
+            }
+            nFg = (clr == NO_COLOR ? status_fg_color
+                   : ((clr >= 0 && clr < CLR_MAX) ? nhcolor_to_RGB(clr)
+                                                  : status_fg_color));
+            if (atr & HL_DIM)
+                nFg = RGB((uchar) (GetRValue(nFg) * 0.5f),
+                          (uchar) (GetGValue(nFg) * 0.5f),
+                          (uchar) (GetBValue(nFg) * 0.75f));
+            nBg = status_bg_color;
+            if (ss->space_in_front && pos > 0 && pos < (int) sizeof text - 1)
+                text[pos++] = ' ';
+            l = (int) strlen(ss->str);
+            if (pos + l >= (int) sizeof text - 1 || n >= SIZE(spans))
+                break;
+            memcpy(text + pos, ss->str, l);
+            sp = &spans[n++];
+            ZeroMemory(sp, sizeof *sp);
+            sp->start = pos;
+            sp->len = l;
+            pos += l;
+            if (ss->draw_bar && iflags.wc2_hitpointbar) {
+                sp->fg = status_fg_color;
+                sp->bar_percent = ss->bar_percent;
+                sp->bar = nhcolor_to_RGB(ss->bar_color);
+                sp->bar_text = nBg;
+            } else {
+                if (atr & HL_INVERSE) {
+                    COLORREF t = nFg;
+                    nFg = nBg;
+                    nBg = t;
+                    sp->opaque = 1;
+                }
+                sp->fg = nFg;
+                sp->bg = nBg;
+                sp->bold = (atr & HL_BOLD) != 0;
+                sp->underline = (atr & HL_ULINE) != 0;
+            }
+        }
+        text[pos] = '\0';
+        SetRect(&lr, 0, y, width, y + tm.tmHeight);
+        if (pos > 0) {
+            SetBkMode(hdc, TRANSPARENT);
+            SetTextColor(hdc, status_fg_color);
+            nhdw_DrawSpans(hdc, text, pos, &lr,
+                           nhw_dt_flags(DT_LEFT | DT_SINGLELINE | DT_NOPREFIX),
+                           spans, n);
+        }
+        y += tm.tmHeight;
+    }
+}
+#endif
+
 static LRESULT
 onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
 {
@@ -311,6 +396,18 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
 
     FillRect(hdc, &clear_rect, status_bg_brush);
 
+#ifdef NH_L10N
+    /* NetHack-FA: each status line is one bidi paragraph (UTF-8 fields
+       joined as upstream places them, colors/attributes per field), so a
+       right-to-left interface gets the line right-aligned and Persian
+       fields in right-to-left order, while Latin fields keep their order */
+    if (data->status_lines != NULL) {
+        data->has_blink_fields = FALSE;
+        status_paint_lines(data, hdc, width);
+        nhUse(&sz);
+        nhUse(wbuf);
+    }
+#else
     if (data->status_lines != NULL) {
         
         data->has_blink_fields = FALSE;
@@ -380,68 +477,6 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
                 if (status_string->space_in_front)
                     rt.left += fnt->width;
 
-#ifdef NH_L10N
-                /* NetHack-FA: fields are UTF-8, measured and drawn with
-                   DirectWrite; in a right-to-left interface the fields run
-                   from the right edge leftwards (the field rectangle is
-                   mirrored), each field keeps its own text direction */
-                {
-                    RECT fr;
-
-                    SelectObject(hdc, fnt->hFont);
-                    nhw_GetTextExtentU8(hdc, str, vlen, &sz);
-                    SetRect(&fr, rt.left, rt.top, rt.left + sz.cx,
-                            rt.top + sz.cy);
-                    nhw_mirror_rect(&fr, 0, width);
-                    nhUse(useUnicode);
-                    nhUse(wbuf);
-
-                    if (status_string->draw_bar && iflags.wc2_hitpointbar) {
-                        COLORREF bar_color =
-                            nhcolor_to_RGB(status_string->bar_color);
-                        HBRUSH back_brush = CreateSolidBrush(bar_color);
-                        int bar_percent = status_string->bar_percent;
-
-                        SetBkMode(hdc, OPAQUE);
-                        SetBkColor(hdc, status_bg_color);
-                        SetTextColor(hdc, status_fg_color);
-                        nhw_DrawText(hdc, str, vlen, &fr,
-                                     DT_LEFT | DT_SINGLELINE | DT_NOPREFIX);
-                        if (bar_percent > 0) {
-                            RECT barrect = fr;
-                            int bw = (int) ((bar_percent * sz.cx) / 100);
-                            int saved = SaveDC(hdc);
-
-                            /* the bar grows from the field's start edge */
-                            if (nhw_rtl())
-                                barrect.left = fr.right - bw;
-                            else
-                                barrect.right = fr.left + bw;
-                            FillRect(hdc, &barrect, back_brush);
-                            IntersectClipRect(hdc, barrect.left, barrect.top,
-                                              barrect.right, barrect.bottom);
-                            SetBkMode(hdc, TRANSPARENT);
-                            SetTextColor(hdc, nBg);
-                            nhw_DrawText(hdc, str, vlen, &fr,
-                                         DT_LEFT | DT_SINGLELINE
-                                             | DT_NOPREFIX);
-                            RestoreDC(hdc, saved);
-                        }
-                        DeleteObject(back_brush);
-                    } else {
-                        if (atr & HL_INVERSE) {
-                            COLORREF tmp = nFg;
-                            nFg = nBg;
-                            nBg = tmp;
-                        }
-                        SetBkMode(hdc, OPAQUE);
-                        SetBkColor(hdc, nBg);
-                        SetTextColor(hdc, nFg);
-                        nhw_DrawText(hdc, str, vlen, &fr,
-                                     DT_LEFT | DT_SINGLELINE | DT_NOPREFIX);
-                    }
-                }
-#else
                 sz.cy = -1;
 
                 if (status_string->draw_bar && iflags.wc2_hitpointbar) {
@@ -524,7 +559,6 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
                         DrawTextA(hdc, str, vlen, &rt, DT_LEFT);
                     }
                 }
-#endif /* NH_L10N */
                 assert(sz.cy >= 0);
 
                 rt.left += sz.cx;
@@ -535,6 +569,7 @@ onWMPaint(HWND hWnd, WPARAM wParam UNUSED, LPARAM lParam UNUSED)
             rt.top += cy;
         }
     }
+#endif /* NH_L10N */
 
     BitBlt(front_buffer_hdc, 0, 0, width, height, hdc, 0, 0, SRCCOPY);
 

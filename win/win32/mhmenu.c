@@ -1095,9 +1095,18 @@ onDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
        upstream and every element is then mirrored inside the column:
        check box and item letter on the right, text columns running
        leftwards.  Bitmaps (tiles) are placed, never flipped. */
-    mir_l = lpdis->rcItem.left;
-    mir_r = lpdis->rcItem.left
-            + ListView_GetColumnWidth(lpdis->hwndItem, 0);
+    {
+        /* mirror inside the menu's width (or the visible width if that
+           is larger), not inside the list column, which can be wider */
+        RECT lcr;
+        LONG colw = ListView_GetColumnWidth(lpdis->hwndItem, 0);
+
+        GetClientRect(lpdis->hwndItem, &lcr);
+        mir_l = lpdis->rcItem.left;
+        mir_r = lpdis->rcItem.left
+                + min(colw, max(lcr.right - lcr.left,
+                                (LONG) data->menui.menu.menu_cx));
+    }
 #define MIRX(xx, ww) (nhw_rtl() ? (mir_l + mir_r - (xx) - (ww)) : (xx))
 #define MIRRECT(r) nhw_mirror_rect((r), mir_l, mir_r)
 #else

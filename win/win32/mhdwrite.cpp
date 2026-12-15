@@ -37,7 +37,9 @@
 #include <map>
 #include <cmath>
 #include <cstdio>
+#include <cstdarg>
 #include <cstring>
+#include <cstdlib>
 
 #include "mhdwrite.h"
 
@@ -162,6 +164,39 @@ wide_direction(const WCHAR *w, int n)
     return -1;
 }
 
+/* any strong right-to-left character (outside isolates too) */
+bool
+has_rtl(const WCHAR *w, int n)
+{
+    for (int i = 0; i < n; i++) {
+        WCHAR c = w[i];
+        WORD t = 0;
+
+        if (c < 0x0590)
+            continue;
+        if (c == 0x200F)
+            return true;
+        if (c >= 0xD800 && c <= 0xDFFF)
+            continue;
+        if (GetStringTypeW(CT_CTYPE2, &c, 1, &t) && t == C2_RIGHTTOLEFT)
+            return true;
+    }
+    return false;
+}
+
+inline void
+nhUnused(int) {}
+
+int
+para_rtl(const std::wstring &w, UINT flags)
+{
+    int d = wide_direction(w.c_str(), (int) w.size());
+
+    return (d == 1)
+           || ((flags & DT_RTLREADING)
+               && (d < 0 || has_rtl(w.c_str(), (int) w.size())));
+}
+
 /* DrawText prefix processing: "&&" -> "&", lone "&" dropped */
 void
 strip_prefix(std::wstring &w)
@@ -188,7 +223,59 @@ strip_prefix(std::wstring &w)
 struct DrawCtx {
     COLORREF color;
     HDC memdc;
+    int override_from, override_to; /* glyph runs of this text range ... */
+    COLORREF override_color;        /* ... drawn in this color (bars) */
 };
+
+/* drawing effect carrying a text color for a range of a layout */
+class ColorEffect : public IUnknown
+{
+  public:
+    explicit ColorEffect(COLORREF c) : color(c), refs(1) {}
+    virtual ~ColorEffect() {}
+    COLORREF color;
+    HRESULT STDMETHODCALLTYPE
+    QueryInterface(REFIID riid, void **ppv) override
+    {
+        if (riid == __uuidof(IUnknown)) {
+            *ppv = this;
+            AddRef();
+            return S_OK;
+        }
+        *ppv = NULL;
+        return E_NOINTERFACE;
+    }
+    ULONG STDMETHODCALLTYPE AddRef() override { return ++refs; }
+    ULONG STDMETHODCALLTYPE
+    Release() override
+    {
+        ULONG r = --refs;
+        if (!r)
+            delete this;
+        return r;
+    }
+
+  private:
+    ULONG refs;
+};
+
+/* optional trace of every call (NETHACKW_DW_LOG=<file>) */
+FILE *g_trace;
+int g_trace_n;
+void
+trace(const char *fmt, ...)
+{
+    va_list ap;
+
+    if (!g_trace || g_trace_n > 4000)
+        return;
+    g_trace_n++;
+    va_start(ap, fmt);
+    vfprintf(g_trace, fmt, ap);
+    va_end(ap);
+    fputc('\n', g_trace);
+    fflush(g_trace);
+}
 
 class GdiRenderer : public IDWriteTextRenderer
 {
@@ -231,19 +318,28 @@ class GdiRenderer : public IDWriteTextRenderer
     HRESULT STDMETHODCALLTYPE
     DrawGlyphRun(void *ctx, FLOAT x, FLOAT y, DWRITE_MEASURING_MODE mode,
                  const DWRITE_GLYPH_RUN *run,
-                 const DWRITE_GLYPH_RUN_DESCRIPTION *,
-                 IUnknown *) override
+                 const DWRITE_GLYPH_RUN_DESCRIPTION *desc,
+                 IUnknown *effect) override
     {
         DrawCtx *c = (DrawCtx *) ctx;
+        COLORREF col = effect ? static_cast<ColorEffect *>(effect)->color
+                              : c->color;
 
-        return g_bmrt->DrawGlyphRun(x, y, mode, run, g_params, c->color,
-                                    NULL);
+        if (desc && c->override_to > c->override_from
+            && (int) desc->textPosition >= c->override_from
+            && (int) desc->textPosition < c->override_to)
+            col = c->override_color;
+        return g_bmrt->DrawGlyphRun(x, y, mode, run, g_params, col, NULL);
     }
     HRESULT STDMETHODCALLTYPE
     DrawUnderline(void *ctx, FLOAT x, FLOAT y, const DWRITE_UNDERLINE *u,
-                  IUnknown *) override
+                  IUnknown *effect) override
     {
-        DrawCtx *c = (DrawCtx *) ctx;
+        DrawCtx *c = (DrawCtx *) ctx, cc = *c;
+
+        if (effect)
+            cc.color = static_cast<ColorEffect *>(effect)->color;
+        c = &cc;
         float x0 = (u->readingDirection == DWRITE_READING_DIRECTION_RIGHT_TO_LEFT)
                        ? x - u->width : x;
 
@@ -252,9 +348,13 @@ class GdiRenderer : public IDWriteTextRenderer
     }
     HRESULT STDMETHODCALLTYPE
     DrawStrikethrough(void *ctx, FLOAT x, FLOAT y,
-                      const DWRITE_STRIKETHROUGH *s, IUnknown *) override
+                      const DWRITE_STRIKETHROUGH *s, IUnknown *effect) override
     {
-        DrawCtx *c = (DrawCtx *) ctx;
+        DrawCtx *c = (DrawCtx *) ctx, cc = *c;
+
+        if (effect)
+            cc.color = static_cast<ColorEffect *>(effect)->color;
+        c = &cc;
         float x0 = (s->readingDirection == DWRITE_READING_DIRECTION_RIGHT_TO_LEFT)
                        ? x - s->width : x;
 
@@ -571,9 +671,15 @@ prepare(HDC hdc, const char *utf8, int len, const RECT *rc, UINT flags,
                 p.text[i] = L' ';
     }
     d = wide_direction(p.text.c_str(), (int) p.text.size());
-    /* DT_RTLREADING here means "the interface is right-to-left": it only
-       decides the direction of a paragraph without strong characters */
-    p.rtl_para = (d == 1) || (d < 0 && (flags & DT_RTLREADING));
+    /* DT_RTLREADING here means "the interface is right-to-left".  Then a
+       paragraph is right-to-left if its first strong character is (UAX #9
+       P2/P3), if it has none, or if it contains any right-to-left letter
+       at all: translated messages often start with a Latin argument
+       ("%s %s, ..." -> "Hello Agent, ...") and must still read as Persian
+       sentences.  Pure Latin text stays left-to-right.  In a left-to-right
+       interface the plain P2/P3 rule applies. */
+    p.rtl_para = para_rtl(p.text, flags);
+    nhUnused(d);
 
     fmt = get_format(hdc, p.rtl_para, &p.tm, &lf);
     if (!fmt)
@@ -675,8 +781,7 @@ int
 gdi_draw(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags)
 {
     std::wstring w = to_wide(utf8, len);
-    int d = wide_direction(w.c_str(), (int) w.size());
-    int rtl = (d == 1) || (d < 0 && (flags & DT_RTLREADING));
+    int rtl = para_rtl(w, flags);
     UINT f = flags & ~(NHDW_NATURAL | DT_LEFT | DT_CENTER | DT_RIGHT
                        | DT_RTLREADING);
     UINT ha = visual_halign(flags, rtl);
@@ -699,6 +804,11 @@ nhdw_init(const char *fontdirs)
 
     if (g_ok || g_factory)
         return g_ok ? 1 : 0;
+    {
+        const char *tf = getenv("NETHACKW_DW_LOG");
+        if (tf && *tf)
+            g_trace = fopen(tf, "w");
+    }
     find_font_files(fontdirs, files);
     load_gdi_fonts(files);
     if (g_nfiles_gdi > 0)
@@ -731,6 +841,7 @@ nhdw_init(const char *fontdirs)
               g_custom ? "collection ok" : "no collection",
               g_fallback ? "custom chain" : "system");
     g_status[sizeof g_status - 1] = '\0';
+    trace("init: %s; dirs=%s", g_status, fontdirs ? fontdirs : "");
     return g_ok ? 1 : 0;
 }
 
@@ -789,21 +900,116 @@ nhdw_utf8_direction(const char *utf8, int len)
     return wide_direction(w.c_str(), (int) w.size());
 }
 
-extern "C" int
-nhdw_DrawText(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags)
+/* UTF-16 index of a UTF-8 byte offset */
+static UINT32
+u16_index(const char *utf8, int byteoff)
+{
+    int n;
+
+    if (byteoff <= 0)
+        return 0;
+    n = MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, utf8, byteoff,
+                            NULL, 0);
+    if (n <= 0)
+        n = MultiByteToWideChar(CP_ACP, 0, utf8, byteoff, NULL, 0);
+    return n > 0 ? (UINT32) n : 0;
+}
+
+static bool
+fill_range_boxes(Prepared &p, HDC mem, const RECT &area, UINT32 start,
+                 UINT32 len, COLORREF col, int percent, RECT *barrect = NULL)
+{
+    DWRITE_HIT_TEST_METRICS hm[16];
+    UINT32 n = 0, i;
+    HBRUSH br;
+    float minx = 1e9f, maxx = -1e9f, top = 0, h = 0;
+    bool rtlrun = false;
+
+    if (!len)
+        return false;
+    if (FAILED(p.layout->HitTestTextRange(start, len, 0, 0, hm, 16, &n)))
+        return false;
+    br = CreateSolidBrush(col);
+    for (i = 0; i < n && i < 16; i++) {
+        if (hm[i].left < minx)
+            minx = hm[i].left;
+        if (hm[i].left + hm[i].width > maxx)
+            maxx = hm[i].left + hm[i].width;
+        top = hm[i].top;
+        h = hm[i].height;
+        if (hm[i].bidiLevel & 1)
+            rtlrun = true;
+        if (percent <= 0) {
+            RECT r;
+            r.left = (LONG) floorf(p.x + hm[i].left) - area.left;
+            r.top = (LONG) floorf(p.y + hm[i].top) - area.top;
+            r.right = (LONG) ceilf(p.x + hm[i].left + hm[i].width) - area.left;
+            r.bottom = (LONG) ceilf(p.y + hm[i].top + hm[i].height) - area.top;
+            FillRect(mem, &r, br);
+        }
+    }
+    if (percent > 0 && n > 0) {
+        /* a bar over the whole box of the range, growing from the
+           range's start edge (right edge for right-to-left text) */
+        float w = (maxx - minx) * (float) percent / 100.0f;
+        RECT r;
+        float l = rtlrun ? maxx - w : minx;
+        r.left = (LONG) floorf(p.x + l) - area.left;
+        r.right = (LONG) ceilf(p.x + l + w) - area.left;
+        r.top = (LONG) floorf(p.y + top) - area.top;
+        r.bottom = (LONG) ceilf(p.y + top + h) - area.top;
+        FillRect(mem, &r, br);
+        if (barrect)
+            *barrect = r;
+    }
+    DeleteObject(br);
+    return n > 0;
+}
+
+static int
+draw_text_spans(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags,
+                const nhdw_span *spans, int nspans)
 {
     Prepared p;
     bool calc = (flags & DT_CALCRECT) != 0;
-    int height;
+    int height, k;
+    std::vector<UINT32> s16(nspans > 0 ? nspans : 1),
+        l16(nspans > 0 ? nspans : 1);
 
     if (!rc || !utf8)
         return 0;
+    if (len < 0)
+        len = (int) strlen(utf8);
     if (!g_ok)
         return gdi_draw(hdc, utf8, len, rc, flags);
     if (!prepare(hdc, utf8, len, rc, flags, calc, p)) {
+        trace("prepare failed len=%d", len);
         SafeRelease(p.layout);
         return gdi_draw(hdc, utf8, len, rc, flags);
     }
+    /* per-range attributes (status fields) */
+    for (k = 0; k < nspans; k++) {
+        DWRITE_TEXT_RANGE r;
+        int e = spans[k].start + spans[k].len;
+
+        if (e > len)
+            e = len;
+        s16[k] = u16_index(utf8, spans[k].start);
+        l16[k] = u16_index(utf8, e) - s16[k];
+        r.startPosition = s16[k];
+        r.length = l16[k];
+        if (!r.length)
+            continue;
+        ColorEffect *ce = new ColorEffect(spans[k].fg);
+        p.layout->SetDrawingEffect(ce, r);
+        ce->Release();
+        if (spans[k].bold)
+            p.layout->SetFontWeight(DWRITE_FONT_WEIGHT_BOLD, r);
+        if (spans[k].underline)
+            p.layout->SetUnderline(TRUE, r);
+    }
+    if (nspans)
+        p.layout->GetMetrics(&p.m);
     height = (int) ceilf(p.m.height);
     if (calc) {
         rc->right = rc->left + (int) ceilf(p.m.widthIncludingTrailingWhitespace);
@@ -823,9 +1029,16 @@ nhdw_DrawText(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags)
         tb.bottom = (LONG) ceilf(p.y + p.m.top + p.m.height) + 2;
         UnionRect(&area, &area, &tb);
     }
-    if (GetClipBox(hdc, &clip) != ERROR && clip.right > clip.left)
+    int cbr = GetClipBox(hdc, &clip);
+    if (cbr != ERROR && cbr != NULLREGION)
         IntersectRect(&area, &area, &clip);
     int aw = area.right - area.left, ah = area.bottom - area.top;
+    trace("draw len=%d flags=%08x rc=(%ld,%ld,%ld,%ld) clip=%d(%ld,%ld,%ld,%ld) "
+          "area=%dx%d rtl=%d text_w=%.1f h=%.1f x=%.1f y=%.1f color=%06lx bk=%d",
+          len, flags, rc->left, rc->top, rc->right, rc->bottom, cbr,
+          clip.left, clip.top, clip.right, clip.bottom, aw, ah, p.rtl_para,
+          p.m.widthIncludingTrailingWhitespace, p.m.height, p.x + p.m.left,
+          p.y, (unsigned long) GetTextColor(hdc), GetBkMode(hdc));
     if (aw <= 0 || ah <= 0 || aw > 16384 || ah > 16384) {
         p.layout->Release();
         return height;
@@ -835,6 +1048,47 @@ nhdw_DrawText(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags)
         return gdi_draw(hdc, utf8, len, rc, flags);
     }
     HDC mem = g_bmrt->GetMemoryDC();
+    DrawCtx ctx;
+    ctx.color = GetTextColor(hdc);
+    ctx.memdc = mem;
+    ctx.override_from = ctx.override_to = 0;
+    ctx.override_color = 0;
+
+    /* bars (hit point bar over the title): render the range over its bar
+       in the bar text color first and keep just the bar rectangle; the
+       bitmap render target ignores GDI clipping, so this is composed with
+       BitBlt rather than clipped */
+    std::vector<RECT> bar_rects;
+    std::vector<HBITMAP> bar_bmps;
+    HDC bardc = NULL;
+    for (k = 0; k < nspans; k++) {
+        RECT brc;
+
+        if (spans[k].bar_percent <= 0 || !l16[k])
+            continue;
+        BitBlt(mem, 0, 0, aw, ah, hdc, area.left, area.top, SRCCOPY);
+        if (!fill_range_boxes(p, mem, area, s16[k], l16[k], spans[k].bar,
+                              spans[k].bar_percent, &brc)
+            || brc.right <= brc.left || brc.bottom <= brc.top)
+            continue;
+        ctx.override_from = (int) s16[k];
+        ctx.override_to = (int) (s16[k] + l16[k]);
+        ctx.override_color = spans[k].bar_text;
+        p.layout->Draw(&ctx, &g_renderer, p.x - (float) area.left,
+                       p.y - (float) area.top);
+        ctx.override_from = ctx.override_to = 0;
+        if (!bardc)
+            bardc = CreateCompatibleDC(mem);
+        HBITMAP bb = CreateCompatibleBitmap(mem, brc.right - brc.left,
+                                            brc.bottom - brc.top);
+        HGDIOBJ o = SelectObject(bardc, bb);
+        BitBlt(bardc, 0, 0, brc.right - brc.left, brc.bottom - brc.top, mem,
+               brc.left, brc.top, SRCCOPY);
+        SelectObject(bardc, o);
+        bar_rects.push_back(brc);
+        bar_bmps.push_back(bb);
+    }
+
     BitBlt(mem, 0, 0, aw, ah, hdc, area.left, area.top, SRCCOPY);
     if (GetBkMode(hdc) == OPAQUE) {
         RECT tb;
@@ -846,14 +1100,37 @@ nhdw_DrawText(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags)
         FillRect(mem, &tb, br);
         DeleteObject(br);
     }
-    DrawCtx ctx;
-    ctx.color = GetTextColor(hdc);
-    ctx.memdc = mem;
+    for (k = 0; k < nspans; k++)
+        if (spans[k].opaque && l16[k])
+            fill_range_boxes(p, mem, area, s16[k], l16[k], spans[k].bg, 0);
     p.layout->Draw(&ctx, &g_renderer, p.x - (float) area.left,
                    p.y - (float) area.top);
+    for (size_t b = 0; b < bar_rects.size(); b++) {
+        const RECT &brc = bar_rects[b];
+        HGDIOBJ o = SelectObject(bardc, bar_bmps[b]);
+        BitBlt(mem, brc.left, brc.top, brc.right - brc.left,
+               brc.bottom - brc.top, bardc, 0, 0, SRCCOPY);
+        SelectObject(bardc, o);
+        DeleteObject(bar_bmps[b]);
+    }
+    if (bardc)
+        DeleteDC(bardc);
     BitBlt(hdc, area.left, area.top, aw, ah, mem, 0, 0, SRCCOPY);
     p.layout->Release();
     return height;
+}
+
+extern "C" int
+nhdw_DrawText(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags)
+{
+    return draw_text_spans(hdc, utf8, len, rc, flags, NULL, 0);
+}
+
+extern "C" int
+nhdw_DrawSpans(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags,
+               const nhdw_span *spans, int nspans)
+{
+    return draw_text_spans(hdc, utf8, len, rc, flags, spans, nspans);
 }
 
 extern "C" BOOL
@@ -870,10 +1147,8 @@ nhdw_caret_pos(HDC hdc, const char *utf8, int len, const RECT *rc,
     if (!g_ok) {
         std::wstring w = to_wide(utf8, len);
         SIZE sz = { 0, 0 };
-        int d = wide_direction(w.c_str(), (int) w.size());
         GetTextExtentPoint32W(hdc, w.c_str(), (int) w.size(), &sz);
-        if (visual_halign(flags, d == 1 || (d < 0 && (flags & DT_RTLREADING)))
-            == DT_RIGHT)
+        if (visual_halign(flags, para_rtl(w, flags)) == DT_RIGHT)
             pt->x = rc->right - sz.cx;
         else
             pt->x = rc->left + sz.cx;

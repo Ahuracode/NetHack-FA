@@ -1075,7 +1075,17 @@ plselDrawItem(HWND hWnd, WPARAM wParam, LPARAM lParam)
     RECT rect = lpdis->rcItem;
     rect.left += 5;
 #ifdef NH_L10N
-    nhw_mirror_rect(&rect, lpdis->rcItem.left, lpdis->rcItem.right);
+    {
+        /* the list's single column is 1024 wide: mirror inside the part
+           that is visible */
+        RECT cr;
+
+        GetClientRect(lpdis->hwndItem, &cr);
+        nhw_mirror_rect(&rect, lpdis->rcItem.left,
+                        min(lpdis->rcItem.right, cr.right));
+        if (nhw_rtl())
+            rect.right = min(rect.right, cr.right - 5);
+    }
 #endif
     nhw_DrawTextA(lpdis->hDC, string, strlen(string), &rect,
         DT_LEFT | DT_SINGLELINE | DT_VCENTER);

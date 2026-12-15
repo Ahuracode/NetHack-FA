@@ -54,6 +54,21 @@ int nhdw_utf8_direction(const char *utf8, int len);
    Returns the text height. */
 int nhdw_DrawText(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags);
 
+/* Text with per-range attributes, laid out as one bidi paragraph (status
+   lines).  Ranges are byte offsets into utf8. */
+typedef struct nhdw_span {
+    int start, len;
+    COLORREF fg;          /* text color */
+    COLORREF bg;          /* background, used when opaque */
+    int opaque;
+    int bold, underline;
+    int bar_percent;      /* > 0: fill that share of the range's box with */
+    COLORREF bar;         /* bar color, from the range's start edge, and */
+    COLORREF bar_text;    /* redraw the text over the bar in this color */
+} nhdw_span;
+int nhdw_DrawSpans(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags,
+                   const nhdw_span *spans, int nspans);
+
 /* Position of the logical end of the text (where typing continues) when
    laid out as nhdw_DrawText(hdc, utf8, len, rc, flags) would. */
 BOOL nhdw_caret_pos(HDC hdc, const char *utf8, int len, const RECT *rc,

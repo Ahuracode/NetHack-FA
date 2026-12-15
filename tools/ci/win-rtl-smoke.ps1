@@ -38,6 +38,7 @@ public static class NhW {
     [DllImport("user32.dll", CharSet=CharSet.Unicode)] public static extern int GetWindowTextW(IntPtr h, StringBuilder s, int n);
     [DllImport("user32.dll")] public static extern bool PostMessageW(IntPtr h, uint m, IntPtr w, IntPtr l);
     [DllImport("user32.dll")] public static extern bool GetWindowRect(IntPtr h, out RECT r);
+    [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
     [StructLayout(LayoutKind.Sequential)] public struct RECT { public int L, T, R, B; }
     public static List<IntPtr> TopWindows(uint pid) {
         var res = new List<IntPtr>();
@@ -63,17 +64,48 @@ public static class NhW {
 $env:NETHACK_LANG = "fa"
 $env:NETHACK_L10N_CATALOG = "$binAbs\nhl10n-fa.mo"
 $env:NETHACKW_RTL_SELFTEST = $outAbs
-$env:NETHACKOPTIONS = "name:Agent,role:Valkyrie,race:human,gender:female,align:neutral,!legacy,!splash_screen,!tips,pettype:none,!autopickup"
+# a complete config file (NETHACKOPTIONS=@file replaces the default
+# .nethackrc); fonts as in upstream's sample nethackrc
+$rc = "$outAbs\selftest.nethackrc"
+@(
+  "OPTIONS=name:Agent,role:Valkyrie,race:human,gender:female,align:neutral",
+  "OPTIONS=!legacy,!splash_screen,!tips,pettype:none,!autopickup",
+  "OPTIONS=time,showexp,hitpointbar,statushilites",
+  "OPTIONS=map_mode:tiles,scroll_margin:10",
+  "OPTIONS=font_message:Arial,font_size_message:14,align_message:top",
+  "OPTIONS=font_menu:Arial,font_size_menu:14",
+  "OPTIONS=font_text:Courier New,font_size_text:14",
+  "OPTIONS=font_status:Courier New,font_size_status:14"
+) | Set-Content -Encoding ASCII $rc
+$env:NETHACKOPTIONS = "@$rc"
+$env:NETHACKW_DW_LOG = "$outAbs\dwrite-trace.txt"
 
 $p = Start-Process -FilePath "$binAbs\NetHackW.exe" -WorkingDirectory $binAbs -PassThru
 Write-Host "started NetHackW.exe pid $($p.Id)"
 $deadline = (Get-Date).AddSeconds($TimeoutSec)
 $blk = 0
+$tick = 0
 while (-not $p.HasExited -and (Get-Date) -lt $deadline) {
     Start-Sleep -Milliseconds 1000
+    $tick++
     if (Test-Path "$outAbs\selftest.done") { break }
     if (Test-Path "$outAbs\selftest.txt") { continue }  # selftest owns its dialogs
-    foreach ($h in [NhW]::TopWindows([uint32]$p.Id)) {
+    $wins = [NhW]::TopWindows([uint32]$p.Id)
+    if ($tick % 15 -eq 0 -and $tick -le 90) {
+        # the game is not in its command loop yet: record what it shows
+        # and press Escape in its main window (e.g. a --More-- or an
+        # intro text window)
+        try { [NhW]::Screen("$outAbs\waiting-$tick.png") } catch { }
+        foreach ($h in $wins) {
+            if ([NhW]::Cls($h) -ne "#32770") {
+                Write-Host "waiting ($tick s): window '$([NhW]::Txt($h))' class $([NhW]::Cls($h)); sending Esc"
+                [void][NhW]::SetForegroundWindow($h)
+                Start-Sleep -Milliseconds 200
+                [System.Windows.Forms.SendKeys]::SendWait("{ESC}")
+            }
+        }
+    }
+    foreach ($h in $wins) {
         if ([NhW]::Cls($h) -eq "#32770") {
             $blk++
             $t = [NhW]::AllText($h)
