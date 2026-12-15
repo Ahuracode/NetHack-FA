@@ -883,7 +883,7 @@ COREOBJTTY = \
 	$(OTTY)utf8map.o  $(OTTY)vault.o    $(OTTY)vision.o   $(OTTY)weapon.o \
 	$(OTTY)were.o     $(OTTY)wield.o    $(OTTY)windows.o  $(OTTY)wizard.o \
 	$(OTTY)wizcmds.o  $(OTTY)worm.o     $(OTTY)worn.o     $(OTTY)write.o \
-	$(OTTY)zap.o      $(OTTY)nhl10n.o
+	$(OTTY)zap.o      $(OTTY)nhl10n.o $(OTTY)nhl10n_fa.o
 
 OBJSTTY = $(MDLIBTTY) $(COREOBJTTY) $(REGEXTTY) $(RANDOMTTY)
 
@@ -950,7 +950,7 @@ COREOBJGUI = \
 	$(OGUI)utf8map.o  $(OGUI)vault.o    $(OGUI)vision.o   $(OGUI)weapon.o \
 	$(OGUI)were.o     $(OGUI)wield.o    $(OGUI)windows.o  $(OGUI)wizard.o \
 	$(OGUI)wizcmds.o  $(OGUI)worm.o     $(OGUI)worn.o     $(OGUI)write.o \
-	$(OGUI)zap.o      $(OGUI)nhl10n.o
+	$(OGUI)zap.o      $(OGUI)nhl10n.o $(OGUI)nhl10n_fa.o
 
 OBJSGUI   = $(MDLIBGUI) $(COREOBJGUI) $(REGEXGUI) $(RANDOMGUI)
 
@@ -3330,6 +3330,7 @@ $(OTTY)nhlsel.o: nhlsel.c $(HACK_H) $(INCL)sp_lev.h
 $(OTTY)nhlua.o: nhlua.c $(HACK_H) $(INCL)dlb.h
 	$(Q)$(CC) $(CFLAGS) $(TTYDEF) -wd4324 $(CROSSCOMPILE) $(CROSSCOMPILE_TARGET) -Fo$@ $(@B).c
 $(OTTY)nhl10n.o: nhl10n.c $(HACK_H) $(INCL)nhl10n.h
+$(OTTY)nhl10n_fa.o: nhl10n_fa.c $(HACK_H) $(INCL)nhl10n.h $(INCL)nhl10n_fa.h
 $(OTTY)nhmd4.o: nhmd4.c $(HACK_H) $(INCL)nhmd4.h
 $(OTTY)o_init.o: o_init.c $(HACK_H)
 $(OTTY)objects.o: objects.c $(CONFIG_H) $(INCL)defsym.h \
@@ -3711,6 +3712,7 @@ $(OGUI)nhlobj.o: nhlobj.c $(HACK_H) $(INCL)sp_lev.h
 $(OGUI)nhlsel.o: nhlsel.c $(HACK_H) $(INCL)sp_lev.h
 $(OGUI)nhlua.o: nhlua.c $(HACK_H) $(INCL)dlb.h
 $(OGUI)nhl10n.o: nhl10n.c $(HACK_H) $(INCL)nhl10n.h
+$(OGUI)nhl10n_fa.o: nhl10n_fa.c $(HACK_H) $(INCL)nhl10n.h $(INCL)nhl10n_fa.h
 $(OGUI)nhmd4.o: nhmd4.c $(HACK_H) $(INCL)nhmd4.h
 $(OGUI)o_init.o: o_init.c $(HACK_H)
 $(OGUI)objects.o: objects.c $(CONFIG_H) $(INCL)defsym.h \

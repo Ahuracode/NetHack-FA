@@ -44,7 +44,7 @@ msgstr ""
 
 #. add_menu() menu
 #. getpos() prompt
-#: src/apply.c:3793 src/do_name.c:525 src/wizcmds.c:261 src/wizcmds.c:505
+#: src/apply.c:3793 src/do_name.c:527 src/wizcmds.c:261 src/wizcmds.c:505
 #: src/wizcmds.c:903
 msgid "a monster"
 msgstr ""
@@ -1314,7 +1314,7 @@ msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1688 src/do_name.c:572
+#: src/cmd.c:1688 src/do_name.c:574
 msgid "call"
 msgstr ""
 
@@ -1676,7 +1676,7 @@ msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1774 src/do_name.c:567
+#: src/cmd.c:1774 src/do_name.c:569
 msgid "name"
 msgstr ""
 
@@ -1697,7 +1697,7 @@ msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1778 src/eat.c:3121
+#: src/cmd.c:1778 src/eat.c:3132
 msgid "open"
 msgstr ""
 
@@ -3191,22 +3191,22 @@ msgid "the desired destination"
 msgstr ""
 
 #. table
-#: src/cmd.c:5605
+#: src/cmd.c:5610
 msgid "[yes|no|quit]"
 msgstr ""
 
 #. table
-#: src/cmd.c:5606
+#: src/cmd.c:5611
 msgid "[yes|no]"
 msgstr ""
 
 #. table
-#: src/cmd.c:5609
+#: src/cmd.c:5614
 msgid "[yes|n|q] (n)"
 msgstr ""
 
 #. table
-#: src/cmd.c:5610
+#: src/cmd.c:5615
 msgid "[yes|n] (n)"
 msgstr ""
 
@@ -3263,37 +3263,37 @@ msgid "Beware, there will be no return!  Still climb?"
 msgstr ""
 
 #. getpos() prompt
-#: src/do_name.c:213
+#: src/do_name.c:215
 msgid "the monster you want to name"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:531
+#: src/do_name.c:533
 msgid "a particular object in inventory"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:535
+#: src/do_name.c:537
 msgid "the type of an object in inventory"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:540
+#: src/do_name.c:542
 msgid "the type of an object upon the floor"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:544
+#: src/do_name.c:546
 msgid "the type of an object on discoveries list"
 msgstr ""
 
 #. add_menu() menu
-#: src/do_name.c:548
+#: src/do_name.c:550
 msgid "record an annotation for the current level"
 msgstr ""
 
 #. end_menu() menu
-#: src/do_name.c:550
+#: src/do_name.c:552
 msgid "What do you want to name?"
 msgstr ""
 
@@ -3351,22 +3351,22 @@ msgid "Missing required value: %.60s"
 msgstr ""
 
 #. y_n() prompt
-#: src/eat.c:1585 src/eat.c:1657
+#: src/eat.c:1596 src/eat.c:1668
 msgid "Eat it?"
 msgstr ""
 
 #. paranoid_query() prompt
-#: src/eat.c:3324
+#: src/eat.c:3335
 msgid "Continue eating?"
 msgstr ""
 
 #. getobj() prompt
-#: src/eat.c:3712
+#: src/eat.c:3723
 msgid "eat"
 msgstr ""
 
 #. getobj() prompt
-#: src/eat.c:3714
+#: src/eat.c:3725
 msgid "sacrifice"
 msgstr ""
 
@@ -3644,7 +3644,7 @@ msgid "Pick an object type to name"
 msgstr ""
 
 #. y_n() prompt
-#: src/objnam.c:5065
+#: src/objnam.c:5247
 msgid "Override glob weight limit?"
 msgstr ""
 
@@ -4504,7 +4504,7 @@ msgid "on the floor"
 msgstr ""
 
 #. yn_function() prompt
-#: src/pline.c:630
+#: src/pline.c:635
 msgid "Report now?"
 msgstr ""
 
@@ -5824,14 +5824,14 @@ msgid "random"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:1950 win/win32/mswproc.c:451 win/win32/mswproc.c:525
-#: win/win32/mswproc.c:600 win/win32/mswproc.c:674
+#: src/role.c:1950 win/win32/mswproc.c:455 win/win32/mswproc.c:529
+#: win/win32/mswproc.c:604 win/win32/mswproc.c:678
 msgid "Random"
 msgstr ""
 
 #. add_menu() menu
-#: src/role.c:1955 src/role.c:2672 win/win32/mswproc.c:454
-#: win/win32/mswproc.c:528 win/win32/mswproc.c:603 win/win32/mswproc.c:677
+#: src/role.c:1955 src/role.c:2672 win/win32/mswproc.c:458
+#: win/win32/mswproc.c:532 win/win32/mswproc.c:607 win/win32/mswproc.c:681
 msgid "Quit"
 msgstr ""
 
@@ -5926,27 +5926,27 @@ msgid "Saving:"
 msgstr ""
 
 #. end_menu() menu
-#: src/shk.c:1723
+#: src/shk.c:1725
 msgid "Pay for which items?"
 msgstr ""
 
 #. getpos() prompt
-#: src/shk.c:1819
+#: src/shk.c:1821
 msgid "the creature you want to pay"
 msgstr ""
 
 #. yn_function() prompt
-#: src/shk.c:2101
+#: src/shk.c:2103
 msgid "Itemized billing?"
 msgstr ""
 
 #. putstr() menu
-#: src/shk.c:4230
+#: src/shk.c:4232
 msgid "Unpaid articles already used up:"
 msgstr ""
 
 #. putstr() menu
-#: src/shk.c:5423
+#: src/shk.c:5425
 msgid "Fine goods for sale:"
 msgstr ""
 
@@ -6201,7 +6201,7 @@ msgstr ""
 msgid "Wish what?"
 msgstr ""
 
-#: win/win32/mswproc.c:1833 win/curses/cursdial.c:515
+#: win/win32/mswproc.c:1893 win/curses/cursdial.c:515
 #, c-format
 msgid "%s%s: unknown extended command."
 msgstr ""

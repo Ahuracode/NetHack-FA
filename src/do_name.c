@@ -4,6 +4,8 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 staticfn char *nextmbuf(void);
 staticfn char *name_from_player(char *, const char *, const char *);
@@ -840,6 +842,14 @@ x_monnam(
             mappear_as_mon = (M_AP_TYPE(mtmp) == M_AP_MONSTER);
     char *bp, buf2[BUFSZ];
 
+#ifdef NH_L10N
+    /* NetHack-FA: Persian monster names (priests via priestname()) */
+    if (nhfa_on() && !((mtmp->ispriest || mtmp->isminion)
+                       && !(mappear_as_mon
+                            && !(suppress & SUPPRESS_MAPPEARANCE))))
+        return nhfa_x_monnam(mtmp, article, adjective, suppress, called,
+                             buf, BUFSZ);
+#endif
     if (mtmp == &gy.youmonst)
         return strcpy(buf, "you"); /* ignore article, "invisible", &c */
 
@@ -900,7 +910,7 @@ x_monnam(
         mtmp->minvis = save_invis;
         if (article == ARTICLE_NONE && !strncmp(name, "the ", 4))
             name += 4;
-        return strcpy(buf, name);
+        return strncpy(buf, name, BUFSZ - 1);
     }
 
     /* 'pm_name' is the base part of most names */
@@ -1177,6 +1187,12 @@ distant_monnam(
        its own obfuscation) */
     if (mon->data == &mons[PM_HIGH_CLERIC] && !Hallucination
         && Is_astralevel(&u.uz) && !m_next2u(mon)) {
+#ifdef NH_L10N
+        if (nhfa_on()) {
+            Strcpy(outbuf, NHL_P("monster phrase", "high priest"));
+            return outbuf;
+        }
+#endif
         Strcpy(outbuf, article == ARTICLE_THE ? "the " : "");
         Strcat(outbuf, mon->female ? "high priestess" : "high priest");
     } else {
@@ -1196,6 +1212,10 @@ mon_nam_too(struct monst *mon, struct monst *other_mon)
         outbuf = mon_nam(mon);
     } else {
         outbuf = nextmbuf();
+#ifdef NH_L10N
+        if (nhfa_on()) /* NetHack-FA: «خودش», no gender */
+            return strcpy(outbuf, nhfa_self(0));
+#endif
         switch (pronoun_gender(mon, PRONOUN_HALLU)) {
         case 0:
             Strcpy(outbuf, "himself");

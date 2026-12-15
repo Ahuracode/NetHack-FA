@@ -347,6 +347,16 @@ s_suffix(const char *s)
     static char buf[BUFSZ];
 
     Strcpy(buf, s);
+#ifdef NH_L10N
+    {
+        /* NetHack-FA: no "'s" on non-Latin (translated) names */
+        const char *q;
+
+        for (q = buf; *q; q++)
+            if ((unsigned char) *q >= 0x80)
+                return buf;
+    }
+#endif
     if (!strcmpi(buf, "it")) /* it -> its */
         Strcat(buf, "s");
     else if (!strcmpi(buf, "you")) /* you -> your */

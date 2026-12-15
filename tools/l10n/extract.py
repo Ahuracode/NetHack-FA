@@ -96,6 +96,12 @@ DEBUG_FUNCS = {
     "sys_early_init", "add_sound_mapping",
 }
 
+# NetHack-FA's own catalog calls: collected into grammar.pot instead
+L10N_FUNCS = {"NHL_P", "NHL_", "NHL_N", "NHL_FMT", "nhl10n_pgettext",
+              "nhl10n_pgettext_opt", "nhl10n_gettext"}
+NHL_P_RE = re.compile(
+    r'NHL_P\(\s*"((?:[^"\\]|\\.)*)"\s*,\s*((?:"(?:[^"\\]|\\.)*"\s*)+)\)')
+
 C_SOURCES = ["src/*.c"]
 WIN_SOURCES = ["win/win32/*.c", "win/tty/*.c", "win/curses/*.c", "win/share/*.c"]
 
@@ -293,6 +299,8 @@ def classify(l: Lit) -> str:
         return "menu" if l.argi == MENU_FUNCS[f] else "fragment"
     if f in DEBUG_FUNCS:
         return "debug"
+    if f in L10N_FUNCS:
+        return "l10n"
     if f in FRAGMENT_FUNCS:
         return "fragment"
     return "other-call"
@@ -734,7 +742,7 @@ def main(argv=None) -> int:
 
     cats = {name: Catalog(name) for name in (
         "interface", "messages", "messages-dat", "monsters", "objects", "spells",
-        "quests", "help", "guidebook", "fragments")}
+        "quests", "help", "guidebook", "grammar", "fragments")}
     stats: dict = {"c": {}, "dat": {}, "lua": {}, "headers": {}}
 
     # ---- C sources
@@ -743,7 +751,7 @@ def main(argv=None) -> int:
     interface_tables = {"src/role.c", "src/botl.c", "src/cmd.c"}
     for p in files(C_SOURCES) + files(WIN_SOURCES):
         r = rel(p)
-        if r in ("src/nhl10n.c",):   # NetHack-FA's own code, not upstream text
+        if r in ("src/nhl10n.c", "src/nhl10n_fa.c", "win/win32/mhselftest.c"):   # NetHack-FA's own code
             continue
         lits = scan_c(p, r)
         cnt = Counter()
@@ -776,6 +784,20 @@ def main(argv=None) -> int:
         per_file[r] = cnt
     stats["c"]["totals"] = dict(totals)
     stats["c"]["files"] = len(per_file)
+
+    # ---- NetHack-FA noun-phrase grammar: NHL_P("ctx", "msgid") literals
+    #      plus words the engine passes in at run time (grammar_terms.py)
+    for p in files(C_SOURCES):
+        r = rel(p)
+        t = strip_c_comments(open(p, encoding="latin-1").read())
+        for m in NHL_P_RE.finditer(t):
+            ctx = c_unescape(m.group(1))
+            mid = "".join(c_unescape(x) for x in re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(2)))
+            line = t.count("\n", 0, m.start()) + 1
+            cats["grammar"].add(mid, f"{r}:{line}", ctx, None, cformat=True)
+    from grammar_terms import TERMS
+    for ctx, mid, note in TERMS:
+        cats["grammar"].add(mid, "tools/l10n/grammar_terms.py", ctx, note, cformat=True)
 
     # ---- headers
     extract_objects(cats["objects"], cats["spells"], stats["headers"])

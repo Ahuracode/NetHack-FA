@@ -1,19 +1,20 @@
 {
  "c": {
   "totals": {
-   "include": 431,
+   "include": 445,
    "message": 4529,
-   "debug": 2749,
-   "other-call": 2191,
-   "nonword": 3415,
+   "debug": 2750,
+   "other-call": 2198,
+   "nonword": 3435,
    "fragment": 4514,
-   "macro": 129,
+   "macro": 130,
    "table": 5463,
-   "expression": 1485,
+   "expression": 1488,
    "prompt": 281,
-   "menu": 232
+   "menu": 232,
+   "l10n": 24
   },
-  "files": 166,
+  "files": 167,
   "per_file": {
    "src/allmain.c": {
     "include": 1,
@@ -113,7 +114,7 @@
    },
    "src/cmd.c": {
     "include": 3,
-    "nonword": 100,
+    "nonword": 101,
     "table": 425,
     "debug": 18,
     "other-call": 53,
@@ -202,7 +203,7 @@
     "table": 6
    },
    "src/do_name.c": {
-    "include": 1,
+    "include": 3,
     "nonword": 28,
     "message": 20,
     "fragment": 50,
@@ -211,7 +212,8 @@
     "other-call": 3,
     "menu": 7,
     "expression": 4,
-    "table": 226
+    "table": 226,
+    "l10n": 2
    },
    "src/do_wear.c": {
     "include": 1,
@@ -291,7 +293,7 @@
     "expression": 6
    },
    "src/eat.c": {
-    "include": 1,
+    "include": 3,
     "table": 58,
     "nonword": 23,
     "expression": 23,
@@ -684,13 +686,14 @@
     "include": 9
    },
    "src/objnam.c": {
-    "include": 1,
+    "include": 3,
     "table": 283,
-    "nonword": 101,
+    "nonword": 106,
     "debug": 288,
-    "expression": 36,
+    "expression": 39,
     "fragment": 160,
     "other-call": 128,
+    "l10n": 5,
     "message": 19,
     "prompt": 1
    },
@@ -774,12 +777,13 @@
     "prompt": 2
    },
    "src/priest.c": {
-    "include": 2,
+    "include": 4,
     "message": 28,
+    "l10n": 16,
+    "debug": 6,
+    "nonword": 8,
     "expression": 14,
     "fragment": 17,
-    "debug": 5,
-    "nonword": 5,
     "table": 3
    },
    "src/quest.c": {
@@ -910,7 +914,7 @@
     "other-call": 1
    },
    "src/shk.c": {
-    "include": 1,
+    "include": 3,
     "table": 29,
     "debug": 46,
     "nonword": 92,
@@ -1373,11 +1377,12 @@
    },
    "win/win32/mhdlg.c": {
     "include": 6,
-    "debug": 5
+    "debug": 5,
+    "other-call": 1
    },
    "win/win32/mhfont.c": {
     "include": 3,
-    "other-call": 1,
+    "other-call": 3,
     "debug": 1,
     "nonword": 1
    },
@@ -1408,12 +1413,19 @@
     "macro": 1,
     "other-call": 2,
     "debug": 2,
-    "nonword": 4
+    "nonword": 4,
+    "l10n": 1
    },
    "win/win32/mhrip.c": {
     "include": 6,
     "debug": 2,
     "nonword": 1
+   },
+   "win/win32/mhrtl.c": {
+    "include": 4,
+    "nonword": 8,
+    "other-call": 4,
+    "macro": 1
    },
    "win/win32/mhsplash.c": {
     "include": 9,
@@ -1436,7 +1448,7 @@
    "win/win32/mswproc.c": {
     "include": 19,
     "macro": 40,
-    "nonword": 28,
+    "nonword": 31,
     "other-call": 69,
     "debug": 3,
     "menu": 8,
@@ -1552,6 +1564,11 @@
    "entries": 1420,
    "words": 40965,
    "c_format": 0
+  },
+  "grammar": {
+   "entries": 299,
+   "words": 563,
+   "c_format": 85
   },
   "fragments": {
    "entries": 8610,

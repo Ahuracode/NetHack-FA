@@ -4,6 +4,8 @@
 
 #include "hack.h"
 #include "mfndpos.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 /* these match the categorizations shown by enlightenment */
 #define ALGN_SINNED (-4) /* worse than strayed (-1..-3) */
@@ -313,6 +315,46 @@ priestname(
 
     if (!mon->ispriest && !mon->isminion) /* should never happen...  */
         return strcpy(pname, what);       /* caller must be confused */
+#ifdef NH_L10N
+    if (nhfa_on()) {
+        /* NetHack-FA: «روحانی اعظم نامرئی ایزد» in Persian order */
+        char t[BUFSZ], t2[BUFSZ];
+        const char *title;
+
+        if (mon->ispriest || aligned_priest || high_priest)
+            title = high_priest ? (do_hallu ? NHL_P("monster phrase",
+                                                    "grand poohbah")
+                                            : NHL_P("monster phrase",
+                                                    "high priest"))
+                    : do_hallu ? NHL_P("monster phrase", "poohbah")
+                      : NHL_P("monster phrase", "priest");
+        else
+            title = do_hallu ? nhfa_name(what)
+                             : nhfa_pmname(mon->data, Mgender(mon));
+        Strcpy(t, title);
+        if (!(mon->ispriest || aligned_priest) && mon->mtame
+            && !strcmpi(what, "Angel"))
+            Sprintf(eos(t), " %s", NHL_P("monster adjective", "guardian"));
+        if (mon->minvis)
+            Sprintf(eos(t), " %s", NHL_P("monster adjective", "invisible"));
+        if (mon->isminion && EMIN(mon)->renegade)
+            Sprintf(eos(t), " %s", NHL_P("monster adjective", "renegade"));
+        if (do_hallu || !high_priest || reveal_high_priest
+            || !Is_astralevel(&u.uz) || m_next2u(mon)
+            || program_state.gameover) {
+            (void) nhfa_fill(t2, sizeof t2,
+                             NHL_P("monster phrase", "%s of %s"), t,
+                             nhfa_rank(halu_gname(mon_aligntyp(mon))), 0);
+            Strcpy(t, t2);
+        }
+        if (article == ARTICLE_A && !high_priest
+            && (!do_hallu || !bogon_is_pname(whatcode)))
+            (void) nhfa_an(pname, BUFSZ, t);
+        else
+            Strcpy(pname, t);
+        return pname;
+    }
+#endif
 
     /* for high priest(ess), "high" (or "grand" for poohbah) will be inserted
        [this was done near the end but we want 'what' to be updated sooner] */

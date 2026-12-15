@@ -4,6 +4,8 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 /*
  * FIXME:
@@ -5872,6 +5874,39 @@ shk_your(char *buf, struct obj *obj)
         Strcpy(buf, the_your[carried(obj) ? 1 : 0]);
     return strcat(buf, " ");
 }
+
+#ifdef NH_L10N
+/* NetHack-FA: who owns obj, for the Persian possessive «شمشیر تو»:
+   0 = nobody/"the", 1 = the hero, 2 = named owner (in buf) */
+int
+nhfa_owner(struct obj *obj, char *buf, size_t bufsz)
+{
+    boolean chk_pm = obj->otyp == CORPSE && ismnum(obj->corpsenm);
+    struct monst *shkp;
+    coordxy x, y;
+
+    buf[0] = '\0';
+    if (chk_pm && (type_is_pname(&mons[obj->corpsenm])
+                   || the_unique_pm(&mons[obj->corpsenm])))
+        return 0;
+    if (get_obj_location(obj, &x, &y, 0)
+        && (obj->unpaid || (obj->where == OBJ_FLOOR && !obj->no_charge
+                            && costly_spot(x, y)))) {
+        shkp = shop_keeper(inside_shop(x, y));
+        if (!shkp)
+            return 0;
+        (void) strncpy(buf, shkname(shkp), bufsz - 1);
+        buf[bufsz - 1] = '\0';
+        return 2;
+    }
+    if (obj->where == OBJ_MINVENT) {
+        (void) strncpy(buf, y_monnam(obj->ocarry), bufsz - 1);
+        buf[bufsz - 1] = '\0';
+        return 2;
+    }
+    return carried(obj) ? 1 : 0;
+}
+#endif
 
 char *
 Shk_Your(char *buf, struct obj *obj)

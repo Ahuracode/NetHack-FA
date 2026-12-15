@@ -1,0 +1,1723 @@
+# Persian (fa) translation of NetHack 5.0.0 — component: grammar
+# This file is distributed under the same license as NetHack.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: NetHack-FA team\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-NetHack-Component: grammar\n"
+
+#: src/do_name.c:1192 src/priest.c:327
+msgctxt "monster phrase"
+msgid "high priest"
+msgstr "روحانی اعظم"
+
+#: src/nhl10n_fa.c:275 src/nhl10n_fa.c:1062 src/objnam.c:2200
+#, c-format
+msgctxt "noun phrase"
+msgid "a %s"
+msgstr "یک %s"
+
+#: src/nhl10n_fa.c:288 src/nhl10n_fa.c:1355
+#, c-format
+msgctxt "noun phrase"
+msgid "%s called %s"
+msgstr "%s موسوم به %s"
+
+#: src/nhl10n_fa.c:336 src/nhl10n_fa.c:342
+msgctxt "noun phrase"
+msgid "amulet"
+msgstr "گردن‌آویز"
+
+#: src/nhl10n_fa.c:344
+#, c-format
+msgctxt "noun phrase"
+msgid "%s amulet"
+msgstr "گردن‌آویز %s"
+
+#: src/nhl10n_fa.c:362
+#, c-format
+msgctxt "noun phrase"
+msgid "%s of %s"
+msgstr "%s %s"
+
+#: src/nhl10n_fa.c:371
+msgctxt "noun phrase"
+msgid "shield"
+msgstr "سپر"
+
+#: src/nhl10n_fa.c:374
+msgctxt "noun phrase"
+msgid "smooth shield"
+msgstr "سپر صیقلی"
+
+#: src/nhl10n_fa.c:393
+msgctxt "noun phrase"
+msgid "fruit"
+msgstr "میوه"
+
+#: src/nhl10n_fa.c:398
+#, c-format
+msgctxt "noun phrase"
+msgid "small %s"
+msgstr "%s کوچک"
+
+#: src/nhl10n_fa.c:399
+#, c-format
+msgctxt "noun phrase"
+msgid "medium %s"
+msgstr "%s متوسط"
+
+#: src/nhl10n_fa.c:400
+#, c-format
+msgctxt "noun phrase"
+msgid "large %s"
+msgstr "%s بزرگ"
+
+#: src/nhl10n_fa.c:401
+#, c-format
+msgctxt "noun phrase"
+msgid "very large %s"
+msgstr "%s خیلی بزرگ"
+
+#: src/nhl10n_fa.c:406 src/nhl10n_fa.c:1100
+#, c-format
+msgctxt "noun phrase"
+msgid "%s corpse"
+msgstr "جسد %s"
+
+#: src/nhl10n_fa.c:411 src/nhl10n_fa.c:1088
+msgctxt "noun phrase"
+msgid "thing"
+msgstr "چیز"
+
+#: src/nhl10n_fa.c:420
+#, c-format
+msgctxt "noun phrase"
+msgid "%s egg"
+msgstr "تخم %s"
+
+#: src/nhl10n_fa.c:440
+#, c-format
+msgctxt "noun phrase"
+msgid "historic statue of %s"
+msgstr "تندیس تاریخی %s"
+
+#: src/nhl10n_fa.c:441
+#, c-format
+msgctxt "noun phrase"
+msgid "statue of %s"
+msgstr "تندیس %s"
+
+#: src/nhl10n_fa.c:444
+#, c-format
+msgctxt "noun phrase"
+msgid "next %s"
+msgstr "%s بعدی"
+
+#: src/nhl10n_fa.c:453
+msgctxt "noun phrase"
+msgid "very heavy iron ball"
+msgstr "گوی آهنی بسیار سنگین"
+
+#: src/nhl10n_fa.c:454
+msgctxt "noun phrase"
+msgid "heavy iron ball"
+msgstr "گوی آهنی سنگین"
+
+#: src/nhl10n_fa.c:458 src/nhl10n_fa.c:470
+msgctxt "noun phrase"
+msgid "potion"
+msgstr "معجون"
+
+#: src/nhl10n_fa.c:463
+#, c-format
+msgctxt "noun phrase"
+msgid "potion of holy %s"
+msgstr "معجون %s مقدس"
+
+#: src/nhl10n_fa.c:464
+#, c-format
+msgctxt "noun phrase"
+msgid "potion of unholy %s"
+msgstr "معجون %s نامقدس"
+
+#: src/nhl10n_fa.c:468
+#, c-format
+msgctxt "noun phrase"
+msgid "potion of %s"
+msgstr "معجون %s"
+
+#: src/nhl10n_fa.c:472
+#, c-format
+msgctxt "noun phrase"
+msgid "%s potion"
+msgstr "معجون %s"
+
+#: src/nhl10n_fa.c:478 src/nhl10n_fa.c:483
+msgctxt "noun phrase"
+msgid "scroll"
+msgstr "طومار"
+
+#: src/nhl10n_fa.c:480
+#, c-format
+msgctxt "noun phrase"
+msgid "scroll of %s"
+msgstr "طومار %s"
+
+#: src/nhl10n_fa.c:486
+#, c-format
+msgctxt "noun phrase"
+msgid "scroll labeled %s"
+msgstr "طومار با برچسب %s"
+
+#: src/nhl10n_fa.c:488
+#, c-format
+msgctxt "noun phrase"
+msgid "%s scroll"
+msgstr "طومار %s"
+
+#: src/nhl10n_fa.c:493 src/nhl10n_fa.c:498
+msgctxt "noun phrase"
+msgid "wand"
+msgstr "چوبدستی"
+
+#: src/nhl10n_fa.c:495
+#, c-format
+msgctxt "noun phrase"
+msgid "wand of %s"
+msgstr "چوبدستی %s"
+
+#: src/nhl10n_fa.c:500
+#, c-format
+msgctxt "noun phrase"
+msgid "%s wand"
+msgstr "چوبدستی %s"
+
+#: src/nhl10n_fa.c:506
+msgctxt "noun phrase"
+msgid "book"
+msgstr "کتاب"
+
+#: src/nhl10n_fa.c:510
+msgctxt "noun phrase"
+msgid "novel"
+msgstr "رمان"
+
+#: src/nhl10n_fa.c:513
+#, c-format
+msgctxt "noun phrase"
+msgid "%s book"
+msgstr "کتاب %s"
+
+#: src/nhl10n_fa.c:516 src/nhl10n_fa.c:524
+msgctxt "noun phrase"
+msgid "spellbook"
+msgstr "کتاب افسون"
+
+#: src/nhl10n_fa.c:522
+#, c-format
+msgctxt "noun phrase"
+msgid "spellbook of %s"
+msgstr "کتاب افسون %s"
+
+#: src/nhl10n_fa.c:527
+#, c-format
+msgctxt "noun phrase"
+msgid "%s spellbook"
+msgstr "کتاب افسون %s"
+
+#: src/nhl10n_fa.c:533 src/nhl10n_fa.c:538
+msgctxt "noun phrase"
+msgid "ring"
+msgstr "انگشتر"
+
+#: src/nhl10n_fa.c:535
+#, c-format
+msgctxt "noun phrase"
+msgid "ring of %s"
+msgstr "انگشتر %s"
+
+#: src/nhl10n_fa.c:540
+#, c-format
+msgctxt "noun phrase"
+msgid "%s ring"
+msgstr "انگشتر %s"
+
+#: src/nhl10n_fa.c:545
+msgctxt "noun phrase"
+msgid "stone"
+msgstr "سنگ"
+
+#: src/nhl10n_fa.c:546
+msgctxt "noun phrase"
+msgid "gem"
+msgstr "گوهر"
+
+#: src/nhl10n_fa.c:555 src/nhl10n_fa.c:559
+#, c-format
+msgctxt "noun phrase"
+msgid "%s stone"
+msgstr "سنگ %s"
+
+#: src/nhl10n_fa.c:556
+#, c-format
+msgctxt "noun phrase"
+msgid "%s gem"
+msgstr "گوهر %s"
+
+#: src/nhl10n_fa.c:584
+#, c-format
+msgctxt "noun phrase"
+msgid "named %s"
+msgstr "به نام %s"
+
+#: src/nhl10n_fa.c:593
+msgctxt "object adjective"
+msgid "poisoned"
+msgstr "زهرآلود"
+
+#: src/nhl10n_fa.c:595
+msgctxt "object adjective"
+msgid "moist"
+msgstr "نمناک"
+
+#: src/nhl10n_fa.c:596
+msgctxt "object adjective"
+msgid "wet"
+msgstr "خیس"
+
+#: src/nhl10n_fa.c:598
+msgctxt "object adjective"
+msgid "diluted"
+msgstr "رقیق‌شده"
+
+#: src/nhl10n_fa.c:600 src/nhl10n_fa.c:790
+msgctxt "object adjective"
+msgid "partly eaten"
+msgstr "نیمه‌خورده"
+
+#: src/nhl10n_fa.c:637
+msgctxt "object adjective"
+msgid "very rusty"
+msgstr "بسیار زنگ‌زده"
+
+#: src/nhl10n_fa.c:638
+msgctxt "object adjective"
+msgid "very cracked"
+msgstr "بسیار ترک‌خورده"
+
+#: src/nhl10n_fa.c:639
+msgctxt "object adjective"
+msgid "very burnt"
+msgstr "بسیار سوخته"
+
+#: src/nhl10n_fa.c:643
+msgctxt "object adjective"
+msgid "thoroughly rusty"
+msgstr "کاملاً زنگ‌زده"
+
+#: src/nhl10n_fa.c:644
+msgctxt "object adjective"
+msgid "thoroughly cracked"
+msgstr "کاملاً ترک‌خورده"
+
+#: src/nhl10n_fa.c:645
+msgctxt "object adjective"
+msgid "thoroughly burnt"
+msgstr "کاملاً سوخته"
+
+#: src/nhl10n_fa.c:648
+msgctxt "object adjective"
+msgid "rusty"
+msgstr "زنگ‌زده"
+
+#: src/nhl10n_fa.c:649
+msgctxt "object adjective"
+msgid "cracked"
+msgstr "ترک‌خورده"
+
+#: src/nhl10n_fa.c:650
+msgctxt "object adjective"
+msgid "burnt"
+msgstr "سوخته"
+
+#: src/nhl10n_fa.c:660
+msgctxt "object adjective"
+msgid "very corroded"
+msgstr "بسیار خورده‌شده"
+
+#: src/nhl10n_fa.c:661
+msgctxt "object adjective"
+msgid "very rotted"
+msgstr "بسیار پوسیده"
+
+#: src/nhl10n_fa.c:665
+msgctxt "object adjective"
+msgid "thoroughly corroded"
+msgstr "کاملاً خورده‌شده"
+
+#: src/nhl10n_fa.c:666
+msgctxt "object adjective"
+msgid "thoroughly rotted"
+msgstr "کاملاً پوسیده"
+
+#: src/nhl10n_fa.c:669
+msgctxt "object adjective"
+msgid "corroded"
+msgstr "خورده‌شده"
+
+#: src/nhl10n_fa.c:670
+msgctxt "object adjective"
+msgid "rotted"
+msgstr "پوسیده"
+
+#: src/nhl10n_fa.c:676
+msgctxt "object adjective"
+msgid "fixed"
+msgstr "تثبیت‌شده"
+
+#: src/nhl10n_fa.c:677
+msgctxt "object adjective"
+msgid "rustproof"
+msgstr "ضدزنگ"
+
+#: src/nhl10n_fa.c:679
+msgctxt "object adjective"
+msgid "corrodeproof"
+msgstr "ضدخوردگی"
+
+#: src/nhl10n_fa.c:681
+msgctxt "object adjective"
+msgid "fireproof"
+msgstr "نسوز"
+
+#: src/nhl10n_fa.c:683
+msgctxt "object adjective"
+msgid "tempered"
+msgstr "آبدیده"
+
+#: src/nhl10n_fa.c:685
+msgctxt "object adjective"
+msgid "rotproof"
+msgstr "ضدپوسیدگی"
+
+#: src/nhl10n_fa.c:703
+msgctxt "object status"
+msgid "right hand"
+msgstr "دست راست"
+
+#: src/nhl10n_fa.c:704
+msgctxt "object status"
+msgid "left hand"
+msgstr "دست چپ"
+
+#: src/nhl10n_fa.c:750
+msgctxt "object status"
+msgid "embedded in your skin"
+msgstr "در پوستت جا گرفته"
+
+#: src/nhl10n_fa.c:751
+msgctxt "object status"
+msgid "being doffed"
+msgstr "در حال درآوردن"
+
+#: src/nhl10n_fa.c:753
+msgctxt "object status"
+msgid "being donned"
+msgstr "در حال پوشیدن"
+
+#: src/nhl10n_fa.c:754 src/nhl10n_fa.c:858 src/nhl10n_fa.c:863
+msgctxt "object status"
+msgid "being worn"
+msgstr "پوشیده"
+
+#: src/nhl10n_fa.c:756
+msgctxt "object status"
+msgid "; slippery"
+msgstr "؛ لیز"
+
+#: src/nhl10n_fa.c:758 src/nhl10n_fa.c:964
+msgctxt "object status"
+msgid ", lit"
+msgstr "، روشن"
+
+#: src/nhl10n_fa.c:775
+msgctxt "object adjective"
+msgid "greased"
+msgstr "روغن‌کاری‌شده"
+
+#: src/nhl10n_fa.c:777
+msgctxt "object adjective"
+msgid "trapped"
+msgstr "تله‌گذاری‌شده"
+
+#: src/nhl10n_fa.c:780
+msgctxt "object adjective"
+msgid "broken"
+msgstr "با قفل شکسته"
+
+#: src/nhl10n_fa.c:781
+msgctxt "object adjective"
+msgid "locked"
+msgstr "قفل‌شده"
+
+#: src/nhl10n_fa.c:782
+msgctxt "object adjective"
+msgid "unlocked"
+msgstr "قفل‌نشده"
+
+#: src/nhl10n_fa.c:788
+msgctxt "object adjective"
+msgid "empty"
+msgstr "خالی"
+
+#: src/nhl10n_fa.c:806
+msgctxt "object adjective"
+msgid "partly used"
+msgstr "نیمه‌مصرف"
+
+#: src/nhl10n_fa.c:815
+msgctxt "object adjective"
+msgid "cursed"
+msgstr "نفرین‌شده"
+
+#: src/nhl10n_fa.c:817
+msgctxt "object adjective"
+msgid "blessed"
+msgstr "متبرک"
+
+#: src/nhl10n_fa.c:828
+msgctxt "object adjective"
+msgid "uncursed"
+msgstr "بی‌نفرین"
+
+#: src/nhl10n_fa.c:847
+#, c-format
+msgctxt "noun phrase"
+msgid "containing %s item"
+msgstr "حاوی %s قلم"
+
+#: src/nhl10n_fa.c:848
+#, c-format
+msgctxt "noun phrase"
+msgid "containing %s items"
+msgstr "حاوی %s قلم"
+
+#: src/nhl10n_fa.c:871
+#, c-format
+msgctxt "object status"
+msgid "attached to %s"
+msgstr "بسته به %s"
+
+#: src/nhl10n_fa.c:881
+#, c-format
+msgctxt "object status"
+msgid "%s of 7 candles attached"
+msgstr "%s از ۷ شمع وصل است"
+
+#: src/nhl10n_fa.c:882
+#, c-format
+msgctxt "object status"
+msgid "%s of 7 candles, lit"
+msgstr "%s از ۷ شمع، روشن"
+
+#: src/nhl10n_fa.c:890 src/nhl10n_fa.c:909
+msgctxt "object status"
+msgid "lit"
+msgstr "روشن"
+
+#: src/nhl10n_fa.c:914
+#, c-format
+msgctxt "object status"
+msgid "on %s"
+msgstr "در %s"
+
+#: src/nhl10n_fa.c:923
+msgctxt "object status"
+msgid "laid by you"
+msgstr "گذاشتهٔ خودت"
+
+#: src/nhl10n_fa.c:932
+msgctxt "object status"
+msgid "chained to you"
+msgstr "به تو زنجیر شده"
+
+#: src/nhl10n_fa.c:933
+msgctxt "object status"
+msgid "attached to you"
+msgstr "به تو بسته شده"
+
+#: src/nhl10n_fa.c:946
+msgctxt "object status"
+msgid "wielded"
+msgstr "در دست"
+
+#: src/nhl10n_fa.c:949
+msgctxt "object status"
+msgid "both hands"
+msgstr "هر دو دست"
+
+#: src/nhl10n_fa.c:953
+#, c-format
+msgctxt "object status"
+msgid "tethered to %s"
+msgstr "بسته به %s"
+
+#: src/nhl10n_fa.c:955 src/nhl10n_fa.c:971
+#, c-format
+msgctxt "object status"
+msgid "wielded in %s"
+msgstr "در %s"
+
+#: src/nhl10n_fa.c:956
+#, c-format
+msgctxt "object status"
+msgid "weapon in %s"
+msgstr "سلاح در %s"
+
+#: src/nhl10n_fa.c:962
+msgctxt "object status"
+msgid ", glowing"
+msgstr "، درخشان"
+
+#: src/nhl10n_fa.c:976
+msgctxt "object status"
+msgid "alternate weapon; not wielded"
+msgstr "سلاح جایگزین؛ در دست نیست"
+
+#: src/nhl10n_fa.c:1000
+msgctxt "object status"
+msgid "in quiver"
+msgstr "در تیردان"
+
+#: src/nhl10n_fa.c:1001
+msgctxt "object status"
+msgid "in quiver pouch"
+msgstr "در کیسهٔ تیردان"
+
+#: src/nhl10n_fa.c:1002
+msgctxt "object status"
+msgid "at the ready"
+msgstr "آمادهٔ پرتاب"
+
+#: src/nhl10n_fa.c:1011
+#, c-format
+msgctxt "object status"
+msgid "unpaid, %s zorkmids"
+msgstr "پرداخت‌نشده، %s زورکمید"
+
+#: src/nhl10n_fa.c:1012 src/nhl10n_fa.c:1022
+#, c-format
+msgctxt "object status"
+msgid "contents, %s zorkmids"
+msgstr "محتویات، %s زورکمید"
+
+#: src/nhl10n_fa.c:1023
+#, c-format
+msgctxt "object status"
+msgid "for sale, %s zorkmids"
+msgstr "برای فروش، %s زورکمید"
+
+#: src/nhl10n_fa.c:1028
+msgctxt "object status"
+msgid "no charge"
+msgstr "رایگان"
+
+#: src/nhl10n_fa.c:1033
+#, c-format
+msgctxt "object status"
+msgid "%s aum"
+msgstr "%s واحد وزن"
+
+#: src/nhl10n_fa.c:1048
+#, c-format
+msgctxt "noun phrase"
+msgid "%s pairs of %s"
+msgstr "%s جفت %s"
+
+#: src/nhl10n_fa.c:1049
+#, c-format
+msgctxt "noun phrase"
+msgid "%s %s"
+msgstr "%s %s"
+
+#: src/nhl10n_fa.c:1052
+#, c-format
+msgctxt "noun phrase"
+msgid "some %s"
+msgstr "چند %s"
+
+#: src/nhl10n_fa.c:1061
+#, c-format
+msgctxt "noun phrase"
+msgid "a pair of %s"
+msgstr "یک جفت %s"
+
+#: src/nhl10n_fa.c:1163
+msgctxt "noun phrase"
+msgid "tin of spinach"
+msgstr "قوطی اسفناج"
+
+#: src/nhl10n_fa.c:1167
+msgctxt "noun phrase"
+msgid "empty tin"
+msgstr "قوطی خالی"
+
+#: src/nhl10n_fa.c:1173 src/nhl10n_fa.c:1217
+#, c-format
+msgctxt "noun phrase"
+msgid "tin of %s"
+msgstr "قوطی %s"
+
+#: src/nhl10n_fa.c:1174 src/nhl10n_fa.c:1218
+#, c-format
+msgctxt "noun phrase"
+msgid "tin of %s meat"
+msgstr "قوطی گوشت %s"
+
+#: src/nhl10n_fa.c:1181
+#, c-format
+msgctxt "tin"
+msgid "rotten tin of %s meat"
+msgstr "قوطی گوشت فاسد %s"
+
+#: src/nhl10n_fa.c:1182
+#, c-format
+msgctxt "tin"
+msgid "homemade tin of %s meat"
+msgstr "قوطی گوشت خانگی %s"
+
+#: src/nhl10n_fa.c:1183 src/nhl10n_fa.c:1200
+#, c-format
+msgctxt "tin"
+msgid "tin of soup made from %s"
+msgstr "قوطی سوپ %s"
+
+#: src/nhl10n_fa.c:1184
+#, c-format
+msgctxt "tin"
+msgid "tin of french fried %s meat"
+msgstr "قوطی گوشت سرخ‌کردهٔ %s"
+
+#: src/nhl10n_fa.c:1185
+#, c-format
+msgctxt "tin"
+msgid "tin of pickled %s meat"
+msgstr "قوطی ترشی گوشت %s"
+
+#: src/nhl10n_fa.c:1186
+#, c-format
+msgctxt "tin"
+msgid "tin of boiled %s meat"
+msgstr "قوطی گوشت آب‌پز %s"
+
+#: src/nhl10n_fa.c:1187
+#, c-format
+msgctxt "tin"
+msgid "tin of smoked %s meat"
+msgstr "قوطی گوشت دودی %s"
+
+#: src/nhl10n_fa.c:1188
+#, c-format
+msgctxt "tin"
+msgid "tin of dried %s meat"
+msgstr "قوطی گوشت خشک %s"
+
+#: src/nhl10n_fa.c:1189
+#, c-format
+msgctxt "tin"
+msgid "tin of deep fried %s meat"
+msgstr "قوطی گوشت سوخاری %s"
+
+#: src/nhl10n_fa.c:1190
+#, c-format
+msgctxt "tin"
+msgid "tin of szechuan %s meat"
+msgstr "قوطی گوشت سیچوانی %s"
+
+#: src/nhl10n_fa.c:1191
+#, c-format
+msgctxt "tin"
+msgid "tin of broiled %s meat"
+msgstr "قوطی گوشت کبابی %s"
+
+#: src/nhl10n_fa.c:1192
+#, c-format
+msgctxt "tin"
+msgid "tin of stir fried %s meat"
+msgstr "قوطی گوشت تفت‌دادهٔ %s"
+
+#: src/nhl10n_fa.c:1193
+#, c-format
+msgctxt "tin"
+msgid "tin of sauteed %s meat"
+msgstr "قوطی گوشت سوته‌شدهٔ %s"
+
+#: src/nhl10n_fa.c:1194
+#, c-format
+msgctxt "tin"
+msgid "tin of candied %s meat"
+msgstr "قوطی گوشت قندی %s"
+
+#: src/nhl10n_fa.c:1195
+#, c-format
+msgctxt "tin"
+msgid "tin of pureed %s meat"
+msgstr "قوطی پورهٔ گوشت %s"
+
+#: src/nhl10n_fa.c:1198
+#, c-format
+msgctxt "tin"
+msgid "rotten tin of %s"
+msgstr "قوطی %s فاسد"
+
+#: src/nhl10n_fa.c:1199
+#, c-format
+msgctxt "tin"
+msgid "homemade tin of %s"
+msgstr "قوطی %s خانگی"
+
+#: src/nhl10n_fa.c:1201
+#, c-format
+msgctxt "tin"
+msgid "tin of french fried %s"
+msgstr "قوطی %s سرخ‌کرده"
+
+#: src/nhl10n_fa.c:1202
+#, c-format
+msgctxt "tin"
+msgid "tin of pickled %s"
+msgstr "قوطی ترشی %s"
+
+#: src/nhl10n_fa.c:1203
+#, c-format
+msgctxt "tin"
+msgid "tin of boiled %s"
+msgstr "قوطی %s آب‌پز"
+
+#: src/nhl10n_fa.c:1204
+#, c-format
+msgctxt "tin"
+msgid "tin of smoked %s"
+msgstr "قوطی %s دودی"
+
+#: src/nhl10n_fa.c:1205
+#, c-format
+msgctxt "tin"
+msgid "tin of dried %s"
+msgstr "قوطی %s خشک"
+
+#: src/nhl10n_fa.c:1206
+#, c-format
+msgctxt "tin"
+msgid "tin of deep fried %s"
+msgstr "قوطی %s سوخاری"
+
+#: src/nhl10n_fa.c:1207
+#, c-format
+msgctxt "tin"
+msgid "tin of szechuan %s"
+msgstr "قوطی %s سیچوانی"
+
+#: src/nhl10n_fa.c:1208
+#, c-format
+msgctxt "tin"
+msgid "tin of broiled %s"
+msgstr "قوطی %s کبابی"
+
+#: src/nhl10n_fa.c:1209
+#, c-format
+msgctxt "tin"
+msgid "tin of stir fried %s"
+msgstr "قوطی %s تفت‌داده"
+
+#: src/nhl10n_fa.c:1210
+#, c-format
+msgctxt "tin"
+msgid "tin of sauteed %s"
+msgstr "قوطی %s سوته‌شده"
+
+#: src/nhl10n_fa.c:1211
+#, c-format
+msgctxt "tin"
+msgid "tin of candied %s"
+msgstr "قوطی %s قندی"
+
+#: src/nhl10n_fa.c:1212
+#, c-format
+msgctxt "tin"
+msgid "tin of pureed %s"
+msgstr "قوطی پورهٔ %s"
+
+#: src/nhl10n_fa.c:1233 src/nhl10n_fa.c:1380
+#, c-format
+msgctxt "noun phrase"
+msgid "your %s"
+msgstr "%s تو"
+
+#: src/nhl10n_fa.c:1236
+#, c-format
+msgctxt "noun phrase"
+msgid "%s's %s"
+msgstr "%2$s %1$s"
+
+#: src/nhl10n_fa.c:1273
+msgctxt "monster phrase"
+msgid "you"
+msgstr "تو"
+
+#: src/nhl10n_fa.c:1299
+msgctxt "monster phrase"
+msgid "it"
+msgstr "چیزی"
+
+#: src/nhl10n_fa.c:1301
+msgctxt "monster phrase"
+msgid "someone"
+msgstr "کسی"
+
+#: src/nhl10n_fa.c:1302
+msgctxt "monster phrase"
+msgid "something"
+msgstr "چیزی"
+
+#: src/nhl10n_fa.c:1317 src/priest.c:339
+msgctxt "monster adjective"
+msgid "invisible"
+msgstr "نامرئی"
+
+#: src/nhl10n_fa.c:1320
+msgctxt "monster adjective"
+msgid "saddled"
+msgstr "زین‌شده"
+
+#: src/nhl10n_fa.c:1329
+#, c-format
+msgctxt "monster phrase"
+msgid "%s the %s"
+msgstr "%s، %s"
+
+#: src/nhl10n_fa.c:1349
+#, c-format
+msgctxt "monster phrase"
+msgid "%s's ghost"
+msgstr "شبح %s"
+
+#: src/nhl10n_fa.c:1412
+msgctxt "monster phrase"
+msgid "itself"
+msgstr "خودش"
+
+#: src/objnam.c:2476
+#, c-format
+msgctxt "noun phrase"
+msgid "%s and its contents"
+msgstr "%s و محتویاتش"
+
+#: src/objnam.c:2477
+#, c-format
+msgctxt "noun phrase"
+msgid "the contents of %s"
+msgstr "محتویات %s"
+
+#: src/priest.c:325
+msgctxt "monster phrase"
+msgid "grand poohbah"
+msgstr "خان‌خانان اعظم"
+
+#: src/priest.c:329
+msgctxt "monster phrase"
+msgid "poohbah"
+msgstr "خان‌خانان"
+
+#: src/priest.c:330
+msgctxt "monster phrase"
+msgid "priest"
+msgstr "روحانی"
+
+#: src/priest.c:337
+msgctxt "monster adjective"
+msgid "guardian"
+msgstr "نگهبان"
+
+#: src/priest.c:341
+msgctxt "monster adjective"
+msgid "renegade"
+msgstr "مرتد"
+
+#: src/priest.c:346
+#, c-format
+msgctxt "monster phrase"
+msgid "%s of %s"
+msgstr "%s %s"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "angry"
+msgstr "خشمگین"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "beautiful"
+msgstr "زیبا"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "blind"
+msgstr "کور"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "blinded"
+msgstr "کورشده"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "falling"
+msgstr "در حال سقوط"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "immobile"
+msgstr "بی‌حرکت"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "plain"
+msgstr "ساده"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "poor"
+msgstr "بیچاره"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "sleeping"
+msgstr "خفته"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "dead"
+msgstr "مرده"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "peaceful"
+msgstr "صلح‌جو"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "tame"
+msgstr "رام"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "hostile"
+msgstr "متخاصم"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "unfortunate"
+msgstr "بخت‌برگشته"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "frightened"
+msgstr "هراسان"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "wounded"
+msgstr "زخمی"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "stunned"
+msgstr "منگ"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "confused"
+msgstr "گیج"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "trapped"
+msgstr "گرفتار"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "helpless"
+msgstr "درمانده"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "stoned"
+msgstr "سنگ‌شده"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "undead"
+msgstr "نامرده"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "fleeing"
+msgstr "گریزان"
+
+#. adjective passed to Adjmonnam()/x_monnam(); follows the noun
+#: tools/l10n/grammar_terms.py
+msgctxt "monster adjective"
+msgid "nearby"
+msgstr "نزدیک"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "glows"
+msgstr "می‌درخشد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "slips"
+msgstr "لیز می‌خورد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "falls"
+msgstr "می‌افتد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "stops"
+msgstr "می‌ایستد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "vibrates"
+msgstr "می‌لرزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "fades"
+msgstr "محو می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "explodes"
+msgstr "منفجر می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "appears"
+msgstr "ظاهر می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "returns"
+msgstr "برمی‌گردد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "evaporates"
+msgstr "بخار می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "shines"
+msgstr "می‌تابد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "shatters"
+msgstr "خرد می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "resists"
+msgstr "مقاومت می‌کند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "misses"
+msgstr "خطا می‌رود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "burns"
+msgstr "می‌سوزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "vanishes"
+msgstr "ناپدید می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "crumbles"
+msgstr "فرو می‌ریزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "disappears"
+msgstr "ناپدید می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "breaks"
+msgstr "می‌شکند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "flickers"
+msgstr "سوسو می‌زند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "quivers"
+msgstr "به خود می‌لرزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "pulsates"
+msgstr "می‌تپد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "twitches"
+msgstr "تکان می‌خورد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "tingles"
+msgstr "گزگز می‌کند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "rots"
+msgstr "می‌پوسد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "dissipates"
+msgstr "پراکنده می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "implodes"
+msgstr "در خود فرو می‌ریزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "bursts"
+msgstr "می‌ترکد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "softly glows"
+msgstr "به‌آرامی می‌درخشد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "faintly glows"
+msgstr "کم‌سو می‌درخشد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "violently glows"
+msgstr "به‌شدت می‌درخشد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "suddenly vibrates"
+msgstr "ناگهان می‌لرزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "is"
+msgstr "است"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "hits"
+msgstr "اصابت می‌کند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "lands"
+msgstr "فرود می‌آید"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "dilutes"
+msgstr "رقیق می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "materializes"
+msgstr "پدیدار می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "tumbles"
+msgstr "غلت می‌خورد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "slides"
+msgstr "می‌لغزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "bounces"
+msgstr "کمانه می‌کند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "gleams"
+msgstr "برق می‌زند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "ignites"
+msgstr "شعله‌ور می‌شود"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "spills"
+msgstr "می‌ریزد"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "snaps"
+msgstr "می‌شکند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (singular subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "rattles"
+msgstr "تلق‌تلق می‌کند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "glow"
+msgstr "می‌درخشند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "slip"
+msgstr "لیز می‌خورند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "fall"
+msgstr "می‌افتند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "stop"
+msgstr "می‌ایستند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "vibrate"
+msgstr "می‌لرزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "fade"
+msgstr "محو می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "explode"
+msgstr "منفجر می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "appear"
+msgstr "ظاهر می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "return"
+msgstr "برمی‌گردند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "evaporate"
+msgstr "بخار می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "shine"
+msgstr "می‌تابند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "shatter"
+msgstr "خرد می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "resist"
+msgstr "مقاومت می‌کنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "miss"
+msgstr "خطا می‌روند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "burn"
+msgstr "می‌سوزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "vanish"
+msgstr "ناپدید می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "crumble"
+msgstr "فرو می‌ریزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "disappear"
+msgstr "ناپدید می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "break"
+msgstr "می‌شکنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "flicker"
+msgstr "سوسو می‌زنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "quiver"
+msgstr "به خود می‌لرزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "pulsate"
+msgstr "می‌تپند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "twitch"
+msgstr "تکان می‌خورند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "tingle"
+msgstr "گزگز می‌کنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "rot"
+msgstr "می‌پوسند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "dissipate"
+msgstr "پراکنده می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "implode"
+msgstr "در خود فرو می‌ریزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "burst"
+msgstr "می‌ترکند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "softly glow"
+msgstr "به‌آرامی می‌درخشند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "faintly glow"
+msgstr "کم‌سو می‌درخشند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "violently glow"
+msgstr "به‌شدت می‌درخشند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "suddenly vibrate"
+msgstr "ناگهان می‌لرزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "are"
+msgstr "هستند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "hit"
+msgstr "اصابت می‌کنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "land"
+msgstr "فرود می‌آیند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "dilute"
+msgstr "رقیق می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "materialize"
+msgstr "پدیدار می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "tumble"
+msgstr "غلت می‌خورند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "slide"
+msgstr "می‌لغزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "bounce"
+msgstr "کمانه می‌کنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "gleam"
+msgstr "برق می‌زنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "ignite"
+msgstr "شعله‌ور می‌شوند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "spill"
+msgstr "می‌ریزند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "snap"
+msgstr "می‌شکنند"
+
+#. verb as produced by otense()/vtense(); a whole Persian verb form (plural subject)
+#: tools/l10n/grammar_terms.py
+msgctxt "verb"
+msgid "rattle"
+msgstr "تلق‌تلق می‌کنند"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "wakizashi"
+msgstr "واکیزاشی"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "ninja-to"
+msgstr "نینجاتو"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "nunchaku"
+msgstr "نانچیکو"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "naginata"
+msgstr "ناگیناتا"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "osaku"
+msgstr "اوساکو"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "magic koto"
+msgstr "کوتوی جادویی"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "shito"
+msgstr "شیتو"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "tanko"
+msgstr "تانکو"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "kabuto"
+msgstr "کابوتو"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "yugake"
+msgstr "یوگاکه"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "gunyoki"
+msgstr "گونیوکی"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object name"
+msgid "sake"
+msgstr "ساکی"
+
+#. Japanese item name shown to Samurai (objnam.c)
+#: tools/l10n/grammar_terms.py
+msgctxt "object appearance"
+msgid "koto"
+msgstr "کوتو"

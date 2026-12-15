@@ -496,6 +496,39 @@ nhl10n_pgettext(const char *ctx, const char *msgid)
     return e ? e->str : msgid;
 }
 
+/* like nhl10n_pgettext() but returns NULL when the catalog has no
+   translation (used by the noun-phrase grammar to choose fallbacks) */
+const char *
+nhl10n_pgettext_opt(const char *ctx, const char *msgid)
+{
+    const char *t = nhl10n_pgettext(ctx, msgid);
+
+    return (t == msgid) ? (const char *) 0 : t;
+}
+
+/* Persian (Extended Arabic-Indic) digits for n; returns buf */
+char *
+nhl10n_fa_number(char *buf, size_t bufsz, long n)
+{
+    char tmp[32], *p;
+    size_t k = 0;
+
+    if (!buf || bufsz < 2)
+        return buf;
+    (void) snprintf(tmp, sizeof tmp, "%ld", n);
+    for (p = tmp; *p && k + 3 < bufsz; p++) {
+        if (*p >= '0' && *p <= '9') {
+            /* U+06F0..U+06F9 = DB B0..DB B9 */
+            buf[k++] = (char) 0xDB;
+            buf[k++] = (char) (0xB0 + (*p - '0'));
+        } else {
+            buf[k++] = *p;
+        }
+    }
+    buf[k] = '\0';
+    return buf;
+}
+
 /* translation of a printf format, used only if argument-compatible */
 const char *
 nhl10n_fmt(const char *fmt)

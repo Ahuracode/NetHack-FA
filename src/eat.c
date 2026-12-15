@@ -4,6 +4,8 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 staticfn int eatmdone(void);
 staticfn int eatfood(void);
@@ -1456,6 +1458,15 @@ tin_details(struct obj *obj, int mnum, char *buf)
             Sprintf(eos(buf), "%s meat", mons[mnum].pmnames[NEUTRAL]);
     }
 }
+
+#ifdef NH_L10N
+/* NetHack-FA: tin variety for the Persian tin name (nhl10n_fa.c) */
+int
+nhfa_tin_variety(struct obj *obj)
+{
+    return tin_variety(obj, TRUE);
+}
+#endif
 
 void
 set_tin_variety(struct obj *obj, int forcetype)

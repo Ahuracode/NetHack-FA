@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nhl10n_common import COMPONENTS, REPO, UNTRIAGED, read_po, word_count  # noqa: E402
 
 DESCR = {
+    "Grammar": "noun-phrase templates and words for Persian object/monster names (src/nhl10n_fa.c)",
     "Interface": "prompts, menus, option descriptions, role/status tables, Windows resources",
     "Messages": "pline-family messages (C) + rumors, oracles, epitaphs, engravings, tribute, level messages (dat/Lua)",
     "Monsters": "monster names (monsters.h) + hallucinatory names (bogusmon.txt)",

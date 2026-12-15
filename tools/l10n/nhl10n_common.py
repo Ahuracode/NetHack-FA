@@ -19,6 +19,7 @@ COMPONENTS: Dict[str, List[str]] = {
     "Messages": ["messages", "messages-dat"],
     "Monsters": ["monsters"],
     "Objects": ["objects"],
+    "Grammar": ["grammar"],
     "Spells": ["spells"],
     "Quests": ["quests"],
     "Help": ["help"],

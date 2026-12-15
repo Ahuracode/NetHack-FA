@@ -203,6 +203,7 @@
     <ClCompile Include="$(SrcDir)u_init.c" />
     <ClCompile Include="$(SrcDir)utf8map.c" />
     <ClCompile Include="$(SrcDir)nhl10n.c" />
+    <ClCompile Include="$(SrcDir)nhl10n_fa.c" />
     <ClCompile Include="$(SrcDir)vault.c" />
     <ClCompile Include="$(SrcDir)version.c" />
     <ClCompile Include="$(SrcDir)vision.c" />

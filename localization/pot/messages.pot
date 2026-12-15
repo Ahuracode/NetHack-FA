@@ -1844,7 +1844,7 @@ msgid "You dream that you feel the tension decrease around you."
 msgstr ""
 
 #. Your()
-#: src/artifact.c:2223 src/eat.c:2306
+#: src/artifact.c:2223 src/eat.c:2317
 #, c-format
 msgid "Your body takes on a %s transparency..."
 msgstr ""
@@ -3937,7 +3937,7 @@ msgstr ""
 msgid "You have penetrated a high security area!"
 msgstr ""
 
-#: src/do.c:1898 src/shk.c:520
+#: src/do.c:1898 src/shk.c:522
 msgid "An alarm sounds!"
 msgstr ""
 
@@ -4096,105 +4096,105 @@ msgstr ""
 msgid "Your %s %s better."
 msgstr ""
 
-#: src/do_name.c:166
+#: src/do_name.c:168
 #, c-format
 msgid "%s would rather keep %s existing %s."
 msgstr ""
 
-#: src/do_name.c:182
+#: src/do_name.c:184
 #, c-format
 msgid "%s is already called that."
 msgstr ""
 
-#: src/do_name.c:184
+#: src/do_name.c:186
 #, c-format
 msgid "%s is already called %s."
 msgstr ""
 
-#: src/do_name.c:191
+#: src/do_name.c:193
 #, c-format
 msgid "%s doesn't like being called %s."
 msgstr ""
 
 #. You()
-#: src/do_name.c:208
+#: src/do_name.c:210
 msgid "You would never recognize it anyway."
 msgstr ""
 
-#: src/do_name.c:222
+#: src/do_name.c:224
 #, c-format
 msgid "This %s creature is called %s and cannot be renamed."
 msgstr ""
 
-#: src/do_name.c:246
+#: src/do_name.c:248
 msgid "I see no monster there."
 msgstr ""
 
-#: src/do_name.c:267
+#: src/do_name.c:269
 #, c-format
 msgid "%s doesn't like being called names!"
 msgstr ""
 
 #. verbalize()
-#: src/do_name.c:273
+#: src/do_name.c:275
 #, c-format
 msgid "\"I'm %s, not %s.\""
 msgstr ""
 
-#: src/do_name.c:278
+#: src/do_name.c:280
 #, c-format
 msgid "%s will not accept the name %s."
 msgstr ""
 
-#: src/do_name.c:298
+#: src/do_name.c:300
 #, c-format
 msgid "%s already has a published name."
 msgstr ""
 
-#: src/do_name.c:322
+#: src/do_name.c:324
 #, c-format
 msgid "%s resists the attempt."
 msgstr ""
 
-#: src/do_name.c:351
+#: src/do_name.c:353
 #, c-format
 msgid "While engraving, your %s slips."
 msgstr ""
 
 #. You()
-#: src/do_name.c:353
+#: src/do_name.c:355
 #, c-format
 msgid "You engrave: \"%s\"."
 msgstr ""
 
 #. You()
-#: src/do_name.c:580
+#: src/do_name.c:582
 msgid "You would never recognize another one."
 msgstr ""
 
 #. You()
-#: src/do_name.c:583
+#: src/do_name.c:585
 msgid "You know those as well as you ever will."
 msgstr ""
 
 #. There()
-#: src/do_name.c:706
+#: src/do_name.c:708
 #, c-format
 msgid "There doesn't seem to be any object %s."
 msgstr ""
 
-#: src/do_name.c:741
+#: src/do_name.c:743
 #, c-format
 msgid "%s %s to call you \"%s.\""
 msgstr ""
 
-#: src/do_name.c:745
+#: src/do_name.c:747
 #, c-format
 msgid "%s %s can't be assigned a type name."
 msgstr ""
 
 #. You()
-#: src/do_name.c:748
+#: src/do_name.c:750
 #, c-format
 msgid "You don't know %s %s well enough to name %s."
 msgstr ""
@@ -4345,7 +4345,7 @@ msgid "You are no longer bothered by the poison gas."
 msgstr ""
 
 #. You()
-#: src/do_wear.c:1020 src/eat.c:2373
+#: src/do_wear.c:1020 src/eat.c:2384
 #, c-format
 msgid "You are suddenly very %s!"
 msgstr ""
@@ -4921,7 +4921,7 @@ msgstr ""
 
 #. pline_xy()
 #. pline_mon()
-#: src/dogmove.c:460 src/mon.c:1898 src/priest.c:130 src/wizard.c:444
+#: src/dogmove.c:460 src/mon.c:1898 src/priest.c:132 src/wizard.c:444
 #, c-format
 msgid "%s picks up %s."
 msgstr ""
@@ -5394,7 +5394,7 @@ msgstr ""
 
 #. You_hear()
 #. Norep()
-#: src/dokick.c:1621 src/shk.c:3865
+#: src/dokick.c:1621 src/shk.c:3867
 msgid "You hear a scream, \"Thief!\""
 msgstr ""
 
@@ -5612,7 +5612,7 @@ msgid "Your %s does not protect you."
 msgstr ""
 
 #. You()
-#: src/dothrow.c:1408 src/eat.c:805
+#: src/dothrow.c:1408 src/eat.c:807
 msgid "You turn to stone."
 msgstr ""
 
@@ -5804,778 +5804,778 @@ msgid "enum %s = {"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:253
+#: src/eat.c:255
 msgid "You feel like a glutton!"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:253
+#: src/eat.c:255
 msgid "You dream that you feel like a glutton!"
 msgstr ""
 
 #. You()
-#: src/eat.c:261
+#: src/eat.c:263
 msgid "You choke, but recover your composure."
 msgstr ""
 
 #. You()
-#: src/eat.c:264
+#: src/eat.c:266
 msgid "You stuff yourself and then vomit voluminously."
 msgstr ""
 
 #. You()
-#: src/eat.c:274
+#: src/eat.c:276
 #, c-format
 msgid "You choke over your %s."
 msgstr ""
 
 #. You()
-#: src/eat.c:282
+#: src/eat.c:284
 msgid "You choke over it."
 msgstr ""
 
 #. You()
 #. urgent_pline()
-#: src/eat.c:285 src/end.c:195 src/hack.c:4287
+#: src/eat.c:287 src/end.c:195 src/hack.c:4287
 msgid "You die..."
 msgstr ""
 
 #. You()
-#: src/eat.c:556
+#: src/eat.c:558
 #, c-format
 msgid "You finish %s %s."
 msgstr ""
 
-#: src/eat.c:621
+#: src/eat.c:623
 #, c-format
 msgid "%s brain is unharmed."
 msgstr ""
 
 #. You()
-#: src/eat.c:625
+#: src/eat.c:627
 #, c-format
 msgid "You eat %s brain!"
 msgstr ""
 
 #. Your()
-#: src/eat.c:627
+#: src/eat.c:629
 msgid "Your brain is eaten!"
 msgstr ""
 
-#: src/eat.c:630
+#: src/eat.c:632
 #, c-format
 msgid "%s brain is eaten!"
 msgstr ""
 
 #. pline_mon()
-#: src/eat.c:645 src/mhitm.c:235 src/mhitm.c:1049 src/mhitu.c:2499
+#: src/eat.c:647 src/mhitm.c:235 src/mhitm.c:1049 src/mhitu.c:2499
 #: src/mon.c:1437 src/uhitm.c:3962
 #, c-format
 msgid "%s turns to stone!"
 msgstr ""
 
 #. You()
-#: src/eat.c:653
+#: src/eat.c:655
 msgid "You have a sad thought for a moment, then it passes."
 msgstr ""
 
-#: src/eat.c:665 src/eat.c:731 src/sounds.c:1454
+#: src/eat.c:667 src/eat.c:733 src/sounds.c:1454
 #, c-format
 msgid "%s doesn't notice."
 msgstr ""
 
-#: src/eat.c:669
+#: src/eat.c:671
 msgid "Ingesting that is fatal."
 msgstr ""
 
-#: src/eat.c:706
+#: src/eat.c:708
 msgid "Unfortunately your brain is still gone."
 msgstr ""
 
 #. Your()
-#: src/eat.c:711
+#: src/eat.c:713
 msgid "Your last thought fades away."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:719
+#: src/eat.c:721
 msgid "You feel like a scarecrow."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:719
+#: src/eat.c:721
 msgid "You dream that you feel like a scarecrow."
 msgstr ""
 
-#: src/eat.c:743
+#: src/eat.c:745
 #, c-format
 msgid "%s last thought fades away..."
 msgstr ""
 
 #. You()
-#: src/eat.c:780
+#: src/eat.c:782
 msgid "You have a bad feeling deep inside."
 msgstr ""
 
 #. You()
-#: src/eat.c:781
+#: src/eat.c:783
 msgid "You cannibal!  You will regret this!"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:822
+#: src/eat.c:824
 #, c-format
 msgid "You feel that eating the %s was a bad idea."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:822
+#: src/eat.c:824
 #, c-format
 msgid "You dream that you feel that eating the %s was a bad idea."
 msgstr ""
 
-#: src/eat.c:834
+#: src/eat.c:836
 msgid "Eating that is instantly fatal."
 msgstr ""
 
 #. You()
-#: src/eat.c:853 src/uhitm.c:3569
+#: src/eat.c:855 src/uhitm.c:3569
 msgid "You don't feel very well."
 msgstr ""
 
 #. You()
-#: src/eat.c:1014
+#: src/eat.c:1016
 msgid "You be chillin'."
 msgstr ""
 
 #. You()
-#: src/eat.c:1014
+#: src/eat.c:1016
 msgid "You feel a momentary chill."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1021 src/eat.c:2366
+#: src/eat.c:1023 src/eat.c:2377
 msgid "You feel wide awake."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1021 src/eat.c:2366
+#: src/eat.c:1023 src/eat.c:2377
 msgid "You dream that you feel wide awake."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1028
+#: src/eat.c:1030
 msgid "You feel full of hot air."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1028
+#: src/eat.c:1030
 msgid "You dream that you feel full of hot air."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1035
+#: src/eat.c:1037
 msgid "You feel totally together, man."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1035
+#: src/eat.c:1037
 msgid "You dream that you feel totally together, man."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1035
+#: src/eat.c:1037
 msgid "You feel very firm."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1035
+#: src/eat.c:1037
 msgid "You dream that you feel very firm."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1043
+#: src/eat.c:1045
 msgid "You feel grounded in reality."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1043
+#: src/eat.c:1045
 msgid "You dream that you feel grounded in reality."
 msgstr ""
 
 #. Your()
-#: src/eat.c:1045
+#: src/eat.c:1047
 msgid "Your health currently feels amplified!"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1052
+#: src/eat.c:1054
 msgid "You feel especially healthy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1052
+#: src/eat.c:1054
 msgid "You dream that you feel especially healthy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1052
+#: src/eat.c:1054
 msgid "You feel healthy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1052
+#: src/eat.c:1054
 msgid "You dream that you feel healthy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1059
+#: src/eat.c:1061
 msgid "You feel diffuse."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1059
+#: src/eat.c:1061
 msgid "You dream that you feel diffuse."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1059
+#: src/eat.c:1061
 msgid "You feel very jumpy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1059
+#: src/eat.c:1061
 msgid "You dream that you feel very jumpy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1066
+#: src/eat.c:1068
 msgid "You feel centered in your personal space."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1066
+#: src/eat.c:1068
 msgid "You dream that you feel centered in your personal space."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1067
+#: src/eat.c:1069
 msgid "You feel in control of yourself."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1067
+#: src/eat.c:1069
 msgid "You dream that you feel in control of yourself."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1074
+#: src/eat.c:1076
 msgid "You feel in touch with the cosmos."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1074
+#: src/eat.c:1076
 msgid "You dream that you feel in touch with the cosmos."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1075
+#: src/eat.c:1077
 msgid "You feel a strange mental acuity."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1075
+#: src/eat.c:1077
 msgid "You dream that you feel a strange mental acuity."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1119
+#: src/eat.c:1121
 msgid "You feel a mild buzz."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1119
+#: src/eat.c:1121
 msgid "You dream that you feel a mild buzz."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1169
+#: src/eat.c:1171
 msgid "You feel hidden!"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1169
+#: src/eat.c:1171
 msgid "You dream that you feel hidden!"
 msgstr ""
 
 #. You_cant()
-#: src/eat.c:1203
+#: src/eat.c:1205
 #, c-format
 msgid "You can't resist the temptation to mimic %s."
 msgstr ""
 
 #. Your()
-#: src/eat.c:1228
+#: src/eat.c:1230
 msgid "Your velocity suddenly seems very uncertain!"
 msgstr ""
 
 #. You()
-#: src/eat.c:1231
+#: src/eat.c:1233
 msgid "You seem slower."
 msgstr ""
 
 #. You()
-#: src/eat.c:1234
+#: src/eat.c:1236
 msgid "You seem faster."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1249 src/trap.c:2488
+#: src/eat.c:1251 src/trap.c:2488
 msgid "You feel momentarily different."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1249 src/trap.c:2488
+#: src/eat.c:1251 src/trap.c:2488
 msgid "You dream that you feel momentarily different."
 msgstr ""
 
-#: src/eat.c:1285
+#: src/eat.c:1287
 msgid "Yum!  That was real brain food!"
 msgstr ""
 
-#: src/eat.c:1290
+#: src/eat.c:1292
 msgid "For some reason, that tasted bland."
 msgstr ""
 
-#: src/eat.c:1305
+#: src/eat.c:1307
 msgid "Oh wow!  Great stuff!"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1380 src/read.c:1984
+#: src/eat.c:1382 src/read.c:1984
 msgid "You feel guilty."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1380 src/read.c:1984
+#: src/eat.c:1382 src/read.c:1984
 msgid "You dream that you feel guilty."
 msgstr ""
 
-#: src/eat.c:1550
+#: src/eat.c:1561
 #, c-format
 msgid "It's full of %s."
 msgstr ""
 
-#: src/eat.c:1554 src/potion.c:2821
+#: src/eat.c:1565 src/potion.c:2821
 msgid "It turns out to be empty."
 msgstr ""
 
-#: src/eat.c:1584
+#: src/eat.c:1595
 #, c-format
 msgid "It smells like %s."
 msgstr ""
 
 #. You()
-#: src/eat.c:1587 src/eat.c:1659
+#: src/eat.c:1598 src/eat.c:1670
 msgid "You discard the open tin."
 msgstr ""
 
 #. You()
-#: src/eat.c:1601
+#: src/eat.c:1612
 #, c-format
 msgid "You consume %s %s."
 msgstr ""
 
-#: src/eat.c:1642
+#: src/eat.c:1653
 #, c-format
 msgid "Eating %s food made your %s %s slippery."
 msgstr ""
 
-#: src/eat.c:1649
+#: src/eat.c:1660
 #, c-format
 msgid "It contains some decaying%s%s substance."
 msgstr ""
 
-#: src/eat.c:1652
+#: src/eat.c:1663
 msgid "It contains spinach."
 msgstr ""
 
-#: src/eat.c:1673
+#: src/eat.c:1684
 #, c-format
 msgid "This makes you feel like %s!"
 msgstr ""
 
 #. You()
-#: src/eat.c:1711
+#: src/eat.c:1722
 msgid "You give up your attempt to open the tin."
 msgstr ""
 
 #. You()
-#: src/eat.c:1732
+#: src/eat.c:1743
 msgid "You cannot handle the tin properly to open it."
 msgstr ""
 
 #. pline_The()
-#: src/eat.c:1745
+#: src/eat.c:1756
 msgid "The tin seems easy to open."
 msgstr ""
 
-#: src/eat.c:1769
+#: src/eat.c:1780
 #, c-format
 msgid "Using %s you try to open the tin."
 msgstr ""
 
-#: src/eat.c:1772
+#: src/eat.c:1783
 msgid "It is not so easy to open this tin."
 msgstr ""
 
 #. pline_The()
-#: src/eat.c:1774
+#: src/eat.c:1785
 #, c-format
 msgid "The tin slips from your %s."
 msgstr ""
 
-#: src/eat.c:1815
+#: src/eat.c:1826
 #, c-format
 msgid "Blecch!  %s %s!"
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1819
+#: src/eat.c:1830
 msgid "You feel rather trippy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1819
+#: src/eat.c:1830
 msgid "You dream that you feel rather trippy."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1821
+#: src/eat.c:1832
 #, c-format
 msgid "You feel rather %s."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1821
+#: src/eat.c:1832
 #, c-format
 msgid "You dream that you feel rather %s."
 msgstr ""
 
-#: src/eat.c:1824
+#: src/eat.c:1835
 msgid "Everything suddenly goes dark."
 msgstr ""
 
 #. pline_The()
-#: src/eat.c:1841
+#: src/eat.c:1852
 #, c-format
 msgid "The world spins and %s %s."
 msgstr ""
 
-#: src/eat.c:1899
+#: src/eat.c:1910
 #, c-format
 msgid "Ulch - that %s was tainted%s!"
 msgstr ""
 
-#: src/eat.c:1905
+#: src/eat.c:1916
 msgid "It doesn't seem at all sickening, though..."
 msgstr ""
 
-#: src/eat.c:1916
+#: src/eat.c:1927
 msgid "(It must have died too long ago to be safe to eat.)"
 msgstr ""
 
 #. You()
-#: src/eat.c:1925
+#: src/eat.c:1936
 msgid "You have a very bad case of stomach acid."
 msgstr ""
 
-#: src/eat.c:1930 src/eat.c:2796
+#: src/eat.c:1941 src/eat.c:2807
 msgid "Ecch - that must have been poisonous!"
 msgstr ""
 
 #. You()
-#: src/eat.c:1936 src/eat.c:2800
+#: src/eat.c:1947 src/eat.c:2811
 msgid "You seem unaffected by the poison."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1941 src/uhitm.c:5787
+#: src/eat.c:1952 src/uhitm.c:5787
 #, c-format
 msgid "You feel %ssick."
 msgstr ""
 
 #. You_feel()
-#: src/eat.c:1941 src/uhitm.c:5787
+#: src/eat.c:1952 src/uhitm.c:5787
 #, c-format
 msgid "You dream that you feel %ssick."
 msgstr ""
 
 #. pline_The()
-#: src/eat.c:1961
+#: src/eat.c:1972
 msgid "The corpse rots away completely."
 msgstr ""
 
-#: src/eat.c:1973
+#: src/eat.c:1984
 msgid "This tastes just like chicken!"
 msgstr ""
 
 #. You()
-#: src/eat.c:1975
+#: src/eat.c:1986
 msgid "You peck the eyeball with delight."
 msgstr ""
 
-#: src/eat.c:2111
+#: src/eat.c:2122
 msgid "Ugh.  Rotten egg."
 msgstr ""
 
-#: src/eat.c:2128
+#: src/eat.c:2139
 #, c-format
 msgid "This satiates your %s!"
 msgstr ""
 
-#: src/eat.c:2133
+#: src/eat.c:2144
 msgid "This tripe ration is surprisingly good!"
 msgstr ""
 
-#: src/eat.c:2135
+#: src/eat.c:2146
 msgid "Tastes great!  Less filling!"
 msgstr ""
 
-#: src/eat.c:2136
+#: src/eat.c:2147
 msgid "Mmm, tripe... not bad!"
 msgstr ""
 
-#: src/eat.c:2138
+#: src/eat.c:2149
 msgid "Yak - dog food!"
 msgstr ""
 
-#: src/eat.c:2153
+#: src/eat.c:2164
 msgid "A little goes a long way."
 msgstr ""
 
-#: src/eat.c:2173
+#: src/eat.c:2184
 #, c-format
 msgid "My, this is a %s %s!"
 msgstr ""
 
-#: src/eat.c:2184
+#: src/eat.c:2195
 msgid "Delicious!  Must be a Macintosh!"
 msgstr ""
 
-#: src/eat.c:2190
+#: src/eat.c:2201
 msgid "Core dumped."
 msgstr ""
 
-#: src/eat.c:2195
+#: src/eat.c:2206
 #, c-format
 msgid "%s -- core dumped."
 msgstr ""
 
-#: src/eat.c:2205
+#: src/eat.c:2216
 #, c-format
 msgid "This %s is %s"
 msgstr ""
 
-#: src/eat.c:2260
+#: src/eat.c:2271
 #, c-format
 msgid "Magic spreads through your body as you digest the %s."
 msgstr ""
 
-#: src/eat.c:2298
+#: src/eat.c:2309
 msgid "Suddenly you can see yourself."
 msgstr ""
 
-#: src/eat.c:2436
+#: src/eat.c:2447
 msgid "This junk mail is less than satisfying."
 msgstr ""
 
-#: src/eat.c:2441
+#: src/eat.c:2452
 #, c-format
 msgid "Yuck%c"
 msgstr ""
 
-#: src/eat.c:2445 src/mon.c:1623
+#: src/eat.c:2456 src/mon.c:1623
 #, c-format
 msgid "Yum%c"
 msgstr ""
 
-#: src/eat.c:2447
+#: src/eat.c:2458
 msgid "Needs salt..."
 msgstr ""
 
-#: src/eat.c:2461
+#: src/eat.c:2472
 msgid "Four out of five dentists agree."
 msgstr ""
 
-#: src/eat.c:2462
+#: src/eat.c:2473
 msgid "That was pure chewing satisfaction!"
 msgstr ""
 
-#: src/eat.c:2467
+#: src/eat.c:2478
 msgid "Yabba-dabba delicious!"
 msgstr ""
 
 #. verbalize()
-#: src/eat.c:2588
+#: src/eat.c:2599
 msgid "\"Heigh-ho, ho-hum, I think I'll skip work today.\""
 msgstr ""
 
 #. You()
-#: src/eat.c:2590 src/timeout.c:788
+#: src/eat.c:2601 src/timeout.c:788
 msgid "You fall asleep."
 msgstr ""
 
 #. You_hear()
-#: src/eat.c:2593
+#: src/eat.c:2604
 msgid "You hear sinister laughter as you fall asleep..."
 msgstr ""
 
 #. You_hear()
-#: src/eat.c:2593
+#: src/eat.c:2604
 msgid "You barely hear sinister laughter as you fall asleep..."
 msgstr ""
 
 #. You_hear()
-#: src/eat.c:2593
+#: src/eat.c:2604
 msgid "You dream that you hear sinister laughter as you fall asleep..."
 msgstr ""
 
-#: src/eat.c:2802
+#: src/eat.c:2813
 #, c-format
 msgid "%s%s is delicious!"
 msgstr ""
 
-#: src/eat.c:2826
+#: src/eat.c:2837
 msgid "If you can't breathe air, how can you consume solids?"
 msgstr ""
 
 #. Your()
-#: src/eat.c:2839
+#: src/eat.c:2850
 #, c-format
 msgid "Your %s stops tingling and your sense of smell returns to normal."
 msgstr ""
 
 #. You()
-#: src/eat.c:2855
+#: src/eat.c:2866
 msgid "You pause to swallow."
 msgstr ""
 
 #. You()
-#: src/eat.c:2865
+#: src/eat.c:2876
 msgid "You cannot eat that!"
 msgstr ""
 
 #. You_cant()
-#: src/eat.c:2870
+#: src/eat.c:2881
 #, c-format
 msgid "You can't eat %s you're wearing."
 msgstr ""
 
-#: src/eat.c:2885
+#: src/eat.c:2896
 #, c-format
 msgid "Ulch - that %s was rustproofed!"
 msgstr ""
 
 #. You()
-#: src/eat.c:2896
+#: src/eat.c:2907
 #, c-format
 msgid "You spit out %s."
 msgstr ""
 
 #. You()
-#: src/eat.c:2898
+#: src/eat.c:2909
 #, c-format
 msgid "You spit %s out onto the %s."
 msgstr ""
 
-#: src/eat.c:2913
+#: src/eat.c:2924
 msgid "This ring is indigestible!"
 msgstr ""
 
 #. You()
-#: src/eat.c:2946
+#: src/eat.c:2957
 #, c-format
 msgid "You %s your meal."
 msgstr ""
 
 #. You()
-#: src/eat.c:3104
+#: src/eat.c:3115
 msgid "You have no tin to open."
 msgstr ""
 
-#: src/eat.c:3314
+#: src/eat.c:3325
 msgid "You're having a hard time getting all of it down."
 msgstr ""
 
 #. You()
-#: src/eat.c:3422
+#: src/eat.c:3433
 msgid "You faint from lack of food."
 msgstr ""
 
 #. You()
-#: src/eat.c:3441
+#: src/eat.c:3452
 msgid "You die from starvation."
 msgstr ""
 
 #. You()
-#: src/eat.c:3471
+#: src/eat.c:3482
 msgid "You now have a lesser case of the munchies."
 msgstr ""
 
 #. You()
-#: src/eat.c:3472
+#: src/eat.c:3483
 msgid "You are getting the munchies."
 msgstr ""
 
-#: src/eat.c:3484
+#: src/eat.c:3495
 msgid "You still have the munchies."
 msgstr ""
 
-#: src/eat.c:3485
+#: src/eat.c:3496
 msgid "The munchies are interfering with your motor capabilities."
 msgstr ""
 
-#: src/eat.c:3488
+#: src/eat.c:3499
 #, c-format
 msgid "%s needs food, badly!"
 msgstr ""
 
 #. You()
-#: src/eat.c:3493
+#: src/eat.c:3504
 #, c-format
 msgid "You %s weak."
 msgstr ""
 
 #. You()
-#: src/eat.c:3506
+#: src/eat.c:3517
 msgid "You die from hunger and exhaustion."
 msgstr ""
 
-#: src/eat.c:3641
+#: src/eat.c:3652
 #, c-format
 msgid "%s but you %s eat them."
 msgstr ""
 
 #. You_cant()
-#: src/eat.c:3723
+#: src/eat.c:3734
 #, c-format
 msgid "You can't %s that!"
 msgstr ""
 
 #. Your()
-#: src/eat.c:3743
+#: src/eat.c:3754
 msgid "Your jaw gapes convulsively."
 msgstr ""
 
 #. Your()
-#: src/eat.c:3751
+#: src/eat.c:3762
 #, c-format
 msgid "Your %s heaves convulsively!"
 msgstr ""
 
 #. You()
-#: src/eat.c:3771
+#: src/eat.c:3782
 msgid "You breathe acid on yourself..."
 msgstr ""
 
@@ -12976,86 +12976,86 @@ msgstr ""
 msgid "None of your discoveries can be assigned names..."
 msgstr ""
 
-#: src/objnam.c:3579
+#: src/objnam.c:3761
 #, c-format
 msgid "Creation of %s failed."
 msgstr ""
 
-#: src/objnam.c:3596
+#: src/objnam.c:3778
 #, c-format
 msgid "A %sfountain."
 msgstr ""
 
-#: src/objnam.c:3601
+#: src/objnam.c:3783
 msgid "A throne."
 msgstr ""
 
-#: src/objnam.c:3608
+#: src/objnam.c:3790
 msgid "A sink."
 msgstr ""
 
-#: src/objnam.c:3657
+#: src/objnam.c:3839
 #, c-format
 msgid "A %s of molten lava."
 msgstr ""
 
-#: src/objnam.c:3704
+#: src/objnam.c:3886
 #, c-format
 msgid "%s altar."
 msgstr ""
 
-#: src/objnam.c:3712
+#: src/objnam.c:3894
 #, c-format
 msgid "A %sgrave."
 msgstr ""
 
-#: src/objnam.c:3715
+#: src/objnam.c:3897
 msgid "Can't place a grave here."
 msgstr ""
 
-#: src/objnam.c:3722
+#: src/objnam.c:3904
 msgid "A tree."
 msgstr ""
 
-#: src/objnam.c:3732
+#: src/objnam.c:3914
 msgid "Iron bars."
 msgstr ""
 
-#: src/objnam.c:3737
+#: src/objnam.c:3919
 msgid "A cloud."
 msgstr ""
 
-#: src/objnam.c:3819
+#: src/objnam.c:4001
 #, c-format
 msgid "%s requires door or wall location."
 msgstr ""
 
-#: src/objnam.c:3835
+#: src/objnam.c:4017
 msgid "A wall."
 msgstr ""
 
-#: src/objnam.c:3840
+#: src/objnam.c:4022
 msgid "Secret corridor."
 msgstr ""
 
-#: src/objnam.c:3843
+#: src/objnam.c:4025
 msgid "Secret corridor requires corridor location."
 msgstr ""
 
-#: src/objnam.c:3855
+#: src/objnam.c:4037
 msgid "Room floor."
 msgstr ""
 
-#: src/objnam.c:3867
+#: src/objnam.c:4049
 msgid "Room|floor|ground not allowed here."
 msgstr ""
 
-#: src/objnam.c:3924
+#: src/objnam.c:4106
 #, c-format
 msgid "%s %s the drawbridge."
 msgstr ""
 
-#: src/objnam.c:5378
+#: src/objnam.c:5560
 #, c-format
 msgid "For a moment, you feel %s in your %s, but it disappears!"
 msgstr ""
@@ -13577,12 +13577,12 @@ msgstr ""
 msgid "%sbox is now empty."
 msgstr ""
 
-#: src/pline.c:623
+#: src/pline.c:628
 #, c-format
 msgid "Please report these messages to %s."
 msgstr ""
 
-#: src/pline.c:625
+#: src/pline.c:630
 #, c-format
 msgid "Alternatively, contact local support: %s"
 msgstr ""
@@ -14203,7 +14203,7 @@ msgid "As you open the bottle, an enormous %s emerges!"
 msgstr ""
 
 #. You()
-#: src/potion.c:496 src/priest.c:532
+#: src/potion.c:496 src/priest.c:574
 msgid "You are frightened to death, and unable to move."
 msgstr ""
 
@@ -15486,132 +15486,132 @@ msgid "\"Thou shalt pay, infidel!\""
 msgstr ""
 
 #. Your()
-#: src/priest.c:201 src/shk.c:4899
+#: src/priest.c:203 src/shk.c:4901
 #, c-format
 msgid "Your displaced image doesn't fool %s!"
 msgstr ""
 
-#: src/priest.c:440
+#: src/priest.c:482
 #, c-format
 msgid "%s intones:"
 msgstr ""
 
 #. You()
-#: src/priest.c:506
+#: src/priest.c:548
 msgid "You have an eerie feeling..."
 msgstr ""
 
 #. You_feel()
-#: src/priest.c:509
+#: src/priest.c:551
 msgid "You feel like you are being watched."
 msgstr ""
 
 #. You_feel()
-#: src/priest.c:509
+#: src/priest.c:551
 msgid "You dream that you feel like you are being watched."
 msgstr ""
 
-#: src/priest.c:512
+#: src/priest.c:554
 #, c-format
 msgid "A shiver runs down your %s."
 msgstr ""
 
-#: src/priest.c:524
+#: src/priest.c:566
 #, c-format
 msgid "A%s ghost appears next to you%c"
 msgstr ""
 
 #. You()
-#: src/priest.c:528
+#: src/priest.c:570
 msgid "You sense a presence close by!"
 msgstr ""
 
-#: src/priest.c:578
+#: src/priest.c:620
 #, c-format
 msgid "%s doesn't want anything to do with you!"
 msgstr ""
 
-#: src/priest.c:592
+#: src/priest.c:634
 #, c-format
 msgid "%s breaks out of %s reverie!"
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:608
+#: src/priest.c:650
 msgid "\"Begone!  Thou desecratest this holy place with thy presence.\""
 msgstr ""
 
-#: src/priest.c:620
+#: src/priest.c:662
 #, c-format
 msgid "%s gives you %s%s for an ale."
 msgstr ""
 
-#: src/priest.c:624
+#: src/priest.c:666
 #, c-format
 msgid "%s preaches the virtues of poverty."
 msgstr ""
 
-#: src/priest.c:627
+#: src/priest.c:669
 #, c-format
 msgid "%s is not interested."
 msgstr ""
 
-#: src/priest.c:649
+#: src/priest.c:691
 #, c-format
 msgid "%s asks you for a contribution for the temple (base %ld)."
 msgstr ""
 
-#: src/priest.c:652
+#: src/priest.c:694
 #, c-format
 msgid "%s asks you for a contribution for the temple."
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:656
+#: src/priest.c:698
 msgid "\"Thou shalt regret thine action!\""
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:663
+#: src/priest.c:705
 msgid "\"Cheapskate.\""
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:667
+#: src/priest.c:709
 msgid "\"I thank thee for thy contribution.\""
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:673
+#: src/priest.c:715
 msgid "\"Thou art indeed a pious individual.\""
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:678
+#: src/priest.c:720
 msgid "\"I bestow upon thee a blessing.\""
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:702
+#: src/priest.c:744
 msgid "\"Thou hast been rewarded for thy devotion.\""
 msgstr ""
 
 #. verbalize()
-#: src/priest.c:704 src/priest.c:708
+#: src/priest.c:746 src/priest.c:750
 msgid "\"Thy selfless generosity is deeply appreciated.\""
 msgstr ""
 
-#: src/priest.c:852
+#: src/priest.c:894
 #, c-format
 msgid "%s roars in anger:  \"Thou shalt suffer!\""
 msgstr ""
 
-#: src/priest.c:856
+#: src/priest.c:898
 #, c-format
 msgid "%s voice booms:  \"How darest thou harm my servant!\""
 msgstr ""
 
-#: src/priest.c:860
+#: src/priest.c:902
 #, c-format
 msgid "%s roars:  \"Thou dost profane my shrine!\""
 msgstr ""
@@ -16515,396 +16515,396 @@ msgid "Read %d instead of %u bytes."
 msgstr ""
 
 #. You()
-#: src/shk.c:206
+#: src/shk.c:208
 msgid "You have no room for the gold!"
 msgstr ""
 
-#: src/shk.c:529
+#: src/shk.c:531
 msgid "But no one seems to respond to it."
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:545
+#: src/shk.c:547
 msgid "The Keystone Kops appear!"
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:552
+#: src/shk.c:554
 msgid "The Keystone Kops are after you!"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:610
+#: src/shk.c:612
 #, c-format
 msgid "\"%s!  Please pay before leaving.\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:611
+#: src/shk.c:613
 #, c-format
 msgid "\"%s!  Don't you leave without paying!\""
 msgstr ""
 
-#: src/shk.c:614
+#: src/shk.c:616
 #, c-format
 msgid "%s %s that you need to pay before leaving%s"
 msgstr ""
 
 #. Your()
-#: src/shk.c:658
+#: src/shk.c:660
 #, c-format
 msgid "Your %s by %ld %s."
 msgstr ""
 
 #. Your()
-#: src/shk.c:696
+#: src/shk.c:698
 #, c-format
 msgid "Your credit of %ld %s is used to cover your shopping bill."
 msgstr ""
 
 #. You()
-#: src/shk.c:700
+#: src/shk.c:702
 msgid "You escaped the shop without paying!"
 msgstr ""
 
 #. You()
-#: src/shk.c:709
+#: src/shk.c:711
 #, c-format
 msgid "You stole %ld %s worth of merchandise."
 msgstr ""
 
-#: src/shk.c:745
+#: src/shk.c:747
 #, c-format
 msgid "This shop %s %s."
 msgstr ""
 
-#: src/shk.c:800
+#: src/shk.c:802
 #, c-format
 msgid "%s senses your presence."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:803
+#: src/shk.c:805
 msgid "\"Invisible customers are not welcome!\""
 msgstr ""
 
-#: src/shk.c:805
+#: src/shk.c:807
 #, c-format
 msgid "%s stands firm as if %s knows you are there."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:816
+#: src/shk.c:818
 #, c-format
 msgid "\"So, %s, you dare return to %s %s?!\""
 msgstr ""
 
-#: src/shk.c:819
+#: src/shk.c:821
 #, c-format
 msgid "%s seems %s over your return to %s %s!"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:826
+#: src/shk.c:828
 #, c-format
 msgid "\"Back again, %s?  I've got my %s on you.\""
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:829
+#: src/shk.c:831
 #, c-format
 msgid "The atmosphere at %s %s seems unwelcoming."
 msgstr ""
 
-#: src/shk.c:835
+#: src/shk.c:837
 #, c-format
 msgid "%s mutters imprecations against shoplifters."
 msgstr ""
 
-#: src/shk.c:838
+#: src/shk.c:840
 #, c-format
 msgid "%s is combing through %s inventory list."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:844
+#: src/shk.c:846
 #, c-format
 msgid "\"%s, %s!  Welcome%s to %s %s!\""
 msgstr ""
 
 #. You()
-#: src/shk.c:848
+#: src/shk.c:850
 #, c-format
 msgid "You enter %s %s%s!"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:885
+#: src/shk.c:887
 #, c-format
 msgid "\"Will you please leave your %s%s outside?\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:886
+#: src/shk.c:888
 #, c-format
 msgid "\"Leave the %s%s outside.\""
 msgstr ""
 
-#: src/shk.c:889
+#: src/shk.c:891
 #, c-format
 msgid "%s %s to let you in with your %s%s."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:898
+#: src/shk.c:900
 #, c-format
 msgid "\"Will you please leave %s outside?\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:899
+#: src/shk.c:901
 #, c-format
 msgid "\"Leave %s outside.\""
 msgstr ""
 
-#: src/shk.c:902
+#: src/shk.c:904
 #, c-format
 msgid "%s %s to let you in while you're riding %s."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:936
+#: src/shk.c:938
 #, c-format
 msgid "\"You sneaky %s!  Get out of here with that pick!\""
 msgstr ""
 
-#: src/shk.c:939
+#: src/shk.c:941
 #, c-format
 msgid "%s %s your pick!"
 msgstr ""
 
 #. You()
-#: src/shk.c:1012
+#: src/shk.c:1014
 msgid "You have no credit or debt in here."
 msgstr ""
 
 #. You()
-#: src/shk.c:1025
+#: src/shk.c:1027
 #, c-format
 msgid "You have %ld %s credit at %s %s."
 msgstr ""
 
 #. You()
-#: src/shk.c:1029
+#: src/shk.c:1031
 msgid "You have no credit in here."
 msgstr ""
 
 #. You()
-#: src/shk.c:1031 src/shk.c:5780
+#: src/shk.c:1033 src/shk.c:5782
 #, c-format
 msgid "You owe %s %ld %s."
 msgstr ""
 
 #. You()
-#: src/shk.c:1033
+#: src/shk.c:1035
 msgid "You don't owe any gold here."
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:1285
+#: src/shk.c:1287
 msgid "The price is deducted from your credit."
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:1289
+#: src/shk.c:1291
 msgid "The price is partially covered by your credit."
 msgstr ""
 
-#: src/shk.c:1413 src/shk.c:5324
+#: src/shk.c:1415 src/shk.c:5326
 #, c-format
 msgid "%s returns to %s shop."
 msgstr ""
 
-#: src/shk.c:1431
+#: src/shk.c:1433
 #, c-format
 msgid "Satisfied, %s suddenly disappears!"
 msgstr ""
 
-#: src/shk.c:1433
+#: src/shk.c:1435
 #, c-format
 msgid "%s calms down."
 msgstr ""
 
 #. There()
-#: src/shk.c:1783
+#: src/shk.c:1785
 msgid "There appears to be no shopkeeper here to receive your payment."
 msgstr ""
 
 #. You_cant()
-#: src/shk.c:1788
+#: src/shk.c:1790
 msgid "You can't see..."
 msgstr ""
 
-#: src/shk.c:1807
+#: src/shk.c:1809
 #, c-format
 msgid "%s is not near enough to receive your payment."
 msgstr ""
 
-#: src/shk.c:1816
+#: src/shk.c:1818
 msgid "Pay whom?"
 msgstr ""
 
-#: src/shk.c:1824
+#: src/shk.c:1826
 msgid "Try again..."
 msgstr ""
 
 #. You()
-#: src/shk.c:1828
+#: src/shk.c:1830
 msgid "You are generous to yourself."
 msgstr ""
 
 #. You()
-#: src/shk.c:1833
+#: src/shk.c:1835
 #, c-format
 msgid "You can't %s anyone there."
 msgstr ""
 
 #. There()
-#: src/shk.c:1837
+#: src/shk.c:1839
 msgid "There is no one there to receive your payment."
 msgstr ""
 
-#: src/shk.c:1841
+#: src/shk.c:1843
 #, c-format
 msgid "%s is not interested in your payment."
 msgstr ""
 
-#: src/shk.c:1845
+#: src/shk.c:1847
 #, c-format
 msgid "%s is too far to receive your payment."
 msgstr ""
 
 #. You()
-#: src/shk.c:1872 src/shk.c:1902
+#: src/shk.c:1874 src/shk.c:1904
 #, c-format
 msgid "You do not owe %s anything."
 msgstr ""
 
 #. You()
-#: src/shk.c:1874
+#: src/shk.c:1876
 #, c-format
 msgid "You %shave no gold."
 msgstr ""
 
-#: src/shk.c:1876
+#: src/shk.c:1878
 msgid "But you have some gold stashed away."
 msgstr ""
 
 #. You()
-#: src/shk.c:1879
+#: src/shk.c:1881
 #, c-format
 msgid "You give %s the %ld gold piece%s %s asked for."
 msgstr ""
 
 #. You()
-#: src/shk.c:1883
+#: src/shk.c:1885
 #, c-format
 msgid "You give %s all your%s gold."
 msgstr ""
 
-#: src/shk.c:1887
+#: src/shk.c:1889
 msgid "But you have hidden gold!"
 msgstr ""
 
-#: src/shk.c:1890
+#: src/shk.c:1892
 #, c-format
 msgid "Unfortunately, %s doesn't look satisfied."
 msgstr ""
 
-#: src/shk.c:1906
+#: src/shk.c:1908
 #, c-format
 msgid "%s is after blood, not gold!"
 msgstr ""
 
-#: src/shk.c:1914
+#: src/shk.c:1916
 #, c-format
 msgid "But since %s shop has been robbed recently,"
 msgstr ""
 
-#: src/shk.c:1916
+#: src/shk.c:1918
 #, c-format
 msgid "you %scompensate %s for %s losses."
 msgstr ""
 
-#: src/shk.c:1924
+#: src/shk.c:1926
 #, c-format
 msgid "%s is after your hide, not your gold!"
 msgstr ""
 
 #. You()
-#: src/shk.c:1932
+#: src/shk.c:1934
 #, c-format
 msgid "You try to appease %s by giving %s 1000 gold pieces."
 msgstr ""
 
-#: src/shk.c:1941
+#: src/shk.c:1943
 #, c-format
 msgid "But %s is as angry as ever."
 msgstr ""
 
-#: src/shk.c:1971
+#: src/shk.c:1973
 #, c-format
 msgid "But you don't%s have enough gold%s."
 msgstr ""
 
 #. Your()
-#: src/shk.c:1980
+#: src/shk.c:1982
 msgid "Your debt is covered by your credit."
 msgstr ""
 
 #. You()
-#: src/shk.c:1985
+#: src/shk.c:1987
 msgid "You pay that debt."
 msgstr ""
 
-#: src/shk.c:1993
+#: src/shk.c:1995
 msgid "That debt is partially offset by your credit."
 msgstr ""
 
 #. You()
-#: src/shk.c:1994
+#: src/shk.c:1996
 msgid "You pay the remainder."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:2014
+#: src/shk.c:2016
 #, c-format
 msgid "\"Thank you for shopping in %s %s%s\""
 msgstr ""
 
-#: src/shk.c:2019
+#: src/shk.c:2021
 #, c-format
 msgid "%s nods%s at you for shopping in %s %s%s"
 msgstr ""
 
 #. You()
-#: src/shk.c:2062
+#: src/shk.c:2064
 #, c-format
 msgid "You %shave no gold or credit%s."
 msgstr ""
 
 #. You()
-#: src/shk.c:2074
+#: src/shk.c:2076
 #, c-format
 msgid "You don't have enough gold to buy%s the item%s %s."
 msgstr ""
 
-#: src/shk.c:2078
+#: src/shk.c:2080
 msgid "Maybe you have some gold stashed away?"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:2133
+#: src/shk.c:2135
 #, c-format
 msgid ""
 "\"You need to remove any unpaid items from that %s and buy them "
@@ -16912,507 +16912,507 @@ msgid ""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:2439
+#: src/shk.c:2441
 #, c-format
 msgid "\"%s for the other %s before buying %s.\""
 msgstr ""
 
-#: src/shk.c:2444
+#: src/shk.c:2446
 #, c-format
 msgid "%s %s%s your bill for the other %s first."
 msgstr ""
 
 #. You()
-#: src/shk.c:2468
+#: src/shk.c:2470
 #, c-format
 msgid "You %shave no gold or credit left."
 msgstr ""
 
 #. You()
-#: src/shk.c:2474
+#: src/shk.c:2476
 #, c-format
 msgid "You don't%s have gold%s enough to pay for %s."
 msgstr ""
 
-#: src/shk.c:2603
+#: src/shk.c:2605
 #, c-format
 msgid "%s %slooks at your corpse%s and %s."
 msgstr ""
 
-#: src/shk.c:2618
+#: src/shk.c:2620
 #, c-format
 msgid "%s gratefully inherits all your possessions."
 msgstr ""
 
-#: src/shk.c:2651
+#: src/shk.c:2653
 #, c-format
 msgid "%s %s all your possessions."
 msgstr ""
 
-#: src/shk.c:2657
+#: src/shk.c:2659
 #, c-format
 msgid "%s %s the %ld %s %sowed %s."
 msgstr ""
 
-#: src/shk.c:3114
+#: src/shk.c:3116
 #, c-format
 msgid "%s seems %s that you want to sell that."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:3119
+#: src/shk.c:3121
 msgid "\"No thanks, I'd hang onto that if I were you.\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:3123
+#: src/shk.c:3125
 #, c-format
 msgid "\"You'll need %d%s candle%s to go along with it.\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:3133
+#: src/shk.c:3135
 msgid "\"I won't stock that.  Take it out of here!\""
 msgstr ""
 
-#: src/shk.c:3135
+#: src/shk.c:3137
 #, c-format
 msgid "%s shakes %s %s in refusal."
 msgstr ""
 
 #. You()
-#: src/shk.c:3331 src/shk.c:3509
+#: src/shk.c:3333 src/shk.c:3511
 msgid "You got that for free!"
 msgstr ""
 
-#: src/shk.c:3559
+#: src/shk.c:3561
 #, c-format
 msgid "%s has no interest in %s."
 msgstr ""
 
-#: src/shk.c:3563
+#: src/shk.c:3565
 #, c-format
 msgid "%s will cost you %ld %s%s."
 msgstr ""
 
-#: src/shk.c:3578
+#: src/shk.c:3580
 #, c-format
 msgid "%s %ld %s %s %s%s.\""
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:3590
+#: src/shk.c:3592
 #, c-format
 msgid "The list price of %s%s%s is %ld %s%s."
 msgstr ""
 
-#: src/shk.c:3596
+#: src/shk.c:3598
 #, c-format
 msgid "%s does not notice."
 msgstr ""
 
 #. You()
-#: src/shk.c:3836
+#: src/shk.c:3838
 #, c-format
 msgid "You have %ld %s credit remaining."
 msgstr ""
 
 #. You()
-#: src/shk.c:3840
+#: src/shk.c:3842
 msgid "You have no credit remaining."
 msgstr ""
 
 #. Norep()
-#: src/shk.c:3862
+#: src/shk.c:3864
 #, c-format
 msgid "%s booms: \"%s, you are a thief!\""
 msgstr ""
 
 #. Your()
-#: src/shk.c:3892
+#: src/shk.c:3894
 #, c-format
 msgid "Your debt is %spaid off."
 msgstr ""
 
 #. Your()
-#: src/shk.c:3900 src/shk.c:6058
+#: src/shk.c:3902 src/shk.c:6093
 msgid "Your debt is paid off."
 msgstr ""
 
 #. You()
-#: src/shk.c:3903
+#: src/shk.c:3905
 #, c-format
 msgid "You have %sestablished %ld %s credit."
 msgstr ""
 
-#: src/shk.c:3906
+#: src/shk.c:3908
 #, c-format
 msgid "%ld %s added%s to your credit; total is now %ld %s."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:3971
+#: src/shk.c:3973
 msgid "\"Thank you, scum!\""
 msgstr ""
 
-#: src/shk.c:3973
+#: src/shk.c:3975
 #, c-format
 msgid "%s smirks with satisfaction."
 msgstr ""
 
-#: src/shk.c:3995
+#: src/shk.c:3997
 #, c-format
 msgid "%s seems uninterested."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:4009
+#: src/shk.c:4011
 msgid ""
 "\"Thank you for your contribution to restock this recently plundered shop.\""
 msgstr ""
 
-#: src/shk.c:4038
+#: src/shk.c:4040
 #, c-format
 msgid "%s seems uninterested%s."
 msgstr ""
 
-#: src/shk.c:4054
+#: src/shk.c:4056
 #, c-format
 msgid "%s cannot pay you at present."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:4380 src/shk.c:5279 src/vault.c:741
+#: src/shk.c:4382 src/shk.c:5281 src/vault.c:741
 msgid "\"Out of my way, scum!\""
 msgstr ""
 
-#: src/shk.c:4383
+#: src/shk.c:4385
 #, c-format
 msgid "%s nimbly%s catches %s."
 msgstr ""
 
-#: src/shk.c:4567
+#: src/shk.c:4569
 #, c-format
 msgid "%s whispers %s."
 msgstr ""
 
 #. You_hear()
-#: src/shk.c:4571
+#: src/shk.c:4573
 msgid "You hear someone muttering an incantation."
 msgstr ""
 
 #. You_hear()
-#: src/shk.c:4571
+#: src/shk.c:4573
 msgid "You barely hear someone muttering an incantation."
 msgstr ""
 
 #. You_hear()
-#: src/shk.c:4571
+#: src/shk.c:4573
 msgid "You dream that you hear someone muttering an incantation."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:4649
+#: src/shk.c:4651
 msgid "\"Get your junk out of my wall!\""
 msgstr ""
 
-#: src/shk.c:4763
+#: src/shk.c:4765
 #, c-format
 msgid "%s untraps %s."
 msgstr ""
 
-#: src/shk.c:4765 src/shk.c:4777
+#: src/shk.c:4767 src/shk.c:4779
 #, c-format
 msgid "The %s vanishes."
 msgstr ""
 
-#: src/shk.c:4773
+#: src/shk.c:4775
 #, c-format
 msgid "The %s is filled in."
 msgstr ""
 
-#: src/shk.c:4825
+#: src/shk.c:4827
 msgid "Suddenly, a section of the wall closes up!"
 msgstr ""
 
-#: src/shk.c:4827
+#: src/shk.c:4829
 msgid "Suddenly, the shop door reappears!"
 msgstr ""
 
 #. You_feel()
-#: src/shk.c:4832
+#: src/shk.c:4834
 msgid "You feel more claustrophobic than before."
 msgstr ""
 
 #. You_feel()
-#: src/shk.c:4832
+#: src/shk.c:4834
 msgid "You dream that you feel more claustrophobic than before."
 msgstr ""
 
 #. Norep()
-#: src/shk.c:4834
+#: src/shk.c:4836
 msgid "The dungeon acoustics noticeably change."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:4907
+#: src/shk.c:4909
 #, c-format
 msgid "\"%s, %s!  I was looking for %s.\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:4916
+#: src/shk.c:4918
 #, c-format
 msgid "\"%s, %s!  Didn't you forget to pay?\""
 msgstr ""
 
-#: src/shk.c:4919
+#: src/shk.c:4921
 #, c-format
 msgid "%s holds out %s upturned %s."
 msgstr ""
 
-#: src/shk.c:4925
+#: src/shk.c:4927
 #, c-format
 msgid "%s doesn't like customers who don't pay."
 msgstr ""
 
 #. You_feel()
-#: src/shk.c:5029 src/shk.c:5058
+#: src/shk.c:5031 src/shk.c:5060
 msgid "You feel like a common thief."
 msgstr ""
 
 #. You_feel()
-#: src/shk.c:5029 src/shk.c:5058
+#: src/shk.c:5031 src/shk.c:5060
 msgid "You dream that you feel like a common thief."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5049
+#: src/shk.c:5051
 #, c-format
 msgid "\"Be careful, %s, or you might fall through the floor.\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5052
+#: src/shk.c:5054
 #, c-format
 msgid "\"%s, do not damage the floor here!\""
 msgstr ""
 
-#: src/shk.c:5073
+#: src/shk.c:5075
 #, c-format
 msgid "%s curses %s inability to grab your backpack!"
 msgstr ""
 
-#: src/shk.c:5084
+#: src/shk.c:5086
 #, c-format
 msgid "%s curses you in anger and frustration!"
 msgstr ""
 
-#: src/shk.c:5091
+#: src/shk.c:5093
 #, c-format
 msgid "%s %s, and %s your backpack!"
 msgstr ""
 
-#: src/shk.c:5094
+#: src/shk.c:5096
 #, c-format
 msgid "%s %s your backpack!"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5151
+#: src/shk.c:5153
 #, c-format
 msgid "\"How dare you %s my %s?\""
 msgstr ""
 
-#: src/shk.c:5154
+#: src/shk.c:5156
 #, c-format
 msgid "%s is %s that you decided to %s %s %s!"
 msgstr ""
 
-#: src/shk.c:5160
+#: src/shk.c:5162
 #, c-format
 msgid "%s shouts:"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5162
+#: src/shk.c:5164
 #, c-format
 msgid "\"Who dared %s my %s?\""
 msgstr ""
 
-#: src/shk.c:5165
+#: src/shk.c:5167
 #, c-format
 msgid "%s is %s that someone decided to %s %s %s!"
 msgstr ""
 
-#: src/shk.c:5258
+#: src/shk.c:5260
 #, c-format
 msgid "%s leaps towards you!"
 msgstr ""
 
 #. You_hear()
-#: src/shk.c:5277
+#: src/shk.c:5279
 msgid "You hear an angry voice:"
 msgstr ""
 
 #. You_hear()
-#: src/shk.c:5277
+#: src/shk.c:5279
 msgid "You barely hear an angry voice:"
 msgstr ""
 
 #. You_hear()
-#: src/shk.c:5277
+#: src/shk.c:5279
 msgid "You dream that you hear an angry voice:"
 msgstr ""
 
 #. Your()
-#: src/shk.c:5303
+#: src/shk.c:5305
 #, c-format
 msgid "Your invisibility does not fool %s!"
 msgstr ""
 
-#: src/shk.c:5317
+#: src/shk.c:5319
 #, c-format
 msgid "Mollified, %s accepts your restitution."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5335
+#: src/shk.c:5337
 msgid "\"Oh, yes!  You'll pay!\""
 msgstr ""
 
-#: src/shk.c:5337
+#: src/shk.c:5339
 #, c-format
 msgid "%s lunges %s %s toward your %s!"
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5459
+#: src/shk.c:5461
 #, c-format
 msgid "\"%s, price %ld %s%s%s\""
 msgstr ""
 
-#: src/shk.c:5531
+#: src/shk.c:5533
 #, c-format
 msgid "%s asks whether you've seen any untended shops recently."
 msgstr ""
 
-#: src/shk.c:5541
+#: src/shk.c:5543
 #, c-format
 msgid "%s %s how much %s dislikes %s customers."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5549
+#: src/shk.c:5551
 #, c-format
 msgid "\"%s %s!  I was looking for %s.\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:5556
+#: src/shk.c:5558
 #, c-format
 msgid "\"%s %s!  Didn't you forget to pay?\""
 msgstr ""
 
-#: src/shk.c:5559
+#: src/shk.c:5561
 #, c-format
 msgid "%s taps you on the %s."
 msgstr ""
 
-#: src/shk.c:5566
+#: src/shk.c:5568
 #, c-format
 msgid "%s %s that your bill comes to %ld %s."
 msgstr ""
 
-#: src/shk.c:5571
+#: src/shk.c:5573
 #, c-format
 msgid "%s %s that you owe %s %ld %s."
 msgstr ""
 
-#: src/shk.c:5576
+#: src/shk.c:5578
 #, c-format
 msgid "%s encourages you to use your %ld %s of credit."
 msgstr ""
 
-#: src/shk.c:5579
+#: src/shk.c:5581
 #, c-format
 msgid "%s %s about a recent robbery."
 msgstr ""
 
-#: src/shk.c:5583
+#: src/shk.c:5585
 #, c-format
 msgid "%s %s that %s is watching you carefully."
 msgstr ""
 
-#: src/shk.c:5587
+#: src/shk.c:5589
 #, c-format
 msgid "%s %s that business is bad."
 msgstr ""
 
-#: src/shk.c:5591
+#: src/shk.c:5593
 #, c-format
 msgid "%s %s that business is good."
 msgstr ""
 
-#: src/shk.c:5599
+#: src/shk.c:5601
 #, c-format
 msgid "%s talks about the problem of shoplifters."
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:5622
+#: src/shk.c:5624
 #, c-format
 msgid "The Kop%s (disappointed) vanish%s into thin air."
 msgstr ""
 
 #. Your()
-#: src/shk.c:5767
+#: src/shk.c:5769
 #, c-format
 msgid "Your credit is reduced by %ld %s."
 msgstr ""
 
 #. Your()
-#: src/shk.c:5769 src/shk.c:5776
+#: src/shk.c:5771 src/shk.c:5778
 msgid "Your credit is erased."
 msgstr ""
 
 #. Your()
-#: src/shk.c:5778
+#: src/shk.c:5780
 #, c-format
 msgid "Your debt increases by %ld %s."
 msgstr ""
 
-#: src/shk.c:5816 src/shk.c:5853
+#: src/shk.c:5818 src/shk.c:5855
 #, c-format
 msgid "%s%s blocks your way!"
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:6048
+#: src/shk.c:6083
 #, c-format
 msgid "The donated %s %spays off your debt."
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:6061
+#: src/shk.c:6096
 #, c-format
 msgid "The %s established %ld %s credit."
 msgstr ""
 
 #. pline_The()
-#: src/shk.c:6065
+#: src/shk.c:6100
 #, c-format
 msgid "The %s added %ld %s %s %ld %s."
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:6086
+#: src/shk.c:6121
 #, c-format
 msgid "\"You owe me %ld %s for my %s that you %s with your%s\""
 msgstr ""
 
 #. verbalize()
-#: src/shk.c:6109
+#: src/shk.c:6144
 msgid "\"You set it, you buy it!\""
 msgstr ""
 

@@ -4,6 +4,8 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
+#include "nhl10n_fa.h"
 
 /* "an uncursed greased partly eaten guardian naga hatchling [corpse]" */
 #define PREFIX 80 /* (56) */
@@ -660,6 +662,16 @@ xname_flags(
     if (obj->oartifact && obj->dknown)
         find_artifact(obj);
 
+#ifdef NH_L10N
+    if (nhfa_on()) { /* NetHack-FA: Persian noun phrase (nhl10n_fa.c) */
+        char fbase[BUFSZ], fnamed[BUFSZ];
+
+        nhfa_xname_parts(obj, actualn, dn, un, nn, known, dknown, bknown,
+                         fbase, sizeof fbase, fnamed, sizeof fnamed);
+        return nhfa_xname_join(obj, fbase, fnamed, dknown, pluralize, buf,
+                               (size_t) (BUFSZ - PREFIX));
+    }
+#endif
     if (obj_is_pname(obj))
         goto nameit;
 
@@ -1214,6 +1226,53 @@ erosion_matters(struct obj *obj)
     return FALSE;
 }
 
+#ifdef NH_L10N
+staticfn void fa_xname_parts(struct obj *, char *, size_t, char *, size_t);
+
+/* NetHack-FA: the Persian parts of xname() for doname(); same set-up
+   (and side effects) as xname_flags() */
+staticfn void
+fa_xname_parts(struct obj *obj, char *base, size_t bsz, char *named,
+               size_t nsz)
+{
+    int typ = obj->otyp;
+    struct objclass *ocl = &objects[typ];
+    int nn = ocl->oc_name_known;
+    const char *actualn = OBJ_NAME(*ocl);
+    const char *dn = OBJ_DESCR(*ocl);
+    const char *un = ocl->oc_uname;
+    boolean known, dknown, bknown;
+
+    if (Role_if(PM_SAMURAI)) {
+        actualn = Japanese_item_name(typ, actualn);
+        if (typ == WOODEN_HARP || typ == MAGIC_HARP)
+            dn = "koto";
+    }
+    if (!actualn)
+        actualn = (typ > 0 && typ < MAXOCLASSES) ? "generic" : "object?";
+    if (!dn)
+        dn = actualn;
+    if (!nn && ocl->oc_uses_known && ocl->oc_unique)
+        obj->known = 0;
+    if (!Blind && !gd.distantname)
+        observe_object(obj);
+    if (Role_if(PM_CLERIC))
+        obj->bknown = 1;
+    if (iflags.override_ID) {
+        known = dknown = bknown = TRUE;
+        nn = 1;
+    } else {
+        known = obj->known;
+        dknown = obj->dknown;
+        bknown = obj->bknown;
+    }
+    if (obj->oartifact && obj->dknown)
+        find_artifact(obj);
+    nhfa_xname_parts(obj, actualn, dn, un, nn, known, dknown, bknown,
+                     base, bsz, named, nsz);
+}
+#endif /* NH_L10N */
+
 #define DONAME_WITH_PRICE 1
 #define DONAME_VAGUE_QUAN 2
 #define DONAME_FOR_MENU   4 /* [not used anywhere yet] */
@@ -1240,6 +1299,16 @@ doname_base(
     char *bp_eos, *bp_end;
     size_t bpspaceleft;
 
+#ifdef NH_L10N
+    if (nhfa_on()) { /* NetHack-FA: Persian noun phrase (nhl10n_fa.c) */
+        char fbase[BUFSZ], fnamed[BUFSZ];
+
+        fa_xname_parts(obj, fbase, sizeof fbase, fnamed, sizeof fnamed);
+        gx.xnamep = nextobuf();
+        return nhfa_doname(obj, doname_flags, fbase, fnamed, gx.xnamep,
+                           BUFSZ);
+    }
+#endif
     /* 'bp' will be within an obuf[] rather than at the start of one,
        usually (but not always) pointing at &obuf[PREFIX];
        gx.xnamep always points to the start of that buffer;
@@ -1844,6 +1913,11 @@ corpse_xname(
     /* some callers [aobjnam()] rely on prefix area that xname() sets aside */
     gx.xnamep = nextobuf();
     nambuf = gx.xnamep + PREFIX;
+#ifdef NH_L10N
+    if (nhfa_on()) /* NetHack-FA: «جسد سمندر» */
+        return nhfa_corpse_xname(otmp, adjective, cxn_flags, nambuf,
+                                 (size_t) (BUFSZ - PREFIX));
+#endif
 
     if (glob) {
         mnam = OBJ_NAME(objects[otmp->otyp]); /* "glob of <monster>" */
@@ -1945,6 +2019,15 @@ killer_xname(struct obj *obj)
     unsigned save_ocknown;
     char *buf, *save_ocuname, *save_oname = (char *) 0;
 
+#ifdef NH_L10N
+    /* NetHack-FA: death reasons go to record/xlogfile; keep them English */
+    if (nhfa_on()) {
+        nhfa_suspend(TRUE);
+        buf = killer_xname(obj);
+        nhfa_suspend(FALSE);
+        return buf;
+    }
+#endif
     /* bypass object twiddling for artifacts */
     if (obj->oartifact)
         return bare_artifactname(obj);
@@ -2111,6 +2194,18 @@ just_an(char *outbuf, const char *str)
     char c0;
 
     *outbuf = '\0';
+#ifdef NH_L10N
+    if (nhfa_is_local(str) && nhfa_on()) {
+        /* NetHack-FA: text of the "a %s" template before its %s */
+        const char *t = NHL_P("noun phrase", "a %s"), *pct = strstr(t, "%s");
+
+        if (pct && !pct[2] && pct - t < 20) {
+            (void) memcpy(outbuf, t, (size_t) (pct - t));
+            outbuf[pct - t] = '\0';
+        }
+        return outbuf;
+    }
+#endif
     c0 = lowc(*str);
     if (!str[1] || str[1] == ' ') {
         /* single letter; might be used for named fruit or a musical note */
@@ -2150,6 +2245,10 @@ an(const char *str)
         impossible("Alphabet soup: 'an(%s)'.", str ? "\"\"" : "<null>");
         return strcpy(buf, "an []");
     }
+#ifdef NH_L10N
+    if (nhfa_is_local(str) && nhfa_on())
+        return nhfa_an(buf, BUFSZ, str); /* NetHack-FA: «یک X» */
+#endif
     (void) just_an(buf, str);
     return strncat(buf, str, BUFSZ - 1 - Strlen(buf));
 }
@@ -2178,6 +2277,10 @@ the(const char *str)
         impossible("Alphabet soup: 'the(%s)'.", str ? "\"\"" : "<null>");
         return strcpy(buf, "the []");
     }
+#ifdef NH_L10N
+    if (nhfa_is_local(str)) /* NetHack-FA: Persian has no "the" */
+        return strncpy(buf, str, BUFSZ - 1);
+#endif
     if (!strncmpi(str, "the ", 4)) {
         buf[0] = lowc(*str);
         Strcpy(&buf[1], str + 1);
@@ -2244,15 +2347,32 @@ char *
 aobjnam(struct obj *otmp, const char *verb)
 {
     char prefix[PREFIX];
-    char *bp = cxname(otmp);
+    char *bp;
 
+#ifdef NH_L10N
+    if (nhfa_on() && otmp->quan != 1L) {
+        /* NetHack-FA: «۲ تیر»: singular noun after a numeral */
+        char num[32];
+
+        bp = cxname_singular(otmp);
+        (void) nhl10n_fa_number(num, sizeof num, otmp->quan);
+        Sprintf(prefix, "%s ", num);
+        bp = strprepend(bp, prefix);
+        if (verb) {
+            Strcat(bp, " ");
+            Strcat(bp, nhfa_verb(otense(otmp, verb)));
+        }
+        return bp;
+    }
+#endif
+    bp = cxname(otmp);
     if (otmp->quan != 1L) {
         Sprintf(prefix, "%ld ", otmp->quan);
         bp = strprepend(bp, prefix);
     }
     if (verb) {
         Strcat(bp, " ");
-        Strcat(bp, otense(otmp, verb));
+        Strcat(bp, nhfa_verb(otense(otmp, verb)));
     }
     return bp;
 }
@@ -2261,8 +2381,27 @@ aobjnam(struct obj *otmp, const char *verb)
 char *
 yobjnam(struct obj *obj, const char *verb)
 {
-    char *s = aobjnam(obj, verb);
+    char *s;
 
+#ifdef NH_L10N
+    if (nhfa_on()) {
+        /* NetHack-FA: possessive follows the noun, verb at the end */
+        char *outbuf = nextobuf();
+
+        s = aobjnam(obj, (char *) 0);
+        if (!carried(obj) || !obj_is_pname(obj)
+            || obj->oartifact >= ART_ORB_OF_DETECTION)
+            (void) nhfa_yname(obj, s, outbuf, BUFSZ);
+        else
+            Strcpy(outbuf, s);
+        if (verb) {
+            Strcat(outbuf, " ");
+            Strcat(outbuf, nhfa_verb(otense(obj, verb)));
+        }
+        return outbuf;
+    }
+#endif
+    s = aobjnam(obj, verb);
     /* leave off "your" for most of your artifacts, but prepend
      * "your" for unique objects and "foo of bar" quest artifacts */
     if (!carried(obj) || !obj_is_pname(obj)
@@ -2293,7 +2432,7 @@ Tobjnam(struct obj *otmp, const char *verb)
 
     if (verb) {
         Strcat(bp, " ");
-        Strcat(bp, otense(otmp, verb));
+        Strcat(bp, nhfa_verb(otense(otmp, verb)));
     }
     return bp;
 }
@@ -2326,6 +2465,23 @@ paydoname(struct obj *obj)
     p = doname_base(obj, 0U);
     iflags.suppress_price--;
     iflags.wizweight = save_wizweight;
+#ifdef NH_L10N
+    if (nhfa_on()) {
+        /* NetHack-FA: no articles to strip; contents as templates */
+        if (Has_contents(obj) && !obj->cknown) {
+            char tmp[BUFSZ];
+
+            (void) nhfa_fill(tmp, sizeof tmp,
+                             obj->unpaid
+                                 ? NHL_P("noun phrase", "%s and its contents")
+                                 : NHL_P("noun phrase", "the contents of %s"),
+                             p, 0, 0);
+            Strcpy(p, tmp);
+        }
+        obj->cknown = save_cknown;
+        return p;
+    }
+#endif
 
     if (Has_contents(obj)) {
         /* buy_container() sets no_charge for a container that has just
@@ -2364,6 +2520,10 @@ yname(struct obj *obj)
      * "your" for unique objects and "foo of bar" quest artifacts */
     if (!carried(obj) || !obj_is_pname(obj)
         || obj->oartifact >= ART_ORB_OF_DETECTION) {
+#ifdef NH_L10N
+        if (nhfa_on()) /* NetHack-FA: «شمشیر تو» */
+            return nhfa_yname(obj, s, nextobuf(), BUFSZ);
+#endif
         char *outbuf = shk_your(nextobuf(), obj);
         int space_left = BUFSZ - 1 - Strlen(outbuf);
 
@@ -2391,8 +2551,15 @@ char *
 ysimple_name(struct obj *obj)
 {
     char *outbuf = nextobuf();
-    char *s = shk_your(outbuf, obj); /* assert( s == outbuf ); */
-    int space_left = BUFSZ - 1 - Strlen(s);
+    char *s;
+    int space_left;
+
+#ifdef NH_L10N
+    if (nhfa_on())
+        return nhfa_yname(obj, minimal_xname(obj), outbuf, BUFSZ);
+#endif
+    s = shk_your(outbuf, obj); /* assert( s == outbuf ); */
+    space_left = BUFSZ - 1 - Strlen(s);
 
     return strncat(s, minimal_xname(obj), space_left);
 }
@@ -2454,7 +2621,14 @@ ansimpleoname(struct obj *obj)
     if (otyp == FAKE_AMULET_OF_YENDOR)
         otyp = AMULET_OF_YENDOR;
     if (objects[otyp].oc_unique && OBJ_NAME(objects[otyp])
-        && !strcmp(simpleoname, OBJ_NAME(objects[otyp]))) {
+        && (!strcmp(simpleoname, OBJ_NAME(objects[otyp]))
+#ifdef NH_L10N
+            || (nhfa_on() && !strcmp(simpleoname,
+                                     nhfa_oname(objects[otyp].oc_class,
+                                                OBJ_NAME(objects[otyp]),
+                                                FALSE)))
+#endif
+            )) {
         /* the() will allocate another obuf[]; we want to avoid using two */
         obufp = the(simpleoname);
         Strcpy(simpleoname, obufp);
@@ -2848,6 +3022,10 @@ makeplural(const char *oldstr)
         Strcpy(str, "s");
         return str;
     }
+#ifdef NH_L10N
+    if (nhfa_is_local(oldstr) && nhfa_on()) /* NetHack-FA: «…‌ها» */
+        return nhfa_plural(str, BUFSZ, oldstr);
+#endif
     /* makeplural() is sometimes used on monsters rather than objects
        and sometimes pronouns are used for monsters, so check those;
        unfortunately, "her" (which matches genders[1].him and [1].his)
@@ -3048,6 +3226,10 @@ makesingular(const char *oldstr)
         str[0] = '\0';
         return str;
     }
+#ifdef NH_L10N
+    if (nhfa_is_local(oldstr)) /* NetHack-FA: Persian text left as is */
+        return strncpy(str, oldstr, BUFSZ - 1);
+#endif
     /* makeplural() of pronouns isn't reversible but at least we can
        force a singular value */
     *str = '\0';
