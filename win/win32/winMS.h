@@ -267,4 +267,7 @@ extern COLORREF message_fg_color;
 #define IS_MAP_ASCII(mode) \
     ((mode) != MAP_MODE_TILES && (mode) != MAP_MODE_TILES_FIT_TO_SCREEN)
 
+/* NetHack-FA: UTF-8 text / RTL wrappers (identity macros without NH_L10N) */
+#include "mhrtl.h"
+
 #endif /* WINMS_H */
