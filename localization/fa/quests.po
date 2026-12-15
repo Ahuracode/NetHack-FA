@@ -675,7 +675,7 @@ msgstr ""
 
 #: dat/quest.lua:452
 msgid "[\"You are too inexperienced.  Come back when you are %Ra.\"]"
-msgstr ""
+msgstr "[\"تو هنوز بی‌تجربه‌ای. وقتی %Ra شدی برگرد.\"]"
 
 #: dat/quest.lua:454
 msgid ""
@@ -683,10 +683,12 @@ msgid ""
 "%n.  Only %Ra with the help of %d could ever hope to\n"
 "defeat %ni.\""
 msgstr ""
+"\"%p، می‌ترسم که هنوز برای رویارویی با %n بیش از حد بی‌تجربه باشی. تنها %Ra "
+"با کمک %d می‌تواند امید به شکست دادن %ni داشته باشد.\""
 
 #: dat/quest.lua:483
 msgid "[You reach the vicinity of %H, but sense evil magic nearby.]"
-msgstr ""
+msgstr "[تو به نزدیکی %H می‌رسی، اما جادوی پلیدی را در آن حوالی حس می‌کنی.]"
 
 #: dat/quest.lua:485
 msgid ""
@@ -703,10 +705,20 @@ msgid ""
 "\n"
 "    \"By %d, there will be blood spilt today.\""
 msgstr ""
+"با احتیاط اطرافت را برانداز می‌کنی، تمام حواست برای نشانه‌های خطر احتمالی "
+"تیز است. در دوردست، می‌توانی شکل‌های آشنای %H را %x کنی.\n"
+"\n"
+"اما با خود می‌اندیشی، چرا %l باید آنجا باشد؟\n"
+"\n"
+"ناگهان، موهای گردنت سیخ می‌شود چون هاله جادوی پلیدی را در هوا حس می‌کنی.\n"
+"\n"
+"بدون فکر، سلاحت را آماده می‌کنی و زیر لب زمزمه می‌کنی:\n"
+"\n"
+"    \"به نام %d، امروز خون ریخته خواهد شد.\""
 
 #: dat/quest.lua:499
 msgid "[This is surely the lair of %n.]"
-msgstr ""
+msgstr "[اینجا قطعاً لانه %n است.]"
 
 #: dat/quest.lua:501
 msgid ""
@@ -714,15 +726,18 @@ msgid ""
 "very air around you.  You fight down a primordial panic that seeks to\n"
 "make you turn and run.  This is surely the lair of %n."
 msgstr ""
+"موهای پشت گردنت سیخ می‌شود چون انرژی‌ای را در هوای اطرافت حس می‌کنی. با "
+"وحشتی بدوی که می‌خواهد تو را وادار به چرخیدن و فرار کند، می‌جنگی. اینجا "
+"قطعاً لانه %n است."
 
 #: dat/quest.lua:506
 msgid ""
 "Yet again you feel the air around you heavy with malevolent magical energy."
-msgstr ""
+msgstr "باز هم حس می‌کنی هوای اطرافت از انرژی جادویی بدخواهانه سنگین است."
 
 #: dat/quest.lua:509
 msgid "[You feel the power of %o flowing through your hands.]"
-msgstr ""
+msgstr "[تو توان %o را حس می‌کنی که در دستانت جریان دارد.]"
 
 #: dat/quest.lua:511
 msgid ""
@@ -730,11 +745,14 @@ msgid ""
 "flowing through your hands.  It seems to be in two or more places\n"
 "at once, even though you are holding it."
 msgstr ""
+"همین که %o را برمی‌داری، توان آن را حس می‌کنی که در دستانت جریان دارد. با "
+"اینکه آن را در دست داری، به نظر می‌رسد در دو یا چند مکان به طور همزمان حضور "
+"دارد."
 
 #: dat/quest.lua:530 dat/quest.lua:768
 msgid ""
 "[\"Take the Amulet to the altar of %d on the Astral Plane and offer it.\"]"
-msgstr ""
+msgstr "[\"گردن‌آویز را به محراب %d در سطح اختری ببر و قربانی کن.\"]"
 
 #: dat/quest.lua:532
 msgid ""
@@ -760,11 +778,32 @@ msgid ""
 "\n"
 "\"This is all I know, %p.  I hope it will help you.\""
 msgstr ""
+"\"این شگفت‌انگیز است، %p. می‌ترسیدم که هرگز نتوانی در مأموریتت موفق شوی، "
+"اما حالا گردن‌آویز یندور را در اختیار داری!\n"
+"\n"
+"\"من از وقتی رفتی، مدام متون جادوگران را مطالعه کرده‌ام. در کتاب اسکلوس، "
+"این را یافتم:\n"
+"\n"
+"    %d باعث خواهد شد کودکی به این جهان فرستاده شود. این کودک باید با آزمون "
+"نبرد و جادو قوی شود، زیرا %d چنین خواسته است. گفته شده که فرزند %d "
+"گردن‌آویز یندور را که در آغاز زمان از خالق دزدیده شده بود، بازپس خواهد "
+"گرفت.\n"
+"\n"
+"\"از آنجا که اکنون گردن‌آویز را در اختیار داری، %p، گمان می‌کنم که کتاب از "
+"تو سخن می‌گوید.\n"
+"\n"
+"    فرزند %d گردن‌آویز را برمی‌دارد و به سطح اختری سفر می‌کند، جایی که معبد "
+"بزرگ %d قرار دارد. گردن‌آویز به %d، آنجا بر روی محراب %dJ قربانی خواهد شد. "
+"سپس آن کودک به عنوان قهرمان تمام %cP تا ابد در کنار %d خواهد ایستاد.\n"
+"\n"
+"\"این تمام چیزی است که می‌دانم، %p. امیدوارم به تو کمک کند.\""
 
 #: dat/quest.lua:555
 msgid ""
 "[%nC curses you, but you feel the overpowering aura of magic fading.]"
 msgstr ""
+"[%nC تو را نفرین می‌کند، اما حس می‌کنی هاله قدرتمند جادو در حال محو شدن "
+"است.]"
 
 #: dat/quest.lua:557
 msgid ""
@@ -773,11 +812,14 @@ msgid ""
 "slowly become aware that the overpowering aura of magic in the air has\n"
 "begun to fade."
 msgstr ""
+"%nC به زمین می‌افتد و آخرین نفرینش را نثارت می‌کند. سپس پیکر %nj به آرامی "
+"محو می‌شود و گویی در هوای اطرافت پخش می‌شود. به آرامی متوجه می‌شوی که هاله "
+"قدرتمند جادو در هوا شروع به محو شدن کرده است."
 
 #: dat/quest.lua:563
 msgid ""
 "[\"At last you have returned.  There is a great quest you must undertake.\"]"
-msgstr ""
+msgstr "[\"بالاخره برگشتی. مأموریت بزرگی هست که باید انجام دهی.\"]"
 
 #: dat/quest.lua:565
 msgid ""
@@ -786,10 +828,15 @@ msgid ""
 "\n"
 "\"But first, I must see if you are ready to take on such a challenge.\""
 msgstr ""
+"\"آه، %p. بالاخره برگشتی. جهان به شدت به کمک تو نیاز دارد. مأموریت بزرگی "
+"هست که باید انجام دهی.\n"
+"\n"
+"\"اما اول، باید ببینم آیا برای پذیرش چنین چالشی آماده هستی یا نه.\""
 
 #: dat/quest.lua:571
 msgid "[\"You have betrayed %d; soon %n will destroy us.  Begone!\"]"
 msgstr ""
+"[\"تو به %d خیانت کرده‌ای؛ به زودی %n ما را نابود خواهد کرد. دور شو!\"]"
 
 #: dat/quest.lua:573
 msgid ""
@@ -800,33 +847,40 @@ msgid ""
 "\"I will protect these people as best I can, but soon %n will overcome\n"
 "me and destroy all who once called you %s.  Now begone!\""
 msgstr ""
+"\"پف! تو به خدایان خیانت کرده‌ای، %p. هرگز به شکوهی که آرزویش را داری "
+"نخواهی رسید. شکست تو در پیروی از راه راست، این آینده را به رویت بسته است.\n"
+"\n"
+"\"من تا جایی که بتوانم از این مردم محافظت خواهم کرد، اما به زودی %n بر من "
+"چیره خواهد شد و همه کسانی را که روزی تو را %s می‌نامیدند، نابود خواهد کرد. "
+"حالا دور شو!\""
 
 #: dat/quest.lua:581
 msgid "\"%p, you are back.  Are you ready now for the challenge?\""
-msgstr ""
+msgstr "\"%p، برگشتی. آیا حالا برای این چالش آماده‌ای؟\""
 
 #: dat/quest.lua:584
 msgid ""
 "\"Again, you stand before me, %p.  Surely you have prepared yourself.\""
-msgstr ""
+msgstr "\"دوباره، در برابرم ایستاده‌ای، %p. قطعاً خودت را آماده کرده‌ای.\""
 
 #: dat/quest.lua:587
 msgid "[You have located %i.]"
-msgstr ""
+msgstr "[تو %i را پیدا کرده‌ای.]"
 
 #: dat/quest.lua:589
 msgid ""
 "The scent of water comes to you in the desert breeze.  You know that\n"
 "you have located %i."
-msgstr ""
+msgstr "بوی آب در نسیم صحرا به مشامت می‌رسد. می‌دانی که %i را پیدا کرده‌ای."
 
 #: dat/quest.lua:593
 msgid "Yet again you have a chance to infiltrate %i."
-msgstr ""
+msgstr "باز هم فرصتی داری تا به %i نفوذ کنی."
 
 #: dat/quest.lua:596
 msgid "[%nC boasts that %nh has slain many.  \"Prepare to die, %c.\"]"
 msgstr ""
+"[%nC لاف می‌زند که %nh افراد بسیاری را کشته است. \"آماده مرگ باش، %c.\"]"
 
 #: dat/quest.lua:598
 msgid ""
@@ -835,30 +889,36 @@ msgid ""
 "\n"
 "\"Prepare to die, %c.\""
 msgstr ""
+"\"پس این چیزی است که آن جادوگر درجه دو %l می‌فرستد تا دستورات %lj را اجرا "
+"کند. من پیش از تو افراد بسیاری را کشته‌ام. تو برایم حریف چندانی نخواهی "
+"بود.\n"
+"\n"
+"\"آماده مرگ باش، %c.\""
 
 #: dat/quest.lua:604
 msgid "\"I have wasted too much time on you already.  Now, you shall die.\""
-msgstr ""
+msgstr "\"من بیش از حد وقتم را برای تو تلف کرده‌ام. حالا، تو خواهی مرد.\""
 
 #: dat/quest.lua:607
 msgid "\"You return yet again, %c!  Are you prepared for death now?\""
-msgstr ""
+msgstr "\"دوباره برگشتی، %c! آیا حالا برای مرگ آماده‌ای؟\""
 
 #: dat/quest.lua:610
 msgid ""
 "\"I shall have %o back, you pitiful excuse for %ca.\n"
 "And your life as well.\""
 msgstr ""
+"\"من %o را پس خواهم گرفت، ای بهانه حقیر برای %ca. و همچنین جانت را.\""
 
 #: dat/quest.lua:614
 msgid ""
 "Once again, you near %H.  You know that %l\n"
 "will be waiting."
-msgstr ""
+msgstr "بار دیگر، به %H نزدیک می‌شوی. می‌دانی که %l منتظر خواهد بود."
 
 #: dat/quest.lua:618
 msgid "[%lC tells you to guard %o, and to return when you have triumphed.]"
-msgstr ""
+msgstr "[%lC به تو می‌گوید از %o محافظت کنی و وقتی پیروز شدی برگردی.]"
 
 #: dat/quest.lua:620
 msgid ""
@@ -878,10 +938,24 @@ msgid ""
 "    will tell you then of what you must do.  You will understand when the\n"
 "    time comes."
 msgstr ""
+"وقتی %l، %o را می‌بیند، لبخند می‌زند و می‌گوید:\n"
+"\n"
+"    کارت عالی بود، %p. تو جهان را از نابودی حتمی نجات دادی.\n"
+"    حالا، با %o چه باید کرد؟\n"
+"\n"
+"    این مردم، هرچقدر هم شجاع باشند، نمی‌توانند امید داشته باشند که آن را از "
+"دست جادوگران دیگری که مانند %n آن را حس خواهند کرد، حفظ کنند.\n"
+"\n"
+"    %o را با خود ببر، %p. در ماجراجویی‌هایت از تو محافظت خواهد کرد و تو "
+"بهتر از هر کسی می‌توانی از آن محافظت کنی. تو پا در مأموریتی گذاشته‌ای که "
+"بسیار بزرگ‌تر از آن چیزی است که تصور می‌کنی.\n"
+"\n"
+"    مرا به یاد داشته باش، %p، و وقتی پیروز شدی برگرد. آنگاه به تو خواهم گفت "
+"که چه باید بکنی. وقتی زمانش برسد، خواهی فهمید.\""
 
 #: dat/quest.lua:637
 msgid "[\"You keep %o.  Return to %Z to search for the Amulet.\"]"
-msgstr ""
+msgstr "[\"%o را نگه دار. برای جستجوی گردن‌آویز به %Z برگرد.\"]"
 
 #: dat/quest.lua:639
 msgid ""
@@ -891,20 +965,25 @@ msgid ""
 "for the Amulet.  %Z await your return through the\n"
 "magic portal which brought you here.\""
 msgstr ""
+"%l با احترام به %o خیره می‌شود، سپس دوباره به تو نگاه می‌کند.\n"
+"\n"
+"\"تو اکنون نگهبان آن هستی و زمان آن رسیده که جستجویت برای گردن‌آویز را از "
+"سر بگیری. %Z منتظر بازگشت تو از طریق دروازه جادویی هستند که تو را به اینجا "
+"آورد.\""
 
 #: dat/quest.lua:646
 msgid ""
 "Again, and you think possibly for the last time, you approach\n"
 "%H."
-msgstr ""
+msgstr "دوباره، و فکر می‌کنی شاید برای آخرین بار، به %H نزدیک می‌شوی."
 
 #: dat/quest.lua:650
 msgid "\"Tell us, %p, have you fared well on your great quest?\""
-msgstr ""
+msgstr "\"به ما بگو، %p، آیا در مأموریت بزرگت موفق بوده‌ای؟\""
 
 #: dat/quest.lua:655
 msgid "[Find and defeat %n, recover %o, and return with it.]"
-msgstr ""
+msgstr "[%n را پیدا کن و شکست بده، %o را پس بگیر و با آن برگرد.]"
 
 #: dat/quest.lua:657
 msgid ""
@@ -927,11 +1006,28 @@ msgid ""
 "\n"
 "\"Please, %p, recover %o for us, and return it here.\""
 msgstr ""
+"\"تو اکنون حقیقتاً آماده‌ای، %p. من داستانی از رنج‌های بزرگ مردم تو را "
+"برایت بازگو خواهم کرد:\n"
+"\n"
+"«اندکی پس از آنکه برای مأموریت بصیرت خود رفتی، غارها توسط موجوداتی که %n به "
+"سوی ما فرستاده بود، مورد هجوم قرار گرفتند.\n"
+"\n"
+"«او خودش به دلیل جثه بزرگش نتوانست به ما حمله کند، اما زیردستانش از آن زمان "
+"تا کنون ما را آزار داده‌اند. در حملات نخست، بسیاری جان باختند و زیردستان %n "
+"موفق شدند %o را بربایند.\n"
+"آن‌ها آن را به %i بردند، جایی که هیچ‌یک از جنگجویان %g ما قادر به رفتن به "
+"آنجا نبوده‌اند.\n"
+"\n"
+"«تو باید %i را بیابی و در آنجا %o را از چنگ %n بیرون بکشی. او با حسادت از "
+"آن محافظت می‌کند، همان‌طور که از تمام گنجینه‌هایی که به دست می‌آورد، محافظت "
+"می‌کند. اما با آن، ما می‌توانیم غارهایمان را دوباره امن کنیم.\n"
+"\n"
+"«خواهش می‌کنم، %p، %o را برای ما بازپس بگیر و آن را به اینجا بازگردان.\""
 
 #: dat/quest.lua:677
 msgid ""
 "[\"You no longer follow the path of the %a.  Go, and purify yourself.\"]"
-msgstr ""
+msgstr "[\"تو دیگر از راه %a پیروی نمی‌کنی. برو و خودت را تطهیر کن.\"]"
 
 #: dat/quest.lua:679
 msgid ""
@@ -940,10 +1036,13 @@ msgid ""
 "go forth and purify yourself.  Then, you might be able to accomplish this\n"
 "quest.\""
 msgstr ""
+"\"%pC! تو از آموزه‌های من منحرف شده‌ای. تو دیگر آن‌طور که باید، از راه %a "
+"پیروی نمی‌کنی. من تو را از این غارها طرد می‌کنم تا بروی و خودت را تطهیر "
+"کنی. آنگاه شاید بتوانی این مأموریت را به سرانجام برسانی.\""
 
 #: dat/quest.lua:685
 msgid "[\"%rA is too inexperienced.  Come back when you have progressed.\"]"
-msgstr ""
+msgstr "[\"%rA بسیار بی‌تجربه است. زمانی بازگرد که پیشرفت کرده باشی.\"]"
 
 #: dat/quest.lua:687
 msgid ""
@@ -956,10 +1055,18 @@ msgid ""
 "\"Adventure some more, and you will learn the skills you will require.\n"
 "%d decrees it.\""
 msgstr ""
+"\"افسوس، %p، تو هنوز برای آغاز چنین مأموریت دشواری که قصد دارم به تو "
+"بسپارم، بسیار بی‌تجربه‌ای.\n"
+"\n"
+"\"%rA هرگز نمی‌تواند سختی‌های لازم برای یافتن %i را تاب بیاورد، چه رسد به "
+"اینکه با خود %n روبرو شود.\n"
+"\n"
+"\"بیشتر ماجراجویی کن تا مهارت‌هایی را که نیاز خواهی داشت، بیاموزی.\n"
+"%d چنین مقرر کرده است.\""
 
 #: dat/quest.lua:721
 msgid "[You arrive back at %H, but something is wrong here.]"
-msgstr ""
+msgstr "[تو به %H بازمی‌گردی، اما اینجا چیزی درست نیست.]"
 
 #: dat/quest.lua:723
 msgid ""
@@ -970,10 +1077,16 @@ msgid ""
 "wrong here.  The usual smoke and glowing light of the fires of the\n"
 "outer caves are absent, and an uneasy quiet fills the damp air."
 msgstr ""
+"تو از پلکانی که به سختی برایت آشناست پایین می‌روی، همان که به یاد داری %l "
+"هنگام آغاز مأموریت بصیرتت به تو نشان داد.\n"
+"\n"
+"تو به %H بازمی‌گردی، اما به نظر می‌رسد اینجا چیزی درست نیست. دود و نور "
+"درخشان همیشگی آتش‌های غارهای بیرونی غایب است و سکوتی ناآرام هوای مرطوب را "
+"پر کرده است."
 
 #: dat/quest.lua:731
 msgid "[You enter a large cavern.  %nC is present.]"
-msgstr ""
+msgstr "[تو وارد غار بزرگی می‌شوی. %nC حضور دارد.]"
 
 #: dat/quest.lua:733
 msgid ""
@@ -985,14 +1098,21 @@ msgid ""
 "\n"
 "%nC is clearly visible, but %nh seems to be asleep."
 msgstr ""
+"تو خود را در غار بزرگی با دیوارهای صیقل‌خورده می‌یابی که با این حال، "
+"نشانه‌هایی از سوختگی بر اثر آتش بر آن‌ها دیده می‌شود.\n"
+"\n"
+"استخوان‌ها کف زمین را پوشانده‌اند و اشیاء در همه جا پراکنده‌اند. هوا با بوی "
+"تعفن گازهای گوگردی سنگین است.\n"
+"\n"
+"%nC به وضوح قابل مشاهده است، اما به نظر می‌رسد %nh در خواب است."
 
 #: dat/quest.lua:742
 msgid "Once again, you find yourself in the lair of %n."
-msgstr ""
+msgstr "یک بار دیگر، تو خود را در لانه %n می‌یابی."
 
 #: dat/quest.lua:745
 msgid "[%oC fills you with a feeling of power.]"
-msgstr ""
+msgstr "[%oC تو را سرشار از حس توان می‌کند.]"
 
 #: dat/quest.lua:747
 msgid ""
@@ -1002,6 +1122,11 @@ msgid ""
 "You suddenly feel full of power, as if nothing could possibly stand\n"
 "in your path."
 msgstr ""
+"همان‌طور که %o را برمی‌داری، در ابتدا سنگین به نظر می‌رسد، اما وقتی آن را "
+"در دست می‌گیری، قدرت به بازوانت سرازیر می‌شود.\n"
+"\n"
+"ناگهان احساس می‌کنی سرشار از توان هستی، گویی هیچ‌چیز نمی‌تواند در مسیرت "
+"قرار بگیرد."
 
 #: dat/quest.lua:770
 msgid ""
@@ -1015,16 +1140,26 @@ msgid ""
 "\n"
 "\"Sacrifice the Amulet on the altar.  Thus shall %d become supreme!\""
 msgstr ""
+"\"می‌بینم که موفق بوده‌ای، %p.\n"
+"\n"
+"\"اکنون که گردن‌آویز یندور از آن توست، کاری که باید انجام دهی این است:\n"
+"\n"
+"\"به سوی هوای آزاد سفر کن. گردن‌آویزی که حمل می‌کنی تو را به سطح اختری "
+"خواهد برد، جایی که معبد بزرگ %d نفوذ خود را در سراسر جهان ما می‌گستراند.\n"
+"\n"
+"\"گردن‌آویز را بر محراب قربانی کن. بدین‌سان %d برتر خواهد شد!\""
 
 #: dat/quest.lua:781
 msgid ""
 "%nC sinks to the ground, her heads flailing about.\n"
 "As she dies, a cloud of noxious fumes billows about her."
 msgstr ""
+"%nC به زمین می‌افتد و سرهایش به این سو و آن سو می‌لغزند.\n"
+"همان‌طور که می‌میرد، ابری از گازهای سمی پیرامونش را فرا می‌گیرد."
 
 #: dat/quest.lua:785
 msgid "[\"You have returned.  We are in dire need of your help.\"]"
-msgstr ""
+msgstr "[\"تو بازگشته‌ای. ما به شدت به کمک تو نیاز داریم.\"]"
 
 #: dat/quest.lua:787
 msgid ""
@@ -1035,10 +1170,16 @@ msgid ""
 "\"But first, I must see if you are yet capable of the quest I would\n"
 "ask you to undertake.\""
 msgstr ""
+"\"تو از مأموریت بصیرت خود بازگشته‌ای، %p. %d را شکر کن.\n"
+"\n"
+"\"ما به شدت به کمک تو نیاز داریم، %S من.\n"
+"\n"
+"\"اما ابتدا باید ببینم که آیا هنوز توانایی انجام مأموریتی را که می‌خواهم به "
+"تو بسپارم داری یا نه.\""
 
 #: dat/quest.lua:795
 msgid "[\"You have betrayed the %L.  Begone!\"]"
-msgstr ""
+msgstr "[\"تو به %L خیانت کرده‌ای. دور شو!\"]"
 
 #: dat/quest.lua:797
 msgid ""
@@ -1050,18 +1191,27 @@ msgid ""
 "\n"
 "\"You no longer live in our eyes.\""
 msgstr ""
+"\"%pC! تو سرنوشت ما را مهر و موم کرده‌ای. به نظر می‌رسد قادر به اصلاح خود "
+"نیستی، پس باید دیگری را انتخاب کنم تا جای تو را بگیرد.\n"
+"\n"
+"\"از %H دور شو! تو با انتخاب راه %C به جای راه حقیقی %L، به ما خیانت "
+"کرده‌ای.\n"
+"\n"
+"\"تو دیگر در چشمان ما زنده نیستی.\""
 
 #: dat/quest.lua:806
 msgid "\"Again, you return to us, %p.  Let me see if you are ready now.\""
-msgstr ""
+msgstr "\"دوباره به سوی ما بازگشتی، %p. بگذار ببینم آیا اکنون آماده‌ای.\""
 
 #: dat/quest.lua:809
 msgid "\"Ah, %p.  Are you finally ready?\""
-msgstr ""
+msgstr "\"آه، %p. آیا بالاخره آماده‌ای؟\""
 
 #: dat/quest.lua:812
 msgid "[You %x many large claw marks, smell carrion, and notice bones.]"
 msgstr ""
+"[تو %x بسیاری از جای چنگال‌های بزرگ را می‌بینی، بوی لاشه را حس می‌کنی و "
+"متوجه استخوان‌ها می‌شوی.]"
 
 #: dat/quest.lua:814
 msgid ""
@@ -1072,14 +1222,19 @@ msgid ""
 "Your nose detects the smell of carrion from within, and bones litter\n"
 "the sides of the tunnels."
 msgstr ""
+"تو %x بسیاری از جای چنگال‌های بزرگ را روی زمین می‌بینی. تونل‌های پیش رویت "
+"از بیشتر تونل‌هایی که تا به حال در هر مجتمع غاری دیده‌ای، بزرگ‌ترند.\n"
+"\n"
+"بینی تو بوی لاشه را از درون حس می‌کند و استخوان‌ها کناره‌های تونل‌ها را "
+"پوشانده‌اند."
 
 #: dat/quest.lua:822
 msgid "Once again, you approach %i."
-msgstr ""
+msgstr "یک بار دیگر، به %i نزدیک می‌شوی."
 
 #: dat/quest.lua:825
 msgid "[%nC threatens to eat you.]"
-msgstr ""
+msgstr "[%nC تهدید می‌کند که تو را می‌خورد.]"
 
 #: dat/quest.lua:827
 msgid ""
@@ -1087,30 +1242,36 @@ msgid ""
 "%n.  Only my meals are allowed down here.  Prepare\n"
 "to be eaten!\""
 msgstr ""
+"\"پس، پیرو %l، تو قصد داری به لانه %n تجاوز کنی. فقط وعده‌های غذایی من "
+"اجازه دارند به اینجا بیایند. آماده باش که خورده شوی!\""
 
 #: dat/quest.lua:832
 msgid ""
 "\"So, again you face me, %c.  No one has ever before escaped me.\n"
 "Now I shall kill you.\""
 msgstr ""
+"\"پس، دوباره با من روبرو شدی، %c. هیچ‌کس تا به حال از دست من فرار نکرده "
+"است. حالا تو را خواهم کشت.\""
 
 #: dat/quest.lua:836
 msgid "\"You are getting annoying, %c.  Prepare to die.\""
-msgstr ""
+msgstr "\"داری آزاردهنده می‌شوی، %c. آماده مرگ باش.\""
 
 #: dat/quest.lua:839
 msgid "\"I'll have %o from you, %c.  You shall die.\""
-msgstr ""
+msgstr "\"من %o را از تو خواهم گرفت، %c. تو خواهی مرد.\""
 
 #: dat/quest.lua:842
 msgid "Once again, you arrive back at %H."
-msgstr ""
+msgstr "یک بار دیگر، به %H بازمی‌گردی."
 
 #: dat/quest.lua:845
 msgid ""
 "[\"Take %o with you.  It will help in your quest for the Amulet of "
 "Yendor.\"]"
 msgstr ""
+"[\"%o را با خود ببر. این در مأموریت تو برای یافتن گردن‌آویز یندور کمک خواهد "
+"کرد.\"]"
 
 #: dat/quest.lua:847
 msgid ""
@@ -1125,11 +1286,22 @@ msgid ""
 "    to take %o away with you.  It will help you as you\n"
 "    quest for the Amulet of Yendor."
 msgstr ""
+"%lC نگاهی به %o در دستان تو می‌اندازد.\n"
+"او لبخند می‌زند و می‌گوید:\n"
+"\n"
+"    تو موفق شدی! ما نجات یافتیم. اما می‌ترسم که %o\n"
+"    همیشه هدفی برای نیروهای %C باشد که آن را برای خود می‌خواهند.\n"
+"\n"
+"    برای جلوگیری از دردسر بیشتر، می‌خواهم تو، %p،\n"
+"    %o را با خود ببری. این به تو کمک خواهد کرد در حالی که\n"
+"    برای یافتن گردن‌آویز یندور مأموریت داری."
 
 #: dat/quest.lua:859
 msgid ""
 "[\"You are the keeper of %o now.  Return to %Z to search for the Amulet.]"
 msgstr ""
+"[\"تو اکنون نگهبان %o هستی. به %Z بازگرد تا برای یافتن گردن‌آویز جست‌وجو "
+"کنی.\"]"
 
 #: dat/quest.lua:861
 msgid ""
@@ -1139,22 +1311,30 @@ msgid ""
 "for the Amulet.  %Z await your return through the\n"
 "magic portal which brought you here.\""
 msgstr ""
+"%l با افتخار %o را برای لحظه‌ای در دست می‌گیرد، سپس به تو نگاه می‌کند.\n"
+"\n"
+"\"تو اکنون نگهبان آن هستی و زمان آن رسیده که جست‌وجوی خود را برای گردن‌آویز "
+"از سر بگیری. %Z منتظر بازگشت تو از طریق دروازه جادویی هستند که تو را به "
+"اینجا آورد.\""
 
 #: dat/quest.lua:868
 msgid ""
 "For some reason, you think that this may be the last time you will\n"
 "enter %H."
 msgstr ""
+"به دلیلی، فکر می‌کنی که این ممکن است آخرین باری باشد که وارد %H می‌شوی."
 
 #: dat/quest.lua:872
 msgid ""
 "\"%pC!  Welcome back.\n"
 "How goes your quest to recover the Amulet for %d?\""
 msgstr ""
+"\"%pC! خوش آمدی.\n"
+"مأموریت تو برای بازپس‌گیری گردن‌آویز برای %d چگونه پیش می‌رود؟\""
 
 #: dat/quest.lua:878
 msgid "[Travel to %i on your way to recover %o from %n.]"
-msgstr ""
+msgstr "[به سوی %i سفر کن تا در مسیر بازپس‌گیری %o از %n باشی.]"
 
 #: dat/quest.lua:880
 msgid ""
@@ -1468,10 +1648,23 @@ msgid ""
 "    end of your journey, but I need him to help me spread the cure.  Go\n"
 "    now and continue your journey.\""
 msgstr ""
+"به محض اینکه %l، %o را می‌بیند، %lh، %lj %gP را احضار می‌کند.\n"
+"\n"
+"با ملایمت، %l دست دراز کرده و %o را لمس می‌کند.\n"
+"او به هر یک از حاضران دستور می‌دهد که همین کار را انجام دهند. وقتی همه\n"
+"کارشان تمام شد، %lh با تو صحبت می‌کند.\n"
+"\n"
+"    «اکنون که ما دوباره نیرو گرفته‌ایم، می‌توانیم این طاعون را شکست دهیم. "
+"تو باید\n"
+"    %o را با خود ببری و دنیاهایی را که برای سفر به آن‌ها فراخوانده شده‌ای،\n"
+"    دوباره نیرو ببخشی. ای کاش می‌توانستی با کایرون تا پایان سفرت سوار شوی،\n"
+"    اما من به او نیاز دارم تا در گسترش درمان به من کمک کند. اکنون برو\n"
+"    و به سفرت ادامه بده.»"
 
 #: dat/quest.lua:1092
 msgid "[%l tells you to keep %o and return to %Z to search for the Amulet.]"
 msgstr ""
+"[%l به تو می‌گوید که %o را نگه داری و برای جست‌وجوی طلسم به %Z بازگردی.]"
 
 #: dat/quest.lua:1094
 msgid ""
@@ -1481,6 +1674,11 @@ msgid ""
 "for the Amulet.  %Z await your return through the\n"
 "magic portal which brought you here.\""
 msgstr ""
+"%l در حالی که تو را زیر نظر دارد، با احتیاط %o را لمس می‌کند.\n"
+"\n"
+"«تو اکنون نگهبان آن هستی و زمان آن رسیده که جست‌وجوی خود را برای طلسم\n"
+"از سر بگیری. %Z منتظر بازگشت تو از طریق\n"
+"دروازه جادویی هستند که تو را به اینجا آورد.»"
 
 #: dat/quest.lua:1101
 msgid ""
@@ -1489,16 +1687,22 @@ msgid ""
 "The smell of death and disease permeates the air.  You do not have\n"
 "to be %Ra to know that %n is on the verge of victory."
 msgstr ""
+"دوباره، تو %H را در دوردست %x می‌کنی.\n"
+"\n"
+"بوی مرگ و بیماری در هوا پیچیده است. لازم نیست %Ra باشی تا بدانی که %n در "
+"آستانه پیروزی است."
 
 #: dat/quest.lua:1107
 msgid ""
 "\"You have again returned to us, %p.  We have done well in your\n"
 "absence, yes?  How fare you upon your quest for the Amulet?\""
 msgstr ""
+"«دوباره به نزد ما بازگشتی، %p. ما در غیاب تو عملکرد خوبی داشتیم، مگر نه؟ در "
+"مأموریتت برای یافتن طلسم چه می‌کنی؟»"
 
 #: dat/quest.lua:1113
 msgid "[Pass through %i to reach %n.  Destroy %ni and return with %o.]"
-msgstr ""
+msgstr "[از %i عبور کن تا به %n برسی. %ni را نابود کن و با %o بازگرد.]"
 
 #: dat/quest.lua:1115
 msgid ""
@@ -1523,10 +1727,28 @@ msgid ""
 "beast, and return to Us %o.  Only then can\n"
 "We restore Merlin to health.\""
 msgstr ""
+"«آه، %p. تو حقیقتاً آماده‌ای، همان‌طور که هیچ %c پیش از تو نبوده است. اکنون "
+"سخنان ما را بشنو:\n"
+"\n"
+"«همان‌طور که هنگام نزدیک شدن به %H متوجه شدی، نبرد بزرگی اخیراً در این "
+"میدان‌ها درگرفته است. بدان که مرلین شخصاً آمد تا در حالی که ما با %n پلید "
+"می‌جنگیدیم، به ما کمک کند. در میانه آن نبرد، %n ضربه بزرگی به مرلین زد و او "
+"را از پا درآورد. سپس، هنگامی که نیروهای ما به عقب رانده شدند، %n، %o را "
+"دزدید.\n"
+"\n"
+"«ما سرانجام ورق را برگرداندیم، اما بسیاری از %cP را در این راه از دست "
+"دادیم. مرلین توسط شاگردش برده شد، اما بهبود نیافته است. به ما گفته شده که "
+"تا زمانی که %n، %o را در اختیار دارد، مرلین سلامتی خود را باز نخواهد یافت.\n"
+"\n"
+"«ما بدین وسیله تو را به این مهم‌ترین وظیفه مأمور می‌کنیم:\n"
+"\n"
+"«از این مکان به سوی مرداب‌ها برو و در آنجا %i را خواهی یافت. از آنجا، باید "
+"%n را ردیابی کنی. آن جانور را نابود کن و %o را برای ما بیاور. تنها در این "
+"صورت است که می‌توانیم سلامتی را به مرلین بازگردانیم.»"
 
 #: dat/quest.lua:1137
 msgid "[Go and do penance.  Return when you are truly %a.]"
-msgstr ""
+msgstr "[برو و کفاره بده. زمانی که حقیقتاً %a شدی بازگرد.]"
 
 #: dat/quest.lua:1139
 msgid ""
@@ -1534,10 +1756,13 @@ msgid ""
 "chivalry! Go from Our presence and do penance.  Only when thou art again\n"
 "pure mayst thou return hence.\""
 msgstr ""
+"«تو به ما بی‌احترامی می‌کنی، %p! تو از مسیر جوانمردی منحرف شده‌ای! از حضور "
+"ما برو و کفاره بده. تنها زمانی که دوباره پاک شدی، می‌توانی به اینجا "
+"بازگردی.»"
 
 #: dat/quest.lua:1144
 msgid "[You are not prepared to face %n.  Return when you are %Ra.]"
-msgstr ""
+msgstr "[تو آماده رویارویی با %n نیستی. زمانی که %Ra شدی بازگرد.]"
 
 #: dat/quest.lua:1146
 msgid ""
@@ -1549,10 +1774,17 @@ msgid ""
 "\"Journey forth from this place, and hone thy skills.  Return to\n"
 "Our presence when thou hast attained the noble title of %R.\""
 msgstr ""
+"«به راستی، %p، تو عملکرد خوبی داشته‌ای. اینکه تا اینجا زنده مانده‌ای "
+"نشان‌دهنده دلاوری توست، اما تو هنوز برای خواسته‌هایی که به عنوان قهرمان ما "
+"لازم است، آماده نیستی. %rA، هر چقدر هم که پاک باشد، هرگز نمی‌تواند به شکست "
+"دادن %n پلید امیدوار باشد.\n"
+"\n"
+"«از این مکان سفر کن و مهارت‌هایت را صیقل بده. زمانی که به عنوان نجیب %R دست "
+"یافتی، به حضور ما بازگرد.»"
 
 #: dat/quest.lua:1179
 msgid "[Signs of battle include long gouges in the walls of %H.]"
-msgstr ""
+msgstr "[نشانه‌های نبرد شامل خراش‌های عمیق روی دیوارهای %H است.]"
 
 #: dat/quest.lua:1181
 msgid ""
@@ -1563,10 +1795,16 @@ msgid ""
 "Exploring further, you %x long gouges in the walls of %H.\n"
 "You know of only one creature that makes those kinds of marks..."
 msgstr ""
+"تو در سایه‌های %H ظاهر می‌شوی. بلافاصله متوجه می‌شوی که چیزی درست نیست. "
+"زمین‌های اطراف قلعه لگدمال و پژمرده شده‌اند، گویی نبرد بزرگی اخیراً درگرفته "
+"است.\n"
+"\n"
+"با کاوش بیشتر، تو خراش‌های عمیقی را روی دیوارهای %H %x می‌کنی.\n"
+"تو تنها یک موجود را می‌شناسی که چنین نشان‌هایی بر جای می‌گذارد..."
 
 #: dat/quest.lua:1189
 msgid "[You %x the entrance to a cavern inside a hill.]"
-msgstr ""
+msgstr "[تو ورودی غاری را در داخل یک تپه %x می‌کنی.]"
 
 #: dat/quest.lua:1191
 msgid ""
@@ -1576,6 +1814,11 @@ msgid ""
 "The pools on either side of the entrance are fouled with blood, and\n"
 "pieces of rusted metal and broken weapons show above the surface."
 msgstr ""
+"همان‌طور که از مرداب‌ها خارج می‌شوی، سوراخ بزرگ و دهان‌گشوده‌ای را در کنار "
+"تپه‌ای پیش روی خود %x می‌کنی. از درون آن، بوی تعفن لاشه به مشام می‌رسد.\n"
+"\n"
+"گودال‌های دو طرف ورودی با خون آلوده شده‌اند و تکه‌های فلز زنگ‌زده و "
+"سلاح‌های شکسته در سطح آن دیده می‌شوند."
 
 #: dat/quest.lua:1198
 msgid "Again, you stand at the entrance to %ns lair."
@@ -1583,7 +1826,7 @@ msgstr ""
 
 #: dat/quest.lua:1201
 msgid "[You feel the magic of %o.]"
-msgstr ""
+msgstr "[تو جادوی %o را حس می‌کنی.]"
 
 #: dat/quest.lua:1203
 msgid ""
@@ -1592,10 +1835,13 @@ msgid ""
 "if you are in two places at once, and in the second, you are waking from\n"
 "a long sleep."
 msgstr ""
+"هنگامی که %o را برمی‌داری، حس می‌کنی که میدان‌های حفاظتی آن در اطراف بدنت "
+"شکل می‌گیرند. همچنین تکان خفیفی را در ذهنت حس می‌کنی، گویی در دو مکان به "
+"طور همزمان هستی و در دومی، از خوابی طولانی بیدار می‌شوی."
 
 #: dat/quest.lua:1223 dat/quest.lua:1435
 msgid "[Take the Amulet to the Astral Plane and deliver it to %d.]"
-msgstr ""
+msgstr "[طلسم را به سطح اختری ببر و آن را به %d تحویل بده.]"
 
 #: dat/quest.lua:1225
 msgid ""
@@ -1607,6 +1853,13 @@ msgid ""
 "\n"
 "\"Go with %d, %p.\""
 msgstr ""
+"«می‌بینیم که موفق شده‌ای، %p! اکنون به تو دستور داده می‌شود که طلسم را ببری "
+"تا برای %d در سطح اختری قربانی شود.\n"
+"\n"
+"«مرلین به ما توصیه کرده که برای دستیابی به این هدف، باید همیشه به سمت بالا "
+"از میان سطوح عناصر سفر کنی.\n"
+"\n"
+"«با %d برو، %p.»"
 
 #: dat/quest.lua:1236
 msgid ""
@@ -1619,10 +1872,18 @@ msgid ""
 "%nJ tail flailing madly, %n tries to crawl towards you, but slumps\n"
 "to the ground and dies in a pool of %nj own blood."
 msgstr ""
+"همان‌طور که %n به زمین می‌افتد و خون از دهان باز %nj او جاری است، %nh با "
+"سرکشی تو و %l را نفرین می‌کند:\n"
+"\n"
+"    «تو هنوز پیروز نشده‌ای، %r. به خدایان سوگند، بازخواهم گشت\n"
+"    و قدم‌هایت را تا گور دنبال خواهم کرد!»\n"
+"\n"
+"در حالی که دم %nJ دیوانه‌وار تکان می‌خورد، %n سعی می‌کند به سمت تو بخزد، "
+"اما به زمین می‌افتد و در گودالی از خون %nj خود می‌میرد."
 
 #: dat/quest.lua:1246
 msgid "[%lC checks whether you are ready for a great undertaking.]"
-msgstr ""
+msgstr "[%lC بررسی می‌کند که آیا تو برای یک اقدام بزرگ آماده هستی یا خیر.]"
 
 #: dat/quest.lua:1248
 msgid ""
@@ -1630,10 +1891,13 @@ msgid ""
 "We are in dire need of thy prowess.  But first, We must needs\n"
 "decide if thou art ready for this great undertaking.\""
 msgstr ""
+"\"آه، %p. می‌بینیم که تو احضاریه ما را دریافت کرده‌ای.\n"
+"ما به شدت به توان تو نیاز داریم. اما ابتدا، باید تصمیم بگیریم که آیا تو "
+"برای این اقدام بزرگ آماده هستی.\""
 
 #: dat/quest.lua:1253
 msgid "[You are a disgrace as %ca.]"
-msgstr ""
+msgstr "[تو به عنوان %ca یک مایه ننگ هستی.]"
 
 #: dat/quest.lua:1255
 msgid ""
@@ -1643,18 +1907,23 @@ msgid ""
 "hereby strip thee of thy title, thy lands, and thy standing as %ca.\n"
 "Begone from Our sight!\""
 msgstr ""
+"\"تو با حضور ناپاک خود، این دربار نجیب را بی‌آبرو می‌کنی. ما با تو مدارا "
+"کرده‌ایم، اما دیگر بس است. نام تو دیگر بر زبان نخواهد آمد. ما بدین‌وسیله تو "
+"را از عنوان، سرزمین‌ها و جایگاهت به عنوان %ca خلع می‌کنیم.\n"
+"از پیش چشمان ما دور شو!\""
 
 #: dat/quest.lua:1261
 msgid "\"Welcome again, %p.  We hope thou art ready now.\""
-msgstr ""
+msgstr "\"خوش آمدی دوباره، %p. امیدواریم که اکنون آماده باشی.\""
 
 #: dat/quest.lua:1264
 msgid "\"Once again, thou standest before Us, %p.  Art thou ready now?\""
 msgstr ""
+"\"یک بار دیگر، تو در برابر ما ایستاده‌ای، %p. آیا اکنون آماده هستی؟\""
 
 #: dat/quest.lua:1267
 msgid "[You have reached %i and can %x a shrine.]"
-msgstr ""
+msgstr "[تو به %i رسیده‌ای و می‌توانی یک محراب را %x کنی.]"
 
 #: dat/quest.lua:1269
 msgid ""
@@ -1662,42 +1931,52 @@ msgid ""
 "Strange energies seem to be focused here, and the hair on the back of\n"
 "your neck stands on end."
 msgstr ""
+"تو در پای %i ایستاده‌ای. در بالا، می‌توانی یک محراب را %x کنی.\n"
+"انرژی‌های عجیبی به نظر می‌رسد که در اینجا متمرکز شده‌اند و موهای پشت گردنت "
+"سیخ شده است."
 
 #: dat/quest.lua:1274
 msgid "Again, you stand at the foot of %i."
-msgstr ""
+msgstr "دوباره، تو در پای %i ایستاده‌ای."
 
 #: dat/quest.lua:1277
 msgid "[%nC taunts you and issues a threat against %H.]"
-msgstr ""
+msgstr "[%nC تو را مسخره می‌کند و تهدیدی علیه %H صادر می‌کند.]"
 
 #: dat/quest.lua:1279
 msgid ""
 "\"Hah!  Another puny %c seeks death.  I shall dine well tonight,\n"
 "then tomorrow, %H shall fall!\""
 msgstr ""
+"\"ها! یک %c حقیر دیگر به دنبال مرگ است. من امشب خوب ضیافت خواهم کرد،\n"
+"سپس فردا، %H سقوط خواهد کرد!\""
 
 #: dat/quest.lua:1283
 msgid "\"Again, thou challengest me, %r?  So be it.  Thou wilt die here.\""
-msgstr ""
+msgstr "\"دوباره، تو مرا به مبارزه می‌طلبی، %r؟ باشد. تو اینجا خواهی مرد.\""
 
 #: dat/quest.lua:1286
 msgid "\"Thou art truly foolish, %r.  I shall dispatch thee anon.\""
-msgstr ""
+msgstr "\"تو واقعاً احمقی، %r. من به زودی تو را از پا در خواهم آورد.\""
 
 #: dat/quest.lua:1289
 msgid ""
 "\"So, thou darest touch MY property!  I shall have that bauble back,\n"
 "puny %r.  Thou wilt die in agony!\""
 msgstr ""
+"\"پس، تو جرأت می‌کنی به دارایی من دست بزنی! من آن شیء زینتی را پس خواهم "
+"گرفت،\n"
+"ای %r حقیر. تو در عذاب خواهی مرد!\""
 
 #: dat/quest.lua:1293
 msgid "Once again you stand in the shadows of %H."
-msgstr ""
+msgstr "یک بار دیگر تو در سایه‌های %H ایستاده‌ای."
 
 #: dat/quest.lua:1296
 msgid "[%oC is yours now.  It will aid in your search for the Amulet.]"
 msgstr ""
+"[%oC اکنون متعلق به توست. این در جست‌وجوی تو برای گردن‌آویز یندور کمک خواهد "
+"کرد.]"
 
 #: dat/quest.lua:1298
 msgid ""
@@ -1713,10 +1992,21 @@ msgid ""
 "    %o with thee as thou searchest for the fabled\n"
 "    Amulet of Yendor.\""
 msgstr ""
+"همان‌طور که به %l نزدیک می‌شوی، %lh به تو لبخند می‌زند و می‌گوید:\n"
+"\n"
+"    \"آفرین! تو واقعاً قهرمان %H هستی. ما\n"
+"    خبردار شده‌ایم که مرلین در حال بهبود است و به‌زودی\n"
+"    به ما خواهد پیوست.\n"
+"\n"
+"    \"او به ما دستور داده که تو اکنون باید نگهبان\n"
+"    %o باشی. او احساس می‌کند که ممکن است در ماجراجویی‌هایت به\n"
+"    توان‌های آن نیاز داشته باشی. آرزوی ما این است که تو\n"
+"    %o را همراه خود نگه داری، همان‌طور که برای یافتن\n"
+"    گردن‌آویز افسانه‌ای یندور جست‌وجو می‌کنی.\""
 
 #: dat/quest.lua:1311
 msgid "[You are the keeper of %o.  Return to %Z and find the Amulet.]"
-msgstr ""
+msgstr "[تو نگهبان %o هستی. به %Z بازگرد و گردن‌آویز را پیدا کن.]"
 
 #: dat/quest.lua:1313
 msgid ""
@@ -1725,16 +2015,22 @@ msgid ""
 "to resume thy search for the Amulet.  %Z await thy\n"
 "return through the magic portal that brought thee here.\""
 msgstr ""
+"\"مراقب باش، %p! %oC ممکن است بشکند، و آن یک فقدان تراژیک خواهد بود.\n"
+"تو اکنون نگهبان آن هستی، و زمان آن رسیده که جست‌وجوی خود را برای گردن‌آویز "
+"از سر بگیری.\n"
+"%Z منتظر بازگشت تو از طریق دروازه جادویی است که تو را به اینجا آورد.\""
 
 #: dat/quest.lua:1319
 msgid ""
 "Again, you stand before %H.  You vaguely sense that this\n"
 "may be the last time you stand before %l."
 msgstr ""
+"دوباره، تو در برابر %H ایستاده‌ای. تو به‌طور مبهم حس می‌کنی که این\n"
+"ممکن است آخرین باری باشد که در برابر %l می‌ایستی."
 
 #: dat/quest.lua:1323
 msgid "\"Well met, %p.  How goeth thy search for the Amulet of Yendor?\""
-msgstr ""
+msgstr "\"خوش دیدار، %p. جست‌وجویت برای گردن‌آویز یندور چگونه پیش می‌رود؟\""
 
 #: dat/quest.lua:1328
 msgid ""
@@ -1763,7 +2059,7 @@ msgstr ""
 
 #: dat/quest.lua:1348
 msgid "[You must atone.  Come back when you are worthy of %d.]"
-msgstr ""
+msgstr "[تو باید کفاره بدهی. زمانی بازگرد که لایق %d باشی.]"
 
 #: dat/quest.lua:1350 dat/quest.lua:1563
 msgid ""
@@ -1774,10 +2070,16 @@ msgid ""
 "\"Go from here, atone for your sins against %d.  Return only when\n"
 "you have purified yourself.\""
 msgstr ""
+"\"این وحشتناک است، %p. تو از مسیر درست منحرف شده‌ای!\n"
+"تو می‌دانی که %d نیازمند سرسختانه‌ترین فداکاری این\n"
+"فرقه است. %shood باید مظهر نهایت تقوا باشد.\n"
+"\n"
+"\"از اینجا برو، برای گناهانت علیه %d کفاره بده. تنها زمانی بازگرد\n"
+"که خودت را پاک کرده باشی.\""
 
 #: dat/quest.lua:1358
 msgid "[You are not ready to face %n.  Come back when you are %Ra.]"
-msgstr ""
+msgstr "[تو آماده رویارویی با %n نیستی. زمانی بازگرد که %Ra باشی.]"
 
 #: dat/quest.lua:1360
 msgid ""
@@ -1785,10 +2087,13 @@ msgid ""
 "withstand the might of %n.  Go forth, again into the world, and\n"
 "return when you have attained the post of %R.\""
 msgstr ""
+"\"افسوس، %p، هنوز زمانش نرسیده است. یک %r ناچیز هرگز نمی‌تواند\n"
+"در برابر قدرت %n ایستادگی کند. دوباره به جهان برو، و\n"
+"زمانی بازگرد که به مقام %R رسیده‌ای.\""
 
 #: dat/quest.lua:1389
 msgid "[You have reached %H but something is wrong.  %lC needs your aid.]"
-msgstr ""
+msgstr "[تو به %H رسیده‌ای اما چیزی اشتباه است. %lC به کمک تو نیاز دارد.]"
 
 #: dat/quest.lua:1391
 msgid ""
@@ -1798,10 +2103,15 @@ msgid ""
 "\n"
 "You realize that %l needs your assistance!"
 msgstr ""
+"تو خود را در دیدرس %H می‌یابی.\n"
+"چیزی در اینجا آشکارا اشتباه است. اشکال عجیبی در بیرون از\n"
+"%H پرسه می‌زنند!\n"
+"\n"
+"تو متوجه می‌شوی که %l به کمک تو نیاز دارد!"
 
 #: dat/quest.lua:1398
 msgid "[You are surrounded by brimstone, lava, and elementals.]"
-msgstr ""
+msgstr "[تو توسط گوگرد، گدازه و عناصر احاطه شده‌ای.]"
 
 #: dat/quest.lua:1400
 msgid ""
@@ -1810,6 +2120,10 @@ msgid ""
 "\n"
 "Ahead, there is a small clearing amidst the bubbling pits of lava..."
 msgstr ""
+"بوی تعفن گوگرد در همه جای اطراف توست، و عناصر از\n"
+"همه طرف نزدیک می‌شوند!\n"
+"\n"
+"در پیش رو، یک فضای باز کوچک در میان گودال‌های جوشان گدازه وجود دارد..."
 
 #: dat/quest.lua:1406 dat/quest.lua:1620
 msgid "Again, you have invaded %ns domain."
@@ -1818,7 +2132,7 @@ msgstr ""
 #: dat/quest.lua:1409
 msgid ""
 "[You feel the essence of %d and realize that you should take %o to %l.]"
-msgstr ""
+msgstr "[تو جوهره %d را حس می‌کنی و متوجه می‌شوی که باید %o را به %l ببری.]"
 
 #: dat/quest.lua:1411
 msgid ""
@@ -1842,7 +2156,7 @@ msgstr ""
 
 #: dat/quest.lua:1443
 msgid "[As %n dies, %nh threatens to return.]"
-msgstr ""
+msgstr "[همان‌طور که %n می‌میرد، %nh تهدید به بازگشت می‌کند.]"
 
 #: dat/quest.lua:1445
 msgid ""
@@ -1853,10 +2167,16 @@ msgid ""
 "\n"
 "With that, %n expires."
 msgstr ""
+"%nC نفس‌نفس می‌زند:\n"
+"\n"
+"    \"تو فقط این کالبد فانی را شکست داده‌ای. این را بدان: روح من\n"
+"    قوی است. من بازخواهم گشت و آنچه متعلق به من است را پس خواهم گرفت!\"\n"
+"\n"
+"با این حرف، %n از بین می‌رود."
 
 #: dat/quest.lua:1453
 msgid "[%lC checks whether you are ready for the great challenge.]"
-msgstr ""
+msgstr "[%lC بررسی می‌کند که آیا تو برای چالش بزرگ آماده هستی یا خیر.]"
 
 #: dat/quest.lua:1455 dat/quest.lua:1674
 msgid ""
@@ -1865,10 +2185,14 @@ msgid ""
 "First, however, I must determine if you are prepared for this\n"
 "great challenge.\""
 msgstr ""
+"\"آه، %p، %S من. تو سرانجام به نزد ما بازگشته‌ای.\n"
+"ضربه بزرگی به فرقه ما وارد شده؛ شاید تو بتوانی به ما کمک کنی.\n"
+"اما ابتدا، باید تعیین کنم که آیا تو برای این\n"
+"چالش بزرگ آماده هستی.\""
 
 #: dat/quest.lua:1461
 msgid "[You are a heretic and have failed utterly.]"
-msgstr ""
+msgstr "[تو یک مرتد هستی و کاملاً شکست خورده‌ای.]"
 
 #: dat/quest.lua:1463 dat/quest.lua:1682
 msgid ""
@@ -1877,19 +2201,24 @@ msgid ""
 "%sa to this order.  We will pray to %d for other assistance,\n"
 "as you have failed us utterly.\""
 msgstr ""
+"\"تو یک مرتد هستی، %p! چطور تو، %ra، می‌توانی این‌چنین از آموزه‌های %d "
+"منحرف شوی؟ از این معبد دور شو. تو دیگر %sa برای این طریقت نیستی. ما برای "
+"کمک‌های دیگر به %d دعا خواهیم کرد، چرا که تو ما را کاملاً ناامید کرده‌ای.\""
 
 #: dat/quest.lua:1469 dat/quest.lua:1688
 msgid ""
 "\"Again, my %S, you stand before me.  Are you ready now to help us?\""
 msgstr ""
+"\"دوباره، %S من، تو در برابر من ایستاده‌ای. آیا اکنون آماده‌ای که به ما کمک "
+"کنی؟\""
 
 #: dat/quest.lua:1472 dat/quest.lua:1691
 msgid "\"Once more, %p, you stand within the sanctum.  Are you ready now?\""
-msgstr ""
+msgstr "\"یک بار دیگر، %p، تو در داخل حرم ایستاده‌ای. آیا اکنون آماده‌ای؟\""
 
 #: dat/quest.lua:1475
 msgid "[You have reached %i.  %nC lurks further ahead.]"
-msgstr ""
+msgstr "[تو به %i رسیده‌ای. %nC در پیش رو کمین کرده است.]"
 
 #: dat/quest.lua:1477
 msgid ""
@@ -1897,14 +2226,16 @@ msgid ""
 "to you by %l.  It is ahead that you will find\n"
 "%n's trail."
 msgstr ""
+"تو توصیفات %i را که %l به تو داده است به یاد می‌آوری. در پیش رو است که "
+"ردپای %n را خواهی یافت."
 
 #: dat/quest.lua:1482 dat/quest.lua:1704
 msgid "Again, you stand before %i."
-msgstr ""
+msgstr "دوباره، تو در برابر %i ایستاده‌ای."
 
 #: dat/quest.lua:1485
 msgid "[You are no %g.  You shall never regain %o.]"
-msgstr ""
+msgstr "[تو هیچ %g نیستی. تو هرگز %o را بازپس نخواهی گرفت.]"
 
 #: dat/quest.lua:1487
 msgid ""
@@ -1915,26 +2246,31 @@ msgid ""
 "after all.  Prepare to die, %r!  You shall never regain\n"
 "%o.\""
 msgstr ""
+"\"آه، پس %l یک %g دیگر فرستاده تا %o را پس بگیرد.\n"
+"\n"
+"\"نه، می‌بینم که تو هیچ %g نیستی. شاید امروز بالاخره کمی سرگرم شوم. آماده "
+"مرگ باش، %r! تو هرگز %o را بازپس نخواهی گرفت.\""
 
 #: dat/quest.lua:1495 dat/quest.lua:1717
 msgid "\"So, %r.  Again you challenge me.\""
-msgstr ""
+msgstr "\"خب، %r. دوباره مرا به چالش می‌کشی.\""
 
 #: dat/quest.lua:1498 dat/quest.lua:1720
 msgid "\"Die now, %r.  %d has no power here to aid you.\""
-msgstr ""
+msgstr "\"اکنون بمیر، %r. %d در اینجا هیچ توانی برای یاری تو ندارد.\""
 
 #: dat/quest.lua:1501 dat/quest.lua:1723
 msgid "\"You shall die, %r, and I will have %o back.\""
-msgstr ""
+msgstr "\"تو خواهی مرد، %r، و من %o را پس خواهم گرفت.\""
 
 #: dat/quest.lua:1504 dat/quest.lua:1726 dat/quest.lua:1955
 msgid "Once again, you stand before %H."
-msgstr ""
+msgstr "یک بار دیگر، تو در برابر %H ایستاده‌ای."
 
 #: dat/quest.lua:1507
 msgid "[Keep %o.  %oH will help you recover the Amulet of Yendor.]"
 msgstr ""
+"[%o را نگه دار. %oH به تو کمک می‌کند تا گردن‌آویز یندور را بازیابی کنی.]"
 
 #: dat/quest.lua:1509
 msgid ""
@@ -1948,10 +2284,17 @@ msgid ""
 "\n"
 "\"Go forth, and let %d guide your steps.\""
 msgstr ""
+"\"تو بازگشته‌ای، %p. و با %o، می‌بینم. تبریک می‌گویم.\n"
+"\n"
+"\"من در مراقبه بوده‌ام و از یکی از خادمان %d هدایت دریافت کرده‌ام. %d فرمان "
+"می‌دهد که تو %o را نزد خود نگه داری. با %oi، تو باید گردن‌آویز یندور را "
+"بازیابی کنی.\n"
+"\n"
+"\"برو، و بگذار %d گام‌های تو را هدایت کند.\""
 
 #: dat/quest.lua:1520
 msgid "[Keep %o and return to %Z to search for the Amulet.]"
-msgstr ""
+msgstr "[%o را نگه دار و به %Z بازگرد تا برای یافتن گردن‌آویز جست‌وجو کنی.]"
 
 #: dat/quest.lua:1522
 msgid ""
@@ -1963,20 +2306,28 @@ msgid ""
 "%Z await your return through the magic portal\n"
 "that brought you here.\""
 msgstr ""
+"%lC برای لحظه‌ای %o را بررسی می‌کند، سپس نگاهش را به تو بازمی‌گرداند.\n"
+"\n"
+"\"%oC باید نزد تو بماند. از %oi استفاده کن در حالی که جست‌وجوی خود را برای "
+"گردن‌آویز از سر می‌گیری. %Z منتظر بازگشت تو از طریق دروازه جادویی هستند که "
+"تو را به اینجا آورد.\""
 
 #: dat/quest.lua:1531
 msgid ""
 "Again you face %H.  Your intuition hints that this\n"
 "may be the final time you come here."
 msgstr ""
+"دوباره با %H روبرو می‌شوی. شهود تو می‌گوید که این ممکن است آخرین باری باشد "
+"که به اینجا می‌آیی."
 
 #: dat/quest.lua:1535 dat/quest.lua:1755
 msgid "\"Welcome back, %p.  How is your quest for the Amulet going?\""
-msgstr ""
+msgstr "\"خوش آمدی، %p. مأموریت تو برای یافتن گردن‌آویز چگونه پیش می‌رود؟\""
 
 #: dat/quest.lua:1540
 msgid "[%nC invaded %H and captured %o.  Defeat %ni and retrieve %oh.]"
 msgstr ""
+"[%nC به %H حمله کرد و %o را ربود. %ni را شکست بده و %oh را پس بگیر.]"
 
 #: dat/quest.lua:1542
 msgid ""
@@ -2002,11 +2353,11 @@ msgstr ""
 #: dat/quest.lua:1561
 msgid ""
 "[You have deviated from the path.  Return when you have purified yourself.]"
-msgstr ""
+msgstr "[تو از مسیر منحرف شده‌ای. زمانی بازگرد که خودت را پاک کرده باشی.]"
 
 #: dat/quest.lua:1571
 msgid "[%rA cannot withstand %n.  Come back when you are %Ra.]"
-msgstr ""
+msgstr "[%rA نمی‌تواند در برابر %n مقاومت کند. زمانی بازگرد که %Ra باشی.]"
 
 #: dat/quest.lua:1573
 msgid ""
@@ -2014,10 +2365,13 @@ msgid ""
 "withstand the might of %n.  Go forth, again into the world, and return\n"
 "when you have attained the post of %R.\""
 msgstr ""
+"\"افسوس، %p، هنوز زمانش نرسیده است. یک %r ناچیز هرگز نمی‌تواند در برابر "
+"قدرت %n مقاومت کند. دوباره به جهان برو، و زمانی بازگرد که به مقام %R رسیده "
+"باشی.\""
 
 #: dat/quest.lua:1602
 msgid "[You are at %H; the doors are closed.  %lC needs your help!]"
-msgstr ""
+msgstr "[تو در %H هستی؛ درها بسته هستند. %lC به کمک تو نیاز دارد!]"
 
 #: dat/quest.lua:1604
 msgid ""
@@ -2028,11 +2382,16 @@ msgid ""
 "\n"
 "You realize that %l needs your assistance!"
 msgstr ""
+"تو خود را در دیدرس %H می‌بینی. چیزی در اینجا به وضوح اشتباه است. درهای %H، "
+"که معمولاً باز هستند، بسته شده‌اند. اشکال انسانی عجیبی در بیرون پرسه "
+"می‌زنند.\n"
+"\n"
+"تو درمی‌یابی که %l به کمک تو نیاز دارد!"
 
 #: dat/quest.lua:1612
 msgid ""
 "[The stench of brimstone surrounds you, the shrieks and moans are endless.]"
-msgstr ""
+msgstr "[بوی گوگرد تو را احاطه کرده است، فریادها و ناله‌ها بی‌پایان هستند.]"
 
 #: dat/quest.lua:1614
 msgid ""
@@ -2041,10 +2400,14 @@ msgid ""
 "\n"
 "Ahead, there is a small clearing amidst the bubbling pits of lava..."
 msgstr ""
+"بوی گوگرد در همه جای اطراف توست، و فریادها و ناله‌های ارواح شکنجه‌شده روانت "
+"را آزار می‌دهد.\n"
+"\n"
+"در پیش رو، یک فضای باز کوچک در میان گودال‌های جوشان گدازه وجود دارد..."
 
 #: dat/quest.lua:1623
 msgid "[You feel %d as you pick up %o; return %oh to %l.]"
-msgstr ""
+msgstr "[هنگام برداشتن %o، %d را حس می‌کنی؛ %oh را به %l بازگردان.]"
 
 #: dat/quest.lua:1625
 msgid ""
@@ -2057,6 +2420,12 @@ msgid ""
 "get the impression that you must return to %l as soon\n"
 "as possible."
 msgstr ""
+"هنگامی که %o را برمی‌داری، جوهر %d را حس می‌کنی که روحت را پر می‌کند. اکنون "
+"می‌دانی چرا %n آن را از %H دزدید، زیرا با آن، %ca از %d می‌توانست به راحتی "
+"نقشه‌های او را شکست دهد.\n"
+"\n"
+"تو پیامی از %d حس می‌کنی. اگرچه کلامی نیست، اما این برداشت را داری که باید "
+"هرچه زودتر به نزد %l بازگردی."
 
 #: dat/quest.lua:1649
 msgid "[Take the Amulet to the Astral Plane and offer it on %ds altar.]"
@@ -2072,7 +2441,7 @@ msgstr ""
 
 #: dat/quest.lua:1657
 msgid "[%nC dies.  Moloch is aware of you and angry at %n.]"
-msgstr ""
+msgstr "[%nC می‌میرد. مولوخ از تو آگاه است و از %n خشمگین است.]"
 
 #: dat/quest.lua:1659
 msgid ""
@@ -2091,15 +2460,15 @@ msgstr ""
 
 #: dat/quest.lua:1672
 msgid "[You have returned and we need your help.  Are you ready?]"
-msgstr ""
+msgstr "[تو بازگشته‌ای و ما به کمک تو نیاز داریم. آیا آماده‌ای؟]"
 
 #: dat/quest.lua:1680
 msgid "[You are a heretic who has deviated from the teachings of %d.]"
-msgstr ""
+msgstr "[تو یک مرتد هستی که از آموزه‌های %d منحرف شده‌ای.]"
 
 #: dat/quest.lua:1694
 msgid "[You have found %i.  The trail to %n lies ahead.]"
-msgstr ""
+msgstr "[تو %i را یافته‌ای. مسیر به سوی %n در پیش رو است.]"
 
 #: dat/quest.lua:1696
 msgid ""
@@ -2114,6 +2483,7 @@ msgstr ""
 #: dat/quest.lua:1707
 msgid "[%lC has sent you, but you are no %gC.  I shall destroy you.]"
 msgstr ""
+"[%lC تو را فرستاده است، اما تو هیچ %gC نیستی. من تو را نابود خواهم کرد.]"
 
 #: dat/quest.lua:1709
 msgid ""
@@ -2124,10 +2494,14 @@ msgid ""
 "after all.  Prepare to die, %r!  You shall never regain\n"
 "%o.\""
 msgstr ""
+"\"آه، پس %l یک %gC دیگر فرستاده تا %o را پس بگیرد.\n"
+"\n"
+"\"نه، می‌بینم که تو هیچ %gC نیستی. شاید امروز بالاخره کمی سرگرم شوم. آماده "
+"مرگ باش، %r! تو هرگز %o را بازپس نخواهی گرفت.\""
 
 #: dat/quest.lua:1729
 msgid "[Congratulations, %p.  Keep %o; go and recover the Amulet.]"
-msgstr ""
+msgstr "[تبریک می‌گویم، %p. %o را نگه دار؛ برو و گردن‌آویز را بازیابی کن.]"
 
 #: dat/quest.lua:1731
 msgid ""
@@ -2141,10 +2515,18 @@ msgid ""
 "\n"
 "\"Go forth, and let %d guide your steps.\""
 msgstr ""
+"تو بازگشته‌ای، %p. و با %o، همان‌طور که می‌بینم.\n"
+"تبریک می‌گویم.\n"
+"\n"
+"\"من در حال مراقبه بوده‌ام و از یکی از زیردستان %d هدایت دریافت کرده‌ام. %d "
+"فرمان می‌دهد که تو %o را نزد خود نگه داری. با آن، باید گردن‌آویز یندور را "
+"بازیابی کنی.\n"
+"\n"
+"\"برو و بگذار %d راهنمای قدم‌هایت باشد.\""
 
 #: dat/quest.lua:1742
 msgid "[%oC is yours now.  Return to %Z and find the Amulet.]"
-msgstr ""
+msgstr "[%oC اکنون متعلق به توست. به %Z بازگرد و گردن‌آویز را پیدا کن.]"
 
 #: dat/quest.lua:1744
 msgid ""
@@ -2154,16 +2536,22 @@ msgid ""
 "%Z await your return through the magic portal\n"
 "that brought you here.\""
 msgstr ""
+"%lC تأکید می‌کند که %o اکنون متعلق به توست.\n"
+"\n"
+"\"زمان آن رسیده که جست‌وجویت برای گردن‌آویز را از سر بگیری. %Z از طریق "
+"دروازه جادویی که تو را به اینجا آورد، منتظر بازگشت تو هستند.\""
 
 #: dat/quest.lua:1751
 msgid ""
 "Again you face %H.  Your intuition hints that this may be\n"
 "the final time you come here."
 msgstr ""
+"دوباره با %H روبرو می‌شوی. شهودت به تو می‌گوید که این ممکن است آخرین باری "
+"باشد که به اینجا می‌آیی."
 
 #: dat/quest.lua:1760
 msgid "[%nC has stolen %o.  Infiltrate %i and retrieve %oh for us.]"
-msgstr ""
+msgstr "[%nC، %o را دزدیده است. به %i نفوذ کن و %oh را برای ما پس بگیر.]"
 
 #: dat/quest.lua:1762
 msgid ""
@@ -2193,7 +2581,7 @@ msgstr ""
 #: dat/quest.lua:1785
 msgid ""
 "[You are not sufficiently %a.  Come back when you have purified yourself.]"
-msgstr ""
+msgstr "[تو به اندازه کافی %a نیستی. وقتی خودت را پاک کردی، برگرد.]"
 
 #: dat/quest.lua:1787
 msgid ""
@@ -2202,10 +2590,14 @@ msgid ""
 "\n"
 "\"You must go from us.  Return when you have purified yourself.\""
 msgstr ""
+"\"تو منحرف شده‌ای، %p! می‌دانی که %d از ما می‌خواهد که ارادتی خالص به امور "
+"%a داشته باشیم!\n"
+"\n"
+"\"باید از پیش ما بروی. زمانی که خودت را پاک کردی، بازگرد.\""
 
 #: dat/quest.lua:1793
 msgid "[You are too inexperienced.  Come back when you are %Ra.]"
-msgstr ""
+msgstr "[تو بیش از حد بی‌تجربه‌ای. وقتی %Ra شدی، برگرد.]"
 
 #: dat/quest.lua:1795
 msgid ""
@@ -2214,10 +2606,14 @@ msgid ""
 "\n"
 "\"Return to us when you have learned more, my %S.\""
 msgstr ""
+"\"%p، تو هنوز برای تحمل خواسته‌هایی که نیاز داریم انجام دهی، بسیار "
+"بی‌تجربه‌ای. %RA شاید بتواند این کار را انجام دهد.\n"
+"\n"
+"\"وقتی بیشتر آموختی نزد ما بازگرد، %S من.\""
 
 #: dat/quest.lua:1825
 msgid "[The ancient forest grove is surrounded by centaurs.]"
-msgstr ""
+msgstr "[بیشه جنگلی باستانی توسط سانتورها محاصره شده است.]"
 
 #: dat/quest.lua:1827
 msgid ""
@@ -2227,11 +2623,17 @@ msgid ""
 "Something is wrong, though.  Surrounding the grove are centaurs!\n"
 "And they've noticed you!"
 msgstr ""
+"به محیطی آشنا می‌رسی. در دوردست، بیشه جنگلی باستانی، محل نیایش %d را %x "
+"می‌کنی.\n"
+"\n"
+"اگرچه چیزی درست نیست. سانتورها بیشه را محاصره کرده‌اند! و آن‌ها متوجه تو "
+"شده‌اند!"
 
 #: dat/quest.lua:1834
 msgid ""
 "[You descend into a subterranean complex.  Hooves clatter in the distance.]"
 msgstr ""
+"[تو به یک مجتمع زیرزمینی فرود می‌آیی. صدای برخورد سم‌ها در دوردست می‌آید.]"
 
 #: dat/quest.lua:1836
 msgid ""
@@ -2242,14 +2644,21 @@ msgid ""
 "Off in the distance, you hear a sound like the clattering of many\n"
 "hooves on rock."
 msgstr ""
+"به مکانی عجیب فرود می‌آیی که در آن دیوارهای غارمانندِ ناهموار با دیوارهای "
+"صاف و پرداخت‌شده یکی شده‌اند، گویی کسی در میانه تکمیل ساخت یک مجتمع "
+"زیرزمینی بوده است.\n"
+"\n"
+"در دوردست، صدایی شبیه به برخورد سم‌های بسیار بر روی سنگ می‌شنوی."
 
 #: dat/quest.lua:1844
 msgid "Once again, you enter the distorted castle of %n."
-msgstr ""
+msgstr "بار دیگر، وارد قلعه تغییرشکل‌یافته %n می‌شوی."
 
 #: dat/quest.lua:1847
 msgid "[You pick up %o and feel power.  It's time to return %oh to %l.]"
 msgstr ""
+"[تو %o را برمی‌داری و توان را حس می‌کنی. وقت آن است که %oh را به %l "
+"بازگردانی.]"
 
 #: dat/quest.lua:1849
 msgid ""
@@ -2260,11 +2669,16 @@ msgid ""
 "You must now return it to %l without delay \n"
 "on your speed."
 msgstr ""
+"همان‌طور که %o را برمی‌داری، به نظر می‌رسد که می‌درخشد و گرمایی تو را "
+"کاملاً پر می‌کند. درمی‌یابی که توانِ آن همان چیزی است که %sp تو را برای "
+"مدتی طولانی در برابر دشمنانشان محافظت کرده است.\n"
+"\n"
+"اکنون باید بدون تأخیر و با سرعت، آن را به %l بازگردانی."
 
 #: dat/quest.lua:1871
 msgid ""
 "[You have the Amulet!  Take it to the Astral Plane and offer it to %d.]"
-msgstr ""
+msgstr "[تو گردن‌آویز را داری! آن را به سطح اختری ببر و به %d قربانی کن.]"
 
 #: dat/quest.lua:1873
 msgid ""
@@ -2279,6 +2693,16 @@ msgid ""
 "\n"
 "\"Thus will you fulfill your destiny.\""
 msgstr ""
+"\"تو آن را داری! تو گردن‌آویز یندور را بازیابی کرده‌ای! اکنون به من توجه "
+"کن، %p، و به تو خواهم گفت که چه کاری باید انجام شود:\n"
+"\n"
+"\"گردن‌آویز در درون خود جادویی دارد، توانایی انتقال تو به سطح اختری، جایی "
+"که حلقه اصلی %d در آن قرار دارد.\n"
+"\n"
+"\"برای فعال کردن این جادو، باید تا جایی که می‌توانی به سمت بالا سفر کنی. "
+"وقتی به معبد رسیدی، گردن‌آویز را برای %d قربانی کن.\n"
+"\n"
+"\"بدین ترتیب سرنوشت خود را محقق خواهی کرد.\""
 
 #: dat/quest.lua:1887
 msgid ""
@@ -2287,10 +2711,14 @@ msgid ""
 "    \"You have defeated me, %r!  But I curse you one final time, with\n"
 "    my dying breath!  You shall die before you leave my castle!\""
 msgstr ""
+"%nC به زمین می‌افتد، تو و %l را نفرین می‌کند و سپس می‌گوید:\n"
+"\n"
+"    \"تو مرا شکست دادی، %r! اما من تو را برای آخرین بار، با آخرین نفسم "
+"نفرین می‌کنم! پیش از آنکه از قلعه‌ام خارج شوی، خواهی مرد!\""
 
 #: dat/quest.lua:1893
 msgid "[You have returned, %p.  We need your help.  Are you ready?]"
-msgstr ""
+msgstr "[تو بازگشته‌ای، %p. ما به کمک تو نیاز داریم. آیا آماده‌ای؟]"
 
 #: dat/quest.lua:1895
 msgid ""
@@ -2299,10 +2727,14 @@ msgid ""
 "\"We have great need of you.  But first, I must see if you have the\n"
 "required abilities to take on this responsibility.\""
 msgstr ""
+"\"%pC! تو بازگشته‌ای! خدا را شکر %d.\n"
+"\n"
+"\"ما به شدت به تو نیاز داریم. اما ابتدا، باید ببینم آیا توانایی‌های لازم "
+"برای پذیرش این مسئولیت را داری یا خیر.\""
 
 #: dat/quest.lua:1901
 msgid "[You are not sufficiently %a.  We renounce your %shood.]"
-msgstr ""
+msgstr "[تو به اندازه کافی %a نیستی. ما %shood تو را پس می‌گیریم.]"
 
 #: dat/quest.lua:1903
 msgid ""
@@ -2311,19 +2743,23 @@ msgid ""
 "\n"
 "\"Begone!  We renounce your %shood with us!  You are an outcast now!\""
 msgstr ""
+"\"%pC! تو همه ما را به نابودی کشاندی. تو به وضوح تأثیرات %L را ساطع می‌کنی "
+"و در نتیجه توانی را که ما در این بیشه برانگیخته‌ایم، تضعیف می‌کنی!\n"
+"\n"
+"\"دور شو! ما %shood تو را با خودمان لغو می‌کنیم! تو اکنون یک مطرودی!\""
 
 #: dat/quest.lua:1909
 msgid "\"Once again, %p, you stand in our midst.  Are you ready now?\""
-msgstr ""
+msgstr "\"بار دیگر، %p، در میان ما ایستاده‌ای. آیا اکنون آماده‌ای؟\""
 
 #: dat/quest.lua:1912
 msgid ""
 "\"Ah, you are here again, %p.  Allow me to determine your readiness...\""
-msgstr ""
+msgstr "\"آه، تو دوباره اینجایی، %p. اجازه بده آمادگی‌ات را بسنجم...\""
 
 #: dat/quest.lua:1915
 msgid "[This is %i.  There are bats nearby.  Beware the wumpus!]"
-msgstr ""
+msgstr "[این %i است. خفاش‌ها در نزدیکی هستند. از وومپوس برحذر باش!]"
 
 #: dat/quest.lua:1917
 msgid ""
@@ -2339,10 +2775,20 @@ msgid ""
 "*rustle* *rustle* (must be bats nearby.)\n"
 "*sniff* (I can smell the evil wumpus nearby!)"
 msgstr ""
+"این باید %i باشد.\n"
+"\n"
+"تو در غاری ساخته‌شده از اتاق‌های بسیار هستی که همگی با تونل‌ها به هم متصل "
+"شده‌اند. مأموریت تو پیدا کردن و شلیک به وومپوس پلیدی است که در جای دیگری از "
+"غار ساکن است، بدون اینکه به گودال‌های بی‌انتها بیفتی یا ذخیره محدود تیرهایت "
+"را تمام کنی. موفق باشی.\n"
+"\n"
+"تو در اتاق ۹ غار هستی. تونل‌هایی به اتاق‌های ۵، ۸ و ۱۰ وجود دارد.\n"
+"*خش‌خش* *خش‌خش* (باید خفاش‌ها در نزدیکی باشند.)\n"
+"*بو کشیدن* (می‌توانم بوی وومپوس پلید را در نزدیکی حس کنم!)"
 
 #: dat/quest.lua:1930
 msgid "[You are in %i.  There are pits.  There are bats nearby.]"
-msgstr ""
+msgstr "[تو در %i هستی. گودال‌هایی وجود دارد. خفاش‌ها در نزدیکی هستند.]"
 
 #: dat/quest.lua:1932
 msgid ""
@@ -2351,11 +2797,16 @@ msgid ""
 "*whoosh* (I feel a draft from some pits.)\n"
 "*rustle* *rustle* (must be bats nearby.)"
 msgstr ""
+"بار دیگر، به %i فرود می‌آیی.\n"
+"\n"
+"*هووو* (جریان هوایی را از برخی گودال‌ها حس می‌کنم.)\n"
+"*خش‌خش* *خش‌خش* (باید خفاش‌ها در نزدیکی باشند.)"
 
 #: dat/quest.lua:1938
 msgid ""
 "[You have come to recover %o, but I shall keep %oh and you shall die.]"
 msgstr ""
+"[تو آمده‌ای تا %o را بازیابی کنی، اما من %oh را نگه می‌دارم و تو خواهی مرد.]"
 
 #: dat/quest.lua:1940
 msgid ""
@@ -2363,27 +2814,32 @@ msgid ""
 "\n"
 "\"Well, I shall keep that bauble.  It pleases me.  You, %c, shall die.\""
 msgstr ""
+"\"خب، %c. %lC تو را فرستاده تا %o را پس بگیری.\n"
+"\n"
+"\"خب، من آن خرت‌وپرت را نگه می‌دارم. از آن خوشم می‌آید. تو، %c، خواهی مرد.\""
 
 #: dat/quest.lua:1945
 msgid "\"Back again, eh?  Well, a mere %r is no threat to me!  Die, %c!\""
 msgstr ""
+"\"دوباره برگشتی، هان؟ خب، یک %r ناقابل تهدیدی برای من نیست! بمیر، %c!\""
 
 #: dat/quest.lua:1948
 msgid ""
 "\"You haven't learned your lesson, %c.  You can't kill me!  You shall die "
 "now.\""
 msgstr ""
+"\"هنوز درس عبرت نگرفته‌ای، %c. تو نمی‌توانی مرا بکشی! حالا خواهی مرد.\""
 
 #: dat/quest.lua:1951
 msgid ""
 "\"I shall have %o from you, %r.  Then I shall\n"
 "kill you.\""
-msgstr ""
+msgstr "\"من %o را از تو خواهم گرفت، %r. سپس تو را خواهم کشت.\""
 
 #: dat/quest.lua:1958
 msgid ""
 "[You have succeeded.  Take %o with you as you go to find the Amulet.]"
-msgstr ""
+msgstr "[تو موفق شدی. %o را با خود بردار و برای یافتن گردن‌آویز برو.]"
 
 #: dat/quest.lua:1960
 msgid ""
@@ -2398,10 +2854,19 @@ msgid ""
 "\"Take %o with you.  It will aid in your quest for\n"
 "the Amulet.\""
 msgstr ""
+"\"%pC! تو موفق شدی! می‌ترسیدم که ممکن نباشد!\n"
+"\n"
+"\"تو با %o بازگشته‌ای!\n"
+"\n"
+"\"اکنون می‌ترسم که سانتورها دوباره متحد شوند و برای یک حمله دیگر نقشه‌کشی "
+"کنند. این کار کمی زمان می‌برد، اما اگر بتوانی پیش از آن اتفاق، گردن‌آویز "
+"یندور را برای %d بازیابی کنی، ما تا ابد در امان خواهیم بود.\n"
+"\n"
+"\"%o را با خود ببر. این در مأموریت تو برای یافتن گردن‌آویز کمک خواهد کرد.\""
 
 #: dat/quest.lua:1972
 msgid "[You are the keeper of %o now.  Go and find the Amulet.]"
-msgstr ""
+msgstr "[تو اکنون نگهبان %o هستی. برو و گردن‌آویز را پیدا کن.]"
 
 #: dat/quest.lua:1974
 msgid ""
@@ -2412,22 +2877,29 @@ msgid ""
 "search for the Amulet.  %Z await your return\n"
 "through the magic portal that brought you here.\""
 msgstr ""
+"%l با احترام %o را خم می‌کند.\n"
+"\n"
+"\"با این کمان شگفت‌انگیز، دیگر هرگز تیرهایت تمام نخواهد شد.\n"
+"تو اکنون نگهبان آن هستی و زمان آن رسیده که جست‌وجوی خود را برای یافتن "
+"گردن‌آویز از سر بگیری. %Z منتظر بازگشت تو از طریق دروازه جادویی هستند که تو "
+"را به اینجا آورد.\""
 
 #: dat/quest.lua:1982
 msgid ""
 "You have the oddest feeling that this may be the last time you\n"
 "are to enter %H."
-msgstr ""
+msgstr "این حس عجیب را داری که شاید این آخرین باری باشد که وارد %H می‌شوی."
 
 #: dat/quest.lua:1986
 msgid ""
 "\"Welcome, %p.  How have you fared on your quest for the Amulet\n"
 "of Yendor?\""
 msgstr ""
+"\"خوش آمدی، %p. در مأموریتت برای یافتن گردن‌آویز یندور چه کرده‌ای؟\""
 
 #: dat/quest.lua:1992
 msgid "[Get %o from %n and bring it to %l.]"
-msgstr ""
+msgstr "[%o را از %n بگیر و نزد %l بیاور.]"
 
 #: dat/quest.lua:1994
 msgid ""
@@ -2441,10 +2913,17 @@ msgid ""
 "and bring it back to me.  So simple an assignment even you can understand\n"
 "it.\""
 msgstr ""
+"\"هر کسی که قرار نیست %o را از آن احمق، %n، پس بگیرد، یک قدم به عقب برود. "
+"انتخاب خوبی بود، %p، چون من در هر صورت تو را می‌فرستادم. بقیه %gp من برایم "
+"خیلی ارزشمند هستند.\n"
+"\n"
+"\"معامله این است. من %o را می‌خواهم، %n %o را دارد. تو می‌روی و %o را "
+"می‌گیری و برایم می‌آوری. مأموریتی به این سادگی را حتی تو هم می‌توانی "
+"بفهمی.\""
 
 #: dat/quest.lua:2005
 msgid "[Come back when you are really %a.]"
-msgstr ""
+msgstr "[وقتی واقعاً %a شدی برگرد.]"
 
 #: dat/quest.lua:2007
 msgid ""
@@ -2453,10 +2932,14 @@ msgid ""
 "think I could stand the sight of you for that long though.  Come back\n"
 "when you can be trusted to act properly.\""
 msgstr ""
+"\"شاید باید مدتی تو را به نشیمنگاه خودم زنجیر کنم. شاید تماشای مردان %a "
+"واقعی در حال کار، کمی عقل به سرت بیاورد. اگرچه فکر نمی‌کنم بتوانم آن‌قدر "
+"طولانی تو را تحمل کنم. وقتی توانستی اعتماد جلب کنی که درست رفتار کنی، "
+"برگرد.\""
 
 #: dat/quest.lua:2013
 msgid "[%rA is not adequately trained to handle this job.]"
-msgstr ""
+msgstr "[%rA برای انجام این کار به اندازه کافی آموزش ندیده است.]"
 
 #: dat/quest.lua:2015
 msgid ""
@@ -2465,10 +2948,13 @@ msgid ""
 "in that time.  Maybe I should send one of them, no?  Where would that\n"
 "leave you, %p?  Oh yeah, I remember, I was going to kill you!\""
 msgstr ""
+"\"در مدتی که نبودی فقط توانستی هنرهای %ra را یاد بگیری؟ من در آن مدت ده "
+"برابر بیشتر %Rp آموزش داده‌ام. شاید باید یکی از آن‌ها را بفرستم، نه؟ آن‌وقت "
+"تو چه می‌شوی، %p؟ آه آره، یادم آمد، قرار بود تو را بکشم!\""
 
 #: dat/quest.lua:2045
 msgid "[You are in Ransmannsby, where you trained.  Find %l.]"
-msgstr ""
+msgstr "[تو در رانزمنزبی هستی، جایی که آموزش دیدی. %l را پیدا کن.]"
 
 #: dat/quest.lua:2047
 msgid ""
@@ -2479,13 +2965,14 @@ msgstr ""
 
 #: dat/quest.lua:2052
 msgid "[You sense %o.]"
-msgstr ""
+msgstr "[تو %o را حس می‌کنی.]"
 
 #: dat/quest.lua:2054
 msgid ""
 "You feel a great swelling up of courage, sensing the presence of\n"
 "%o.  Or is it fear?"
 msgstr ""
+"شجاعت بزرگی در خود حس می‌کنی، چون حضور %o را حس می‌کنی. یا شاید هم ترس است؟"
 
 #: dat/quest.lua:2058
 msgid ""
@@ -2493,11 +2980,11 @@ msgid ""
 "      },\n"
 "      gotit = {\n"
 "         synopsis = "
-msgstr ""
+msgstr "موهای پشت گردنت زمزمه می‌کنند "
 
 #: dat/quest.lua:2061
 msgid "[You pick up %o and know that %l should not have it.]"
-msgstr ""
+msgstr "[%o را برمی‌داری و می‌دانی که %l نباید آن را داشته باشد.]"
 
 #: dat/quest.lua:2063
 msgid ""
@@ -2519,10 +3006,15 @@ msgid ""
 "trinket you've got there up to the Astral Plane.  From there, %d will\n"
 "show you what to do with it.  Once that's done, we will be invincible!\""
 msgstr ""
+"\"می‌بینم که با توانایی‌های تو و مغز من، می‌توانیم بر این دنیا حکومت کنیم.\n"
+"\n"
+"\"تنها چیزی که برای همه‌کاره بودن نیاز داریم این است که تو آن خرت‌وپرت "
+"کوچکی که داری را به سطح اختری ببری. از آنجا، %d به تو نشان می‌دهد که با آن "
+"چه کنی. وقتی آن کار انجام شود، ما شکست‌ناپذیر خواهیم بود!\""
 
 #: dat/quest.lua:2092
 msgid "[Before dying, %n tells you to use the %o wisely.]"
-msgstr ""
+msgstr "[قبل از مرگ، %n به تو می‌گوید که از %o عاقلانه استفاده کنی.]"
 
 #: dat/quest.lua:2094
 msgid ""
@@ -2533,12 +3025,18 @@ msgid ""
 "You sit and wait for death to come for %n, and then you\n"
 "brace yourself for your next meeting with %l!"
 msgstr ""
+"\"می‌دانم به چه فکر می‌کنی، %p. هنوز برای تو دیر نشده که از %o عاقلانه "
+"استفاده کنی. به خاطر صنف %sp خودت، کار درست را انجام بده.\"\n"
+"\n"
+"تو می‌نشینی و منتظر می‌مانی تا مرگ به سراغ %n بیاید، و سپس خودت را برای "
+"دیدار بعدی با %l آماده می‌کنی!"
 
 #: dat/quest.lua:2102
 msgid ""
 "[You owe back dues to your guild.  You can pay them off if you're up to the "
 "job.]"
 msgstr ""
+"[تو به صنفت بدهکاری. اگر از پس کار برمی‌آیی می‌توانی آن‌ها را بپردازی.]"
 
 #: dat/quest.lua:2104
 msgid ""
@@ -2548,10 +3046,14 @@ msgid ""
 "maybe you could work off your back dues by performing a little job for\n"
 "me.  Let us just see if you are ready...\""
 msgstr ""
+"\"خب، ببینید بچه‌ها چه کسی آمده... در پرداخت حق عضویت عقب افتاده‌ای. باید "
+"تو را به عنوان عبرتی برای این جیب‌برهای بی‌ارزش دیگر بکشم، اما نقشه بهتری "
+"دارم. اگر آماده‌ای شاید بتوانی با انجام یک کار کوچک برای من، بدهی‌ات را صاف "
+"کنی. بگذار ببینیم آیا آماده‌ای...\""
 
 #: dat/quest.lua:2111
 msgid "[You must go.]"
-msgstr ""
+msgstr "[باید بروی.]"
 
 #: dat/quest.lua:2113
 msgid ""
@@ -2565,7 +3067,7 @@ msgstr ""
 
 #: dat/quest.lua:2121
 msgid "[Are you stupid or are you ready?]"
-msgstr ""
+msgstr "[آیا احمقی یا آماده‌ای؟]"
 
 #: dat/quest.lua:2123
 msgid ""
@@ -2574,20 +3076,25 @@ msgid ""
 "or you are finally ready to accept my offer.  Let us hope for your sake it\n"
 "isn't stupidity that brings you back.\""
 msgstr ""
+"\"خب، انتظار نداشتم دوباره تو را ببینم. این نشان می‌دهد که یا احمقی، یا "
+"بالاخره آماده‌ای پیشنهاد مرا بپذیری. بیایید امیدوار باشیم که به خاطر حماقتت "
+"برنگشته باشی.\""
 
 #: dat/quest.lua:2128
 msgid ""
 "\"Did you perhaps mistake me for some other %lt?  You must\n"
 "think me as stupid as your behavior.  I warn you not to try my patience.\""
 msgstr ""
+"\"آیا مرا با %lt دیگری اشتباه گرفتی؟ باید فکر کنی من هم به اندازه رفتار تو "
+"احمقم. به تو هشدار می‌دهم که صبر مرا امتحان نکنی.\""
 
 #: dat/quest.lua:2132
 msgid "Those damn little hairs tell you that you are nearer to %o."
-msgstr ""
+msgstr "آن موهای لعنتی به تو می‌گویند که به %o نزدیک‌تری."
 
 #: dat/quest.lua:2135
 msgid "Not wanting to face %l without having stolen %o, you continue."
-msgstr ""
+msgstr "چون نمی‌خواهی بدون دزدیدن %o با %l روبرو شوی، ادامه می‌دهی."
 
 #: dat/quest.lua:2138
 msgid "\"Ah!  You must be %ls ... er, `hero'.  A pleasure to meet you.\""
@@ -2595,11 +3102,11 @@ msgstr ""
 
 #: dat/quest.lua:2141
 msgid "\"We meet again.  Please reconsider your actions.\""
-msgstr ""
+msgstr "\"دوباره همدیگر را دیدیم. لطفاً در رفتارت تجدید نظر کن.\""
 
 #: dat/quest.lua:2144
 msgid "[You cannot trust %l.]"
-msgstr ""
+msgstr "[نمی‌توانی به %l اعتماد کنی.]"
 
 #: dat/quest.lua:2146
 msgid ""
@@ -2607,10 +3114,13 @@ msgid ""
 "that %l has made.  I can show you how to continue on\n"
 "your quest without having to run into him again.\""
 msgstr ""
+"\"قطعاً، %p، یاد گرفته‌ای که نمی‌توانی به هیچ معامله‌ای که %l کرده اعتماد "
+"کنی. من می‌توانم به تو نشان دهم که چطور بدون اینکه دوباره با او روبرو شوی، "
+"مأموریتت را ادامه دهی.\""
 
 #: dat/quest.lua:2151
 msgid "[%lC should not have %o.]"
-msgstr ""
+msgstr "[%lC نباید %o داشته باشد.]"
 
 #: dat/quest.lua:2153
 msgid ""
@@ -2618,16 +3128,20 @@ msgid ""
 "believe that %d would want %l to have\n"
 "%o?\""
 msgstr ""
+"\"خواهش می‌کنم، لحظه‌ای به کاری که می‌کنی فکر کن. آیا واقعاً باور داری که "
+"%d می‌خواهد %l صاحب %o باشد؟\""
 
 #: dat/quest.lua:2158
 msgid ""
 "Once again, you find yourself back in Ransmannsby.  Fond memories are\n"
 "replaced by fear, knowing that %l is waiting for you."
 msgstr ""
+"دوباره خودت را در رانزمنزبی (Ransmannsby) می‌یابی. خاطرات شیرین جای خود را "
+"به ترس می‌دهند، چرا که می‌دانی %l منتظر توست."
 
 #: dat/quest.lua:2162
 msgid "[Take %o with you and go.]"
-msgstr ""
+msgstr "[%o را با خود بردار و برو.]"
 
 #: dat/quest.lua:2164
 msgid ""
@@ -2646,7 +3160,7 @@ msgstr ""
 
 #: dat/quest.lua:2176
 msgid "[Take %o and acquire the Amulet.]"
-msgstr ""
+msgstr "[%o را بردار و طلسم را به دست بیاور.]"
 
 #: dat/quest.lua:2178
 msgid ""
@@ -2657,6 +3171,11 @@ msgid ""
 "\"Go filch the Amulet before someone else beats you to it.\n"
 "%Z are back the way you came, through the magic portal.\""
 msgstr ""
+"%lC وسوسه شده به نظر می‌رسد که %o را با آن نسخه معمولی که در جیبش حس می‌کنی "
+"عوض کند، اما با دیدن هوشیاری تو، ظاهراً جا می‌زند.\n"
+"\n"
+"\"برو و طلسم را قبل از اینکه کس دیگری زودتر از تو به آن برسد، غارت کن.\n"
+"%Z از همان راهی که آمدی، از طریق دروازه جادویی، در دسترس هستند.\""
 
 #: dat/quest.lua:2186
 msgid ""
@@ -2664,10 +3183,12 @@ msgid ""
 "the back of your neck stay down, and prepare yourself for your meeting\n"
 "with %l."
 msgstr ""
+"دستانت را لای موهایت می‌کشی، به این امید که موهای پشت گردنت سیخ نشوند، و "
+"خودت را برای ملاقات با %l آماده می‌کنی."
 
 #: dat/quest.lua:2191
 msgid "[How about trading %o for something?]"
-msgstr ""
+msgstr "[چطور است %o را با چیزی عوض کنی؟]"
 
 #: dat/quest.lua:2193
 msgid ""
@@ -2675,10 +3196,12 @@ msgid ""
 "swap for %o?  Look around, anything in the keep\n"
 "is yours for the asking.\""
 msgstr ""
+"\"عجب دزد کوچولویی هستیم، %p. آیا می‌توانم تو را به معاوضه با %o ترغیب کنم؟ "
+"نگاهی به اطراف بینداز، هر چیزی در قلعه هست، با درخواست تو مال توست.\""
 
 #: dat/quest.lua:2200
 msgid "[You must enter %i, then regain %o from %n.]"
-msgstr ""
+msgstr "[باید وارد %i شوی، سپس %o را از %n پس بگیری.]"
 
 #: dat/quest.lua:2202
 msgid ""
@@ -2699,10 +3222,23 @@ msgid ""
 "\n"
 "\"Wakarimasu ka?\""
 msgstr ""
+"\"دومو %p-سان، تو واقعاً آماده‌ای. حالا می‌توانم بگویم چه چیزی از تو "
+"می‌خواهم.\n"
+"\n"
+"\"دایمیو، %n، به ما خیانت کرده است. او %o را از ما دزدیده و به سیاه‌چاله‌اش "
+"در اعماق %i برده است.\n"
+"\n"
+"\"اگر نتوانم وقتی امپراتور برای جشنواره می‌آید %o را به او نشان دهم، خواهد "
+"فهمید که در وظیفه‌ام کوتاهی کرده‌ام و از من می‌خواهد سپوکو کنم.\n"
+"\n"
+"\"تو باید راه ورود به %i را پیدا کنی و دارایی امپراتور را پس بگیری. عجله "
+"کن! امپراتور برای چا-نو-یو (مراسم چای) در ۵ نوبت دیگر اینجا خواهد بود.\n"
+"\n"
+"\"واکاریماسو کا؟\""
 
 #: dat/quest.lua:2220
 msgid "[When you can think %a and act %a then return.]"
-msgstr ""
+msgstr "[وقتی توانستی %a فکر کنی و %a عمل کنی، آنگاه بازگرد.]"
 
 #: dat/quest.lua:2222
 msgid ""
@@ -2713,10 +3249,15 @@ msgid ""
 "how to use them you are not samurai.  When you can think %a and\n"
 "act %a then return.\""
 msgstr ""
+"\"%p-سان، بهتر بود به کیوکاکو می‌پیوستی.\n"
+"\n"
+"\"تو مهارت‌هایی داری، اما تا زمانی که ندانی چه وقت و چگونه از بوشیدو "
+"استفاده کنی، سامورایی نیستی. وقتی توانستی %a فکر کنی و %a عمل کنی، آنگاه "
+"بازگرد.\""
 
 #: dat/quest.lua:2229
 msgid "[\"I require %Ra to defeat %n.  Return when you are ready.\"]"
-msgstr ""
+msgstr "[\"من برای شکست %n به %Ra نیاز دارم. وقتی آماده بودی بازگرد.\"]"
 
 #: dat/quest.lua:2231
 msgid ""
@@ -2725,10 +3266,14 @@ msgid ""
 "Go and seek out teachers.  Learn what they have learned.  When you\n"
 "are ready, return to me.\""
 msgstr ""
+"\"%p-سان، تو به خوبی آموخته‌ای و به خانواده‌ات افتخار بخشیده‌ای.\n"
+"من برای شکست %n به مهارت‌های %Ra نیاز دارم.\n"
+"برو و به دنبال استادان بگرد. آنچه را آموخته‌اند، بیاموز. وقتی آماده بودی، "
+"نزد من بازگرد.\""
 
 #: dat/quest.lua:2261
 msgid "[The banner of %n flies above town.  What has happened to %l?]"
-msgstr ""
+msgstr "[پرچم %n بر فراز شهر در اهتزاز است. چه بر سر %l آمده است؟]"
 
 #: dat/quest.lua:2263
 msgid ""
@@ -2745,12 +3290,13 @@ msgstr ""
 
 #: dat/quest.lua:2274
 msgid "As you arrive once again at the home of %n."
-msgstr ""
+msgstr "همان‌طور که دوباره به خانه %n می‌رسی."
 
 #: dat/quest.lua:2277
 msgid ""
 "[You feel the taunts %n, but after offering a prayer to %d, you proceed.]"
 msgstr ""
+"[طعنه‌های %n را حس می‌کنی، اما پس از خواندن دعایی برای %d، پیش می‌روی.]"
 
 #: dat/quest.lua:2279
 msgid ""
@@ -2760,16 +3306,22 @@ msgid ""
 "prayer to %d.  But when the wind has passed, you stand\n"
 "proudly again.  Putting your kami in the hands of fate, you advance."
 msgstr ""
+"در ذهنت، طعنه‌های %n را می‌شنوی.\n"
+"\n"
+"مانند بوته برنج می‌شوی و به سمت زمین خم می‌شوی، و دعایی برای %d می‌خوانی. "
+"اما وقتی باد می‌گذرد، دوباره با افتخار می‌ایستی. با سپردن کامیِ خود به دست "
+"سرنوشت، پیشروی می‌کنی."
 
 #: dat/quest.lua:2286
 msgid ""
 "As you arrive once again at the home of %n, your thoughts\n"
 "turn only to %o."
 msgstr ""
+"همان‌طور که دوباره به خانه %n می‌رسی، افکارت تنها به %o معطوف می‌شود."
 
 #: dat/quest.lua:2290
 msgid "[You feel the power of %o and are humbled.]"
-msgstr ""
+msgstr "[توان %o را حس می‌کنی و فروتن می‌شوی.]"
 
 #: dat/quest.lua:2292
 msgid ""
@@ -2778,10 +3330,13 @@ msgid ""
 "You are humbled knowing that you hold one of the artifacts of the\n"
 "sun goddess."
 msgstr ""
+"همان‌طور که %o را برمی‌داری، قدرت کارمای آن را حس می‌کنی.\n"
+"بلافاصله می‌فهمی چرا بسیاری از سامورایی‌های خوب برای دفاع از آن جان باختند. "
+"با دانستن اینکه یکی از مصنوعات الهه خورشید را در دست داری، فروتن می‌شوی."
 
 #: dat/quest.lua:2312
 msgid "[Take the Amulet to the Astral Plane to finish your task.]"
-msgstr ""
+msgstr "[طلسم را به سطح اختری ببر تا مأموریتت را به پایان برسانی.]"
 
 #: dat/quest.lua:2314
 msgid ""
@@ -2792,10 +3347,16 @@ msgid ""
 "\n"
 "\"Go now, and may our prayers be a wind at your back.\""
 msgstr ""
+"\"آه، %p-ساما. تو تلاش‌هایت را برای بازگشت به خانه هدر داده‌ای. حالا که "
+"طلسم را در اختیار داری، از نظر شرافت موظفی مأموریتی را که آغاز کرده‌ای به "
+"پایان برسانی. وقتی کارت تمام شد، زمان زیادی برای ساکی و داستان‌گویی خواهی "
+"داشت.\n"
+"\n"
+"\"حالا برو، و باشد که دعاهای ما بادی در پشت سرت باشد.\""
 
 #: dat/quest.lua:2322
 msgid "[%nC dies without honor.]"
-msgstr ""
+msgstr "[%nC بدون شرافت می‌میرد.]"
 
 #: dat/quest.lua:2324
 msgid ""
@@ -2812,6 +3373,7 @@ msgstr ""
 #: dat/quest.lua:2334
 msgid "[%lC needs someone to lead %lj samurai against %n.  Are you ready?]"
 msgstr ""
+"[%lC به کسی نیاز دارد که %lj سامورایی را علیه %n رهبری کند. آیا آماده‌ای؟]"
 
 #: dat/quest.lua:2336
 msgid ""
@@ -2819,10 +3381,12 @@ msgid ""
 "lead my samurai against %n.  If you are ready, you will be\n"
 "that person.\""
 msgstr ""
+"\"آه، %p-سان، دیدن دوباره‌ات خوب است. من به کسی نیاز دارم که بتواند "
+"سامورایی‌هایم را علیه %n رهبری کند. اگر آماده باشی، تو آن شخص خواهی بود.\""
 
 #: dat/quest.lua:2341
 msgid "[Leave and do not come back.]"
-msgstr ""
+msgstr "[برو و دیگر بازنگرد.]"
 
 #: dat/quest.lua:2343
 msgid ""
@@ -2831,16 +3395,22 @@ msgid ""
 "\"Hara-kiri is denied.  You are ordered to shave your head and then to\n"
 "become a monk.  Your fief and family are forfeit.  Wakarimasu ka?\""
 msgstr ""
+"\"تو دیگر سامورایی من نیستی، %p.\n"
+"\n"
+"\"هاراگیری ممنوع است. دستور داری سرت را بتراشی و سپس راهب شوی. تیول و "
+"خانواده‌ات مصادره می‌شوند. واکاریماسو کا؟\""
 
 #: dat/quest.lua:2349
 msgid ""
 "\"Once again, %p-san, you kneel before me.  Are you yet capable of\n"
 "being my vassal?\""
 msgstr ""
+"\"دوباره، %p-سان، در برابرم زانو زده‌ای. آیا هنوز لیاقتِ دست‌نشانده من بودن "
+"را داری؟\""
 
 #: dat/quest.lua:2353
 msgid "[Are you truly a samurai?]"
-msgstr ""
+msgstr "[آیا واقعاً یک سامورایی هستی؟]"
 
 #: dat/quest.lua:2355
 msgid ""
@@ -2848,34 +3418,45 @@ msgid ""
 "If you cannot determine what I want in a samurai, how can I rely on you\n"
 "to figure out what I need from a samurai?\""
 msgstr ""
+"\"داری صبر مرا می‌آزمایی، %p-سان.\n"
+"اگر نمی‌توانی تشخیص دهی من از یک سامورایی چه می‌خواهم، چطور می‌توانم به تو "
+"تکیه کنم تا بفهمی من از یک سامورایی چه نیاز دارم؟\""
 
 #: dat/quest.lua:2360
 msgid ""
 "You instinctively reach for your swords.  You do not recognize the\n"
 "lay of this land, but you know that your teki are everywhere."
 msgstr ""
+"غریزی به سمت شمشیرهایت می‌روی. این سرزمین را نمی‌شناسی، اما می‌دانی که "
+"دشمنانت همه‌جا هستند."
 
 #: dat/quest.lua:2364
 msgid ""
 "Thankful that your %sp at %H cannot see\n"
 "your fear, you prepare again to advance."
 msgstr ""
+"در حالی که سپاسگزار هستی که %sp تو در %H نمی‌تواند ترس تو را ببیند، دوباره "
+"آماده پیشروی می‌شوی."
 
 #: dat/quest.lua:2368
 msgid ""
 "\"Ah, so it is to be you, %p-san.  I offer you seppuku.\n"
 "I will be your second if you wish.\""
 msgstr ""
+"\"آه، پس قرار است تو باشی، %p-سان. من به تو پیشنهاد سپوکو می‌دهم.\n"
+"اگر بخواهی، ثانی تو خواهم بود.\""
 
 #: dat/quest.lua:2372
 msgid ""
 "\"I have offered you the honorable exit.  Now I will have your\n"
 "head to send unwashed to %l.\""
 msgstr ""
+"\"من به تو راه خروج شرافتمندانه را پیشنهاد کردم. حالا سرت را می‌گیرم تا "
+"نشسته به %l بفرستم.\""
 
 #: dat/quest.lua:2376
 msgid "\"After I have dispatched you, I will curse your kami.\""
-msgstr ""
+msgstr "\"بعد از اینکه تو را از پا درآوردم، کامی تو را نفرین خواهم کرد.\""
 
 #: dat/quest.lua:2379
 msgid ""
@@ -2883,10 +3464,12 @@ msgid ""
 "will not be able to take %o back to\n"
 "%H.\""
 msgstr ""
+"\"تو با سامورایی من جنگیده‌ای؛ مطمئناً باید بدانی که نمی‌توانی %o را به %H "
+"برگردانی.\""
 
 #: dat/quest.lua:2387
 msgid "[The emperor wants you to take %o and recover the Amulet.]"
-msgstr ""
+msgstr "[امپراتور می‌خواهد تو %o را بگیری و گردن‌آویز را بازیابی کنی.]"
 
 #: dat/quest.lua:2389
 msgid ""
@@ -2908,10 +3491,26 @@ msgid ""
 "With that, %l bows, and places his sword atop\n"
 "%o."
 msgstr ""
+"همان‌طور که در برابر %l تعظیم می‌کنی، او به تو خوش‌آمد می‌گوید:\n"
+"\n"
+"    \"تو افتخار بزرگی برای خانواده‌ات به ارمغان آورده‌ای، %p-ساما.\n"
+"\n"
+"    \"در حالی که نبودی، مشاوران امپراتور در متون باستانی کشف کردند که "
+"کارمای سامورایی‌ای که به دنبال بازیابی\n"
+"    گردن‌آویز است و کارمای %o به هم پیوسته‌اند\n"
+"    همان‌طور که فصل‌ها برای ساختن یک سال به هم می‌پیوندند.\n"
+"\n"
+"    \"چون تو چنین وفاداری‌ای نشان داده‌ای، امپراتور درخواست می‌کند\n"
+"    که از سایر تعهدات دست بکشی و در جاده‌ای که سرنوشت برای پاهایت تعیین "
+"کرده ادامه دهی.\n"
+"    اگر به من اجازه دهی تا زمان بازگشت تو با گردن‌آویز، مراقب خانه‌ات باشم، "
+"آن را افتخار می‌دانم.\"\n"
+"\n"
+"با این حرف، %l تعظیم می‌کند و شمشیرش را روی %o می‌گذارد."
 
 #: dat/quest.lua:2408
 msgid "[Take %o, return to %Z, and recover the Amulet.]"
-msgstr ""
+msgstr "[%o را بردار، به %Z برگرد و گردن‌آویز را بازیابی کن.]"
 
 #: dat/quest.lua:2410
 msgid ""
@@ -2922,10 +3521,15 @@ msgid ""
 "through the magic portal that transported you here so that you may\n"
 "achieve the destiny which awaits you.\""
 msgstr ""
+"%l برای لحظه‌ای %o را محکم نگه می‌دارد، سپس نگاهش را به تو برمی‌گرداند.\n"
+"\n"
+"\"زمان برای بازیابی گردن‌آویز رسیده است. از طریق دروازه جادویی که تو را به "
+"اینجا آورد به %Z برگرد تا بتوانی\n"
+"به سرنوشتی که در انتظارت است برسی.\""
 
 #: dat/quest.lua:2418
 msgid "[%HC is threatened by %n.]"
-msgstr ""
+msgstr "[%HC توسط %n تهدید می‌شود.]"
 
 #: dat/quest.lua:2420
 msgid ""
@@ -2935,14 +3539,20 @@ msgid ""
 "if you do not succeed in your quest, %n will have destroyed\n"
 "the kami of %H before you return again."
 msgstr ""
+"تو به %H برگشته‌ای.\n"
+"\n"
+"بلافاصله تغییر ظریفی در کارمای خود حس می‌کنی. انگار می‌دانی که\n"
+"اگر در مأموریت خود موفق نشوی، %n قبل از بازگشت دوباره تو، کامی %H را نابود "
+"خواهد کرد."
 
 #: dat/quest.lua:2427
 msgid "%lC bows.  \"%p-sama, tell us of your search for the Amulet.\""
 msgstr ""
+"%lC تعظیم می‌کند. \"%p-ساما، از جست‌وجوی خود برای گردن‌آویز برای ما بگو.\""
 
 #: dat/quest.lua:2432
 msgid "[Enter %i and recover %o from %n.]"
-msgstr ""
+msgstr "[وارد %i شو و %o را از %n بازیابی کن.]"
 
 #: dat/quest.lua:2434
 msgid ""
@@ -2961,10 +3571,25 @@ msgid ""
 "that all will be lost.  Let us both pray now that %d will guide you\n"
 "and keep you safe.\""
 msgstr ""
+"\"تو واقعاً خودت را به عنوان یک %c لایق ثابت کرده‌ای، %p.\n"
+"\n"
+"\"اما حالا خویشاوندانت و من باید از تو بخواهیم که سفرهایت را کنار بگذاری و\n"
+"در زمان نیاز به ما کمک کنی. بعد از اینکه ما را ترک کردی، شهردار جدیدی "
+"انتخاب کردیم،\n"
+"%n. او ثابت کرد که موجودی بسیار شنیع و پست است.\n"
+"\n"
+"\"کمی بعد از به قدرت رسیدن، او با %o فرار کرد\n"
+"و شهر را ترک کرد، و پیروانش را برای حکومت بر ما باقی گذاشت. برای اینکه\n"
+"ما بتوانیم کنترل شهرمان را دوباره به دست بگیریم، تو باید وارد %i شوی\n"
+"و %o را بازیابی کنی.\n"
+"\n"
+"\"در مأموریت خود حواس‌پرت نشو. اگر زود برنگردی می‌ترسم\n"
+"که همه چیز از دست برود. بیایید هر دو دعا کنیم که %d تو را راهنمایی کند\n"
+"و تو را در امان نگه دارد.\""
 
 #: dat/quest.lua:2450
 msgid "[You are not sufficiently %a.  Return when you are.]"
-msgstr ""
+msgstr "[تو به اندازه کافی %a نیستی. وقتی شدی برگرد.]"
 
 #: dat/quest.lua:2452
 msgid ""
@@ -2975,10 +3600,16 @@ msgid ""
 "bad influences on your actions.  Remember, only by following the %a\n"
 "path can you hope to overcome the obstacles you will face.\""
 msgstr ""
+"\"برای %d توهین‌آمیز خواهد بود که کسی که به مسیر %a وفادار نیست، دستورات او "
+"را انجام دهد.\n"
+"\n"
+"\"تو نباید به نزد ما برگردی تا زمانی که خودت را از این تأثیرات بد بر اعمالت "
+"پاک کرده باشی. به یاد داشته باش، تنها با دنبال کردن مسیر %a می‌توانی "
+"امیدوار باشی که بر موانعی که با آن‌ها روبرو خواهی شد غلبه کنی.\""
 
 #: dat/quest.lua:2460
 msgid "[Return when you are %Ra.]"
-msgstr ""
+msgstr "[وقتی %Ra شدی برگرد.]"
 
 #: dat/quest.lua:2462
 msgid ""
@@ -2988,10 +3619,14 @@ msgid ""
 "\n"
 "\"Go back now, and may the teachings of %d serve you well.\""
 msgstr ""
+"\"هنوز چیزهای زیادی هست که باید یاد بگیری قبل از اینکه بتوانی قدم بعدی را "
+"برداری. به عنوان یک %R ثابت‌شده به نزد ما برگرد، و شاید آن وقت آماده باشی.\n"
+"\n"
+"\"حالا برگرد، و امیدوارم آموزه‌های %d به کارت بیاید.\""
 
 #: dat/quest.lua:2493
 msgid "[You find yourself back at %H, but the quiet is ominous.]"
-msgstr ""
+msgstr "[خودت را دوباره در %H می‌یابی، اما سکوت شوم است.]"
 
 #: dat/quest.lua:2495
 msgid ""
@@ -3004,20 +3639,29 @@ msgid ""
 "matter of fact, you do not %x any movement in the fields at all, and\n"
 "the crops seem as though they have been untended for many weeks."
 msgstr ""
+"وقتی خودت را در محیط آشنای %H می‌یابی، نفسی از سر آسودگی می‌کشی.\n"
+"\n"
+"به سرعت متوجه می‌شوی که اوضاع آن‌طور که وقتی رفتی بود، به نظر نمی‌رسد. شهر "
+"تاریک و ساکت است.\n"
+"هیچ صدایی از پشت دیوارهای شهر نمی‌آید و هیچ آتش‌کمپی در مزارع روشن نیست. در "
+"واقع، تو اصلاً هیچ حرکتی در مزارع %x نمی‌کنی و\n"
+"به نظر می‌رسد محصولات هفته‌هاست که رها شده‌اند."
 
 #: dat/quest.lua:2508
 msgid "You sense the presence of %o."
-msgstr ""
+msgstr "تو حضور %o را حس می‌کنی."
 
 #: dat/quest.lua:2511
 msgid ""
 "You gain confidence, knowing that you may soon be united with\n"
 "%o."
 msgstr ""
+"تو اعتماد به نفس پیدا می‌کنی، با دانستن اینکه ممکن است به زودی با %o متحد "
+"شوی."
 
 #: dat/quest.lua:2515
 msgid "[You pick up %o and feel relief.  Return it to %l.]"
-msgstr ""
+msgstr "[%o را برمی‌داری و احساس آسودگی می‌کنی. آن را به %l برگردان.]"
 
 #: dat/quest.lua:2517
 msgid ""
@@ -3025,11 +3669,15 @@ msgid ""
 "weight has been lifted from your shoulders.  Your only thoughts are\n"
 "to quickly return to %H and find %l."
 msgstr ""
+"همان‌طور که %o را برمی‌داری، احساس می‌کنی بار بزرگی از روی دوشت برداشته شده "
+"است. تنها فکر تو این است که\n"
+"به سرعت به %H برگردی و %l را پیدا کنی."
 
 #: dat/quest.lua:2536
 msgid ""
 "[You have the Amulet.  Take it to the Astral Plane to finish your task.]"
 msgstr ""
+"[تو گردن‌آویز را داری. آن را به سطح اختری ببر تا وظیفه‌ات را تمام کنی.]"
 
 #: dat/quest.lua:2538
 msgid ""
@@ -3042,10 +3690,17 @@ msgid ""
 "be spoken by the %gP with awe.  You are truly an inspiration to your\n"
 "%sp!\""
 msgstr ""
+"\"عقب بایست و بگذار نگاهت کنم، %p.\n"
+"حالا که گردن‌آویز یندور را بازیابی کرده‌ای، می‌ترسم زندگی کردن\n"
+"روزهایت در %H خیلی کسل‌کننده به نظر برسد.\n"
+"\n"
+"\"تو خیلی جلو آمده‌ای که حالا متوقف شوی، چون هنوز کارهای بیشتری هست که "
+"تاریخ شفاهی ما برای تو پیش‌بینی کرده است. با این حال، تا ابد نام تو توسط "
+"%gP با احترام برده خواهد شد. تو واقعاً الهام‌بخش %sp خود هستی!\""
 
 #: dat/quest.lua:2548
 msgid "[%nC curses at you as %nh dies.]"
-msgstr ""
+msgstr "[%nC در حالی که %nh می‌میرد، به تو فحش می‌دهد.]"
 
 #: dat/quest.lua:2550
 msgid ""
@@ -3055,10 +3710,16 @@ msgid ""
 "    \"You shall never be rid of me, %p!\n"
 "    I will find you where ever you go and regain what is rightly mine.\""
 msgstr ""
+"تو به سمت %n برمی‌گردی. همان‌طور که بدن زمینی او شروع به ناپدید شدن در "
+"برابر چشمانت می‌کند، می‌شنوی که نفرین می‌کند:\n"
+"\n"
+"    \"تو هرگز از شر من خلاص نخواهی شد، %p!\n"
+"    من تو را هر کجا که بروی پیدا خواهم کرد و آنچه را که حق من است پس خواهم "
+"گرفت.\""
 
 #: dat/quest.lua:2557
 msgid "[Someone must defeat %n.  Are your ready?]"
-msgstr ""
+msgstr "[کسی باید %n را شکست دهد. آیا آماده‌ای؟]"
 
 #: dat/quest.lua:2559
 msgid ""
@@ -3068,26 +3729,33 @@ msgid ""
 "\n"
 "\"Let me see if you are ready to be that someone.\""
 msgstr ""
+"\"آیا واقعاً تو هستی، %p! من از بازگشت تو ناامید شده بودم.\n"
+"همان‌طور که می‌توانی %x، ما به شدت به استعدادهای تو نیاز داریم. اگر شهرمان "
+"می‌خواهد به آنچه قبلاً بود تبدیل شود، کسی باید %n را شکست دهد.\n"
+"\n"
+"\"بگذار ببینم آیا آماده‌ای که آن کس باشی.\""
 
 #: dat/quest.lua:2566
 msgid "[Leave %H and never return.]"
-msgstr ""
+msgstr "[%H را ترک کن و هرگز برنگرد.]"
 
 #: dat/quest.lua:2568
 msgid ""
 "\"It is too late, %p.  You are not even worthy to die amongst us.\n"
 "Leave %H and never return.\""
 msgstr ""
+"\"خیلی دیر شده، %p. تو حتی لیاقت این را نداری که در میان ما بمیری.\n"
+"%H را ترک کن و هرگز برنگرد.\""
 
 #: dat/quest.lua:2572
 msgid ""
 "\"Things are getting worse, %p.  I hope that this time you are ready.\""
-msgstr ""
+msgstr "\"اوضاع بدتر می‌شود، %p. امیدوارم این بار آماده باشی.\""
 
 #: dat/quest.lua:2575
 msgid ""
 "\"I hope that for the sake of %H you have prepared yourself this time.\""
-msgstr ""
+msgstr "\"امیدوارم به خاطر %H این بار خودت را آماده کرده باشی.\""
 
 #: dat/quest.lua:2578
 msgid "[You %x the handiwork of %ns henchlings.]"
@@ -3101,11 +3769,11 @@ msgstr ""
 
 #: dat/quest.lua:2584
 msgid "You know that this time you must find and destroy %n."
-msgstr ""
+msgstr "تو می‌دانی که این بار باید %n را پیدا کنی و نابود سازی."
 
 #: dat/quest.lua:2587
 msgid "[%rA will not defeat me.]"
-msgstr ""
+msgstr "[%rA مرا شکست نخواهد داد.]"
 
 #: dat/quest.lua:2589
 msgid ""
@@ -3117,16 +3785,25 @@ msgid ""
 "in the mines where you will rue the day that you ever entered\n"
 "%i.\""
 msgstr ""
+"\"پس، %p، %l فکر می‌کند که تو می‌توانی\n"
+"%o را از من بربایی!\n"
+"\n"
+"\"این فقط ثابت می‌کند که او چقدر ناامید شده که %ra را می‌فرستد تا\n"
+"سعی کند مرا شکست دهد. وقتی این روز به پایان برسد، تو را در\n"
+"معادن به بردگی خواهم گرفت، جایی که پشیمان خواهی شد از روزی که پا به\n"
+"%i گذاشتی.\""
 
 #: dat/quest.lua:2598
 msgid ""
 "\"I let you live the last time because it gave me pleasure.\n"
 "This time I will destroy you, %p.\""
 msgstr ""
+"\"دفعه قبل تو را زنده گذاشتم چون برایم لذت‌بخش بود.\n"
+"این بار تو را نابود خواهم کرد، %p.\""
 
 #: dat/quest.lua:2602
 msgid "[Run away or you will suffer severely.]"
-msgstr ""
+msgstr "[فرار کن وگرنه به شدت رنج خواهی کشید.]"
 
 #: dat/quest.lua:2604
 msgid ""
@@ -3136,10 +3813,15 @@ msgid ""
 "\"If you do not run away now, I will inflict so much suffering on you that\n"
 "%l will feel guilty for ever having sent his %S to me!\""
 msgstr ""
+"\"این ملاقات‌ها برایم خسته‌کننده شده‌اند. تو کارهای مرا با\n"
+"%o مختل می‌کنی.\n"
+"\n"
+"\"اگر همین حالا فرار نکنی، چنان رنجی به تو تحمیل خواهم کرد که\n"
+"%l برای فرستادن %S خود به نزد من، احساس گناه خواهد کرد!\""
 
 #: dat/quest.lua:2611
 msgid "[\"Return %o to me and we will rule %H.\"]"
-msgstr ""
+msgstr "[\"%o را به من بازگردان تا بر %H حکمرانی کنیم.\"]"
 
 #: dat/quest.lua:2613
 msgid ""
@@ -3149,6 +3831,12 @@ msgid ""
 "\"Return it to me and I will teach you how to use it, and together we\n"
 "will rule %H.  But do so now, as my patience grows thin.\""
 msgstr ""
+"\"ای احمق. تو نمی‌دانی چطور از توان‌های\n"
+"%o استفاده کنی.\n"
+"\n"
+"\"آن را به من بازگردان تا به تو یاد دهم چطور از آن استفاده کنی، و با هم\n"
+"بر %H حکمرانی خواهیم کرد. اما همین حالا این کار را بکن، چون صبرم رو به "
+"پایان است.\""
 
 #: dat/quest.lua:2623
 msgid "[Take %o and with %ds guidance, recover the Amulet.]"
@@ -3166,16 +3854,27 @@ msgid ""
 "    your journey.  With its help, and %d to guide you on the\n"
 "    %a path, you may yet recover the Amulet of Yendor.\""
 msgstr ""
+"همان‌طور که %l حضور %o را حس می‌کند،\n"
+"برای اولین بار پس از ماه‌ها تقریباً لبخند می‌زند.\n"
+"\n"
+"وقتی از %o سر برمی‌دارد، می‌گوید:\n"
+"\n"
+"    \"تو %o را بازیابی کرده‌ای. تو اکنون صاحب آن هستی، اما نه اربابش.\n"
+"    بگذار در حالی که به سفرت ادامه می‌دهی، با تو کار کند. با کمک آن، و\n"
+"    %d که تو را در مسیر %a راهنمایی می‌کند، شاید بتوانی گردن‌آویز یندور را "
+"بازیابی کنی.\""
 
 #: dat/quest.lua:2636
 msgid "[Keep %o and return to %Z through the portal.]"
-msgstr ""
+msgstr "[%o را نگه دار و از طریق دروازه به %Z بازگرد.]"
 
 #: dat/quest.lua:2638
 msgid ""
 "\"%oC is yours now.  %Z\n"
 "await your return through the magic portal that brought you here.\""
 msgstr ""
+"\"%oC اکنون مال توست. %Z\n"
+"منتظر بازگشت تو از طریق دروازه جادویی هستند که تو را به اینجا آورد.\""
 
 #: dat/quest.lua:2642
 msgid ""
@@ -3183,16 +3882,21 @@ msgid ""
 "Things appear to have become so bad that you fear that soon\n"
 "%H will not be here to return to."
 msgstr ""
+"تو به %H بازگشته‌ای.\n"
+"اوضاع چنان بد به نظر می‌رسد که می‌ترسی به زودی\n"
+"%H دیگر وجود نداشته باشد که به آن بازگردی."
 
 #: dat/quest.lua:2647
 msgid ""
 "\"I could not be more proud than if you were my own %S, %p!\n"
 "Tell me of your adventures in quest of the Amulet of Yendor.\""
 msgstr ""
+"\"نمی‌توانستم بیشتر از این به تو افتخار کنم، انگار که %S خودم هستی، %p!\n"
+"از ماجراجویی‌هایت در جستجوی گردن‌آویز یندور برایم بگو.\""
 
 #: dat/quest.lua:2653
 msgid "[Find %i; defeat %n; return with %o.]"
-msgstr ""
+msgstr "[%i را پیدا کن؛ %n را شکست بده؛ با %o بازگرد.]"
 
 #: dat/quest.lua:2655
 msgid ""
@@ -3219,7 +3923,7 @@ msgstr ""
 #: dat/quest.lua:2674
 msgid ""
 "[You have strayed from the %a path.  Return after you purify yourself.]"
-msgstr ""
+msgstr "[تو از مسیر %a منحرف شده‌ای. پس از پاکسازی خود بازگرد.]"
 
 #: dat/quest.lua:2676
 msgid ""
@@ -3228,10 +3932,15 @@ msgid ""
 "pass!  You have strayed from the %a path.  You must purge yourself,\n"
 "and return here only when you have regained a state of purity.\""
 msgstr ""
+"\"نه! این وحشتناک است. می‌بینم که تو متحد %n می‌شوی،\n"
+"و ارتش‌های او را در نبردهای بزرگ نهایی رهبری می‌کنی. این نباید اتفاق "
+"بیفتد!\n"
+"تو از مسیر %a منحرف شده‌ای. باید خودت را پاکسازی کنی،\n"
+"و تنها زمانی به اینجا بازگرد که به حالت پاکی دست یافته باشی.\""
 
 #: dat/quest.lua:2682
 msgid "[Come back when you are %Ra.]"
-msgstr ""
+msgstr "[وقتی %Ra شدی بازگرد.]"
 
 #: dat/quest.lua:2684
 msgid ""
@@ -3243,7 +3952,7 @@ msgstr ""
 
 #: dat/quest.lua:2714
 msgid "[You arrive below %H.  Something is wrong; there is lava present.]"
-msgstr ""
+msgstr "[تو به زیر %H می‌رسی. چیزی اشتباه است؛ گدازه وجود دارد.]"
 
 #: dat/quest.lua:2716
 msgid ""
@@ -3256,10 +3965,18 @@ msgid ""
 "The stench of sulphur is carried through the air, and you %x creatures\n"
 "that should not be able to live in this environment moving towards you."
 msgstr ""
+"تو در پایه یک تپه برفی ظاهر می‌شوی. بر فراز تپه مکانی قرار دارد که\n"
+"به خوبی می‌شناسی، %H. بلافاصله متوجه می‌شوی\n"
+"که چیزی در اینجا بسیار اشتباه است!\n"
+"\n"
+"در برخی نقاط، برف و یخ به استخرهای بخارآلود آب ذوب شده‌اند.\n"
+"دودکش‌های آتشفشانی و استخرهای گدازه جوشان تپه را احاطه کرده‌اند.\n"
+"بوی گوگرد در هوا می‌پیچد، و تو %x موجوداتی را که نباید\n"
+"قادر به زندگی در این محیط باشند، به سمت خود می‌بینی."
 
 #: dat/quest.lua:2726
 msgid "[This is the lair of %n.]"
-msgstr ""
+msgstr "[این مخفیگاه %n است.]"
 
 #: dat/quest.lua:2728
 msgid ""
@@ -3267,6 +3984,9 @@ msgid ""
 "surrounded with a moat of bubbling lava.  You remember the description\n"
 "from something that %l said.  This is the lair of %n."
 msgstr ""
+"از میان ابرهای گازهای گوگردی، تو %x یک حصار سنگی را\n"
+"که با خندقی از گدازه جوشان احاطه شده است. تو توصیف\n"
+"چیزی را که %l گفت به یاد می‌آوری. این مخفیگاه %n است."
 
 #: dat/quest.lua:2733
 msgid "Once again, you stand in sight of %ns lair."
@@ -3274,7 +3994,7 @@ msgstr ""
 
 #: dat/quest.lua:2736
 msgid "[You must return %o to %l.]"
-msgstr ""
+msgstr "[تو باید %o را به %l بازگردانی.]"
 
 #: dat/quest.lua:2738
 msgid ""
@@ -3283,6 +4003,10 @@ msgid ""
 "could make.  As you begin to control and channel your thoughts, you\n"
 "realize that you must return %o to %l immediately."
 msgstr ""
+"همان‌طور که %o را برمی‌داری، ذهنت ناگهان پر از تصاویر می‌شود،\n"
+"و تمام احتمالات هر انتخاب ممکنی که می‌توانی انجام دهی را درک می‌کنی. "
+"همان‌طور که شروع به کنترل و هدایت افکارت می‌کنی،\n"
+"درمی‌یابی که باید %o را فوراً به %l بازگردانی."
 
 #: dat/quest.lua:2758
 msgid "[Take the Amulet to %ds temple on the Astral Plane and offer it.]"
@@ -3298,10 +4022,17 @@ msgid ""
 "\"Go now, my %S.  I cannot tell you your fate, as the power of the\n"
 "Amulet interferes with mine.  I hope for your success.\""
 msgstr ""
+"\"عالی است، %p. می‌بینم که گردن‌آویز را بازیابی کرده‌ای!\n"
+"\n"
+"\"تو باید گردن‌آویز را به معبد بزرگ %d، در سطح اختری ببری.\n"
+"آنجا باید گردن‌آویز را به %d قربانی کنی.\n"
+"\n"
+"\"حالا برو، %S من. نمی‌توانم سرنوشتت را بگویم، چون توان\n"
+"گردن‌آویز با توان من تداخل دارد. برای موفقیتت دعا می‌کنم.\""
 
 #: dat/quest.lua:2769
 msgid "[%nC dies.]"
-msgstr ""
+msgstr "[%nC می‌میرد.]"
 
 #: dat/quest.lua:2771
 msgid ""
@@ -3314,7 +4045,7 @@ msgstr ""
 
 #: dat/quest.lua:2778
 msgid "[We need your aid.  Are you ready?]"
-msgstr ""
+msgstr "[ما به کمک تو نیاز داریم. آیا آماده‌ای؟]"
 
 #: dat/quest.lua:2780
 msgid ""
@@ -3324,10 +4055,15 @@ msgid ""
 "\n"
 "\"Let me read your fate...\""
 msgstr ""
+"\"آه، %p، %S من. تو بالاخره به %H بازگشته‌ای.\n"
+"ما به شدت به کمک تو نیاز داریم، اما باید تعیین کنم که آیا\n"
+"تو برای چنین کاری آماده هستی یا نه.\n"
+"\n"
+"\"بگذار سرنوشتت را بخوانم...\""
 
 #: dat/quest.lua:2787
 msgid "[\"Begone from my presence and never return.\"]"
-msgstr ""
+msgstr "از پیش من برو و دیگر هرگز بازنگرد."
 
 #: dat/quest.lua:2789
 msgid ""
@@ -3335,22 +4071,29 @@ msgid ""
 "champion.  Begone from my presence, and never return.  Know this, that\n"
 "you shall never succeed in this life, and Valhalla is denied to you.\""
 msgstr ""
+"«نه، %p. سرنوشت تو رقم خورده است. من باید به دنبال قهرمان دیگری بگردم. از "
+"پیش من برو و دیگر هرگز بازنگرد. بدان که تو هرگز در این زندگی موفق نخواهی شد "
+"و والهالا به روی تو بسته است.»"
 
 #: dat/quest.lua:2794
 msgid ""
 "\"Let me read the future for you now, %p, perhaps you have managed to\n"
 "change it enough...\""
 msgstr ""
+"«بگذار اکنون آینده را برایت بخوانم، %p، شاید توانسته باشی آن را به اندازه "
+"کافی تغییر دهی...»"
 
 #: dat/quest.lua:2798
 msgid ""
 "\"Again, I shall read your fate, my %S.  Let us both hope that you have\n"
 "made changes to become ready for this task...\""
 msgstr ""
+"«دوباره سرنوشتت را می‌خوانم، %S من. بیا هر دو امیدوار باشیم که تغییراتی "
+"ایجاد کرده باشی تا برای این مأموریت آماده شوی...»"
 
 #: dat/quest.lua:2802
 msgid "[This is the entrance to %i.]"
-msgstr ""
+msgstr "[این ورودی %i است.]"
 
 #: dat/quest.lua:2804
 msgid ""
@@ -3359,14 +4102,17 @@ msgid ""
 "to %i.  It looks like you're not going to get in without\n"
 "a fight though."
 msgstr ""
+"یخ و برف جای خود را به کف دره‌ای می‌دهند. تو در پیش روی خود %x تپه‌ای بزرگ "
+"و گرد را می‌بینی که با حوضچه‌های گدازه احاطه شده است. پس این ورودی %i است. "
+"به نظر می‌رسد بدون جنگ نمی‌توانی وارد شوی."
 
 #: dat/quest.lua:2810
 msgid "Once again, you stand before the entrance to %i."
-msgstr ""
+msgstr "یک بار دیگر، تو در برابر ورودی %i ایستاده‌ای."
 
 #: dat/quest.lua:2813
 msgid "[\"%oC has shown me that I must kill you.\"]"
-msgstr ""
+msgstr "[%oC به من نشان داده است که باید تو را بکشم.]"
 
 #: dat/quest.lua:2815
 msgid ""
@@ -3376,26 +4122,32 @@ msgid ""
 "%d, but it has shown me that first I must kill you!  So come, little\n"
 "%s.  Once I defeat you, I can at last begin the final battle with %d.\""
 msgstr ""
+"«بسیار خب! %lC بالاخره %ca را فرستاده تا مرا به چالش بکشد!\n"
+"\n"
+"«فکر می‌کردم تسلط بر %o به من امکان می‌دهد %d را به چالش بکشم، اما به من "
+"نشان داد که ابتدا باید تو را بکشم! پس بیا، %s کوچک. وقتی تو را شکست دهم، "
+"بالاخره می‌توانم نبرد نهایی را با %d آغاز کنم.»"
 
 #: dat/quest.lua:2822
 msgid "\"Again you challenge me, %r.  Good.  I will kill you now.\""
-msgstr ""
+msgstr "«دوباره مرا به چالش می‌کشی، %r. خوب است. حالا تو را خواهم کشت.»"
 
 #: dat/quest.lua:2825
 msgid "\"Have you not learned yet?  You cannot defeat %n!\""
-msgstr ""
+msgstr "«هنوز یاد نگرفته‌ای؟ تو نمی‌توانی %n را شکست دهی!»"
 
 #: dat/quest.lua:2828
 msgid "\"I will kill you, %c, and wrest %o from your mangled hands.\""
 msgstr ""
+"«تو را خواهم کشت، %c، و %o را از دستان درهم‌شکسته‌ات بیرون خواهم کشید.»"
 
 #: dat/quest.lua:2831
 msgid "Once again, you are near the abode of %l."
-msgstr ""
+msgstr "یک بار دیگر، تو نزدیک اقامتگاه %l هستی."
 
 #: dat/quest.lua:2834
 msgid "[Take %o.  Search for the Amulet.]"
-msgstr ""
+msgstr "[%o را بردار. برای یافتن گردن‌آویز جست‌وجو کن.]"
 
 #: dat/quest.lua:2836
 msgid ""
@@ -3425,10 +4177,12 @@ msgid ""
 "\"Greetings, %p.  I have not been able to pay as much attention to\n"
 "your search for the Amulet as I have wished.  How do you fare?\""
 msgstr ""
+"«درود، %p. نتوانسته‌ام آن‌طور که می‌خواستم به جست‌وجوی تو برای گردن‌آویز "
+"توجه کنم. اوضاع چطور پیش می‌رود؟»"
 
 #: dat/quest.lua:2864
 msgid "[Travel to %i; overcome %n; return with %o.]"
-msgstr ""
+msgstr "[به %i سفر کن؛ بر %n غلبه کن؛ با %o بازگرد.]"
 
 #: dat/quest.lua:2866
 msgid ""
@@ -3454,10 +4208,30 @@ msgid ""
 "\n"
 "\"Go now, with %d, and complete this quest before it is too late.\""
 msgstr ""
+"«بله، %p، تو واقعاً برای این مأموریت هولناک آماده‌ای. با دقت گوش کن، زیرا "
+"آنچه اکنون به تو می‌گویم اهمیت حیاتی دارد.\n"
+"\n"
+"«از وقتی ما را ترک کردی تا مهارت‌هایت را در جهان صیقل دهی، به‌طور "
+"غیرمنتظره‌ای تحت حمله نیروهای %n قرار گرفتیم. همان‌طور که می‌دانی، فکر "
+"می‌کردیم %n در پایان عصر گذشته از بین رفته است، اما افسوس که چنین نبود.\n"
+"\n"
+"«%nC ارتشی از موجودات پلید را علیه ما فرستاد. در میان آن‌ها دست‌نشاند‌ه‌ای "
+"بی‌خرد و افسون‌شده بود و بدین ترتیب، در میان هرج‌ومرج، توانست به دفاع ما "
+"نفوذ کند. افسوس، این موجود %o را دزدیده و می‌ترسم که %oh را به %n تحویل "
+"داده باشد.\n"
+"\n"
+"«در طول سال‌ها، بیشتر توانم را در این گردن‌آویز بافته بودم و بنابراین، بدون "
+"آن، تنها سایه‌ای از توان پیشینم را دارم و می‌ترسم که به‌زودی از بین بروم.\n"
+"\n"
+"«تو باید به %i سفر کنی و در سیاه‌چال‌هایش، %n را بیابی و بر او غلبه کنی و "
+"%o را به من بازگردانی.\n"
+"\n"
+"«اکنون برو، با %d، و این مأموریت را پیش از آنکه خیلی دیر شود به پایان "
+"برسان.»"
 
 #: dat/quest.lua:2889
 msgid "[Go; come back when you are worthy of %d.]"
-msgstr ""
+msgstr "[برو؛ زمانی بازگرد که شایسته %d باشی.]"
 
 #: dat/quest.lua:2891
 msgid ""
@@ -3468,10 +4242,16 @@ msgid ""
 "\"You must go back and show your worthiness.  Do not return until you are\n"
 "truly ready for this quest.  May %d guide you in this task.\""
 msgstr ""
+"«تو مرا شگفت‌زده می‌کنی، %p! چند بار به تو گفتم که راه یک جادوگر راهی دقیق "
+"است. باید با احتیاط از جهان استفاده کرد، مبادا آن را در ویرانی رها کنی و "
+"کار %n را ساده‌تر سازی.\n"
+"\n"
+"«باید بازگردی و شایستگی خود را نشان دهی. تا زمانی که واقعاً برای این "
+"مأموریت آماده نشده‌ای، بازنگرد. باشد که %d تو را در این مأموریت هدایت کند.»"
 
 #: dat/quest.lua:2899
 msgid "[Go; return when you are %Ra.]"
-msgstr ""
+msgstr "[برو؛ زمانی بازگرد که %Ra باشی.]"
 
 #: dat/quest.lua:2901
 msgid ""
@@ -3480,6 +4260,9 @@ msgid ""
 "ahead.  Go, now, expand your horizons, and return when you have attained\n"
 "renown as %Ra.\""
 msgstr ""
+"«افسوس، %p، تو هنوز مهارت خود را به عنوان یک افسون‌گر شایسته نشان نداده‌ای. "
+"به عنوان %ra، قطعاً در چالش پیش رو شکست خواهی خورد. اکنون برو، افق‌های خود "
+"را گسترش بده و زمانی بازگرد که به عنوان %Ra به شهرت رسیده باشی.»"
 
 #: dat/quest.lua:2931
 msgid "[You have arrived at %ls tower but something is very wrong.]"
@@ -3498,14 +4281,22 @@ msgid ""
 "Your teacher would never allow such unaesthetic forms to surround the\n"
 "tower...  unless something were dreadfully wrong!"
 msgstr ""
+"ناگهان در محیطی آشنا هستی. متوجه چیزی می‌شوی که به نظر می‌رسد یک سازه سنگی "
+"بزرگ و کوتاه در آن نزدیکی است. صبر کن! آن شبیه برج استاد پیشین تو، %l است.\n"
+"\n"
+"با این حال، اوضاع مثل آخرین باری که اینجا بودی نیست. مه و مناطقی از تاریکی "
+"غیرقابل توضیح برج را احاطه کرده‌اند. حرکتی در سایه‌ها وجود دارد.\n"
+"\n"
+"استاد تو هرگز اجازه نمی‌داد چنین اشکال نازیبایی برج را احاطه کنند... مگر "
+"اینکه چیزی به‌طور وحشتناکی اشتباه باشد!"
 
 #: dat/quest.lua:2948
 msgid "You feel your mentor's presence; perhaps %o is nearby."
-msgstr ""
+msgstr "تو حضور استاد خود را حس می‌کنی؛ شاید %o در نزدیکی باشد."
 
 #: dat/quest.lua:2951
 msgid "The aura of %o tingles at the edge of your perception."
-msgstr ""
+msgstr "هاله %o در حاشیه ادراک تو می‌لرزد."
 
 #: dat/quest.lua:2954
 msgid "[You feel %os power and know you should return %oh to %l.]"
@@ -3519,6 +4310,10 @@ msgid ""
 "attack the Wizard of Yendor, you know you must return it to its rightful\n"
 "owner, %l."
 msgstr ""
+"همان‌طور که %o را لمس می‌کنی، توان آرام‌بخش آن تو را با انرژی تازه‌ای پر "
+"می‌کند. احساس می‌کنی که می‌توانی افکار دیگران را که در آن جریان دارد، تشخیص "
+"دهی. اگرچه مشتاقی %o را بپوشی و به جادوگر یندور حمله کنی، می‌دانی که باید "
+"آن را به صاحب برحقش، %l بازگردانی."
 
 #: dat/quest.lua:2977
 msgid "[Take the Amulet to %ds altar on the Astral Plane.]"
@@ -3536,6 +4331,14 @@ msgid ""
 "\n"
 "\"For this you were born, %s!  I am very proud of you.\""
 msgstr ""
+"«تبریک می‌گویم، %p. همیشه می‌دانستم اگر کسی بتواند در شکست دادن جادوگر "
+"یندور و دست‌نشاندگانش موفق شود، آن تو خواهی بود.\n"
+"\n"
+"«اکنون برو و گردن‌آویز را به سطح اختری ببر. وقتی به آنجا رسیدی، گردن‌آویز "
+"را بر محراب %d تقدیم کن. در طول راه از چهار سطح عنصری عبور خواهی کرد. این "
+"سطوح شبیه هیچ‌چیزی نیستند که قبلاً تجربه کرده‌ای، پس آماده باش!\n"
+"\n"
+"«تو برای این کار زاده شده‌ای، %s! من به تو بسیار افتخار می‌کنم.»"
 
 #: dat/quest.lua:2992
 msgid ""
@@ -3546,11 +4349,18 @@ msgid ""
 "\n"
 "Then, the body bursts into a cloud of choking dust, and blows away."
 msgstr ""
+"%nC، که بدنش شروع به چروک شدن می‌کند، با صدایی گرفته می‌گوید:\n"
+"\n"
+"    «من تا پایان زمان، سایه‌به‌سایه تعقیبت خواهم کرد. هزاران\n"
+"    نفرین بر تو و %l باد.»\n"
+"\n"
+"سپس، بدن او به ابری از غبار خفه‌کننده تبدیل شده و با باد می‌رود."
 
 #: dat/quest.lua:3000
 msgid ""
 "[You have come a long way, but are you ready for the task I require?]"
 msgstr ""
+"[راه درازی را پیموده‌ای، اما آیا برای وظیفه‌ای که از تو می‌خواهم آماده‌ای؟]"
 
 #: dat/quest.lua:3002
 msgid ""
@@ -3560,26 +4370,34 @@ msgid ""
 "determine if you have all of the skills required to take on the task\n"
 "I require of you.\""
 msgstr ""
+"«نزدیک‌تر بیا، %p، چرا که صدایم در این سن و سال می‌لرزد.\n"
+"بله، می‌بینم که از وقتی دنیای امن این برج را ترک کردی و به جهان بیرون\n"
+"رفتی، راه درازی را پیموده‌ای. با این حال، ابتدا باید مطمئن شوم که\n"
+"تمام مهارت‌های لازم برای انجام وظیفه‌ای که از تو می‌خواهم را داری.»"
 
 #: dat/quest.lua:3009
 msgid "[\"Get out of here!\"]"
-msgstr ""
+msgstr "[«از اینجا برو!»]"
 
 #: dat/quest.lua:3011
 msgid ""
 "\"You fool, %p!  Why did I waste all of those years teaching you\n"
 "the esoteric arts?  Get out of here!  I shall find another.\""
 msgstr ""
+"«ای احمق، %p! چرا تمام آن سال‌ها را صرف آموزش هنرهای غریبه به تو کردم؟\n"
+"از اینجا برو! من کس دیگری را پیدا خواهم کرد.»"
 
 #: dat/quest.lua:3015
 msgid "\"Well, %p, you have returned.  Perhaps you are now ready...\""
-msgstr ""
+msgstr "«خب، %p، برگشتی. شاید حالا آماده باشی...»"
 
 #: dat/quest.lua:3018
 msgid ""
 "\"This is getting tedious, %p, but perseverance is a sign of a true mage.\n"
 "I certainly hope that you are truly ready this time!\""
 msgstr ""
+"«این دارد خسته‌کننده می‌شود، %p، اما پشتکار نشانه‌ی یک جادوگر واقعی است.\n"
+"امیدوارم این بار واقعاً آماده باشی!»"
 
 #: dat/quest.lua:3022
 msgid "Wisps of fog swirl nearby.  You feel that %ns lair is close."
@@ -3587,11 +4405,11 @@ msgstr ""
 
 #: dat/quest.lua:3025
 msgid "You believe that you may once again invade %i."
-msgstr ""
+msgstr "باور داری که ممکن است دوباره به %i حمله کنی."
 
 #: dat/quest.lua:3028
 msgid "[\"Your destruction should make for good sport.\"]"
-msgstr ""
+msgstr "[«نابودی تو باید سرگرمی خوبی باشد.»]"
 
 #: dat/quest.lua:3030
 msgid ""
@@ -3602,10 +4420,15 @@ msgid ""
 "\"Your destruction, however, should make for good sport.  In the end, you\n"
 "shall beg me to kill you!\""
 msgstr ""
+"«آه، تو را می‌شناسم، %p. پس، %l تو را فرستاده تا %o را از من\n"
+"بدزدی، هوم؟ خب، %lh احمق است که چنین ضعیفِ روانی‌ای را به جنگ من فرستاده.\n"
+"\n"
+"«با این حال، نابودی تو باید سرگرمی خوبی باشد. در نهایت، التماس خواهی کرد\n"
+"که تو را بکشم!»"
 
 #: dat/quest.lua:3038
 msgid "[\"Your soul shall soon be mine to command.\"]"
-msgstr ""
+msgstr "[«روح تو به‌زودی تحت فرمان من خواهد بود.»]"
 
 #: dat/quest.lua:3040
 msgid ""
@@ -3614,22 +4437,30 @@ msgid ""
 "\n"
 "\"Come!  Your soul, like %o, shall soon be mine to command.\""
 msgstr ""
+"«چقدر خوب که برگشتی، %p! از دیدار قبلی‌مان لذت بردم. آیا هنوز\n"
+"تشنه‌ی درد بیشتری هستی؟\n"
+"\n"
+"«بیا! روح تو، مانند %o، به‌زودی تحت فرمان من خواهد بود.»"
 
 #: dat/quest.lua:3046
 msgid ""
 "\"I'm sure that your perseverance shall be the subject of innumerable\n"
 "ballads, but you shall not be around to hear them, I fear!\""
 msgstr ""
+"«مطمئنم که پشتکار تو موضوع ترانه‌های بی‌شماری خواهد شد، اما می‌ترسم\n"
+"که دیگر نباشی تا آن‌ها را بشنوی!»"
 
 #: dat/quest.lua:3050
 msgid ""
 "\"Thief!  %oC belongs to me, now.  I shall feed\n"
 "your living flesh to my minions.\""
 msgstr ""
+"«دزد! %oC اکنون متعلق به من است. گوشت زنده تو را\n"
+"خوراک زیردستانم خواهم کرد.»"
 
 #: dat/quest.lua:3057
 msgid "[Take %o with you in your quest for the Amulet.]"
-msgstr ""
+msgstr "[%o را در مأموریت خود برای یافتن گردن‌آویز همراه ببر.]"
 
 #: dat/quest.lua:3059
 msgid ""
@@ -3649,6 +4480,7 @@ msgstr ""
 #: dat/quest.lua:3072
 msgid "[Keep %o, return through the portal to %Z; find the other Amulet.]"
 msgstr ""
+"[%o را نگه دار، از طریق دروازه به %Z برگرد؛ گردن‌آویز دیگر را پیدا کن.]"
 
 #: dat/quest.lua:3074
 msgid ""
@@ -3656,9 +4488,14 @@ msgid ""
 "recover the /other/ Amulet.  %Z await your return through\n"
 "the magic portal which brought you here.\""
 msgstr ""
+"«تو اکنون نگهبان %o هستی. زمان آن رسیده که\n"
+"گردن‌آویز /دیگر/ را بازیابی کنی. %Z منتظر بازگشت تو از طریق\n"
+"دروازه جادویی‌ای است که تو را به اینجا آورد.»"
 
 #: dat/quest.lua:3083
 msgid ""
 "\"Come near, my %S, and share your adventures with me.\n"
 "So, have you succeeded in your quest for the Amulet of Yendor?\""
 msgstr ""
+"«نزدیک بیا، %S من، و ماجراهایت را با من در میان بگذار.\n"
+"خب، آیا در مأموریت خود برای یافتن گردن‌آویز یندور موفق شدی؟»"

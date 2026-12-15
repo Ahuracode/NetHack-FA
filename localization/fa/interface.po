@@ -18,7 +18,7 @@ msgstr ""
 #. getobj() prompt
 #: src/apply.c:1793
 msgid "rub"
-msgstr ""
+msgstr "ساییدن"
 
 #. getpos() prompt
 #: src/apply.c:2063 src/read.c:1900 src/read.c:3091 src/teleport.c:892
@@ -28,7 +28,7 @@ msgstr "مکان دلخواه"
 #. getobj() prompt
 #: src/apply.c:2626
 msgid "grease"
-msgstr ""
+msgstr "روغن‌کاری"
 
 #. getpos() prompt
 #: src/apply.c:3466 src/apply.c:3758
@@ -38,7 +38,7 @@ msgstr "جایی که می‌خواهی بزنی"
 #. getobj() prompt
 #: src/apply.c:3630
 msgid "rub the royal jelly on"
-msgstr ""
+msgstr "ساییدن ژل سلطنتی روی"
 
 #. add_menu() menu
 #. getpos() prompt
@@ -55,7 +55,7 @@ msgstr "چه چیزی را نشانه می‌گیری؟"
 #. getobj() prompt
 #: src/apply.c:4226
 msgid "use or apply"
-msgstr ""
+msgstr "استفاده یا به‌کار بردن"
 
 #. putstr() menu
 #: src/artifact.c:1161 src/artifact.c:1183
@@ -66,12 +66,12 @@ msgstr "آرتیفکت‌ها"
 #. table
 #: src/artifact.c:1753 src/cmd.c:1745
 msgid "invoke"
-msgstr ""
+msgstr "فراخواندن"
 
 #. getobj() prompt
 #: src/artifact.c:1851 src/read.c:1824
 msgid "charge"
-msgstr ""
+msgstr "شارژ کردن"
 
 #. end_menu() menu
 #: src/artifact.c:1890
@@ -96,375 +96,366 @@ msgstr "پیوند استخوان‌ها را برداری؟"
 # glossary
 #. table
 #: src/botl.c:14
-#, fuzzy
 msgid "Burdened"
 msgstr "سنگین‌بار"
 
 # glossary
 #. table
 #: src/botl.c:14
-#, fuzzy
 msgid "Stressed"
 msgstr "تحت فشار"
 
 # glossary
 #. table
 #: src/botl.c:15
-#, fuzzy
 msgid "Strained"
 msgstr "در تقلا"
 
 # glossary
 #. table
 #: src/botl.c:15
-#, fuzzy
 msgid "Overtaxed"
 msgstr "از پا افتاده"
 
 # glossary
 #. table
 #: src/botl.c:15
-#, fuzzy
 msgid "Overloaded"
 msgstr "بیش از حد بار"
 
 #. table
 #: src/botl.c:754
 msgid "strangled"
-msgstr ""
+msgstr "در حال خفگی"
 
 #. table
 #: src/botl.c:766
 msgid "major_troubles"
-msgstr ""
+msgstr "مشکلات عمده"
 
 #. table
 #: src/botl.c:769
 msgid "minor_troubles"
-msgstr ""
+msgstr "مشکلات جزئی"
 
 #. table
 #: src/botl.c:772
 msgid "movement"
-msgstr ""
+msgstr "حرکت"
 
 #. table
 #: src/botl.c:773
 msgid "opt_in"
-msgstr ""
+msgstr "انتخاب"
 
 #. table
 #: src/botl.c:787
 msgid "Bare"
-msgstr ""
+msgstr "خالی"
 
 # glossary
 #. table
 #: src/botl.c:788
-#, fuzzy
 msgid "Blind"
 msgstr "کور"
 
 #. table
 #: src/botl.c:788
 msgid "Blnd"
-msgstr ""
+msgstr "کور"
 
 #. table
 #: src/botl.c:789
 msgid "Busy"
-msgstr ""
+msgstr "مشغول"
 
 #. table
 #: src/botl.c:790
 msgid "Conf"
-msgstr ""
+msgstr "گیج"
 
 # glossary
 #. table
 #: src/botl.c:791
-#, fuzzy
 msgid "Deaf"
 msgstr "ناشنوا"
 
 #. table
 #: src/botl.c:792
 msgid "Iron"
-msgstr ""
+msgstr "آهنی"
 
 #. table
 #: src/botl.c:794
 msgid "FoodPois"
-msgstr ""
+msgstr "مسمومیت غذایی"
 
 #. table
 #: src/botl.c:794
 msgid "Fpois"
-msgstr ""
+msgstr "مسمومیت"
 
 #. table
 #: src/botl.c:795
 msgid "Glow"
-msgstr ""
+msgstr "درخشان"
 
 #. table
 #: src/botl.c:796
 msgid "Grab"
-msgstr ""
+msgstr "گرفتار"
 
 #. table
 #: src/botl.c:797
 msgid "Hallu"
-msgstr ""
+msgstr "توهم"
 
 #. table
 #: src/botl.c:798
 msgid "Held"
-msgstr ""
+msgstr "نگه‌داشته‌شده"
 
 #. table
 #: src/botl.c:800
 msgid "InLava"
-msgstr ""
+msgstr "در گدازه"
 
 #. table
 #: src/botl.c:802
 msgid "Parlyz"
-msgstr ""
+msgstr "فلج"
 
 #. table
 #: src/botl.c:802
 msgid "Para"
-msgstr ""
+msgstr "فلج"
 
 #. table
 #: src/botl.c:803
 msgid "Ride"
-msgstr ""
+msgstr "سوار"
 
 #. table
 #: src/botl.c:805
 msgid "Slime"
-msgstr ""
+msgstr "لجن"
 
 #. table
 #: src/botl.c:805
 msgid "Slim"
-msgstr ""
+msgstr "لجن"
 
 #. table
 #: src/botl.c:806
 msgid "Slip"
-msgstr ""
+msgstr "لغزنده"
 
 #. table
 #: src/botl.c:807 src/botl.c:868 src/botl.c:883
 msgid "Stone"
-msgstr ""
+msgstr "سنگ"
 
 #. table
 #: src/botl.c:807
 msgid "Ston"
-msgstr ""
+msgstr "سنگ"
 
 #. table
 #: src/botl.c:808
 msgid "Strngl"
-msgstr ""
+msgstr "خفگی"
 
 #. table
 #: src/botl.c:808
 msgid "Stngl"
-msgstr ""
+msgstr "خفگی"
 
 #. table
 #: src/botl.c:809
 msgid "Stun"
-msgstr ""
+msgstr "گیج"
 
 #. table
 #: src/botl.c:810
 msgid "Submrg"
-msgstr ""
+msgstr "زیرآب"
 
 #. table
 #: src/botl.c:810
 msgid "Subm"
-msgstr ""
+msgstr "غوطه‌ور"
 
 #. table
 #: src/botl.c:811
 msgid "TermIll"
-msgstr ""
+msgstr "بیمار"
 
 #. table
 #: src/botl.c:812
 msgid "Teth"
-msgstr ""
+msgstr "بند"
 
 #. table
 #: src/botl.c:813
 msgid "Trap"
-msgstr ""
+msgstr "تله"
 
 #. table
 #: src/botl.c:815
 msgid "WLegs"
-msgstr ""
+msgstr "پای‌زخمی"
 
 #. table
 #: src/botl.c:816
 msgid "UHold"
-msgstr ""
+msgstr "نگهداشته"
 
 #. table
 #: src/botl.c:816
 msgid "UHld"
-msgstr ""
+msgstr "نگهدارنده"
 
 #. table
 #: src/botl.c:824
 msgid "barehanded"
-msgstr ""
+msgstr "دست‌خالی"
 
 #. table
 #: src/botl.c:825
 msgid "blind"
-msgstr ""
+msgstr "کور"
 
 #. table
 #: src/botl.c:826
 msgid "busy"
-msgstr ""
+msgstr "مشغول"
 
 #. table
 #: src/botl.c:827
 msgid "conf"
-msgstr ""
+msgstr "گیج"
 
 #. table
 #: src/botl.c:828
 msgid "deaf"
-msgstr ""
+msgstr "ناشنوا"
 
 #. table
 #: src/botl.c:829
 msgid "iron"
-msgstr ""
+msgstr "آهنی"
 
 #. table
 #: src/botl.c:831
 msgid "foodPois"
-msgstr ""
+msgstr "مسموم"
 
 #. table
 #: src/botl.c:832
 msgid "glowhands"
-msgstr ""
+msgstr "دست‌درخشان"
 
 #. table
 #: src/botl.c:833
 msgid "grab"
-msgstr ""
+msgstr "قاپیده"
 
 #. table
 #: src/botl.c:834
 msgid "hallucinat"
-msgstr ""
+msgstr "توهم"
 
 #. table
 #: src/botl.c:835
 msgid "held"
-msgstr ""
+msgstr "گرفتار"
 
 #. table
 #: src/botl.c:837
 msgid "lava"
-msgstr ""
+msgstr "گدازه"
 
 #. table
 #: src/botl.c:838
 msgid "levitate"
-msgstr ""
+msgstr "شناور"
 
 #. table
 #: src/botl.c:839
 msgid "paralyzed"
-msgstr ""
+msgstr "فلج"
 
 # glossary
 #. table
 #: src/botl.c:840 src/cmd.c:1834
-#, fuzzy
 msgid "ride"
-msgstr "سوار شدن"
+msgstr "سوار"
 
 #. table
 #: src/botl.c:841
 msgid "sleep"
-msgstr ""
+msgstr "خواب"
 
 #. table
 #: src/botl.c:842
 msgid "slime"
-msgstr ""
+msgstr "لجن"
 
 #. table
 #: src/botl.c:843
 msgid "slip"
-msgstr ""
+msgstr "لغزش"
 
 #. table
 #: src/botl.c:844 src/cmd.c:1074
 msgid "stone"
-msgstr ""
+msgstr "سنگ"
 
 #. table
 #: src/botl.c:845
 msgid "strngl"
-msgstr ""
+msgstr "خفگی"
 
 #. table
 #: src/botl.c:846
 msgid "stun"
-msgstr ""
+msgstr "گیجی"
 
 #. table
 #: src/botl.c:847
 msgid "submerged"
-msgstr ""
+msgstr "غوطه‌ور"
 
 #. table
 #: src/botl.c:848
 msgid "termIll"
-msgstr ""
+msgstr "بیمار"
 
 #. table
 #: src/botl.c:849
 msgid "tethered"
-msgstr ""
+msgstr "بسته"
 
 # glossary
 #. table
 #: src/botl.c:850
-#, fuzzy
 msgid "trap"
 msgstr "تله"
 
 #. table
 #: src/botl.c:851
 msgid "unconscious"
-msgstr ""
+msgstr "بیهوش"
 
 #. table
 #: src/botl.c:852
 msgid "woundedlegs"
-msgstr ""
+msgstr "پای‌زخمی"
 
 #. table
 #: src/botl.c:853
 msgid "holding"
-msgstr ""
+msgstr "نگهداشته"
 
 #. table
 #: src/botl.c:858
@@ -634,169 +625,162 @@ msgstr "حالت‌های وضعیت را برای روشن/خاموش کردن 
 #. table
 #: src/botl.c:2215
 msgid "characteristics"
-msgstr ""
+msgstr "ویژگی‌ها"
 
 #. table
 #: src/botl.c:2216
 msgid "encumbrance"
-msgstr ""
+msgstr "بار"
 
 #. table
 #: src/botl.c:2217
 msgid "experience-points"
-msgstr ""
+msgstr "امتیازات تجربه"
 
 #. table
 #: src/botl.c:2221
 msgid "points"
-msgstr ""
+msgstr "امتیازات"
 
 #. table
 #: src/botl.c:2224
 msgid "pw-max"
-msgstr ""
+msgstr "حداکثر قدرت جادویی"
 
 #. table
 #: src/botl.c:2226
 msgid "xplvl"
-msgstr ""
+msgstr "سطح تجربه"
 
 #. table
 #: src/botl.c:2228
 msgid "hit-dice"
-msgstr ""
+msgstr "تاس ضربه"
 
 #. table
 #: src/botl.c:2229
 msgid "turns"
-msgstr ""
+msgstr "نوبت‌ها"
 
 #. table
 #: src/botl.c:2231
 msgid "hp-max"
-msgstr ""
+msgstr "حداکثر سلامتی"
 
 #. table
 #: src/botl.c:2235
 msgid "flags"
-msgstr ""
+msgstr "پرچم‌ها"
 
 #. table
 #: src/botl.c:2240
 msgid "hilite_status threshold "
-msgstr ""
+msgstr "آستانه hilite_status "
 
 #. table
 #: src/botl.c:2241
 msgid " is out of range"
-msgstr ""
+msgstr " خارج از محدوده است"
 
 # glossary
 #. table
 #: src/botl.c:2841 src/botl.c:4171 src/role.c:700
-#, fuzzy
 msgid "chaotic"
 msgstr "آشوب‌گرا"
 
 # glossary
 #. table
 #: src/botl.c:2841 src/botl.c:4171 src/role.c:699
-#, fuzzy
 msgid "neutral"
 msgstr "بی‌طرف"
 
 # glossary
 #. table
 #: src/botl.c:2841 src/botl.c:4171 src/role.c:698
-#, fuzzy
 msgid "lawful"
 msgstr "قانون‌مدار"
 
 # glossary
 #. table
 #: src/botl.c:2845 src/botl.c:4183
-#, fuzzy
 msgid "Satiated"
 msgstr "سیر"
 
 # glossary
 #. table
 #: src/botl.c:2845 src/botl.c:4183
-#, fuzzy
 msgid "Hungry"
 msgstr "گرسنه"
 
 # glossary
 #. table
 #: src/botl.c:2845 src/botl.c:4183
-#, fuzzy
 msgid "Weak"
 msgstr "ضعیف"
 
 # glossary
 #. table
 #: src/botl.c:2845 src/botl.c:4184
-#, fuzzy
 msgid "Fainting"
 msgstr "در حال غش"
 
 #. table
 #: src/botl.c:2845 src/botl.c:4184
 msgid "Fainted"
-msgstr ""
+msgstr "غش کرده"
 
 #. table
 #: src/botl.c:2845 src/botl.c:4184
 msgid "Starved"
-msgstr ""
+msgstr "گرسنگی مفرط"
 
 #. config_error_add() prompt
 #: src/botl.c:2884
 #, c-format
 msgid "Unknown status field '%s'"
-msgstr ""
+msgstr "فیلد وضعیت ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/botl.c:2986
 #, c-format
 msgid "%s'%s%ld'%s"
-msgstr ""
+msgstr "%s'%s%ld'%s"
 
 #. config_error_add() prompt
 #: src/botl.c:2995
 #, c-format
 msgid "Wrong format '%s', expected a threshold number or percent"
-msgstr ""
+msgstr "فرمت اشتباه '%s'، یک عدد آستانه یا درصد انتظار می‌رفت"
 
 #. config_error_add() prompt
 #: src/botl.c:2996
 #, c-format
 msgid "Unknown behavior '%s'"
-msgstr ""
+msgstr "رفتار ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/botl.c:3018
 #, c-format
 msgid "Field '%s' does not support numeric values"
-msgstr ""
+msgstr "فیلد '%s' از مقادیر عددی پشتیبانی نمی‌کند"
 
 #. config_error_add() prompt
 #: src/botl.c:3025
 #, c-format
 msgid "Cannot use percent with '%s'"
-msgstr ""
+msgstr "نمی‌توان از درصد با '%s' استفاده کرد"
 
 #. config_error_add() prompt
 #: src/botl.c:3039
 #, c-format
 msgid "hilite_status: invalid percentage value '%s%d%%'"
-msgstr ""
+msgstr "hilite_status: مقدار درصدی نامعتبر '%s%d%%'"
 
 #. config_error_add() prompt
 #: src/botl.c:3087
 #, c-format
 msgid "bad color '%d %d'"
-msgstr ""
+msgstr "رنگ بد '%d %d'"
 
 #. end_menu() menu
 #: src/botl.c:3153
@@ -807,23 +791,23 @@ msgstr "حالت‌های وضعیت را انتخاب کن"
 #: src/botl.c:3249
 #, c-format
 msgid "Unknown condition '%s'"
-msgstr ""
+msgstr "شرط ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/botl.c:3283
 msgid "Missing condition(s)"
-msgstr ""
+msgstr "شرط(ها) گم شده‌اند"
 
 #. config_error_add() prompt
 #: src/botl.c:3312
 msgid "Missing color+attribute"
-msgstr ""
+msgstr "رنگ+ویژگی گم شده است"
 
 #. config_error_add() prompt
 #: src/botl.c:3359
 #, c-format
 msgid "bad color %d"
-msgstr ""
+msgstr "رنگ بد %d"
 
 #. end_menu() menu
 #: src/botl.c:3720
@@ -858,12 +842,12 @@ msgstr "افزودن برجسته‌سازی تازه"
 #. table
 #: src/botl.c:4491
 msgid "OPTIONS=hilite_status: "
-msgstr ""
+msgstr "OPTIONS=hilite_status: "
 
 #. table
 #: src/botl.c:4514
 msgid "OPTIONS=hilite_status:  "
-msgstr ""
+msgstr "OPTIONS=hilite_status:  "
 
 #. add_menu() menu
 #: src/botl.c:4545
@@ -879,125 +863,126 @@ msgstr "برجسته‌سازی‌های وضعیت:"
 #: src/cfgfiles.c:561
 #, c-format
 msgid "Section \"[%s]\" without CHOOSE"
-msgstr ""
+msgstr "بخش \"[%s]\" بدون CHOOSE"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:937
 msgid "Illegal value in SEDUCE"
-msgstr ""
+msgstr "مقدار غیرمجاز در SEDUCE"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:961
 msgid "Illegal value in MAXPLAYERS (maximum is 25)"
-msgstr ""
+msgstr "مقدار غیرمجاز در MAXPLAYERS (حداکثر ۲۵ است)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:974
 msgid "Illegal value in PERSMAX (minimum is 1)"
-msgstr ""
+msgstr "مقدار غیرمجاز در PERSMAX (حداقل ۱ است)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:987
 msgid "Illegal value in PERS_IS_UID (must be 0 or 1)"
-msgstr ""
+msgstr "مقدار غیرمجاز در PERS_IS_UID (باید ۰ یا ۱ باشد)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1000
 msgid "Illegal value in ENTRYMAX (minimum is 10)"
-msgstr ""
+msgstr "مقدار غیرمجاز در ENTRYMAX (حداقل ۱۰ است)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1013
 msgid "Illegal value in POINTSMIN (minimum is 1)"
-msgstr ""
+msgstr "مقدار غیرمجاز در POINTSMIN (حداقل ۱ است)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1026
 msgid "Illegal value in MAX_STATUENAME_RANK (minimum is 1)"
-msgstr ""
+msgstr "مقدار غیرمجاز در MAX_STATUENAME_RANK (حداقل ۱ است)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1043
 msgid "Illegal value for LIVELOG (must be between 0 and 0xFFFF)."
-msgstr ""
+msgstr "مقدار غیرمجاز برای LIVELOG (باید بین ۰ و ۰xFFFF باشد)."
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1058
 msgid "Illegal value in PANICTRACE_LIBC (not 0,1,2)"
-msgstr ""
+msgstr "مقدار غیرمجاز در PANICTRACE_LIBC (نه ۰، ۱، ۲)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1073
 msgid "Illegal value in PANICTRACE_GDB (not 0,1,2)"
-msgstr ""
+msgstr "مقدار غیرمجاز در PANICTRACE_GDB (نه ۰، ۱، ۲)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1086
 msgid "File specified in GDBPATH does not exist"
-msgstr ""
+msgstr "فایل مشخص‌شده در GDBPATH وجود ندارد"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1101
 msgid "File specified in GREPPATH does not exist"
-msgstr ""
+msgstr "فایل مشخص‌شده در GREPPATH وجود ندارد"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1126
 msgid "Illegal value in ACCESSIBILITY (not 0,1)"
-msgstr ""
+msgstr "مقدار غیرمجاز در ACCESSIBILITY (نه ۰، ۱)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1140
 msgid "Illegal value in PORTABLE_DEVICE_PATHS (not 0 or 1)"
-msgstr ""
+msgstr "مقدار غیرمجاز در PORTABLE_DEVICE_PATHS (نه ۰ یا ۱)"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1147
 msgid "PORTABLE_DEVICE_PATHS is not supported"
-msgstr ""
+msgstr "PORTABLE_DEVICE_PATHS پشتیبانی نمی‌شود"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1197
 #, c-format
 msgid "Error in ROGUESYMBOLS definition '%s'"
-msgstr ""
+msgstr "خطا در تعریف ROGUESYMBOLS '%s'"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1209
 #, c-format
 msgid "Error in SYMBOLS definition '%s'"
-msgstr ""
+msgstr "خطا در تعریف SYMBOLS '%s'"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1414
 msgid "Not a config statement, missing '='"
-msgstr ""
+msgstr "دستور پیکربندی نیست، '=' جا افتاده است"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1437
 msgid "Unknown config statement"
-msgstr ""
+msgstr "دستور پیکربندی ناشناخته"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1708
 msgid "Line too long, skipping"
-msgstr ""
+msgstr "خط خیلی طولانی است، نادیده گرفته می‌شود"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1780
 msgid "Format is CHOOSE=section1,section2,..."
-msgstr ""
+msgstr "فرمت به صورت CHOOSE=section1,section2,... است"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1794
 msgid "No config section to choose"
-msgstr ""
+msgstr "بخش پیکربندی برای انتخاب وجود ندارد"
 
 #. config_error_add() prompt
 #: src/cfgfiles.c:1937
 #, c-format
 msgid "nethackrc file name \"%.40s\"... too long; using default"
 msgstr ""
+"نام فایل nethackrc \"%.40s\"... خیلی طولانی است؛ از پیش‌فرض استفاده می‌شود"
 
 #. table
 #: src/cmd.c:158
@@ -1266,12 +1251,12 @@ msgstr "نقشهٔ کامل بدون هیولاها، اشیا و تله‌ها"
 #. add_menu() menu
 #: src/cmd.c:1145
 msgid "internal levl[][].typ codes in base-36"
-msgstr ""
+msgstr "کدهای داخلی levl[][].typ در مبنای ۳۶"
 
 #. add_menu() menu
 #: src/cmd.c:1149
 msgid "legend of base-36 levl[][].typ codes"
-msgstr ""
+msgstr "راهنمای کدهای مبنای ۳۶ برای levl[][].typ"
 
 #. end_menu() menu
 #: src/cmd.c:1153
@@ -1292,7 +1277,7 @@ msgstr "فهرست همهٔ فرمان‌های گسترده"
 #. getobj() prompt
 #: src/cmd.c:1674 src/invent.c:5001
 msgid "adjust"
-msgstr ""
+msgstr "تنظیم کردن"
 
 #. table
 #: src/cmd.c:1674
@@ -1302,7 +1287,7 @@ msgstr "تنظیم حروف کوله‌بار"
 #. table
 #: src/cmd.c:1676
 msgid "annotate"
-msgstr ""
+msgstr "حاشیه‌نویسی"
 
 #. table
 #: src/cmd.c:1676
@@ -1312,7 +1297,6 @@ msgstr "نام‌گذاری طبقهٔ کنونی"
 # glossary
 #. table
 #: src/cmd.c:1678
-#, fuzzy
 msgid "apply"
 msgstr "به‌کار بردن"
 
@@ -1324,7 +1308,7 @@ msgstr "به‌کار بردن ابزار (کلنگ، کلید، چراغ...)"
 #. table
 #: src/cmd.c:1680
 msgid "attributes"
-msgstr ""
+msgstr "ویژگی‌ها"
 
 #. table
 #: src/cmd.c:1680
@@ -1334,7 +1318,7 @@ msgstr "نمایش ویژگی‌هایت"
 #. table
 #: src/cmd.c:1682
 msgid "autopickup"
-msgstr ""
+msgstr "برداشتن خودکار"
 
 #. table
 #: src/cmd.c:1682
@@ -1344,7 +1328,7 @@ msgstr "روشن/خاموش کردن گزینهٔ 'autopickup'"
 #. table
 #: src/cmd.c:1685
 msgid "bugreport"
-msgstr ""
+msgstr "گزارش باگ"
 
 #. table
 #: src/cmd.c:1685
@@ -1355,7 +1339,7 @@ msgstr "ثبت گزارش اشکال"
 #. getobj() prompt
 #: src/cmd.c:1688 src/do_name.c:574
 msgid "call"
-msgstr ""
+msgstr "نام‌گذاری"
 
 #. table
 #: src/cmd.c:1688
@@ -1365,7 +1349,6 @@ msgstr "نام‌گذاری یک هیولا، یک شیء خاص یا یک نو�
 # glossary
 #. table
 #: src/cmd.c:1690
-#, fuzzy
 msgid "cast"
 msgstr "افسون خواندن"
 
@@ -1377,7 +1360,6 @@ msgstr "خواندن افسون"
 # glossary
 #. table
 #: src/cmd.c:1692
-#, fuzzy
 msgid "chat"
 msgstr "گفت‌وگو"
 
@@ -1389,7 +1371,7 @@ msgstr "گفت‌وگو با کسی"
 #. table
 #: src/cmd.c:1694
 msgid "chronicle"
-msgstr ""
+msgstr "وقایع‌نامه"
 
 #. table
 #: src/cmd.c:1694
@@ -1399,7 +1381,6 @@ msgstr "نمایش گاه‌نامهٔ رویدادهای مهم"
 # glossary
 #. table
 #: src/cmd.c:1696
-#, fuzzy
 msgid "close"
 msgstr "بستن"
 
@@ -1411,7 +1392,7 @@ msgstr "بستن در"
 #. table
 #: src/cmd.c:1698
 msgid "conduct"
-msgstr ""
+msgstr "رفتار"
 
 #. table
 #: src/cmd.c:1698
@@ -1421,7 +1402,7 @@ msgstr "فهرست چالش‌های داوطلبانه‌ای که پایبند
 #. table
 #: src/cmd.c:1700
 msgid "debugfuzzer"
-msgstr ""
+msgstr "اشکال‌زدایی فازر"
 
 #. table
 #: src/cmd.c:1700
@@ -1436,7 +1417,7 @@ msgstr "فروبردن شیء در چیزی"
 #. table
 #: src/cmd.c:1704 src/cmd.c:4318
 msgid "down"
-msgstr ""
+msgstr "پایین"
 
 #. table
 #: src/cmd.c:1704
@@ -1447,7 +1428,6 @@ msgstr "پایین رفتن از پلکان"
 #. table
 #. getobj() prompt
 #: src/cmd.c:1709 src/do.c:35
-#, fuzzy
 msgid "drop"
 msgstr "انداختن"
 
@@ -1459,7 +1439,7 @@ msgstr "انداختن یک شیء"
 #. table
 #: src/cmd.c:1711
 msgid "droptype"
-msgstr ""
+msgstr "نوع انداختن"
 
 #. table
 #: src/cmd.c:1711
@@ -1474,7 +1454,6 @@ msgstr "خوردن چیزی"
 # glossary
 #. table
 #: src/cmd.c:1715
-#, fuzzy
 msgid "engrave"
 msgstr "حک کردن"
 
@@ -1486,7 +1465,7 @@ msgstr "حک کردن نوشته روی زمین"
 #. table
 #: src/cmd.c:1717
 msgid "enhance"
-msgstr ""
+msgstr "ارتقا"
 
 #. table
 #: src/cmd.c:1717
@@ -1496,7 +1475,7 @@ msgstr "ارتقا یا بررسی مهارت‌های سلاح و افسون"
 #. table
 #: src/cmd.c:1721
 msgid "exploremode"
-msgstr ""
+msgstr "حالت کاوش"
 
 #. table
 #: src/cmd.c:1721
@@ -1506,7 +1485,7 @@ msgstr "ورود به حالت کاوش"
 #. table
 #: src/cmd.c:1723
 msgid "fight"
-msgstr ""
+msgstr "جنگیدن"
 
 #. table
 #: src/cmd.c:1723
@@ -1516,7 +1495,6 @@ msgstr "پیشوند: جنگیدن اجباری حتی اگر هیولایی ن�
 # glossary
 #. table
 #: src/cmd.c:1725
-#, fuzzy
 msgid "fire"
 msgstr "شلیک کردن"
 
@@ -1528,7 +1506,7 @@ msgstr "شلیک مهمات از تیردان"
 #. table
 #: src/cmd.c:1727
 msgid "force"
-msgstr ""
+msgstr "زور زدن"
 
 #. table
 #: src/cmd.c:1727
@@ -1538,7 +1516,7 @@ msgstr "شکستن قفل"
 #. table
 #: src/cmd.c:1729
 msgid "genocided"
-msgstr ""
+msgstr "نسل‌کشی شده"
 
 #. table
 #: src/cmd.c:1730
@@ -1548,7 +1526,7 @@ msgstr "فهرست هیولاهایی که نسل‌کشی یا منقرض شد�
 #. table
 #: src/cmd.c:1733
 msgid "glance"
-msgstr ""
+msgstr "نگاه گذرا"
 
 #. table
 #: src/cmd.c:1733
@@ -1558,7 +1536,7 @@ msgstr "نمایش اینکه هر نماد نقشه چه چیزی است"
 #. table
 #: src/cmd.c:1735
 msgid "help"
-msgstr ""
+msgstr "راهنما"
 
 #. table
 #: src/cmd.c:1735
@@ -1568,7 +1546,7 @@ msgstr "نمایش راهنما"
 #. table
 #: src/cmd.c:1737
 msgid "herecmdmenu"
-msgstr ""
+msgstr "فهرست فرمان‌های اینجا"
 
 #. table
 #: src/cmd.c:1737
@@ -1578,7 +1556,7 @@ msgstr "نمایش فهرست کارهایی که اینجا می‌توانی �
 #. table
 #: src/cmd.c:1739
 msgid "history"
-msgstr ""
+msgstr "تاریخچه"
 
 #. table
 #: src/cmd.c:1739
@@ -1588,7 +1566,6 @@ msgstr "نمایش خلاصه‌ای از تاریخچهٔ ساخت بازی"
 # glossary
 #. table
 #: src/cmd.c:1741
-#, fuzzy
 msgid "inventory"
 msgstr "کوله‌بار"
 
@@ -1600,7 +1577,7 @@ msgstr "نمایش کوله‌بارت"
 #. table
 #: src/cmd.c:1743
 msgid "inventtype"
-msgstr ""
+msgstr "نوع کوله‌بار"
 
 #. table
 #: src/cmd.c:1743
@@ -1615,7 +1592,6 @@ msgstr "فراخواندن نیروی ویژهٔ یک شیء"
 # glossary
 #. table
 #: src/cmd.c:1747
-#, fuzzy
 msgid "jump"
 msgstr "پریدن"
 
@@ -1627,7 +1603,6 @@ msgstr "پریدن به جایی دیگر"
 # glossary
 #. table
 #: src/cmd.c:1749
-#, fuzzy
 msgid "kick"
 msgstr "لگد زدن"
 
@@ -1639,7 +1614,7 @@ msgstr "لگد زدن به چیزی"
 #. table
 #: src/cmd.c:1751
 msgid "known"
-msgstr ""
+msgstr "شناخته شده"
 
 #. table
 #: src/cmd.c:1751
@@ -1649,7 +1624,7 @@ msgstr "نمایش انواع اشیای کشف‌شده"
 #. table
 #: src/cmd.c:1753
 msgid "knownclass"
-msgstr ""
+msgstr "رده شناخته شده"
 
 #. table
 #: src/cmd.c:1753
@@ -1659,7 +1634,7 @@ msgstr "نمایش انواع کشف‌شدهٔ یک دسته از اشیا"
 #. table
 #: src/cmd.c:1755
 msgid "levelchange"
-msgstr ""
+msgstr "تغییر طبقه"
 
 #. table
 #: src/cmd.c:1755
@@ -1669,7 +1644,7 @@ msgstr "تغییر سطح تجربه"
 #. table
 #: src/cmd.c:1757
 msgid "lightsources"
-msgstr ""
+msgstr "منابع نور"
 
 #. table
 #: src/cmd.c:1757
@@ -1679,7 +1654,7 @@ msgstr "نمایش منابع نور متحرک"
 #. table
 #: src/cmd.c:1759
 msgid "look"
-msgstr ""
+msgstr "نگاه کردن"
 
 #. table
 #: src/cmd.c:1759
@@ -1689,7 +1664,7 @@ msgstr "نگاه به آنچه اینجاست"
 #. table
 #: src/cmd.c:1761
 msgid "lookaround"
-msgstr ""
+msgstr "نگاه به اطراف"
 
 #. table
 #: src/cmd.c:1761
@@ -1699,7 +1674,6 @@ msgstr "توصیف آنچه می‌بینی"
 # glossary
 #. table
 #: src/cmd.c:1763
-#, fuzzy
 msgid "loot"
 msgstr "غارت کردن"
 
@@ -1711,7 +1685,7 @@ msgstr "غارت جعبه‌ای روی زمین"
 #. table
 #: src/cmd.c:1765
 msgid "migratemons"
-msgstr ""
+msgstr "هیولاهای مهاجر"
 
 #. table
 #: src/cmd.c:1767
@@ -1726,7 +1700,7 @@ msgstr "نمایش هیولاهای در حال کوچ"
 #. table
 #: src/cmd.c:1772
 msgid "monster"
-msgstr ""
+msgstr "هیولا"
 
 #. table
 #: src/cmd.c:1772
@@ -1737,7 +1711,7 @@ msgstr "استفاده از توانایی ویژهٔ هیولا"
 #. getobj() prompt
 #: src/cmd.c:1774 src/do_name.c:569
 msgid "name"
-msgstr ""
+msgstr "نام‌گذاری چه چیزی؟"
 
 #. table
 #: src/cmd.c:1774
@@ -1747,7 +1721,6 @@ msgstr "همانند call؛ نام‌گذاری هیولا یا شیء یا نو
 # glossary
 #. table
 #: src/cmd.c:1776
-#, fuzzy
 msgid "offer"
 msgstr "قربانی کردن"
 
@@ -1760,9 +1733,8 @@ msgstr "قربانی کردن برای خدایان"
 #. table
 #. getobj() prompt
 #: src/cmd.c:1778 src/eat.c:3132
-#, fuzzy
 msgid "open"
-msgstr "باز کردن"
+msgstr "باز کردن چه چیزی؟"
 
 #. table
 #: src/cmd.c:1778
@@ -1772,7 +1744,7 @@ msgstr "باز کردن در"
 #. table
 #: src/cmd.c:1781
 msgid "options"
-msgstr ""
+msgstr "گزینه‌ها"
 
 #. table
 #: src/cmd.c:1781
@@ -1782,7 +1754,7 @@ msgstr "نمایش تنظیمات گزینه‌ها"
 #. table
 #: src/cmd.c:1784
 msgid "optionsfull"
-msgstr ""
+msgstr "همه گزینه‌ها"
 
 #. table
 #: src/cmd.c:1784
@@ -1792,7 +1764,7 @@ msgstr "نمایش همهٔ تنظیمات گزینه‌ها و امکان تغ�
 #. table
 #: src/cmd.c:1790
 msgid "overview"
-msgstr ""
+msgstr "نمای کلی"
 
 #. table
 #: src/cmd.c:1790
@@ -1802,7 +1774,7 @@ msgstr "نمایش خلاصهٔ سیاه‌چال کاوش‌شده"
 #. table
 #: src/cmd.c:1794
 msgid "panic"
-msgstr ""
+msgstr "وحشت"
 
 #. table
 #: src/cmd.c:1794
@@ -1817,7 +1789,7 @@ msgstr "پرداخت صورت‌حساب خرید"
 #. table
 #: src/cmd.c:1798
 msgid "perminv"
-msgstr ""
+msgstr "کوله‌بار دائمی"
 
 #. table
 #: src/cmd.c:1798
@@ -1827,7 +1799,7 @@ msgstr "پیمایش نمایش دائمی کوله‌بار"
 #. table
 #: src/cmd.c:1800
 msgid "pickup"
-msgstr ""
+msgstr "برداشتن"
 
 #. table
 #: src/cmd.c:1800
@@ -1837,7 +1809,7 @@ msgstr "برداشتن چیزهای همین مکان"
 #. table
 #: src/cmd.c:1802
 msgid "polyself"
-msgstr ""
+msgstr "تغییر شکل خود"
 
 #. table
 #: src/cmd.c:1802
@@ -1847,7 +1819,6 @@ msgstr "دگرگون کردن خود"
 # glossary
 #. table
 #: src/cmd.c:1804
-#, fuzzy
 msgid "pray"
 msgstr "دعا کردن"
 
@@ -1859,7 +1830,7 @@ msgstr "دعا به درگاه خدایان برای کمک"
 #. table
 #: src/cmd.c:1806
 msgid "prevmsg"
-msgstr ""
+msgstr "پیام قبلی"
 
 #. table
 #: src/cmd.c:1806
@@ -1869,7 +1840,7 @@ msgstr "دیدن پیام‌های اخیر بازی"
 #. table
 #: src/cmd.c:1808
 msgid "puton"
-msgstr ""
+msgstr "پوشیدن"
 
 #. table
 #: src/cmd.c:1808
@@ -1879,7 +1850,7 @@ msgstr "به تن کردن زیورآلات (انگشتر، گردن‌آویز 
 #. table
 #: src/cmd.c:1810
 msgid "quaff"
-msgstr ""
+msgstr "نوشیدن"
 
 #. table
 #: src/cmd.c:1810
@@ -1889,7 +1860,7 @@ msgstr "نوشیدن چیزی"
 #. table
 #: src/cmd.c:1812
 msgid "quit"
-msgstr ""
+msgstr "خروج"
 
 #. table
 #: src/cmd.c:1812
@@ -1899,7 +1870,7 @@ msgstr "خروج بدون ذخیرهٔ بازی کنونی"
 #. table
 #: src/cmd.c:1815
 msgid "quiver"
-msgstr ""
+msgstr "تیردان"
 
 #. table
 #: src/cmd.c:1815
@@ -1910,9 +1881,8 @@ msgstr "انتخاب مهمات برای تیردان"
 #. table
 #. getobj() prompt
 #: src/cmd.c:1817 src/read.c:358
-#, fuzzy
 msgid "read"
-msgstr "خواندن"
+msgstr "خواندن چه چیزی؟"
 
 #. table
 #: src/cmd.c:1817
@@ -1922,7 +1892,7 @@ msgstr "خواندن طومار یا کتاب افسون"
 #. table
 #: src/cmd.c:1819
 msgid "redraw"
-msgstr ""
+msgstr "بازترسیم"
 
 #. table
 #: src/cmd.c:1819
@@ -1933,9 +1903,8 @@ msgstr "بازترسیم صفحه"
 #. table
 #. getobj() prompt
 #: src/cmd.c:1821 src/do_wear.c:1884
-#, fuzzy
 msgid "remove"
-msgstr "برداشتن"
+msgstr "برداشتن چه چیزی؟"
 
 #. table
 #: src/cmd.c:1821
@@ -1945,7 +1914,7 @@ msgstr "برداشتن زیورآلات (انگشتر، گردن‌آویز و �
 #. table
 #: src/cmd.c:1823
 msgid "repeat"
-msgstr ""
+msgstr "تکرار"
 
 #. table
 #: src/cmd.c:1823
@@ -1955,7 +1924,7 @@ msgstr "تکرار فرمان قبلی"
 #. table
 #: src/cmd.c:1830
 msgid "reqmenu"
-msgstr ""
+msgstr "فهرست مورد نیاز"
 
 #. table
 #: src/cmd.c:1830
@@ -1965,7 +1934,7 @@ msgstr "پیشوند: درخواست فهرست یا تغییر فرمان"
 #. table
 #: src/cmd.c:1832
 msgid "retravel"
-msgstr ""
+msgstr "بازگشت به مسیر"
 
 #. table
 #: src/cmd.c:1832
@@ -1990,7 +1959,7 @@ msgstr "پیشوند: دویدن تا دیدن چیزی جالب"
 #. table
 #: src/cmd.c:1840
 msgid "rush"
-msgstr ""
+msgstr "حرکت سریع"
 
 #. table
 #: src/cmd.c:1840
@@ -2000,7 +1969,7 @@ msgstr "پیشوند: شتافتن تا دیدن چیزی جالب"
 #. table
 #: src/cmd.c:1842
 msgid "save"
-msgstr ""
+msgstr "ذخیره"
 
 #. table
 #: src/cmd.c:1842
@@ -2010,7 +1979,7 @@ msgstr "ذخیرهٔ بازی و خروج"
 #. table
 #: src/cmd.c:1844
 msgid "saveoptions"
-msgstr ""
+msgstr "ذخیره گزینه‌ها"
 
 #. table
 #: src/cmd.c:1844
@@ -2020,7 +1989,6 @@ msgstr "ذخیرهٔ پیکربندی بازی"
 # glossary
 #. table
 #: src/cmd.c:1847
-#, fuzzy
 msgid "search"
 msgstr "جست‌وجو"
 
@@ -2032,12 +2000,12 @@ msgstr "جست‌وجوی تله‌ها و درهای مخفی"
 #. table
 #: src/cmd.c:1848
 msgid "searching"
-msgstr ""
+msgstr "در حال جست‌وجو"
 
 #. table
 #: src/cmd.c:1849
 msgid "seeall"
-msgstr ""
+msgstr "مشاهده همه"
 
 #. table
 #: src/cmd.c:1849
@@ -2047,7 +2015,7 @@ msgstr "نمایش همهٔ تجهیزات در حال استفاده"
 #. table
 #: src/cmd.c:1851
 msgid "seeamulet"
-msgstr ""
+msgstr "مشاهده گردنبند"
 
 #. table
 #: src/cmd.c:1851
@@ -2057,7 +2025,7 @@ msgstr "نمایش گردن‌آویزی که اکنون به گردن داری"
 #. table
 #: src/cmd.c:1853
 msgid "seearmor"
-msgstr ""
+msgstr "مشاهده زره‌ها"
 
 #. table
 #: src/cmd.c:1853
@@ -2067,7 +2035,7 @@ msgstr "نمایش زرهی که اکنون پوشیده‌ای"
 #. table
 #: src/cmd.c:1855
 msgid "seerings"
-msgstr ""
+msgstr "مشاهده انگشترها"
 
 #. table
 #: src/cmd.c:1855
@@ -2077,7 +2045,7 @@ msgstr "نمایش انگشتر(هایی) که اکنون به دست داری"
 #. table
 #: src/cmd.c:1857
 msgid "seetools"
-msgstr ""
+msgstr "مشاهده ابزارها"
 
 #. table
 #: src/cmd.c:1857
@@ -2087,7 +2055,7 @@ msgstr "نمایش ابزارهای در حال استفاده"
 #. table
 #: src/cmd.c:1859
 msgid "seeweapon"
-msgstr ""
+msgstr "مشاهده سلاح"
 
 #. table
 #: src/cmd.c:1859
@@ -2097,7 +2065,7 @@ msgstr "نمایش سلاحی که اکنون در دست داری"
 #. table
 #: src/cmd.c:1861
 msgid "shell"
-msgstr ""
+msgstr "اجرای دستور سیستم"
 
 #. table
 #: src/cmd.c:1862
@@ -2107,7 +2075,7 @@ msgstr "ترک موقت بازی و رفتن به پوسته ('exit' برای ب
 #. table
 #: src/cmd.c:1869
 msgid "showgold"
-msgstr ""
+msgstr "نمایش طلا"
 
 #. table
 #: src/cmd.c:1869
@@ -2117,7 +2085,7 @@ msgstr "نمایش طلا و اعتبار یا بدهی مغازه"
 #. table
 #: src/cmd.c:1871
 msgid "showspells"
-msgstr ""
+msgstr "نمایش افسون‌ها"
 
 #. table
 #: src/cmd.c:1871
@@ -2127,7 +2095,7 @@ msgstr "فهرست و مرتب‌سازی افسون‌های شناخته‌ش�
 #. table
 #: src/cmd.c:1873
 msgid "showtrap"
-msgstr ""
+msgstr "نمایش تله"
 
 #. table
 #: src/cmd.c:1873
@@ -2142,7 +2110,7 @@ msgstr "نشستن"
 #. table
 #: src/cmd.c:1877
 msgid "stats"
-msgstr ""
+msgstr "آمار"
 
 #. table
 #: src/cmd.c:1877
@@ -2152,7 +2120,7 @@ msgstr "نمایش آمار حافظه"
 #. table
 #: src/cmd.c:1879
 msgid "suspend"
-msgstr ""
+msgstr "تعلیق"
 
 #. table
 #: src/cmd.c:1879
@@ -2162,7 +2130,7 @@ msgstr "فرستادن بازی به پس‌زمینه ('fg' برای بازگش
 #. table
 #: src/cmd.c:1885
 msgid "swap"
-msgstr ""
+msgstr "تعویض"
 
 #. table
 #: src/cmd.c:1885
@@ -2172,7 +2140,7 @@ msgstr "جابه‌جایی سلاح در دست و سلاح دوم"
 #. table
 #: src/cmd.c:1887
 msgid "takeoff"
-msgstr ""
+msgstr "درآوردن"
 
 #. table
 #: src/cmd.c:1887
@@ -2182,7 +2150,7 @@ msgstr "درآوردن یک تکه زره"
 #. table
 #: src/cmd.c:1889
 msgid "takeoffall"
-msgstr ""
+msgstr "درآوردن همه"
 
 #. table
 #: src/cmd.c:1889
@@ -2192,7 +2160,7 @@ msgstr "درآوردن همهٔ زره‌ها"
 #. table
 #: src/cmd.c:1891
 msgid "teleport"
-msgstr ""
+msgstr "تله‌پورت"
 
 #. table
 #: src/cmd.c:1891
@@ -2202,7 +2170,7 @@ msgstr "انتقال آنی در همین طبقه"
 #. table
 #: src/cmd.c:1896
 msgid "terrain"
-msgstr ""
+msgstr "ناهمواری"
 
 #. table
 #: src/cmd.c:1897
@@ -2212,7 +2180,7 @@ msgstr "دیدن نقشه بی‌آنکه هیولاها یا اشیا جلوی 
 #. table
 #: src/cmd.c:1899
 msgid "therecmdmenu"
-msgstr ""
+msgstr "فهرست دستورات در آنجا"
 
 #. table
 #: src/cmd.c:1900
@@ -2223,9 +2191,8 @@ msgstr "فهرست کارهایی که از اینجا روی خانهٔ کنا�
 #. table
 #. getobj() prompt
 #: src/cmd.c:1902 src/dothrow.c:371
-#, fuzzy
 msgid "throw"
-msgstr "پرتاب کردن"
+msgstr "چه چیزی را می‌خواهی پرتاب کنی؟"
 
 #. table
 #: src/cmd.c:1902
@@ -2235,7 +2202,7 @@ msgstr "پرتاب کردن چیزی"
 #. table
 #: src/cmd.c:1904
 msgid "timeout"
-msgstr ""
+msgstr "پایان زمان"
 
 #. table
 #: src/cmd.c:1904
@@ -2250,7 +2217,7 @@ msgstr "خالی کردن ظرف"
 #. table
 #: src/cmd.c:1908
 msgid "toggle"
-msgstr ""
+msgstr "تغییر وضعیت"
 
 #. table
 #: src/cmd.c:1908
@@ -2260,7 +2227,7 @@ msgstr "تغییر گزینهٔ روشن/خاموش"
 #. table
 #: src/cmd.c:1910
 msgid "travel"
-msgstr ""
+msgstr "سفر"
 
 #. table
 #: src/cmd.c:1910
@@ -2270,7 +2237,6 @@ msgstr "سفر به جایی مشخص روی نقشه"
 # glossary
 #. table
 #: src/cmd.c:1912
-#, fuzzy
 msgid "turn"
 msgstr "نوبت"
 
@@ -2282,7 +2248,7 @@ msgstr "راندن نامردگان"
 #. table
 #: src/cmd.c:1914
 msgid "twoweapon"
-msgstr ""
+msgstr "دو سلاحه"
 
 #. table
 #: src/cmd.c:1914
@@ -2292,7 +2258,7 @@ msgstr "روشن/خاموش کردن نبرد با دو سلاح"
 #. table
 #: src/cmd.c:1916
 msgid "untrap"
-msgstr ""
+msgstr "خنثی‌سازی تله"
 
 #. table
 #: src/cmd.c:1916
@@ -2307,7 +2273,7 @@ msgstr "بالا رفتن از پلکان"
 #. table
 #: src/cmd.c:1921
 msgid "vanquished"
-msgstr ""
+msgstr "شکست‌خوردگان"
 
 #. table
 #: src/cmd.c:1921
@@ -2317,7 +2283,7 @@ msgstr "فهرست هیولاهای شکست‌خورده"
 #. table
 #: src/cmd.c:1924
 msgid "version"
-msgstr ""
+msgstr "نسخه"
 
 #. table
 #: src/cmd.c:1925
@@ -2327,7 +2293,7 @@ msgstr "فهرست گزینه‌های زمان ساخت این نسخهٔ نت�
 #. table
 #: src/cmd.c:1927
 msgid "versionshort"
-msgstr ""
+msgstr "نسخه کوتاه"
 
 #. table
 #: src/cmd.c:1927
@@ -2337,7 +2303,7 @@ msgstr "نمایش نسخه و تاریخ و زمان ساخت برنامه"
 #. table
 #: src/cmd.c:1929
 msgid "vision"
-msgstr ""
+msgstr "دید"
 
 #. table
 #: src/cmd.c:1929
@@ -2347,7 +2313,7 @@ msgstr "نمایش آرایهٔ دید"
 #. table
 #: src/cmd.c:1931 src/cmd.c:3491
 msgid "wait"
-msgstr ""
+msgstr "صبر کردن"
 
 #. table
 #: src/cmd.c:1931
@@ -2357,15 +2323,14 @@ msgstr "یک نوبت استراحت بی‌آنکه کاری کنی"
 #. table
 #: src/cmd.c:1932 src/cmd.c:3492
 msgid "waiting"
-msgstr ""
+msgstr "در حال صبر کردن"
 
 # glossary
 #. table
 #. getobj() prompt
 #: src/cmd.c:1933 src/do_wear.c:2448
-#, fuzzy
 msgid "wear"
-msgstr "پوشیدن"
+msgstr "چه چیزی را می‌خواهی بپوشی؟"
 
 #. table
 #: src/cmd.c:1933
@@ -2375,7 +2340,7 @@ msgstr "پوشیدن یک تکه زره"
 #. table
 #: src/cmd.c:1935
 msgid "whatdoes"
-msgstr ""
+msgstr "چه کاری انجام می‌دهد"
 
 #. table
 #: src/cmd.c:1935
@@ -2385,7 +2350,7 @@ msgstr "توضیح اینکه یک فرمان چه می‌کند"
 #. table
 #: src/cmd.c:1937
 msgid "whatis"
-msgstr ""
+msgstr "آن چیست"
 
 #. table
 #: src/cmd.c:1937
@@ -2396,7 +2361,6 @@ msgstr "نمایش اینکه هر نماد چه چیزی است"
 #. table
 #. getobj() prompt
 #: src/cmd.c:1939 src/wield.c:373
-#, fuzzy
 msgid "wield"
 msgstr "به دست گرفتن"
 
@@ -2408,7 +2372,7 @@ msgstr "به دست گرفتن سلاح"
 #. table
 #: src/cmd.c:1941
 msgid "wipe"
-msgstr ""
+msgstr "پاک کردن"
 
 #. table
 #: src/cmd.c:1941
@@ -2418,7 +2382,7 @@ msgstr "پاک کردن صورتت"
 #. table
 #: src/cmd.c:1943
 msgid "wizborn"
-msgstr ""
+msgstr "احضار موجود"
 
 #. table
 #: src/cmd.c:1943
@@ -2428,7 +2392,7 @@ msgstr "نمایش آمار هیولاهای ساخته‌شده"
 #. table
 #: src/cmd.c:1946
 msgid "wizbury"
-msgstr ""
+msgstr "دفن کردن جادویی"
 
 #. table
 #: src/cmd.c:1946
@@ -2438,7 +2402,7 @@ msgstr "دفن اشیای زیر و پیرامونت"
 #. table
 #: src/cmd.c:1950
 msgid "wizcast"
-msgstr ""
+msgstr "افسون خواندن جادویی"
 
 #. table
 #: src/cmd.c:1950
@@ -2448,7 +2412,7 @@ msgstr "خواندن هر افسونی"
 #. table
 #: src/cmd.c:1952
 msgid "wizcustom"
-msgstr ""
+msgstr "سفارشی‌سازی جادویی"
 
 #. table
 #: src/cmd.c:1952
@@ -2458,7 +2422,7 @@ msgstr "نمایش نمادهای سفارشی"
 #. table
 #: src/cmd.c:1954
 msgid "wizdetect"
-msgstr ""
+msgstr "تشخیص جادویی"
 
 #. table
 #: src/cmd.c:1954
@@ -2468,7 +2432,7 @@ msgstr "آشکار کردن چیزهای پنهان در شعاعی کوچک"
 #. table
 #: src/cmd.c:1957
 msgid "wizdispmacros"
-msgstr ""
+msgstr "نمایش ماکروها"
 
 #. table
 #: src/cmd.c:1957
@@ -2478,7 +2442,7 @@ msgstr "اعتبارسنجی بازه‌های ماکروهای نمایش"
 #. table
 #: src/cmd.c:1960
 msgid "wizfliplevel"
-msgstr ""
+msgstr "تغییر وضعیت طبقه"
 
 #. table
 #: src/cmd.c:1960
@@ -2488,7 +2452,7 @@ msgstr "وارونه کردن طبقه"
 #. table
 #: src/cmd.c:1962
 msgid "wizgenesis"
-msgstr ""
+msgstr "آفرینش جادویی"
 
 #. table
 #: src/cmd.c:1962
@@ -2498,7 +2462,7 @@ msgstr "ساختن یک هیولا"
 #. table
 #: src/cmd.c:1964
 msgid "wizidentify"
-msgstr ""
+msgstr "شناسایی جادویی"
 
 #. table
 #: src/cmd.c:1964
@@ -2508,7 +2472,7 @@ msgstr "شناسایی همهٔ اشیای کوله‌بار"
 #. table
 #: src/cmd.c:1966
 msgid "wizintrinsic"
-msgstr ""
+msgstr "ویژگی‌های ذاتی"
 
 #. table
 #: src/cmd.c:1966
@@ -2518,7 +2482,7 @@ msgstr "تنظیم یک ویژگی ذاتی"
 #. table
 #: src/cmd.c:1968
 msgid "wizkill"
-msgstr ""
+msgstr "کشتن جادویی"
 
 #. table
 #: src/cmd.c:1968
@@ -2528,7 +2492,7 @@ msgstr "کشتن یک هیولا"
 #. table
 #: src/cmd.c:1971
 msgid "wizlevelport"
-msgstr ""
+msgstr "تله‌پورت به طبقه"
 
 #. table
 #: src/cmd.c:1971
@@ -2538,7 +2502,7 @@ msgstr "انتقال آنی به طبقه‌ای دیگر"
 #. table
 #: src/cmd.c:1973
 msgid "wizloaddes"
-msgstr ""
+msgstr "بارگذاری توصیف"
 
 #. table
 #: src/cmd.c:1973
@@ -2548,7 +2512,7 @@ msgstr "بارگذاری و اجرای اسکریپت lua از نوع des"
 #. table
 #: src/cmd.c:1975
 msgid "wizloadlua"
-msgstr ""
+msgstr "بارگذاری Lua"
 
 #. table
 #: src/cmd.c:1975
@@ -2558,7 +2522,7 @@ msgstr "بارگذاری و اجرای اسکریپت lua"
 #. table
 #: src/cmd.c:1978
 msgid "wizobjprobs"
-msgstr ""
+msgstr "احتمالات اشیاء"
 
 #. table
 #: src/cmd.c:1978
@@ -2568,7 +2532,7 @@ msgstr "فهرست احتمال‌های پیدایش اشیا"
 #. table
 #: src/cmd.c:1981
 msgid "wizmakemap"
-msgstr ""
+msgstr "ساخت نقشه"
 
 #. table
 #: src/cmd.c:1981
@@ -2578,7 +2542,7 @@ msgstr "ساختن دوبارهٔ طبقهٔ کنونی"
 #. table
 #: src/cmd.c:1983
 msgid "wizmap"
-msgstr ""
+msgstr "نمایش نقشه"
 
 #. table
 #: src/cmd.c:1983
@@ -2588,7 +2552,7 @@ msgstr "نقشه‌برداری طبقه"
 #. table
 #: src/cmd.c:1986
 msgid "wizmondiff"
-msgstr ""
+msgstr "تفاوت هیولاها"
 
 #. table
 #: src/cmd.c:1986
@@ -2598,7 +2562,7 @@ msgstr "اعتبارسنجی درجهٔ دشواری هیولاها"
 #. table
 #: src/cmd.c:1989
 msgid "wizrumorcheck"
-msgstr ""
+msgstr "بررسی شایعات"
 
 #. table
 #: src/cmd.c:1989
@@ -2608,7 +2572,7 @@ msgstr "بررسی مرزهای شایعه‌ها"
 #. table
 #: src/cmd.c:1991
 msgid "wizseenv"
-msgstr ""
+msgstr "مشاهده دید"
 
 #. table
 #: src/cmd.c:1991
@@ -2618,7 +2582,7 @@ msgstr "نمایش بردارهای دیده‌شدن خانه‌های نقشه
 #. table
 #: src/cmd.c:1993
 msgid "wizshownhuuid"
-msgstr ""
+msgstr "نمایش NHUUID"
 
 #. table
 #: src/cmd.c:1993
@@ -2628,7 +2592,7 @@ msgstr "نمایش NHUUID این بازی"
 #. table
 #: src/cmd.c:1995
 msgid "wizsmell"
-msgstr ""
+msgstr "بوییدن جادویی"
 
 #. table
 #: src/cmd.c:1995
@@ -2638,7 +2602,7 @@ msgstr "بوییدن هیولا"
 #. table
 #: src/cmd.c:1997
 msgid "wiztelekinesis"
-msgstr ""
+msgstr "تله‌کینزی"
 
 #. table
 #: src/cmd.c:1997
@@ -2648,7 +2612,7 @@ msgstr "جابه‌جایی با ذهن"
 #. table
 #: src/cmd.c:1999
 msgid "wizwhere"
-msgstr ""
+msgstr "مکان‌یابی جادویی"
 
 #. table
 #: src/cmd.c:1999
@@ -2658,7 +2622,7 @@ msgstr "نمایش مکان طبقه‌های ویژه"
 #. table
 #: src/cmd.c:2001
 msgid "wizwish"
-msgstr ""
+msgstr "آرزو کردن"
 
 #. table
 #: src/cmd.c:2001
@@ -2668,7 +2632,7 @@ msgstr "آرزو کردن چیزی"
 #. table
 #: src/cmd.c:2003
 msgid "wmode"
-msgstr ""
+msgstr "حالت دیوار"
 
 #. table
 #: src/cmd.c:2003
@@ -2683,7 +2647,7 @@ msgstr "به‌کار انداختن چوبدستی"
 #. table
 #: src/cmd.c:2009
 msgid "movewest"
-msgstr ""
+msgstr "حرکت به غرب"
 
 #. table
 #: src/cmd.c:2009
@@ -2693,7 +2657,7 @@ msgstr "حرکت به غرب (چپ صفحه)"
 #. table
 #: src/cmd.c:2011
 msgid "movenorthwest"
-msgstr ""
+msgstr "حرکت به شمال‌غربی"
 
 #. table
 #: src/cmd.c:2011
@@ -2703,7 +2667,7 @@ msgstr "حرکت به شمال‌غرب (بالا-چپ صفحه)"
 #. table
 #: src/cmd.c:2013
 msgid "movenorth"
-msgstr ""
+msgstr "حرکت به شمال"
 
 #. table
 #: src/cmd.c:2013
@@ -2713,7 +2677,7 @@ msgstr "حرکت به شمال (بالای صفحه)"
 #. table
 #: src/cmd.c:2015
 msgid "movenortheast"
-msgstr ""
+msgstr "حرکت به شمال‌شرقی"
 
 #. table
 #: src/cmd.c:2015
@@ -2723,7 +2687,7 @@ msgstr "حرکت به شمال‌شرق (بالا-راست صفحه)"
 #. table
 #: src/cmd.c:2017
 msgid "moveeast"
-msgstr ""
+msgstr "حرکت به شرق"
 
 #. table
 #: src/cmd.c:2017
@@ -2733,7 +2697,7 @@ msgstr "حرکت به شرق (راست صفحه)"
 #. table
 #: src/cmd.c:2019
 msgid "movesoutheast"
-msgstr ""
+msgstr "حرکت به جنوب‌شرقی"
 
 #. table
 #: src/cmd.c:2019
@@ -2743,7 +2707,7 @@ msgstr "حرکت به جنوب‌شرق (پایین-راست صفحه)"
 #. table
 #: src/cmd.c:2021
 msgid "movesouth"
-msgstr ""
+msgstr "حرکت به جنوب"
 
 #. table
 #: src/cmd.c:2021
@@ -2753,7 +2717,7 @@ msgstr "حرکت به جنوب (پایین صفحه)"
 #. table
 #: src/cmd.c:2023
 msgid "movesouthwest"
-msgstr ""
+msgstr "حرکت به جنوب‌غربی"
 
 #. table
 #: src/cmd.c:2023
@@ -2763,7 +2727,7 @@ msgstr "حرکت به جنوب‌غرب (پایین-چپ صفحه)"
 #. table
 #: src/cmd.c:2026
 msgid "rushwest"
-msgstr ""
+msgstr "شتاب به غرب"
 
 #. table
 #: src/cmd.c:2026
@@ -2773,7 +2737,7 @@ msgstr "شتافتن به غرب (چپ صفحه)"
 #. table
 #: src/cmd.c:2028
 msgid "rushnorthwest"
-msgstr ""
+msgstr "شتاب به شمال‌غربی"
 
 #. table
 #: src/cmd.c:2028
@@ -2783,7 +2747,7 @@ msgstr "شتافتن به شمال‌غرب (بالا-چپ صفحه)"
 #. table
 #: src/cmd.c:2030
 msgid "rushnorth"
-msgstr ""
+msgstr "شتاب به شمال"
 
 #. table
 #: src/cmd.c:2030
@@ -2793,7 +2757,7 @@ msgstr "شتافتن به شمال (بالای صفحه)"
 #. table
 #: src/cmd.c:2032
 msgid "rushnortheast"
-msgstr ""
+msgstr "شتاب به شمال‌شرقی"
 
 #. table
 #: src/cmd.c:2032
@@ -2803,7 +2767,7 @@ msgstr "شتافتن به شمال‌شرق (بالا-راست صفحه)"
 #. table
 #: src/cmd.c:2034
 msgid "rusheast"
-msgstr ""
+msgstr "حرکت سریع به شرق"
 
 #. table
 #: src/cmd.c:2034
@@ -2813,7 +2777,7 @@ msgstr "شتافتن به شرق (راست صفحه)"
 #. table
 #: src/cmd.c:2036
 msgid "rushsoutheast"
-msgstr ""
+msgstr "حرکت سریع به جنوب‌شرق"
 
 #. table
 #: src/cmd.c:2036
@@ -2823,7 +2787,7 @@ msgstr "شتافتن به جنوب‌شرق (پایین-راست صفحه)"
 #. table
 #: src/cmd.c:2038
 msgid "rushsouth"
-msgstr ""
+msgstr "حرکت سریع به جنوب"
 
 #. table
 #: src/cmd.c:2038
@@ -2833,7 +2797,7 @@ msgstr "شتافتن به جنوب (پایین صفحه)"
 #. table
 #: src/cmd.c:2040
 msgid "rushsouthwest"
-msgstr ""
+msgstr "حرکت سریع به جنوب‌غرب"
 
 #. table
 #: src/cmd.c:2040
@@ -2843,7 +2807,7 @@ msgstr "شتافتن به جنوب‌غرب (پایین-چپ صفحه)"
 #. table
 #: src/cmd.c:2043
 msgid "runwest"
-msgstr ""
+msgstr "دویدن به غرب"
 
 #. table
 #: src/cmd.c:2043
@@ -2853,7 +2817,7 @@ msgstr "دویدن به غرب (چپ صفحه)"
 #. table
 #: src/cmd.c:2045
 msgid "runnorthwest"
-msgstr ""
+msgstr "دویدن به شمال‌غرب"
 
 #. table
 #: src/cmd.c:2045
@@ -2863,7 +2827,7 @@ msgstr "دویدن به شمال‌غرب (بالا-چپ صفحه)"
 #. table
 #: src/cmd.c:2047
 msgid "runnorth"
-msgstr ""
+msgstr "دویدن به شمال"
 
 #. table
 #: src/cmd.c:2047
@@ -2873,7 +2837,7 @@ msgstr "دویدن به شمال (بالای صفحه)"
 #. table
 #: src/cmd.c:2049
 msgid "runnortheast"
-msgstr ""
+msgstr "دویدن به شمال‌شرق"
 
 #. table
 #: src/cmd.c:2049
@@ -2883,7 +2847,7 @@ msgstr "دویدن به شمال‌شرق (بالا-راست صفحه)"
 #. table
 #: src/cmd.c:2051
 msgid "runeast"
-msgstr ""
+msgstr "دویدن به شرق"
 
 #. table
 #: src/cmd.c:2051
@@ -2893,7 +2857,7 @@ msgstr "دویدن به شرق (راست صفحه)"
 #. table
 #: src/cmd.c:2053
 msgid "runsoutheast"
-msgstr ""
+msgstr "دویدن به جنوب‌شرق"
 
 #. table
 #: src/cmd.c:2053
@@ -2903,7 +2867,7 @@ msgstr "دویدن به جنوب‌شرق (پایین-راست صفحه)"
 #. table
 #: src/cmd.c:2055
 msgid "runsouth"
-msgstr ""
+msgstr "دویدن به جنوب"
 
 #. table
 #: src/cmd.c:2055
@@ -2913,7 +2877,7 @@ msgstr "دویدن به جنوب (پایین صفحه)"
 #. table
 #: src/cmd.c:2057
 msgid "runsouthwest"
-msgstr ""
+msgstr "دویدن به جنوب‌غرب"
 
 #. table
 #: src/cmd.c:2057
@@ -2923,32 +2887,32 @@ msgstr "دویدن به جنوب‌غرب (پایین-چپ صفحه)"
 #. table
 #: src/cmd.c:2061
 msgid "clicklook"
-msgstr ""
+msgstr "کلیک برای نگاه کردن"
 
 #. table
 #: src/cmd.c:2062
 msgid "mouseaction"
-msgstr ""
+msgstr "عملکرد ماوس"
 
 #. table
 #: src/cmd.c:2063
 msgid "altadjust"
-msgstr ""
+msgstr "تنظیم Alt"
 
 #. table
 #: src/cmd.c:2064
 msgid "altdip"
-msgstr ""
+msgstr "فرو بردن Alt"
 
 #. table
 #: src/cmd.c:2065
 msgid "alttakeoff"
-msgstr ""
+msgstr "درآوردن Alt"
 
 #. table
 #: src/cmd.c:2066
 msgid "altunwield"
-msgstr ""
+msgstr "رها کردن سلاح Alt"
 
 #. table
 #: src/cmd.c:2092
@@ -3047,142 +3011,142 @@ msgstr "فرمان‌های حالت اشکال‌زدایی:"
 #. table
 #: src/cmd.c:3164
 msgid "getdir.self"
-msgstr ""
+msgstr "خودت"
 
 #. table
 #: src/cmd.c:3165
 msgid "getdir.self2"
-msgstr ""
+msgstr "خودت"
 
 #. table
 #: src/cmd.c:3166
 msgid "getdir.help"
-msgstr ""
+msgstr "راهنما"
 
 #. table
 #: src/cmd.c:3167
 msgid "getdir.mouse"
-msgstr ""
+msgstr "ماوس"
 
 #. table
 #: src/cmd.c:3168
 msgid "count"
-msgstr ""
+msgstr "تعداد"
 
 #. table
 #: src/cmd.c:3169
 msgid "getpos.self"
-msgstr ""
+msgstr "خودت"
 
 #. table
 #: src/cmd.c:3170
 msgid "getpos.pick"
-msgstr ""
+msgstr "انتخاب"
 
 #. table
 #: src/cmd.c:3171
 msgid "getpos.pick.quick"
-msgstr ""
+msgstr "انتخاب سریع"
 
 #. table
 #: src/cmd.c:3172
 msgid "getpos.pick.once"
-msgstr ""
+msgstr "انتخاب یک‌باره"
 
 #. table
 #: src/cmd.c:3173
 msgid "getpos.pick.verbose"
-msgstr ""
+msgstr "انتخاب با جزئیات"
 
 #. table
 #: src/cmd.c:3174
 msgid "getpos.valid"
-msgstr ""
+msgstr "معتبر"
 
 #. table
 #: src/cmd.c:3175
 msgid "getpos.autodescribe"
-msgstr ""
+msgstr "توصیف خودکار"
 
 #. table
 #: src/cmd.c:3176
 msgid "getpos.mon.next"
-msgstr ""
+msgstr "هیولای بعدی"
 
 #. table
 #: src/cmd.c:3177
 msgid "getpos.mon.prev"
-msgstr ""
+msgstr "هیولای قبلی"
 
 #. table
 #: src/cmd.c:3178
 msgid "getpos.obj.next"
-msgstr ""
+msgstr "شیء بعدی"
 
 #. table
 #: src/cmd.c:3179
 msgid "getpos.obj.prev"
-msgstr ""
+msgstr "شیء قبلی"
 
 #. table
 #: src/cmd.c:3180
 msgid "getpos.door.next"
-msgstr ""
+msgstr "در بعدی"
 
 #. table
 #: src/cmd.c:3181
 msgid "getpos.door.prev"
-msgstr ""
+msgstr "در قبلی"
 
 #. table
 #: src/cmd.c:3182
 msgid "getpos.unexplored.next"
-msgstr ""
+msgstr "ناشناخته بعدی"
 
 #. table
 #: src/cmd.c:3183
 msgid "getpos.unexplored.prev"
-msgstr ""
+msgstr "ناشناخته قبلی"
 
 #. table
 #: src/cmd.c:3184
 msgid "getpos.valid.next"
-msgstr ""
+msgstr "مورد معتبر بعدی"
 
 #. table
 #: src/cmd.c:3185
 msgid "getpos.valid.prev"
-msgstr ""
+msgstr "مورد معتبر قبلی"
 
 #. table
 #: src/cmd.c:3186
 msgid "getpos.all.next"
-msgstr ""
+msgstr "بعدی"
 
 #. table
 #: src/cmd.c:3187
 msgid "getpos.all.prev"
-msgstr ""
+msgstr "قبلی"
 
 #. table
 #: src/cmd.c:3188
 msgid "getpos.help"
-msgstr ""
+msgstr "راهنما"
 
 #. table
 #: src/cmd.c:3189
 msgid "getpos.filter"
-msgstr ""
+msgstr "فیلتر"
 
 #. table
 #: src/cmd.c:3190
 msgid "getpos.moveskip"
-msgstr ""
+msgstr "پرش"
 
 #. table
 #: src/cmd.c:3191
 msgid "getpos.menu"
-msgstr ""
+msgstr "فهرست"
 
 #. table
 #: src/cmd.c:3491
@@ -3202,12 +3166,12 @@ msgstr "برای این فرمان، کلید <Ctrl> را مانند Shift نگ�
 #. putstr() menu
 #: src/cmd.c:4277
 msgid "          <  up"
-msgstr ""
+msgstr "          <  بالا"
 
 #. putstr() menu
 #: src/cmd.c:4278
 msgid "          >  down"
-msgstr ""
+msgstr "          >  پایین"
 
 #. putstr() menu
 #: src/cmd.c:4292
@@ -3262,7 +3226,7 @@ msgstr "چه کاری می‌خواهی بکنی؟"
 #. table
 #: src/cmd.c:5203
 msgid "end_of_input"
-msgstr ""
+msgstr "پایان ورودی"
 
 #. getpos() prompt
 #: src/cmd.c:5335
@@ -3272,34 +3236,34 @@ msgstr "مقصد دلخواه"
 #. table
 #: src/cmd.c:5610
 msgid "[yes|no|quit]"
-msgstr ""
+msgstr "[بله|خیر|خروج]"
 
 #. table
 #: src/cmd.c:5611
 msgid "[yes|no]"
-msgstr ""
+msgstr "[بله|خیر]"
 
 #. table
 #: src/cmd.c:5614
 msgid "[yes|n|q] (n)"
-msgstr ""
+msgstr "[بله|خیر|خروج] (خیر)"
 
 #. table
 #: src/cmd.c:5615
 msgid "[yes|n] (n)"
-msgstr ""
+msgstr "[بله|خیر] (خیر)"
 
 #. config_error_add() prompt
 #: src/coloratt.c:367
 #, c-format
 msgid "Unknown color '%.60s'"
-msgstr ""
+msgstr "رنگ ناشناخته '%.60s'"
 
 #. config_error_add() prompt
 #: src/coloratt.c:386
 #, c-format
 msgid "Unknown text attribute '%.50s'"
-msgstr ""
+msgstr "ویژگی متنی ناشناخته '%.50s'"
 
 #. end_menu() menu
 #: src/coloratt.c:417
@@ -3314,7 +3278,7 @@ msgstr "یک رنگ انتخاب کن"
 #. config_error_add() prompt
 #: src/coloratt.c:627
 msgid "Malformed MENUCOLOR"
-msgstr ""
+msgstr "MENUCOLOR ناقص"
 
 #. yn_function() prompt
 #: src/detect.c:1300
@@ -3379,14 +3343,12 @@ msgstr "چه چیزی را می‌خواهی نام‌گذاری کنی؟"
 # glossary
 #. getobj() prompt
 #: src/do_wear.c:1850
-#, fuzzy
 msgid "take off"
 msgstr "درآوردن"
 
 # glossary
 #. getobj() prompt
 #: src/do_wear.c:2467
-#, fuzzy
 msgid "put on"
 msgstr "به تن کردن"
 
@@ -3446,14 +3408,13 @@ msgstr "به خوردن ادامه می‌دهی؟"
 # glossary
 #. getobj() prompt
 #: src/eat.c:3723
-#, fuzzy
 msgid "eat"
 msgstr "خوردن"
 
 #. getobj() prompt
 #: src/eat.c:3725
 msgid "sacrifice"
-msgstr ""
+msgstr "قربانی کردن"
 
 #. y_n() prompt
 #: src/end.c:95
@@ -3513,7 +3474,7 @@ msgstr "استخوان‌ها ذخیره شوند؟"
 #. getobj() prompt
 #: src/engrave.c:977
 msgid "write with"
-msgstr ""
+msgstr "نوشتن با"
 
 #. yn_function() prompt
 #: src/engrave.c:1120
@@ -3524,13 +3485,13 @@ msgstr "می‌خواهی به نوشتهٔ حک‌شدهٔ کنونی چیزی 
 #: src/files.c:2577
 #, c-format
 msgid "Bad wizkit item: \"%.60s\""
-msgstr ""
+msgstr "آیتم wizkit نامعتبر: \"%.60s\""
 
 #. config_error_add() prompt
 #: src/files.c:2669
 #, c-format
 msgid "Missing finish for symset \"%s\""
-msgstr ""
+msgstr "پایان برای symset \"%s\" یافت نشد"
 
 #. y_n() prompt
 #: src/fountain.c:217
@@ -3550,7 +3511,7 @@ msgstr "وقتی کارت تمام شد Space یا Escape را بزن."
 #. config_error_add() prompt
 #: src/glyphs.c:87 src/glyphs.c:100
 msgid "Unimplemented customization feature, ignoring for now"
-msgstr ""
+msgstr "ویژگی سفارشی‌سازی پیاده‌سازی نشده، فعلاً نادیده گرفته می‌شود"
 
 #. putstr() menu
 #: src/insight.c:2096
@@ -3590,7 +3551,7 @@ msgstr "هیچ گونه‌ای نسل‌کشی یا منقرض نشد."
 #. putstr() menu
 #: src/insight.c:3153
 msgid "died born"
-msgstr ""
+msgstr "مرگ در حین تولد"
 
 #. add_menu() menu
 #: src/invent.c:2569
@@ -3641,7 +3602,7 @@ msgstr "حروف کوله‌بار به‌کاررفته:"
 #. getobj() prompt
 #: src/invent.c:5015
 msgid "split"
-msgstr ""
+msgstr "تقسیم کردن"
 
 #. yn_function() prompt
 #: src/invent.c:5023
@@ -3651,7 +3612,7 @@ msgstr "چند تا را جدا کنی؟"
 #. putstr() menu
 #: src/light.c:950
 msgid "location range flags  type    id"
-msgstr ""
+msgstr "موقعیت محدوده پرچم‌ها  نوع    شناسه"
 
 #. putstr() menu
 #: src/light.c:969
@@ -3691,17 +3652,17 @@ msgstr "چه آهنگی می‌نوازی؟ [۵ نت، A-G]"
 #. add_menu_str() menu
 #: src/o_init.c:638
 msgid "Note: full alphabetical and alphabetical within class"
-msgstr ""
+msgstr "توجه: ترتیب الفبایی کامل و الفبایی در کلاس"
 
 #. add_menu_str() menu
 #: src/o_init.c:640
 msgid "      are equivalent for single class discovery, but"
-msgstr ""
+msgstr "      برای کشف تک‌کلاس معادل هستند، اما"
 
 #. add_menu_str() menu
 #: src/o_init.c:642
 msgid "      will matter for future use of total discoveries."
-msgstr ""
+msgstr "      برای استفاده‌های آتی از مجموع کشفیات اهمیت خواهند داشت."
 
 #. end_menu() menu
 #: src/o_init.c:644
@@ -3731,7 +3692,7 @@ msgstr "یک نوع شیء برای نام‌گذاری انتخاب کن"
 #. y_n() prompt
 #: src/objnam.c:5247
 msgid "Override glob weight limit?"
-msgstr ""
+msgstr "محدودیت وزن glob نادیده گرفته شود؟"
 
 #. add_menu() menu
 #: src/options.c:455
@@ -3757,36 +3718,36 @@ msgstr "آموزش را می‌خواهی؟"
 #: src/options.c:523
 #, c-format
 msgid "Option too long, max length is %i characters"
-msgstr ""
+msgstr "گزینه بیش از حد طولانی است، حداکثر طول %i نویسه است"
 
 #. config_error_add() prompt
 #: src/options.c:536
 msgid "Empty statement"
-msgstr ""
+msgstr "عبارت خالی"
 
 #. config_error_add() prompt
 #: src/options.c:586
 #, c-format
 msgid "Ambiguous option %s, %d characters are needed to differentiate"
-msgstr ""
+msgstr "گزینه %s مبهم است، برای تمایز به %d نویسه نیاز است"
 
 #. config_error_add() prompt
 #: src/options.c:680
 #, c-format
 msgid "bad option suffix variation '%s'"
-msgstr ""
+msgstr "تغییر پسوند گزینه نامعتبر '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:689
 #, c-format
 msgid "Unknown option '%s'"
-msgstr ""
+msgstr "گزینه ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:902 src/options.c:1794 src/options.c:3524 src/options.c:3606
 #, c-format
 msgid "Unknown %s '%s'"
-msgstr ""
+msgstr "%s ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:944 src/options.c:993 src/options.c:2013 src/options.c:2361
@@ -3796,60 +3757,60 @@ msgstr ""
 #: src/options.c:4724 src/options.c:4774 src/options.c:5075 src/options.c:5103
 #, c-format
 msgid "Unknown %s parameter '%s'"
-msgstr ""
+msgstr "پارامتر %s ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:1130
 #, c-format
 msgid "Invalid value for \"%s\": \"%s\""
-msgstr ""
+msgstr "مقدار نامعتبر برای \"%s\": \"%s\""
 
 #. config_error_add() prompt
 #: src/options.c:1138
 #, c-format
 msgid "Invalid value combination for \"%s\": 'none' with some"
-msgstr ""
+msgstr "ترکیب مقدار نامعتبر برای \"%s\": 'none' با سایر موارد"
 
 #. config_error_add() prompt
 #: src/options.c:1200
 msgid "boulder symbol cannot be a control character"
-msgstr ""
+msgstr "نماد تخته‌سنگ نمی‌تواند یک کاراکتر کنترلی باشد"
 
 #. config_error_add() prompt
 #: src/options.c:1205
 #, c-format
 msgid "Badoption - boulder symbol '%s' would conflict with a %s symbol"
-msgstr ""
+msgstr "گزینه نادرست - نماد تخته‌سنگ '%s' با یک نماد %s تداخل دارد"
 
 #. config_error_add() prompt
 #: src/options.c:1230
 #, c-format
 msgid "'%s' no longer supported; use S_boulder:c instead"
-msgstr ""
+msgstr "'%s' دیگر پشتیبانی نمی‌شود؛ به جای آن از S_boulder:c استفاده کن"
 
 #. config_error_add() prompt
 #: src/options.c:1323
 #, c-format
 msgid "Invalid value %d for crash_urlmax.  Minimum value is 75."
-msgstr ""
+msgstr "مقدار %d برای crash_urlmax نامعتبر است. حداقل مقدار ۷۵ است."
 
 #. config_error_add() prompt
 #: src/options.c:1373 src/options.c:1422 src/options.c:1940
 #, c-format
 msgid "Failure to load symbol set %s."
-msgstr ""
+msgstr "شکست در بارگذاری مجموعه نماد %s."
 
 #. config_error_add() prompt
 #: src/options.c:1380 src/options.c:1429 src/options.c:1950
 #, c-format
 msgid "'%s' no longer supported; use 'symset:%s' instead"
-msgstr ""
+msgstr "'%s' دیگر پشتیبانی نمی‌شود؛ به جای آن از 'symset:%s' استفاده کن"
 
 #. config_error_add() prompt
 #: src/options.c:1538
 #, c-format
 msgid "Unknown %s parameter '%c'"
-msgstr ""
+msgstr "پارامتر %s ناشناخته '%c'"
 
 #. config_error_add() prompt
 #: src/options.c:1742
@@ -3859,169 +3820,169 @@ msgstr "این همه تکرار آن کار فایدهٔ چندانی ندار�
 #. config_error_add() prompt
 #: src/options.c:1870
 msgid "Value is mandatory for hilite_status"
-msgstr ""
+msgstr "مقدار برای hilite_status اجباری است"
 
 #. config_error_add() prompt
 #: src/options.c:1879 src/options.c:4040
 #, c-format
 msgid "'%s' is not supported"
-msgstr ""
+msgstr "'%s' پشتیبانی نمی‌شود"
 
 #. config_error_add() prompt
 #: src/options.c:2253 src/options.c:2304 src/options.c:2418 src/options.c:2600
 #, c-format
 msgid "Illegal %s parameter '%s'"
-msgstr ""
+msgstr "پارامتر %s غیرمجاز '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:2715
 #, c-format
 msgid "Error in palette parameter '%s'"
-msgstr ""
+msgstr "خطا در پارامتر پالت '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:2868
 #, c-format
 msgid "deprecated %sprayconfirm option takes no parameters (found '%s')"
-msgstr ""
+msgstr "گزینه منسوخ %sprayconfirm هیچ پارامتری نمی‌پذیرد (یافت شد '%s')"
 
 #. config_error_add() prompt
 #: src/options.c:2878
 #, c-format
 msgid "%sprayconfirm option is deprecated; switching to %s:%cpray"
-msgstr ""
+msgstr "گزینه %sprayconfirm منسوخ شده است؛ در حال تغییر به %s:%cpray"
 
 #. config_error_add() prompt
 #: src/options.c:2902
 #, c-format
 msgid "!%s does not accept a value"
-msgstr ""
+msgstr "!%s مقدار نمی‌پذیرد"
 
 #. config_error_add() prompt
 #: src/options.c:2908
 #, c-format
 msgid "%s requires a value; use 'none' to cancel all"
-msgstr ""
+msgstr "%s نیاز به یک مقدار دارد؛ برای لغو همه از 'none' استفاده کن"
 
 #. config_error_add() prompt
 #: src/options.c:3085
 #, c-format
 msgid "%s: unavailable perm_invent mode '%s', using '%s'"
-msgstr ""
+msgstr "%s: حالت perm_invent ناموجود '%s'، در حال استفاده از '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:3229
 #, c-format
 msgid "Unrecognized pet type '%s'."
-msgstr ""
+msgstr "نوع حیوان همراه ناشناخته '%s'."
 
 #. config_error_add() prompt
 #: src/options.c:3493
 #, c-format
 msgid "Invalid value for \"%s\":%s"
-msgstr ""
+msgstr "مقدار نامعتبر برای \"%s\":%s"
 
 #. config_error_add() prompt
 #: src/options.c:3561 src/options.c:4183
 #, c-format
 msgid "Unable to load symbol set \"%s\" from \"%s\""
-msgstr ""
+msgstr "ناتوان در بارگذاری مجموعه نماد \"%s\" از \"%s\""
 
 #. config_error_add() prompt
 #: src/options.c:3652
 #, c-format
 msgid "Value is mandatory for %s"
-msgstr ""
+msgstr "مقدار برای %s اجباری است"
 
 #. config_error_add() prompt
 #: src/options.c:3722
 #, c-format
 msgid "Values for %s:top and %s:around must not be negative"
-msgstr ""
+msgstr "مقادیر برای %s:top و %s:around نباید منفی باشند"
 
 #. config_error_add() prompt
 #: src/options.c:4089
 #, c-format
 msgid "'%s:%s' is invalid; must be 2 or 3"
-msgstr ""
+msgstr "'%s:%s' نامعتبر است؛ باید ۲ یا ۳ باشد"
 
 #. config_error_add() prompt
 #: src/options.c:4191
 #, c-format
 msgid "Unavailable symset handler \"%s\" for %s"
-msgstr ""
+msgstr "مدیریت‌کننده مجموعه نماد ناموجود \"%s\" برای %s"
 
 #. config_error_add() prompt
 #: src/options.c:4258 src/options.c:4299
 #, c-format
 msgid "Invalid %s: %ld"
-msgstr ""
+msgstr "%s نامعتبر: %ld"
 
 #. config_error_add() prompt
 #: src/options.c:4499
 #, c-format
 msgid "'%s' requires a value; defaulting to %d"
-msgstr ""
+msgstr "'%s' نیاز به یک مقدار دارد؛ مقدار پیش‌فرض %d در نظر گرفته شد"
 
 #. config_error_add() prompt
 #: src/options.c:4505
 #, c-format
 msgid "'%s' must be one of 1, 2, 4, or the sum of two or all three of those"
-msgstr ""
+msgstr "'%s' باید یکی از ۱، ۲، ۴، یا مجموع دو یا هر سه آن‌ها باشد"
 
 #. config_error_add() prompt
 #: src/options.c:4553 src/options.c:4588 src/options.c:4661
 #, c-format
 msgid "Unknown error handling '%s'"
-msgstr ""
+msgstr "خطای ناشناخته در مدیریت '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:4824
 #, c-format
 msgid "Invalid %s (should be within 0 to 4): %s"
-msgstr ""
+msgstr "%s نامعتبر (باید بین ۰ تا ۴ باشد): %s"
 
 #. config_error_add() prompt
 #: src/options.c:4914
 #, c-format
 msgid "Could not set %s '%s'"
-msgstr ""
+msgstr "نمی‌توان %s '%s' را تنظیم کرد"
 
 #. config_error_add() prompt
 #: src/options.c:5013
 #, c-format
 msgid "Ambiguous condition option %s"
-msgstr ""
+msgstr "گزینه وضعیت مبهم %s"
 
 #. config_error_add() prompt
 #: src/options.c:5018
 #, c-format
 msgid "Unknown condition option %s (%d)"
-msgstr ""
+msgstr "گزینه وضعیت ناشناخته %s (%d)"
 
 #. config_error_add() prompt
 #: src/options.c:5218
 #, c-format
 msgid "Negated boolean '%s' should not have a parameter"
-msgstr ""
+msgstr "بولی منفی‌شده '%s' نباید پارامتری داشته باشد"
 
 #. config_error_add() prompt
 #: src/options.c:5235
 #, c-format
 msgid "'%s' is not valid for a boolean"
-msgstr ""
+msgstr "'%s' برای یک بولی معتبر نیست"
 
 #. config_error_add() prompt
 #: src/options.c:5282
 #, c-format
 msgid "'%s' is not anatomically possible."
-msgstr ""
+msgstr "'%s' از نظر آناتومی ممکن نیست."
 
 #. config_error_add() prompt
 #: src/options.c:5339
 #, c-format
 msgid "'%s' is not supported."
-msgstr ""
+msgstr "'%s' پشتیبانی نمی‌شود."
 
 #. end_menu() menu
 #: src/options.c:5567
@@ -4126,22 +4087,22 @@ msgstr "نوع مرتب‌سازی غارت را انتخاب کن:"
 #. add_menu() menu
 #: src/options.c:6222
 msgid "compass ('east' or '3s' or '2n,4w')"
-msgstr ""
+msgstr "قطب‌نما ('east' یا '3s' یا '2n,4w')"
 
 #. add_menu() menu
 #: src/options.c:6228
 msgid "full compass ('east' or '3south' or '2north,4west')"
-msgstr ""
+msgstr "قطب‌نمای کامل ('east' یا '3south' یا '2north,4west')"
 
 #. add_menu() menu
 #: src/options.c:6233
 msgid "map <x,y>"
-msgstr ""
+msgstr "نقشه <x,y>"
 
 #. add_menu() menu
 #: src/options.c:6238
 msgid "screen [row,column]"
-msgstr ""
+msgstr "صفحه نمایش [سطر,ستون]"
 
 #. add_menu() menu
 #: src/options.c:6243
@@ -4152,6 +4113,7 @@ msgstr "هیچ (مختصاتی نمایش داده نمی‌شود)"
 #: src/options.c:6253
 msgid "screen: row is offset to accommodate tty interface's use of top line"
 msgstr ""
+"صفحه نمایش: سطر برای تطبیق با استفاده رابط tty از خط بالایی، جابه‌جا شده است"
 
 #. end_menu() menu
 #: src/options.c:6265
@@ -4222,67 +4184,67 @@ msgstr "حالت حاشیهٔ پنجره‌ها را انتخاب کن:"
 #: src/options.c:6676
 #, c-format
 msgid "Missing parameter for '%s'"
-msgstr ""
+msgstr "پارامتر گم‌شده برای '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:6695
 #, c-format
 msgid "The %s option may not %sbe negated."
-msgstr ""
+msgstr "گزینه %s ممکن است %sنفی نشود."
 
 #. config_error_add() prompt
 #: src/options.c:6803
 #, c-format
 msgid "%s option specified multiple times: %s%s"
-msgstr ""
+msgstr "گزینه %s چندین بار مشخص شده است: %s%s"
 
 #. config_error_add() prompt
 #: src/options.c:7481
 #, c-format
 msgid "Not an object class '%c'"
-msgstr ""
+msgstr "کلاس شیء '%c' نیست"
 
 #. config_error_add() prompt
 #: src/options.c:7488
 #, c-format
 msgid "Object class '%c' not allowed"
-msgstr ""
+msgstr "کلاس شیء '%c' مجاز نیست"
 
 #. config_error_add() prompt
 #: src/options.c:7492
 #, c-format
 msgid "Duplicate object class '%c'"
-msgstr ""
+msgstr "کلاس شیء تکراری '%c'"
 
 #. config_error_add() prompt
 #: src/options.c:7570
 #, c-format
 msgid "%s=%s Invalid reference to a future version ignored"
-msgstr ""
+msgstr "%s=%s ارجاع نامعتبر به نسخه آینده نادیده گرفته شد"
 
 #. config_error_add() prompt
 #: src/options.c:7638
 #, c-format
 msgid "Error binding mouse button %i"
-msgstr ""
+msgstr "خطا در اتصال دکمه ماوس %i"
 
 #. config_error_add() prompt
 #: src/options.c:7647
 #, c-format
 msgid "Unknown key binding key '%s'"
-msgstr ""
+msgstr "کلید اتصال ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:7659
 #, c-format
 msgid "Bad menu key %s:%s"
-msgstr ""
+msgstr "کلید فهرست بد %s:%s"
 
 #. config_error_add() prompt
 #: src/options.c:7670
 #, c-format
 msgid "Unknown key binding command '%s'"
-msgstr ""
+msgstr "دستور اتصال ناشناخته '%s'"
 
 #. end_menu() menu
 #: src/options.c:7719
@@ -4293,47 +4255,47 @@ msgstr "نحوهٔ نمایش پیام"
 #: src/options.c:7861
 #, c-format
 msgid "Unknown message type '%s'"
-msgstr ""
+msgstr "نوع پیام ناشناخته '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:7863
 msgid "Malformed MSGTYPE"
-msgstr ""
+msgstr "MSGTYPE ناقص"
 
 #. config_error_add() prompt
 #: src/options.c:7948
 #, c-format
 msgid "Negated nothing for '%s'"
-msgstr ""
+msgstr "چیزی برای نفی کردن در '%s' وجود ندارد"
 
 #. config_error_add() prompt
 #: src/options.c:7954
 #, c-format
 msgid "Invalid mixed negation for '%s%s'"
-msgstr ""
+msgstr "نفی ترکیبی نامعتبر برای '%s%s'"
 
 #. config_error_add() prompt
 #: src/options.c:7959
 msgid "Multiple role values only allowed when list is negated"
-msgstr ""
+msgstr "مقادیر حرفه چندگانه تنها زمانی مجاز هستند که لیست نفی شده باشد"
 
 #. config_error_add() prompt
 #: src/options.c:7981
 #, c-format
 msgid "Invalid %s '%s'"
-msgstr ""
+msgstr "%s نامعتبر '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:8041
 #, c-format
 msgid "Reserved menu command key '%s'"
-msgstr ""
+msgstr "کلید دستور فهرست رزرو شده '%s'"
 
 #. config_error_add() prompt
 #: src/options.c:8048
 #, c-format
 msgid "Menu command key '%s' is an object class"
-msgstr ""
+msgstr "کلید دستور فهرست '%s' یک کلاس شیء است"
 
 #. add_menu() menu
 #: src/options.c:8578
@@ -4348,7 +4310,6 @@ msgstr "نمایش راهنما"
 # glossary
 #. end_menu() menu
 #: src/options.c:8642
-#, fuzzy
 msgid "Options"
 msgstr "گزینه‌ها"
 
@@ -4397,13 +4358,13 @@ msgstr "گزینه‌های مرکب:"
 #: src/options.c:10099
 #, c-format
 msgid "windowcolors for %s windows specified multiple times"
-msgstr ""
+msgstr "رنگ‌های پنجره برای پنجره‌های %s چندین بار مشخص شده است"
 
 #. config_error_add() prompt
 #: src/options.c:10107
 #, c-format
 msgid "windowcolors for unrecognized window type: %s"
-msgstr ""
+msgstr "رنگ‌های پنجره برای نوع پنجره ناشناخته: %s"
 
 #. add_menu() menu
 #: src/pager.c:1735
@@ -4563,7 +4524,7 @@ msgstr "کدام ظرف‌ها را غارت کنی؟"
 #. getobj() prompt
 #: src/pickup.c:3176
 msgid "stash"
-msgstr ""
+msgstr "مخفیگاه"
 
 #. add_menu() menu
 #: src/pickup.c:3456
@@ -4583,7 +4544,7 @@ msgstr "کدام ظرف را خالی کنی؟"
 #. getobj() prompt
 #: src/pickup.c:3624
 msgid "tip"
-msgstr ""
+msgstr "نکته"
 
 #. add_menu() menu
 #: src/pickup.c:3905
@@ -4618,14 +4579,13 @@ msgstr "از آب پیرامونت بنوشی؟"
 # glossary
 #. getobj() prompt
 #: src/potion.c:571
-#, fuzzy
 msgid "drink"
 msgstr "نوشیدن"
 
 #. getobj() prompt
 #: src/potion.c:2279 src/potion.c:2392
 msgid "dip"
-msgstr ""
+msgstr "فرو بردن"
 
 #. y_n() prompt
 #: src/pray.c:1790
@@ -4640,7 +4600,7 @@ msgstr "مطمئنی که می‌خواهی دعا کنی؟"
 #. yn_function() prompt
 #: src/quest.c:167
 msgid "adjust?"
-msgstr ""
+msgstr "تنظیم؟"
 
 #. y_n() prompt
 #: src/read.c:591
@@ -4650,7 +4610,7 @@ msgstr "خواندن نامه پیمان «بی‌سوادی» را می‌شک�
 #. getobj() prompt
 #: src/read.c:1376
 msgid "destroy"
-msgstr ""
+msgstr "نابود کردن"
 
 #. putstr() menu
 #: src/region.c:688
@@ -5988,22 +5948,22 @@ msgstr "گرایش‌های ناپذیرفتنی"
 #. putstr() menu
 #: src/rumors.c:346
 msgid "- first line, as is"
-msgstr ""
+msgstr "- خط اول، همان‌طور که هست"
 
 #. putstr() menu
 #: src/rumors.c:348
 msgid "- xcrypt of first line"
-msgstr ""
+msgstr "- رمزگذاری خط اول"
 
 #. putstr() menu
 #: src/rumors.c:368
 msgid "(no second entry)"
-msgstr ""
+msgstr "(ورودی دومی وجود ندارد)"
 
 #. putstr() menu
 #: src/rumors.c:384
 msgid "(only two entries)"
-msgstr ""
+msgstr "(فقط دو ورودی)"
 
 #. putstr() menu
 #: src/rumors.c:674
@@ -6023,7 +5983,7 @@ msgstr "پیام چنین است:"
 #. putstr() menu
 #: src/rumors.c:925
 msgid "Capitalized monster type names normally preceded by \"the\":"
-msgstr ""
+msgstr "نام‌های نوع هیولا با حروف بزرگ که معمولاً با \"the\" شروع می‌شوند:"
 
 #. y_n() prompt
 #: src/save.c:46
@@ -6068,44 +6028,44 @@ msgstr "کالاهای خوب برای فروش:"
 #. getlin() prompt
 #: src/sit.c:53
 msgid "Throne sit effect (1..13) [0=random]"
-msgstr ""
+msgstr "اثر نشستن روی تخت پادشاهی (۱..۱۳) [۰=تصادفی]"
 
 #. y_n() prompt
 #: src/sit.c:225
 msgid "Analyze throne?"
-msgstr ""
+msgstr "تخت پادشاهی تحلیل شود؟"
 
 #. config_error_add() prompt
 #: src/sounds.c:1840
 #, c-format
 msgid "Soundlib type %s not recognized.  The only choice is: %s"
-msgstr ""
+msgstr "نوع کتابخانه صوتی %s شناسایی نشد. تنها انتخاب این است: %s"
 
 #. config_error_add() prompt
 #: src/sounds.c:1853
 #, c-format
 msgid "Soundlib type %s not recognized.  Choices are:  %s"
-msgstr ""
+msgstr "نوع کتابخانه صوتی %s شناسایی نشد. انتخاب‌ها عبارتند از: %s"
 
 #. y_n() prompt
 #: src/steed.c:185
 msgid "Force the mount to succeed?"
-msgstr ""
+msgstr "آیا سوار شدن با زور انجام شود؟"
 
 #. config_error_add() prompt
 #: src/symbols.c:475
 msgid "No \"finish\""
-msgstr ""
+msgstr "بدون \"پایان\""
 
 #. config_error_add() prompt
 #: src/symbols.c:497
 msgid "Unknown sym keyword"
-msgstr ""
+msgstr "کلمه کلیدی sym ناشناخته"
 
 #. add_menu() menu
 #: src/symbols.c:973
 msgid "Default Symbols"
-msgstr ""
+msgstr "نمادهای پیش‌فرض"
 
 #. y_n() prompt
 #: src/teleport.c:869
@@ -6140,12 +6100,12 @@ msgstr " <خالی>"
 #. putstr() menu
 #: src/timeout.c:2022
 msgid "timeout  id   kind   call"
-msgstr ""
+msgstr "مهلت زمانی  شناسه   نوع   فراخوانی"
 
 #. putstr() menu
 #: src/timeout.c:2056
 msgid "Active timeout queue:"
-msgstr ""
+msgstr "صف مهلت زمانی فعال:"
 
 #. putstr() menu
 #: src/timeout.c:2078
@@ -6160,12 +6120,12 @@ msgstr "ویژگی‌های زمان‌دار:"
 #. putstr() menu
 #: src/timeout.c:2087
 msgid " -- settable via #wizintrinsic only --"
-msgstr ""
+msgstr " -- فقط از طریق #wizintrinsic قابل تنظیم است --"
 
 #. getobj() prompt
 #: src/trap.c:5636
 msgid "untrap with"
-msgstr ""
+msgstr "خنثی‌سازی تله با"
 
 #. ynq() prompt
 #: src/trap.c:5839 src/trap.c:6068
@@ -6196,13 +6156,13 @@ msgstr "در شکل جانور بمانی؟"
 #: src/windows.c:315
 #, c-format
 msgid "Window type %s not recognized.  The only choice is: %s"
-msgstr ""
+msgstr "نوع پنجره %s شناخته نشد. تنها انتخاب این است: %s"
 
 #. config_error_add() prompt
 #: src/windows.c:331
 #, c-format
 msgid "Window type %s not recognized.  Choices are:  %s"
-msgstr ""
+msgstr "نوع پنجره %s شناخته نشد. انتخاب‌ها عبارتند از: %s"
 
 #. add_menu_str() menu
 #: src/windows.c:1729
@@ -6222,77 +6182,77 @@ msgstr "برای برداشتن خودکار این چیزها، 'autopickup' ر
 #. getlin() prompt
 #: src/wizcmds.c:363
 msgid "Load which lua file?"
-msgstr ""
+msgstr "کدام فایل lua بارگذاری شود؟"
 
 #. getlin() prompt
 #: src/wizcmds.c:382
 msgid "Load which des lua file?"
-msgstr ""
+msgstr "کدام فایل des lua بارگذاری شود؟"
 
 #. getlin() prompt
 #: src/wizcmds.c:453
 msgid "To what experience level do you want to be set?"
-msgstr ""
+msgstr "می‌خواهی سطح تجربه روی چه عددی تنظیم شود؟"
 
 #. paranoid_query() prompt
 #: src/wizcmds.c:542
 msgid "Do you want to call panic() and end your game?"
-msgstr ""
+msgstr "آیا می‌خواهی panic() را فراخوانی کرده و بازی را تمام کنی؟"
 
 #. paranoid_query() prompt
 #: src/wizcmds.c:555
 msgid "Do you want to start fuzz testing?"
-msgstr ""
+msgstr "آیا می‌خواهی تست فاز (fuzz testing) را شروع کنی؟"
 
 #. y_n() prompt
 #: src/wizcmds.c:557
 msgid "Do you want to call panic() after impossible()?"
-msgstr ""
+msgstr "آیا می‌خواهی پس از impossible()، تابع panic() را فراخوانی کنی؟"
 
 #. putstr() menu
 #: src/wizcmds.c:849
 msgid "#terrain encodings:"
-msgstr ""
+msgstr "کدگذاری‌های #terrain:"
 
 #. end_menu() menu
 #: src/wizcmds.c:996
 msgid "Which intrinsics?"
-msgstr ""
+msgstr "کدام ویژگی‌های ذاتی؟"
 
 #. yn_function() prompt
 #: src/wizcmds.c:1539
 msgid "List which?"
-msgstr ""
+msgstr "کدام یک فهرست شود؟"
 
 #. putstr() menu
 #: src/wizcmds.c:1626
 msgid "Current memory statistics:"
-msgstr ""
+msgstr "آمار حافظه فعلی:"
 
 #. putstr() menu
 #: src/wizcmds.c:1667
 msgid "  Overview"
-msgstr ""
+msgstr "  نمای کلی"
 
 #. putstr() menu
 #: src/wizcmds.c:1675
 msgid "  Miscellaneous"
-msgstr ""
+msgstr "  متفرقه"
 
 #. putstr() menu
 #: src/wizcmds.c:1774
 msgid "No display macro issues detected."
-msgstr ""
+msgstr "هیچ مشکل ماکروی نمایشی شناسایی نشد."
 
 #. putstr() menu
 #: src/wizcmds.c:1824
 msgid "No monster difficulty discrepancies were detected."
-msgstr ""
+msgstr "هیچ مغایرتی در دشواری هیولاها شناسایی نشد."
 
 #. getlin() prompt
 #: src/wizcmds.c:1897
 msgid "How many random monsters to migrate to next level? [0]"
-msgstr ""
+msgstr "چند هیولای تصادفی به طبقه بعدی منتقل شوند؟ [0]"
 
 #. add_menu_heading() menu
 #: src/wizcmds.c:1954
@@ -6300,16 +6260,17 @@ msgid ""
 "    glyph  glyph identifier                             sym   clr "
 "customcolor unicode utf8"
 msgstr ""
+"    گلیف  شناسه گلیف                             نماد   رنگ رنگ‌سفارشی "
+"یونیکد یوتی‌اف۸"
 
 #. getobj() prompt
 #: src/write.c:98
 msgid "write on"
-msgstr ""
+msgstr "نوشتن روی"
 
 # glossary
 #. getobj() prompt
 #: src/zap.c:2638
-#, fuzzy
 msgid "zap"
 msgstr "به‌کار انداختن چوبدستی"
 
@@ -6336,30 +6297,32 @@ msgstr "تاریخچهٔ پیام‌ها"
 #: win/tty/wintty.c:2437
 #, c-format
 msgid "Cannot open %s."
-msgstr ""
+msgstr "نمی‌توان %s را باز کرد."
 
 #. raw_printf()
 #: win/tty/wintty.c:2449
 #, c-format
 msgid "Cannot open %s as stdin."
-msgstr ""
+msgstr "نمی‌توان %s را به عنوان stdin باز کرد."
 
 #. raw_printf()
 #: win/tty/wintty.c:2453
 #, c-format
 msgid "Cannot exec %s."
-msgstr ""
+msgstr "نمی‌توان %s را اجرا کرد."
 
 #: win/tty/wintty.c:2478
 #, c-format
 msgid "Cannot open \"%s\"."
-msgstr ""
+msgstr "نمی‌توان \"%s\" را باز کرد."
 
 #: win/tty/wintty.c:2959
 #, c-format
 msgid ""
 "tty perm_invent needs a terminal that is at least %dx%d, yours is %dx%d."
 msgstr ""
+"قابلیت perm_invent در tty به ترمینالی با حداقل ابعاد %dx%d نیاز دارد، ابعاد "
+"فعلی تو %dx%d است."
 
 #: win/curses/cursmisc.c:673
 #, c-format
@@ -7494,47 +7457,47 @@ msgstr "&0 - استفاده از کاشی‌ها"
 #: win/win32/NetHackW.rc:53
 msgctxt "Windows resource"
 msgid "&1 - ASCII (4x6)"
-msgstr ""
+msgstr "&1 - اسکی (4x6)"
 
 #: win/win32/NetHackW.rc:54
 msgctxt "Windows resource"
 msgid "&2 - ASCII (6x8)"
-msgstr ""
+msgstr "&2 - اسکی (6x8)"
 
 #: win/win32/NetHackW.rc:55
 msgctxt "Windows resource"
 msgid "&3 - ASCII (8x8)"
-msgstr ""
+msgstr "&3 - اسکی (8x8)"
 
 #: win/win32/NetHackW.rc:56
 msgctxt "Windows resource"
 msgid "&4 - ASCII (16x8)"
-msgstr ""
+msgstr "&4 - اسکی (16x8)"
 
 #: win/win32/NetHackW.rc:57
 msgctxt "Windows resource"
 msgid "&5 - ASCII (7x12)"
-msgstr ""
+msgstr "&5 - اسکی (7x12)"
 
 #: win/win32/NetHackW.rc:58
 msgctxt "Windows resource"
 msgid "&6 - ASCII  (8x12)"
-msgstr ""
+msgstr "&6 - اسکی (8x12)"
 
 #: win/win32/NetHackW.rc:59
 msgctxt "Windows resource"
 msgid "&7 - ASCII (16x12)"
-msgstr ""
+msgstr "&7 - اسکی (16x12)"
 
 #: win/win32/NetHackW.rc:60
 msgctxt "Windows resource"
 msgid "&8 - ASCII (12x16)"
-msgstr ""
+msgstr "&8 - اسکی (12x16)"
 
 #: win/win32/NetHackW.rc:61
 msgctxt "Windows resource"
 msgid "&9 - ASCII  (10x18)"
-msgstr ""
+msgstr "&9 - اسکی (10x18)"
 
 #: win/win32/NetHackW.rc:63
 msgctxt "Windows resource"
