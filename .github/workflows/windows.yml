@@ -1,0 +1,97 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows-x64:
+    name: Windows x64 Release (NetHackW.exe, nmake)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up MSVC developer environment (x64)
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+
+      - name: Prepare tree (equivalent of sys\windows\nhsetup.bat, without its pause)
+        shell: cmd
+        run: |
+          if not exist binary mkdir binary
+          copy /Y dat\license binary\license
+          copy /Y sys\windows\Makefile.nmake src\Makefile
+
+      - name: Build (nmake package; fetches Lua 5.4.8 + pdcursesmod per build-nmake.txt)
+        shell: cmd
+        working-directory: src
+        run: nmake TARGET_CPU=x64 INTERNET_AVAILABLE=Y GIT_AVAILABLE=N package
+
+      - name: List outputs
+        if: always()
+        shell: cmd
+        run: |
+          dir binary
+          if exist package dir package
+
+      - name: Upload binaries
+        uses: actions/upload-artifact@v4
+        with:
+          name: nethack-fa-win-x64
+          path: |
+            binary/NetHackW.exe
+            binary/NetHack.exe
+            binary/nhdat*
+            binary/*.PDB
+            package/*.zip
+          if-no-files-found: warn
+
+  linux-tty:
+    name: Linux tty build + sanity
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        l10n: [ off, on ]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install deps
+        run: |
+          sudo apt-get -qq -y update
+          sudo apt-get -qq -y install libncurses-dev python3
+
+      - name: Configure (hints/linux.500)
+        run: |
+          cd sys/unix && sh setup.sh hints/linux.500 && cd ../..
+          make fetch-lua
+
+      - name: Build
+        run: |
+          if [ "${{ matrix.l10n }}" = "on" ]; then
+            make WANT_WIN_TTY=1 NH_L10N=1 all
+          else
+            make WANT_WIN_TTY=1 all
+          fi
+
+      - name: Install to temp prefix
+        run: make PREFIX=$HOME/nh WANT_WIN_TTY=1 install
+
+      - name: Sanity
+        run: |
+          GAME=$(ls $HOME/nh/games/nethack 2>/dev/null || find $HOME/nh -name nethack -type f | head -1)
+          echo "game: $GAME"
+          $GAME --version
+          $GAME --showpaths || true
+
+      - name: L10n tools
+        if: hashFiles('tools/l10n/validate.py') != ''
+        run: |
+          python3 tools/l10n/validate.py localization/fa
+          python3 tools/l10n/coverage.py --stdout
