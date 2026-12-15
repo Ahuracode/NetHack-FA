@@ -7,7 +7,7 @@ Translated = non-empty, non-fuzzy `msgstr`. Fuzzy = glossary suggestions awaitin
 | Component | Entries | Translated | % entries | Words | Translated words | % words | Fuzzy |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Interface | 1500 | 1499 | 99.9% | 5088 | 5087 | 100.0% | 0 |
-| Messages | 6402 | 6316 | 98.7% | 95165 | 94703 | 99.5% | 0 |
+| Messages | 6402 | 6396 | 99.9% | 95165 | 95125 | 100.0% | 0 |
 | Monsters | 792 | 792 | 100.0% | 1313 | 1313 | 100.0% | 0 |
 | Objects | 652 | 652 | 100.0% | 1227 | 1227 | 100.0% | 0 |
 | Grammar | 516 | 516 | 100.0% | 856 | 856 | 100.0% | 0 |
@@ -15,7 +15,7 @@ Translated = non-empty, non-fuzzy `msgstr`. Fuzzy = glossary suggestions awaitin
 | Quests | 488 | 475 | 97.3% | 13311 | 12803 | 96.2% | 0 |
 | Help | 937 | 937 | 100.0% | 59739 | 59739 | 100.0% | 0 |
 | Documentation | 1420 | 1412 | 99.4% | 40965 | 40355 | 98.5% | 0 |
-| **Total** | **12870** | **12762** | **99.2%** | **218280** | **216699** | **99.3%** | **0** |
+| **Total** | **12870** | **12842** | **99.8%** | **218280** | **217121** | **99.5%** | **0** |
 
 Not included in the total (needs triage first):
 
