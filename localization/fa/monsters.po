@@ -18,232 +18,232 @@ msgstr ""
 #: include/monsters.h:89
 msgctxt "monster name"
 msgid "giant ant"
-msgstr ""
+msgstr "مورچهٔ غول‌پیکر"
 
 #: include/monsters.h:96
 msgctxt "monster name"
 msgid "killer bee"
-msgstr ""
+msgstr "زنبور قاتل"
 
 #: include/monsters.h:103
 msgctxt "monster name"
 msgid "soldier ant"
-msgstr ""
+msgstr "مورچهٔ سرباز"
 
 #: include/monsters.h:111
 msgctxt "monster name"
 msgid "fire ant"
-msgstr ""
+msgstr "مورچهٔ آتشین"
 
 #: include/monsters.h:119
 msgctxt "monster name"
 msgid "giant beetle"
-msgstr ""
+msgstr "سوسک غول‌پیکر"
 
 #: include/monsters.h:126
 msgctxt "monster name"
 msgid "queen bee"
-msgstr ""
+msgstr "زنبور ملکه"
 
 #: include/monsters.h:137
 msgctxt "monster name"
 msgid "acid blob"
-msgstr ""
+msgstr "لختهٔ اسیدی"
 
 #: include/monsters.h:147
 msgctxt "monster name"
 msgid "quivering blob"
-msgstr ""
+msgstr "لختهٔ لرزان"
 
 #: include/monsters.h:155
 msgctxt "monster name"
 msgid "gelatinous cube"
-msgstr ""
+msgstr "مکعب ژلاتینی"
 
 #: include/monsters.h:170
 msgctxt "monster name"
 msgid "chickatrice"
-msgstr ""
+msgstr "جوجه‌کاتریس"
 
 #: include/monsters.h:178
 msgctxt "monster name"
 msgid "cockatrice"
-msgstr ""
+msgstr "کاکاتریس"
 
 #: include/monsters.h:187
 msgctxt "monster name"
 msgid "pyrolisk"
-msgstr ""
+msgstr "پیرولیسک"
 
 #: include/monsters.h:199
 msgctxt "monster name"
 msgid "jackal"
-msgstr ""
+msgstr "شغال"
 
 #: include/monsters.h:206
 msgctxt "monster name"
 msgid "fox"
-msgstr ""
+msgstr "روباه"
 
 #: include/monsters.h:213
 msgctxt "monster name"
 msgid "coyote"
-msgstr ""
+msgstr "کایوت"
 
 #: include/monsters.h:220 include/monsters.h:2618
 msgctxt "monster name"
 msgid "werejackal"
-msgstr ""
+msgstr "شغال‌نما"
 
 #: include/monsters.h:228
 msgctxt "monster name"
 msgid "little dog"
-msgstr ""
+msgstr "سگ کوچک"
 
 #: include/monsters.h:235
 msgctxt "monster name"
 msgid "dingo"
-msgstr ""
+msgstr "دینگو"
 
 #: include/monsters.h:242
 msgctxt "monster name"
 msgid "dog"
-msgstr ""
+msgstr "سگ"
 
 #: include/monsters.h:249
 msgctxt "monster name"
 msgid "large dog"
-msgstr ""
+msgstr "سگ بزرگ"
 
 #: include/monsters.h:257
 msgctxt "monster name"
 msgid "wolf"
-msgstr ""
+msgstr "گرگ"
 
 #: include/monsters.h:267 include/monsters.h:2627
 msgctxt "monster name"
 msgid "werewolf"
-msgstr ""
+msgstr "گرگینه"
 
 #: include/monsters.h:275
 msgctxt "monster name"
 msgid "winter wolf cub"
-msgstr ""
+msgstr "توله‌گرگ زمستانی"
 
 #: include/monsters.h:283
 msgctxt "monster name"
 msgid "warg"
-msgstr ""
+msgstr "وارگ"
 
 #: include/monsters.h:290
 msgctxt "monster name"
 msgid "winter wolf"
-msgstr ""
+msgstr "گرگ زمستانی"
 
 #: include/monsters.h:297
 msgctxt "monster name"
 msgid "hell hound pup"
-msgstr ""
+msgstr "تولهٔ سگ دوزخی"
 
 #: include/monsters.h:304
 msgctxt "monster name"
 msgid "hell hound"
-msgstr ""
+msgstr "سگ دوزخی"
 
 #: include/monsters.h:312
 msgctxt "monster name"
 msgid "Cerberus"
-msgstr ""
+msgstr "سربروس"
 
 #: include/monsters.h:325
 msgctxt "monster name"
 msgid "gas spore"
-msgstr ""
+msgstr "هاگ گازی"
 
 #: include/monsters.h:333
 msgctxt "monster name"
 msgid "floating eye"
-msgstr ""
+msgstr "چشم شناور"
 
 #: include/monsters.h:341
 msgctxt "monster name"
 msgid "freezing sphere"
-msgstr ""
+msgstr "گوی یخ‌زننده"
 
 #: include/monsters.h:350
 msgctxt "monster name"
 msgid "flaming sphere"
-msgstr ""
+msgstr "گوی شعله‌ور"
 
 #: include/monsters.h:358
 msgctxt "monster name"
 msgid "shocking sphere"
-msgstr ""
+msgstr "گوی برق‌دار"
 
 #: include/monsters.h:368
 msgctxt "monster name"
 msgid "beholder"
-msgstr ""
+msgstr "بیننده"
 
 #: include/monsters.h:381
 msgctxt "monster name"
 msgid "kitten"
-msgstr ""
+msgstr "بچه‌گربه"
 
 #: include/monsters.h:389
 msgctxt "monster name"
 msgid "housecat"
-msgstr ""
+msgstr "گربهٔ خانگی"
 
 #: include/monsters.h:397
 msgctxt "monster name"
 msgid "jaguar"
-msgstr ""
+msgstr "جگوار"
 
 #: include/monsters.h:405
 msgctxt "monster name"
 msgid "lynx"
-msgstr ""
+msgstr "سیاه‌گوش"
 
 #: include/monsters.h:413
 msgctxt "monster name"
 msgid "panther"
-msgstr ""
+msgstr "پلنگ سیاه"
 
 #: include/monsters.h:421
 msgctxt "monster name"
 msgid "large cat"
-msgstr ""
+msgstr "گربهٔ بزرگ"
 
 #: include/monsters.h:429
 msgctxt "monster name"
 msgid "tiger"
-msgstr ""
+msgstr "ببر"
 
 #: include/monsters.h:437
 msgctxt "monster name"
 msgid "displacer beast"
-msgstr ""
+msgstr "جانور جابه‌جاگر"
 
 #: include/monsters.h:448
 msgctxt "monster name"
 msgid "gremlin"
-msgstr ""
+msgstr "گرملین"
 
 #: include/monsters.h:458
 msgctxt "monster name"
 msgid "gargoyle"
-msgstr ""
+msgstr "گارگویل"
 
 #: include/monsters.h:466
 msgctxt "monster name"
 msgid "winged gargoyle"
-msgstr ""
+msgstr "گارگویل بالدار"
 
 #: include/monsters.h:477
 msgctxt "monster name"
 msgid "hobbit"
-msgstr ""
+msgstr "هابیت"
 
 # glossary
 #: include/monsters.h:485
@@ -254,167 +254,167 @@ msgstr "کوتوله"
 #: include/monsters.h:494
 msgctxt "monster name"
 msgid "bugbear"
-msgstr ""
+msgstr "باگ‌بیر"
 
 #: include/monsters.h:502
 msgctxt "monster name (male)"
 msgid "dwarf lord"
-msgstr ""
+msgstr "ارباب کوتوله"
 
 #: include/monsters.h:502
 msgctxt "monster name (female)"
 msgid "dwarf lady"
-msgstr ""
+msgstr "بانوی کوتوله"
 
 #: include/monsters.h:502
 msgctxt "monster name (neuter)"
 msgid "dwarf leader"
-msgstr ""
+msgstr "سرکردهٔ کوتوله"
 
 #: include/monsters.h:511
 msgctxt "monster name (male)"
 msgid "dwarf king"
-msgstr ""
+msgstr "شاه کوتوله"
 
 #: include/monsters.h:511
 msgctxt "monster name (female)"
 msgid "dwarf queen"
-msgstr ""
+msgstr "ملکهٔ کوتوله"
 
 #: include/monsters.h:511
 msgctxt "monster name (neuter)"
 msgid "dwarf ruler"
-msgstr ""
+msgstr "فرمانروای کوتوله"
 
 #: include/monsters.h:521
 msgctxt "monster name"
 msgid "mind flayer"
-msgstr ""
+msgstr "ذهن‌خوار"
 
 #: include/monsters.h:531
 msgctxt "monster name"
 msgid "master mind flayer"
-msgstr ""
+msgstr "ذهن‌خوار ارشد"
 
 #: include/monsters.h:544
 msgctxt "monster name"
 msgid "manes"
-msgstr ""
+msgstr "مانس"
 
 #: include/monsters.h:551
 msgctxt "monster name"
 msgid "homunculus"
-msgstr ""
+msgstr "هومونکولوس"
 
 #: include/monsters.h:559
 msgctxt "monster name"
 msgid "imp"
-msgstr ""
+msgstr "جن کوچک"
 
 #: include/monsters.h:566
 msgctxt "monster name"
 msgid "lemure"
-msgstr ""
+msgstr "لمور"
 
 #: include/monsters.h:574
 msgctxt "monster name"
 msgid "quasit"
-msgstr ""
+msgstr "کوازیت"
 
 #: include/monsters.h:581
 msgctxt "monster name"
 msgid "tengu"
-msgstr ""
+msgstr "تنگو"
 
 #: include/monsters.h:591
 msgctxt "monster name"
 msgid "blue jelly"
-msgstr ""
+msgstr "ژلهٔ آبی"
 
 #: include/monsters.h:601
 msgctxt "monster name"
 msgid "spotted jelly"
-msgstr ""
+msgstr "ژلهٔ خال‌دار"
 
 #: include/monsters.h:611
 msgctxt "monster name"
 msgid "ochre jelly"
-msgstr ""
+msgstr "ژلهٔ اُخرایی"
 
 #: include/monsters.h:624
 msgctxt "monster name"
 msgid "kobold"
-msgstr ""
+msgstr "کوبولد"
 
 #: include/monsters.h:632
 msgctxt "monster name"
 msgid "large kobold"
-msgstr ""
+msgstr "کوبولد بزرگ"
 
 #: include/monsters.h:640
 msgctxt "monster name (male)"
 msgid "kobold lord"
-msgstr ""
+msgstr "ارباب کوبولد"
 
 #: include/monsters.h:640
 msgctxt "monster name (female)"
 msgid "kobold lady"
-msgstr ""
+msgstr "بانوی کوبولد"
 
 #: include/monsters.h:640
 msgctxt "monster name (neuter)"
 msgid "kobold leader"
-msgstr ""
+msgstr "سرکردهٔ کوبولد"
 
 #: include/monsters.h:649
 msgctxt "monster name"
 msgid "kobold shaman"
-msgstr ""
+msgstr "شمن کوبولد"
 
 #: include/monsters.h:660
 msgctxt "monster name"
 msgid "leprechaun"
-msgstr ""
+msgstr "لپرکان"
 
 #: include/monsters.h:670
 msgctxt "monster name"
 msgid "small mimic"
-msgstr ""
+msgstr "بدل‌نمای کوچک"
 
 #: include/monsters.h:679
 msgctxt "monster name"
 msgid "large mimic"
-msgstr ""
+msgstr "بدل‌نمای بزرگ"
 
 #: include/monsters.h:689
 msgctxt "monster name"
 msgid "giant mimic"
-msgstr ""
+msgstr "بدل‌نمای غول‌پیکر"
 
 #: include/monsters.h:702
 msgctxt "monster name"
 msgid "wood nymph"
-msgstr ""
+msgstr "پری جنگل"
 
 #: include/monsters.h:709
 msgctxt "monster name"
 msgid "water nymph"
-msgstr ""
+msgstr "پری آب"
 
 #: include/monsters.h:717
 msgctxt "monster name"
 msgid "mountain nymph"
-msgstr ""
+msgstr "پری کوهستان"
 
 #: include/monsters.h:727
 msgctxt "monster name"
 msgid "goblin"
-msgstr ""
+msgstr "گابلین"
 
 #: include/monsters.h:734
 msgctxt "monster name"
 msgid "hobgoblin"
-msgstr ""
+msgstr "هابگابلین"
 
 # glossary
 #: include/monsters.h:743
@@ -425,472 +425,472 @@ msgstr "اورک"
 #: include/monsters.h:752
 msgctxt "monster name"
 msgid "hill orc"
-msgstr ""
+msgstr "اورک تپه"
 
 #: include/monsters.h:761
 msgctxt "monster name"
 msgid "Mordor orc"
-msgstr ""
+msgstr "اورک موردور"
 
 #: include/monsters.h:770
 msgctxt "monster name"
 msgid "Uruk-hai"
-msgstr ""
+msgstr "اوروک‌های"
 
 #: include/monsters.h:779
 msgctxt "monster name"
 msgid "orc shaman"
-msgstr ""
+msgstr "شمن اورک"
 
 #: include/monsters.h:788
 msgctxt "monster name"
 msgid "orc-captain"
-msgstr ""
+msgstr "سرکردهٔ اورک"
 
 #: include/monsters.h:800
 msgctxt "monster name"
 msgid "rock piercer"
-msgstr ""
+msgstr "سنگ‌سوراخ‌کن"
 
 #: include/monsters.h:809
 msgctxt "monster name"
 msgid "iron piercer"
-msgstr ""
+msgstr "آهن‌سوراخ‌کن"
 
 #: include/monsters.h:818
 msgctxt "monster name"
 msgid "glass piercer"
-msgstr ""
+msgstr "شیشه‌سوراخ‌کن"
 
 #: include/monsters.h:831
 msgctxt "monster name"
 msgid "rothe"
-msgstr ""
+msgstr "روث"
 
 #: include/monsters.h:838
 msgctxt "monster name"
 msgid "mumak"
-msgstr ""
+msgstr "موماک"
 
 #: include/monsters.h:846
 msgctxt "monster name"
 msgid "leocrotta"
-msgstr ""
+msgstr "لئوکروتا"
 
 #: include/monsters.h:854
 msgctxt "monster name"
 msgid "wumpus"
-msgstr ""
+msgstr "وامپوس"
 
 #: include/monsters.h:862
 msgctxt "monster name"
 msgid "titanothere"
-msgstr ""
+msgstr "تیتانوتر"
 
 #: include/monsters.h:870
 msgctxt "monster name"
 msgid "baluchitherium"
-msgstr ""
+msgstr "بلوچی‌تریوم"
 
 #: include/monsters.h:878
 msgctxt "monster name"
 msgid "mastodon"
-msgstr ""
+msgstr "ماستودون"
 
 #: include/monsters.h:889
 msgctxt "monster name"
 msgid "sewer rat"
-msgstr ""
+msgstr "موش فاضلاب"
 
 #: include/monsters.h:896
 msgctxt "monster name"
 msgid "giant rat"
-msgstr ""
+msgstr "موش غول‌پیکر"
 
 #: include/monsters.h:903
 msgctxt "monster name"
 msgid "rabid rat"
-msgstr ""
+msgstr "موش هار"
 
 #: include/monsters.h:911 include/monsters.h:2609
 msgctxt "monster name"
 msgid "wererat"
-msgstr ""
+msgstr "موش‌نما"
 
 #: include/monsters.h:919
 msgctxt "monster name"
 msgid "rock mole"
-msgstr ""
+msgstr "موش‌کور سنگی"
 
 #: include/monsters.h:927
 msgctxt "monster name"
 msgid "woodchuck"
-msgstr ""
+msgstr "مارموت"
 
 #: include/monsters.h:940
 msgctxt "monster name"
 msgid "cave spider"
-msgstr ""
+msgstr "عنکبوت غار"
 
 #: include/monsters.h:948
 msgctxt "monster name"
 msgid "centipede"
-msgstr ""
+msgstr "هزارپا"
 
 #: include/monsters.h:956
 msgctxt "monster name"
 msgid "giant spider"
-msgstr ""
+msgstr "عنکبوت غول‌پیکر"
 
 #: include/monsters.h:964
 msgctxt "monster name"
 msgid "scorpion"
-msgstr ""
+msgstr "عقرب"
 
 #: include/monsters.h:981
 msgctxt "monster name"
 msgid "lurker above"
-msgstr ""
+msgstr "کمین‌گر بالا"
 
 #: include/monsters.h:990
 msgctxt "monster name"
 msgid "trapper"
-msgstr ""
+msgstr "تله‌گذار"
 
 #: include/monsters.h:1002
 msgctxt "monster name"
 msgid "pony"
-msgstr ""
+msgstr "اسبچه"
 
 #: include/monsters.h:1010
 msgctxt "monster name"
 msgid "white unicorn"
-msgstr ""
+msgstr "تک‌شاخ سفید"
 
 #: include/monsters.h:1018
 msgctxt "monster name"
 msgid "gray unicorn"
-msgstr ""
+msgstr "تک‌شاخ خاکستری"
 
 #: include/monsters.h:1026
 msgctxt "monster name"
 msgid "black unicorn"
-msgstr ""
+msgstr "تک‌شاخ سیاه"
 
 #: include/monsters.h:1034
 msgctxt "monster name"
 msgid "horse"
-msgstr ""
+msgstr "اسب"
 
 #: include/monsters.h:1042
 msgctxt "monster name"
 msgid "warhorse"
-msgstr ""
+msgstr "اسب جنگی"
 
 #: include/monsters.h:1053
 msgctxt "monster name"
 msgid "fog cloud"
-msgstr ""
+msgstr "ابر مه"
 
 #: include/monsters.h:1062
 msgctxt "monster name"
 msgid "dust vortex"
-msgstr ""
+msgstr "گردباد غبار"
 
 #: include/monsters.h:1071
 msgctxt "monster name"
 msgid "ice vortex"
-msgstr ""
+msgstr "گردباد یخ"
 
 #: include/monsters.h:1081
 msgctxt "monster name"
 msgid "energy vortex"
-msgstr ""
+msgstr "گردباد انرژی"
 
 #: include/monsters.h:1091
 msgctxt "monster name"
 msgid "steam vortex"
-msgstr ""
+msgstr "گردباد بخار"
 
 #: include/monsters.h:1101
 msgctxt "monster name"
 msgid "fire vortex"
-msgstr ""
+msgstr "گردباد آتش"
 
 #: include/monsters.h:1114
 msgctxt "monster name"
 msgid "baby long worm"
-msgstr ""
+msgstr "بچه‌کرم دراز"
 
 #: include/monsters.h:1122
 msgctxt "monster name"
 msgid "baby purple worm"
-msgstr ""
+msgstr "بچه‌کرم ارغوانی"
 
 #: include/monsters.h:1129
 msgctxt "monster name"
 msgid "long worm"
-msgstr ""
+msgstr "کرم دراز"
 
 #: include/monsters.h:1138
 msgctxt "monster name"
 msgid "purple worm"
-msgstr ""
+msgstr "کرم ارغوانی"
 
 #: include/monsters.h:1149
 msgctxt "monster name"
 msgid "grid bug"
-msgstr ""
+msgstr "حشرهٔ شبکه‌ای"
 
 #: include/monsters.h:1157
 msgctxt "monster name"
 msgid "xan"
-msgstr ""
+msgstr "زان"
 
 #: include/monsters.h:1169
 msgctxt "monster name"
 msgid "yellow light"
-msgstr ""
+msgstr "نور زرد"
 
 #: include/monsters.h:1181
 msgctxt "monster name"
 msgid "black light"
-msgstr ""
+msgstr "نور سیاه"
 
 #: include/monsters.h:1195
 msgctxt "monster name"
 msgid "zruty"
-msgstr ""
+msgstr "زروتی"
 
 #: include/monsters.h:1206
 msgctxt "monster name"
 msgid "couatl"
-msgstr ""
+msgstr "کواتل"
 
 #: include/monsters.h:1215
 msgctxt "monster name"
 msgid "Aleax"
-msgstr ""
+msgstr "آلیاکس"
 
 #: include/monsters.h:1229
 msgctxt "monster name"
 msgid "Angel"
-msgstr ""
+msgstr "فرشته"
 
 #: include/monsters.h:1244
 msgctxt "monster name"
 msgid "ki-rin"
-msgstr ""
+msgstr "کی‌رین"
 
 #: include/monsters.h:1254
 msgctxt "monster name"
 msgid "Archon"
-msgstr ""
+msgstr "آرکون"
 
 #: include/monsters.h:1269
 msgctxt "monster name"
 msgid "bat"
-msgstr ""
+msgstr "خفاش"
 
 #: include/monsters.h:1276
 msgctxt "monster name"
 msgid "giant bat"
-msgstr ""
+msgstr "خفاش غول‌پیکر"
 
 #: include/monsters.h:1284
 msgctxt "monster name"
 msgid "raven"
-msgstr ""
+msgstr "کلاغ سیاه"
 
 #: include/monsters.h:1291
 msgctxt "monster name"
 msgid "vampire bat"
-msgstr ""
+msgstr "خفاش خون‌آشام"
 
 #: include/monsters.h:1301
 msgctxt "monster name"
 msgid "plains centaur"
-msgstr ""
+msgstr "سنتور دشت"
 
 #: include/monsters.h:1308
 msgctxt "monster name"
 msgid "forest centaur"
-msgstr ""
+msgstr "سنتور جنگل"
 
 #: include/monsters.h:1316
 msgctxt "monster name"
 msgid "mountain centaur"
-msgstr ""
+msgstr "سنتور کوهستان"
 
 #: include/monsters.h:1341
 msgctxt "monster name"
 msgid "baby gray dragon"
-msgstr ""
+msgstr "بچه‌اژدهای خاکستری"
 
 #: include/monsters.h:1349
 msgctxt "monster name"
 msgid "baby gold dragon"
-msgstr ""
+msgstr "بچه‌اژدهای طلایی"
 
 #: include/monsters.h:1357
 msgctxt "monster name"
 msgid "baby silver dragon"
-msgstr ""
+msgstr "بچه‌اژدهای نقره‌ای"
 
 #: include/monsters.h:1367
 msgctxt "monster name"
 msgid "baby shimmering dragon"
-msgstr ""
+msgstr "بچه‌اژدهای درخشان"
 
 #: include/monsters.h:1376
 msgctxt "monster name"
 msgid "baby red dragon"
-msgstr ""
+msgstr "بچه‌اژدهای سرخ"
 
 #: include/monsters.h:1384
 msgctxt "monster name"
 msgid "baby white dragon"
-msgstr ""
+msgstr "بچه‌اژدهای سفید"
 
 #: include/monsters.h:1392
 msgctxt "monster name"
 msgid "baby orange dragon"
-msgstr ""
+msgstr "بچه‌اژدهای نارنجی"
 
 #: include/monsters.h:1400
 msgctxt "monster name"
 msgid "baby black dragon"
-msgstr ""
+msgstr "بچه‌اژدهای سیاه"
 
 #: include/monsters.h:1408
 msgctxt "monster name"
 msgid "baby blue dragon"
-msgstr ""
+msgstr "بچه‌اژدهای آبی"
 
 #: include/monsters.h:1416
 msgctxt "monster name"
 msgid "baby green dragon"
-msgstr ""
+msgstr "بچه‌اژدهای سبز"
 
 #: include/monsters.h:1424
 msgctxt "monster name"
 msgid "baby yellow dragon"
-msgstr ""
+msgstr "بچه‌اژدهای زرد"
 
 #: include/monsters.h:1432
 msgctxt "monster name"
 msgid "gray dragon"
-msgstr ""
+msgstr "اژدهای خاکستری"
 
 #: include/monsters.h:1444
 msgctxt "monster name"
 msgid "gold dragon"
-msgstr ""
+msgstr "اژدهای طلایی"
 
 #: include/monsters.h:1455
 msgctxt "monster name"
 msgid "silver dragon"
-msgstr ""
+msgstr "اژدهای نقره‌ای"
 
 #: include/monsters.h:1471
 msgctxt "monster name"
 msgid "shimmering dragon"
-msgstr ""
+msgstr "اژدهای درخشان"
 
 #: include/monsters.h:1484
 msgctxt "monster name"
 msgid "red dragon"
-msgstr ""
+msgstr "اژدهای سرخ"
 
 #: include/monsters.h:1495
 msgctxt "monster name"
 msgid "white dragon"
-msgstr ""
+msgstr "اژدهای سفید"
 
 #: include/monsters.h:1506
 msgctxt "monster name"
 msgid "orange dragon"
-msgstr ""
+msgstr "اژدهای نارنجی"
 
 #: include/monsters.h:1518
 msgctxt "monster name"
 msgid "black dragon"
-msgstr ""
+msgstr "اژدهای سیاه"
 
 #: include/monsters.h:1529
 msgctxt "monster name"
 msgid "blue dragon"
-msgstr ""
+msgstr "اژدهای آبی"
 
 #: include/monsters.h:1540
 msgctxt "monster name"
 msgid "green dragon"
-msgstr ""
+msgstr "اژدهای سبز"
 
 #: include/monsters.h:1551
 msgctxt "monster name"
 msgid "yellow dragon"
-msgstr ""
+msgstr "اژدهای زرد"
 
 #: include/monsters.h:1566
 msgctxt "monster name"
 msgid "stalker"
-msgstr ""
+msgstr "شکارچی نامرئی"
 
 #: include/monsters.h:1574
 msgctxt "monster name"
 msgid "air elemental"
-msgstr ""
+msgstr "عنصر هوا"
 
 #: include/monsters.h:1583
 msgctxt "monster name"
 msgid "fire elemental"
-msgstr ""
+msgstr "عنصر آتش"
 
 #: include/monsters.h:1592
 msgctxt "monster name"
 msgid "earth elemental"
-msgstr ""
+msgstr "عنصر خاک"
 
 #: include/monsters.h:1602
 msgctxt "monster name"
 msgid "water elemental"
-msgstr ""
+msgstr "عنصر آب"
 
 #: include/monsters.h:1614
 msgctxt "monster name"
 msgid "lichen"
-msgstr ""
+msgstr "گلسنگ"
 
 #: include/monsters.h:1623
 msgctxt "monster name"
 msgid "brown mold"
-msgstr ""
+msgstr "کپک قهوه‌ای"
 
 #: include/monsters.h:1632
 msgctxt "monster name"
 msgid "yellow mold"
-msgstr ""
+msgstr "کپک زرد"
 
 #: include/monsters.h:1641
 msgctxt "monster name"
 msgid "green mold"
-msgstr ""
+msgstr "کپک سبز"
 
 #: include/monsters.h:1651
 msgctxt "monster name"
 msgid "red mold"
-msgstr ""
+msgstr "کپک سرخ"
 
 #: include/monsters.h:1660
 msgctxt "monster name"
 msgid "shrieker"
-msgstr ""
+msgstr "جیغ‌کش"
 
 #: include/monsters.h:1668
 msgctxt "monster name"
 msgid "violet fungus"
-msgstr ""
+msgstr "قارچ بنفش"
 
 # glossary
 #: include/monsters.h:1681
@@ -901,532 +901,532 @@ msgstr "گنوم"
 #: include/monsters.h:1688
 msgctxt "monster name (male)"
 msgid "gnome lord"
-msgstr ""
+msgstr "ارباب گنوم"
 
 #: include/monsters.h:1688
 msgctxt "monster name (female)"
 msgid "gnome lady"
-msgstr ""
+msgstr "بانوی گنوم"
 
 #: include/monsters.h:1688
 msgctxt "monster name (neuter)"
 msgid "gnome leader"
-msgstr ""
+msgstr "سرکردهٔ گنوم"
 
 #: include/monsters.h:1695
 msgctxt "monster name"
 msgid "gnomish wizard"
-msgstr ""
+msgstr "جادوگر گنوم"
 
 #: include/monsters.h:1702
 msgctxt "monster name (male)"
 msgid "gnome king"
-msgstr ""
+msgstr "شاه گنوم"
 
 #: include/monsters.h:1702
 msgctxt "monster name (female)"
 msgid "gnome queen"
-msgstr ""
+msgstr "ملکهٔ گنوم"
 
 #: include/monsters.h:1702
 msgctxt "monster name (neuter)"
 msgid "gnome ruler"
-msgstr ""
+msgstr "فرمانروای گنوم"
 
 #: include/monsters.h:1714
 msgctxt "monster name"
 msgid "giant"
-msgstr ""
+msgstr "غول"
 
 #: include/monsters.h:1722
 msgctxt "monster name"
 msgid "stone giant"
-msgstr ""
+msgstr "غول سنگی"
 
 #: include/monsters.h:1731
 msgctxt "monster name"
 msgid "hill giant"
-msgstr ""
+msgstr "غول تپه"
 
 #: include/monsters.h:1740
 msgctxt "monster name"
 msgid "fire giant"
-msgstr ""
+msgstr "غول آتش"
 
 #: include/monsters.h:1749
 msgctxt "monster name"
 msgid "frost giant"
-msgstr ""
+msgstr "غول یخ"
 
 #: include/monsters.h:1759
 msgctxt "monster name"
 msgid "ettin"
-msgstr ""
+msgstr "اتین"
 
 #: include/monsters.h:1768
 msgctxt "monster name"
 msgid "storm giant"
-msgstr ""
+msgstr "غول توفان"
 
 #: include/monsters.h:1777
 msgctxt "monster name"
 msgid "titan"
-msgstr ""
+msgstr "تیتان"
 
 #: include/monsters.h:1786
 msgctxt "monster name"
 msgid "minotaur"
-msgstr ""
+msgstr "مینوتور"
 
 #: include/monsters.h:1806
 msgctxt "monster name"
 msgid "jabberwock"
-msgstr ""
+msgstr "جابرواک"
 
 #: include/monsters.h:1816
 msgctxt "monster name"
 msgid "vorpal jabberwock"
-msgstr ""
+msgstr "جابرواک وُرپال"
 
 #: include/monsters.h:1829
 msgctxt "monster name"
 msgid "Keystone Kop"
-msgstr ""
+msgstr "پاسبان کی‌استون"
 
 #: include/monsters.h:1837
 msgctxt "monster name"
 msgid "Kop Sergeant"
-msgstr ""
+msgstr "گروهبان پاسبان"
 
 #: include/monsters.h:1845
 msgctxt "monster name"
 msgid "Kop Lieutenant"
-msgstr ""
+msgstr "ستوان پاسبان"
 
 #: include/monsters.h:1853
 msgctxt "monster name"
 msgid "Kop Kaptain"
-msgstr ""
+msgstr "سروان پاسبان"
 
 #: include/monsters.h:1864
 msgctxt "monster name"
 msgid "lich"
-msgstr ""
+msgstr "لیچ"
 
 #: include/monsters.h:1872
 msgctxt "monster name"
 msgid "demilich"
-msgstr ""
+msgstr "نیمه‌لیچ"
 
 #: include/monsters.h:1880
 msgctxt "monster name"
 msgid "master lich"
-msgstr ""
+msgstr "لیچ ارشد"
 
 #: include/monsters.h:1889
 msgctxt "monster name"
 msgid "arch-lich"
-msgstr ""
+msgstr "کهن‌لیچ"
 
 #: include/monsters.h:1901
 msgctxt "monster name"
 msgid "kobold mummy"
-msgstr ""
+msgstr "مومیایی کوبولد"
 
 #: include/monsters.h:1909
 msgctxt "monster name"
 msgid "gnome mummy"
-msgstr ""
+msgstr "مومیایی گنوم"
 
 #: include/monsters.h:1917
 msgctxt "monster name"
 msgid "orc mummy"
-msgstr ""
+msgstr "مومیایی اورک"
 
 #: include/monsters.h:1926
 msgctxt "monster name"
 msgid "dwarf mummy"
-msgstr ""
+msgstr "مومیایی کوتوله"
 
 #: include/monsters.h:1935
 msgctxt "monster name"
 msgid "elf mummy"
-msgstr ""
+msgstr "مومیایی اِلف"
 
 #: include/monsters.h:1943
 msgctxt "monster name"
 msgid "human mummy"
-msgstr ""
+msgstr "مومیایی انسان"
 
 #: include/monsters.h:1952
 msgctxt "monster name"
 msgid "ettin mummy"
-msgstr ""
+msgstr "مومیایی اتین"
 
 #: include/monsters.h:1960
 msgctxt "monster name"
 msgid "giant mummy"
-msgstr ""
+msgstr "مومیایی غول"
 
 #: include/monsters.h:1972
 msgctxt "monster name"
 msgid "red naga hatchling"
-msgstr ""
+msgstr "بچه‌ناگای سرخ"
 
 #: include/monsters.h:1980
 msgctxt "monster name"
 msgid "black naga hatchling"
-msgstr ""
+msgstr "بچه‌ناگای سیاه"
 
 #: include/monsters.h:1990
 msgctxt "monster name"
 msgid "golden naga hatchling"
-msgstr ""
+msgstr "بچه‌ناگای زرین"
 
 #: include/monsters.h:1998
 msgctxt "monster name"
 msgid "guardian naga hatchling"
-msgstr ""
+msgstr "بچه‌ناگای نگهبان"
 
 #: include/monsters.h:2006
 msgctxt "monster name"
 msgid "red naga"
-msgstr ""
+msgstr "ناگای سرخ"
 
 #: include/monsters.h:2015
 msgctxt "monster name"
 msgid "black naga"
-msgstr ""
+msgstr "ناگای سیاه"
 
 #: include/monsters.h:2025
 msgctxt "monster name"
 msgid "golden naga"
-msgstr ""
+msgstr "ناگای زرین"
 
 #: include/monsters.h:2039
 msgctxt "monster name"
 msgid "guardian naga"
-msgstr ""
+msgstr "ناگای نگهبان"
 
 #: include/monsters.h:2052
 msgctxt "monster name"
 msgid "ogre"
-msgstr ""
+msgstr "اوگر"
 
 #: include/monsters.h:2060
 msgctxt "monster name (male)"
 msgid "ogre lord"
-msgstr ""
+msgstr "ارباب اوگر"
 
 #: include/monsters.h:2060
 msgctxt "monster name (female)"
 msgid "ogre lady"
-msgstr ""
+msgstr "بانوی اوگر"
 
 #: include/monsters.h:2060
 msgctxt "monster name (neuter)"
 msgid "ogre leader"
-msgstr ""
+msgstr "سرکردهٔ اوگر"
 
 #: include/monsters.h:2068
 msgctxt "monster name (male)"
 msgid "ogre king"
-msgstr ""
+msgstr "شاه اوگر"
 
 #: include/monsters.h:2068
 msgctxt "monster name (female)"
 msgid "ogre queen"
-msgstr ""
+msgstr "ملکهٔ اوگر"
 
 #: include/monsters.h:2068
 msgctxt "monster name (neuter)"
 msgid "ogre tyrant"
-msgstr ""
+msgstr "خودکامهٔ اوگر"
 
 #: include/monsters.h:2081
 msgctxt "monster name"
 msgid "gray ooze"
-msgstr ""
+msgstr "لجن خاکستری"
 
 #: include/monsters.h:2092
 msgctxt "monster name"
 msgid "brown pudding"
-msgstr ""
+msgstr "پودینگ قهوه‌ای"
 
 #: include/monsters.h:2103
 msgctxt "monster name"
 msgid "green slime"
-msgstr ""
+msgstr "لجن سبز"
 
 #: include/monsters.h:2113
 msgctxt "monster name"
 msgid "black pudding"
-msgstr ""
+msgstr "پودینگ سیاه"
 
 #: include/monsters.h:2127
 msgctxt "monster name"
 msgid "quantum mechanic"
-msgstr ""
+msgstr "مکانیک کوانتومی"
 
 #: include/monsters.h:2136
 msgctxt "monster name"
 msgid "genetic engineer"
-msgstr ""
+msgstr "مهندس ژنتیک"
 
 #: include/monsters.h:2147
 msgctxt "monster name"
 msgid "rust monster"
-msgstr ""
+msgstr "هیولای زنگ"
 
 #: include/monsters.h:2155
 msgctxt "monster name"
 msgid "disenchanter"
-msgstr ""
+msgstr "افسون‌زدا"
 
 #: include/monsters.h:2167
 msgctxt "monster name"
 msgid "garter snake"
-msgstr ""
+msgstr "مار بندی"
 
 #: include/monsters.h:2176
 msgctxt "monster name"
 msgid "snake"
-msgstr ""
+msgstr "مار"
 
 #: include/monsters.h:2185
 msgctxt "monster name"
 msgid "water moccasin"
-msgstr ""
+msgstr "مار آبی موکاسین"
 
 #: include/monsters.h:2194
 msgctxt "monster name"
 msgid "python"
-msgstr ""
+msgstr "مار پیتون"
 
 #: include/monsters.h:2204
 msgctxt "monster name"
 msgid "pit viper"
-msgstr ""
+msgstr "افعی گودال"
 
 #: include/monsters.h:2213
 msgctxt "monster name"
 msgid "cobra"
-msgstr ""
+msgstr "کبرا"
 
 #: include/monsters.h:2225
 msgctxt "monster name"
 msgid "troll"
-msgstr ""
+msgstr "ترول"
 
 #: include/monsters.h:2233
 msgctxt "monster name"
 msgid "ice troll"
-msgstr ""
+msgstr "ترول یخ"
 
 #: include/monsters.h:2241
 msgctxt "monster name"
 msgid "rock troll"
-msgstr ""
+msgstr "ترول سنگی"
 
 #: include/monsters.h:2250
 msgctxt "monster name"
 msgid "water troll"
-msgstr ""
+msgstr "ترول آبی"
 
 #: include/monsters.h:2258
 msgctxt "monster name"
 msgid "Olog-hai"
-msgstr ""
+msgstr "اولوگ‌های"
 
 #: include/monsters.h:2270
 msgctxt "monster name"
 msgid "umber hulk"
-msgstr ""
+msgstr "هالک اُمبر"
 
 #: include/monsters.h:2281
 msgctxt "monster name"
 msgid "vampire"
-msgstr ""
+msgstr "خون‌آشام"
 
 #: include/monsters.h:2291
 msgctxt "monster name (male)"
 msgid "vampire lord"
-msgstr ""
+msgstr "ارباب خون‌آشام"
 
 #: include/monsters.h:2291
 msgctxt "monster name (female)"
 msgid "vampire lady"
-msgstr ""
+msgstr "بانوی خون‌آشام"
 
 #: include/monsters.h:2291
 msgctxt "monster name (neuter)"
 msgid "vampire leader"
-msgstr ""
+msgstr "سرکردهٔ خون‌آشام"
 
 #: include/monsters.h:2302
 msgctxt "monster name"
 msgid "vampire mage"
-msgstr ""
+msgstr "جادوگر خون‌آشام"
 
 #: include/monsters.h:2313
 msgctxt "monster name"
 msgid "Vlad the Impaler"
-msgstr ""
+msgstr "ولاد سیخ‌کش"
 
 #: include/monsters.h:2326
 msgctxt "monster name"
 msgid "barrow wight"
-msgstr ""
+msgstr "شبح گورپشته"
 
 #: include/monsters.h:2336
 msgctxt "monster name"
 msgid "wraith"
-msgstr ""
+msgstr "روح سرگردان"
 
 #: include/monsters.h:2345
 msgctxt "monster name"
 msgid "Nazgul"
-msgstr ""
+msgstr "نازگول"
 
 #: include/monsters.h:2357
 msgctxt "monster name"
 msgid "xorn"
-msgstr ""
+msgstr "زورن"
 
 #: include/monsters.h:2372
 msgctxt "monster name"
 msgid "monkey"
-msgstr ""
+msgstr "میمون"
 
 #: include/monsters.h:2379
 msgctxt "monster name"
 msgid "ape"
-msgstr ""
+msgstr "بوزینه"
 
 #: include/monsters.h:2386
 msgctxt "monster name"
 msgid "owlbear"
-msgstr ""
+msgstr "جغدخرس"
 
 #: include/monsters.h:2394
 msgctxt "monster name"
 msgid "yeti"
-msgstr ""
+msgstr "یتی"
 
 #: include/monsters.h:2402
 msgctxt "monster name"
 msgid "carnivorous ape"
-msgstr ""
+msgstr "بوزینهٔ گوشت‌خوار"
 
 #: include/monsters.h:2410
 msgctxt "monster name"
 msgid "sasquatch"
-msgstr ""
+msgstr "پاگنده"
 
 #: include/monsters.h:2421
 msgctxt "monster name"
 msgid "kobold zombie"
-msgstr ""
+msgstr "زامبی کوبولد"
 
 #: include/monsters.h:2429
 msgctxt "monster name"
 msgid "gnome zombie"
-msgstr ""
+msgstr "زامبی گنوم"
 
 #: include/monsters.h:2437
 msgctxt "monster name"
 msgid "orc zombie"
-msgstr ""
+msgstr "زامبی اورک"
 
 #: include/monsters.h:2445
 msgctxt "monster name"
 msgid "dwarf zombie"
-msgstr ""
+msgstr "زامبی کوتوله"
 
 #: include/monsters.h:2453
 msgctxt "monster name"
 msgid "elf zombie"
-msgstr ""
+msgstr "زامبی اِلف"
 
 #: include/monsters.h:2461
 msgctxt "monster name"
 msgid "human zombie"
-msgstr ""
+msgstr "زامبی انسان"
 
 #: include/monsters.h:2470
 msgctxt "monster name"
 msgid "ettin zombie"
-msgstr ""
+msgstr "زامبی اتین"
 
 #: include/monsters.h:2478
 msgctxt "monster name"
 msgid "ghoul"
-msgstr ""
+msgstr "غول مرده‌خوار"
 
 #: include/monsters.h:2486
 msgctxt "monster name"
 msgid "giant zombie"
-msgstr ""
+msgstr "زامبی غول"
 
 #: include/monsters.h:2495
 msgctxt "monster name"
 msgid "skeleton"
-msgstr ""
+msgstr "اسکلت"
 
 #: include/monsters.h:2509
 msgctxt "monster name"
 msgid "straw golem"
-msgstr ""
+msgstr "گولم کاهی"
 
 #: include/monsters.h:2516
 msgctxt "monster name"
 msgid "paper golem"
-msgstr ""
+msgstr "گولم کاغذی"
 
 #: include/monsters.h:2523
 msgctxt "monster name"
 msgid "rope golem"
-msgstr ""
+msgstr "گولم طنابی"
 
 #: include/monsters.h:2530
 msgctxt "monster name"
 msgid "gold golem"
-msgstr ""
+msgstr "گولم طلایی"
 
 #: include/monsters.h:2538
 msgctxt "monster name"
 msgid "leather golem"
-msgstr ""
+msgstr "گولم چرمی"
 
 #: include/monsters.h:2545
 msgctxt "monster name"
 msgid "wood golem"
-msgstr ""
+msgstr "گولم چوبی"
 
 #: include/monsters.h:2553
 msgctxt "monster name"
 msgid "flesh golem"
-msgstr ""
+msgstr "گولم گوشتی"
 
 #: include/monsters.h:2562
 msgctxt "monster name"
 msgid "clay golem"
-msgstr ""
+msgstr "گولم گلی"
 
 #: include/monsters.h:2570
 msgctxt "monster name"
 msgid "stone golem"
-msgstr ""
+msgstr "گولم سنگی"
 
 #: include/monsters.h:2578
 msgctxt "monster name"
 msgid "glass golem"
-msgstr ""
+msgstr "گولم شیشه‌ای"
 
 #: include/monsters.h:2586
 msgctxt "monster name"
 msgid "iron golem"
-msgstr ""
+msgstr "گولم آهنی"
 
 # glossary
 #: include/monsters.h:2600
@@ -1443,52 +1443,52 @@ msgstr "اِلف"
 #: include/monsters.h:2646
 msgctxt "monster name"
 msgid "Woodland-elf"
-msgstr ""
+msgstr "اِلف جنگلی"
 
 #: include/monsters.h:2654
 msgctxt "monster name"
 msgid "Green-elf"
-msgstr ""
+msgstr "اِلف سبز"
 
 #: include/monsters.h:2662
 msgctxt "monster name"
 msgid "Grey-elf"
-msgstr ""
+msgstr "اِلف خاکستری"
 
 #: include/monsters.h:2670
 msgctxt "monster name (male)"
 msgid "elf-lord"
-msgstr ""
+msgstr "ارباب اِلف"
 
 #: include/monsters.h:2670
 msgctxt "monster name (female)"
 msgid "elf-lady"
-msgstr ""
+msgstr "بانوی اِلف"
 
 #: include/monsters.h:2670
 msgctxt "monster name (neuter)"
 msgid "elf-noble"
-msgstr ""
+msgstr "اشراف‌زادهٔ اِلف"
 
 #: include/monsters.h:2679
 msgctxt "monster name (male)"
 msgid "Elvenking"
-msgstr ""
+msgstr "شاه اِلف‌ها"
 
 #: include/monsters.h:2679
 msgctxt "monster name (female)"
 msgid "Elvenqueen"
-msgstr ""
+msgstr "ملکهٔ اِلف‌ها"
 
 #: include/monsters.h:2679
 msgctxt "monster name (neuter)"
 msgid "elven monarch"
-msgstr ""
+msgstr "پادشاه اِلف‌ها"
 
 #: include/monsters.h:2688
 msgctxt "monster name"
 msgid "doppelganger"
-msgstr ""
+msgstr "همزاد"
 
 # glossary
 #: include/monsters.h:2707
@@ -1499,2484 +1499,2484 @@ msgstr "مغازه‌دار"
 #: include/monsters.h:2718
 msgctxt "monster name"
 msgid "guard"
-msgstr ""
+msgstr "نگهبان"
 
 #: include/monsters.h:2728
 msgctxt "monster name"
 msgid "prisoner"
-msgstr ""
+msgstr "زندانی"
 
 #: include/monsters.h:2738
 msgctxt "monster name"
 msgid "Oracle"
-msgstr ""
+msgstr "پیشگو"
 
 #: include/monsters.h:2749 include/monsters.h:3396
 msgctxt "monster name (male)"
 msgid "priest"
-msgstr ""
+msgstr "روحانی"
 
 #: include/monsters.h:2749 include/monsters.h:3396
 msgctxt "monster name (female)"
 msgid "priestess"
-msgstr ""
+msgstr "روحانی زن"
 
 #: include/monsters.h:2749
 msgctxt "monster name (neuter)"
 msgid "aligned cleric"
-msgstr ""
+msgstr "روحانی معبد"
 
 #: include/monsters.h:2760
 msgctxt "monster name (male)"
 msgid "high priest"
-msgstr ""
+msgstr "روحانی اعظم"
 
 #: include/monsters.h:2760
 msgctxt "monster name (female)"
 msgid "high priestess"
-msgstr ""
+msgstr "روحانی اعظم زن"
 
 #: include/monsters.h:2760
 msgctxt "monster name (neuter)"
 msgid "high cleric"
-msgstr ""
+msgstr "روحانی اعظم"
 
 #: include/monsters.h:2772
 msgctxt "monster name"
 msgid "soldier"
-msgstr ""
+msgstr "سرباز"
 
 #: include/monsters.h:2781
 msgctxt "monster name"
 msgid "sergeant"
-msgstr ""
+msgstr "گروهبان"
 
 #: include/monsters.h:2790
 msgctxt "monster name"
 msgid "nurse"
-msgstr ""
+msgstr "پرستار"
 
 #: include/monsters.h:2798
 msgctxt "monster name"
 msgid "lieutenant"
-msgstr ""
+msgstr "ستوان"
 
 #: include/monsters.h:2807
 msgctxt "monster name"
 msgid "captain"
-msgstr ""
+msgstr "سروان"
 
 #: include/monsters.h:2816
 msgctxt "monster name"
 msgid "watchman"
-msgstr ""
+msgstr "نگهبان شهر"
 
 #: include/monsters.h:2825
 msgctxt "monster name"
 msgid "watch captain"
-msgstr ""
+msgstr "فرماندهٔ نگهبانان"
 
 #: include/monsters.h:2836
 msgctxt "monster name"
 msgid "Medusa"
-msgstr ""
+msgstr "مدوسا"
 
 #: include/monsters.h:2847
 msgctxt "monster name"
 msgid "Wizard of Yendor"
-msgstr ""
+msgstr "جادوگر یندور"
 
 #: include/monsters.h:2859
 msgctxt "monster name"
 msgid "Croesus"
-msgstr ""
+msgstr "کرزوس"
 
 #: include/monsters.h:2871
 msgctxt "monster name"
 msgid "Charon"
-msgstr ""
+msgstr "خارون"
 
 #: include/monsters.h:2888
 msgctxt "monster name"
 msgid "ghost"
-msgstr ""
+msgstr "شبح"
 
 #: include/monsters.h:2897
 msgctxt "monster name"
 msgid "shade"
-msgstr ""
+msgstr "سایه"
 
 #: include/monsters.h:2911
 msgctxt "monster name"
 msgid "water demon"
-msgstr ""
+msgstr "دیو آب"
 
 #: include/monsters.h:2931
 msgctxt "monster name (male)"
 msgid "incubus"
-msgstr ""
+msgstr "اینکوبوس"
 
 #: include/monsters.h:2931
 msgctxt "monster name (female)"
 msgid "succubus"
-msgstr ""
+msgstr "ساکوبوس"
 
 #: include/monsters.h:2931
 msgctxt "monster name (neuter)"
 msgid "amorous demon"
-msgstr ""
+msgstr "دیو عاشق‌پیشه"
 
 #: include/monsters.h:2939
 msgctxt "monster name"
 msgid "horned devil"
-msgstr ""
+msgstr "شیطان شاخ‌دار"
 
 #: include/monsters.h:2950
 msgctxt "monster name"
 msgid "erinys"
-msgstr ""
+msgstr "ارینیس"
 
 #: include/monsters.h:2962
 msgctxt "monster name"
 msgid "barbed devil"
-msgstr ""
+msgstr "شیطان خاردار"
 
 #: include/monsters.h:2970
 msgctxt "monster name"
 msgid "marilith"
-msgstr ""
+msgstr "ماریلیت"
 
 #: include/monsters.h:2980
 msgctxt "monster name"
 msgid "vrock"
-msgstr ""
+msgstr "وراک"
 
 #: include/monsters.h:2989
 msgctxt "monster name"
 msgid "hezrou"
-msgstr ""
+msgstr "هزرو"
 
 #: include/monsters.h:2997
 msgctxt "monster name"
 msgid "bone devil"
-msgstr ""
+msgstr "شیطان استخوانی"
 
 #: include/monsters.h:3005
 msgctxt "monster name"
 msgid "ice devil"
-msgstr ""
+msgstr "شیطان یخ"
 
 #: include/monsters.h:3015
 msgctxt "monster name"
 msgid "nalfeshnee"
-msgstr ""
+msgstr "نالفشنی"
 
 #: include/monsters.h:3024
 msgctxt "monster name"
 msgid "pit fiend"
-msgstr ""
+msgstr "اهریمن گودال"
 
 #: include/monsters.h:3035
 msgctxt "monster name"
 msgid "sandestin"
-msgstr ""
+msgstr "سندستین"
 
 #: include/monsters.h:3043
 msgctxt "monster name"
 msgid "balrog"
-msgstr ""
+msgstr "بالروگ"
 
 #: include/monsters.h:3055
 msgctxt "monster name"
 msgid "Juiblex"
-msgstr ""
+msgstr "جوئیبلکس"
 
 #: include/monsters.h:3067
 msgctxt "monster name"
 msgid "Yeenoghu"
-msgstr ""
+msgstr "ینوگو"
 
 #: include/monsters.h:3078
 msgctxt "monster name"
 msgid "Orcus"
-msgstr ""
+msgstr "اورکوس"
 
 #: include/monsters.h:3090
 msgctxt "monster name"
 msgid "Geryon"
-msgstr ""
+msgstr "گریون"
 
 #: include/monsters.h:3100
 msgctxt "monster name"
 msgid "Dispater"
-msgstr ""
+msgstr "دیسپاتر"
 
 #: include/monsters.h:3110
 msgctxt "monster name"
 msgid "Baalzebub"
-msgstr ""
+msgstr "بعل‌زبوب"
 
 #: include/monsters.h:3120
 msgctxt "monster name"
 msgid "Asmodeus"
-msgstr ""
+msgstr "اسمودئوس"
 
 #: include/monsters.h:3130
 msgctxt "monster name"
 msgid "Demogorgon"
-msgstr ""
+msgstr "دموگورگون"
 
 #: include/monsters.h:3144
 msgctxt "monster name"
 msgid "Death"
-msgstr ""
+msgstr "مرگ"
 
 #: include/monsters.h:3154
 msgctxt "monster name"
 msgid "Pestilence"
-msgstr ""
+msgstr "طاعون"
 
 #: include/monsters.h:3164
 msgctxt "monster name"
 msgid "Famine"
-msgstr ""
+msgstr "قحطی"
 
 #: include/monsters.h:3177
 msgctxt "monster name"
 msgid "mail daemon"
-msgstr ""
+msgstr "دیو نامه‌رسان"
 
 #: include/monsters.h:3188
 msgctxt "monster name"
 msgid "djinni"
-msgstr ""
+msgstr "جن"
 
 #: include/monsters.h:3205
 msgctxt "monster name"
 msgid "jellyfish"
-msgstr ""
+msgstr "عروس دریایی"
 
 #: include/monsters.h:3213
 msgctxt "monster name"
 msgid "piranha"
-msgstr ""
+msgstr "پیرانا"
 
 #: include/monsters.h:3221
 msgctxt "monster name"
 msgid "shark"
-msgstr ""
+msgstr "کوسه"
 
 #: include/monsters.h:3230
 msgctxt "monster name"
 msgid "giant eel"
-msgstr ""
+msgstr "مارماهی غول‌پیکر"
 
 #: include/monsters.h:3239
 msgctxt "monster name"
 msgid "electric eel"
-msgstr ""
+msgstr "مارماهی برقی"
 
 #: include/monsters.h:3248
 msgctxt "monster name"
 msgid "kraken"
-msgstr ""
+msgstr "کراکن"
 
 #: include/monsters.h:3260
 msgctxt "monster name"
 msgid "newt"
-msgstr ""
+msgstr "سمندر"
 
 #: include/monsters.h:3268
 msgctxt "monster name"
 msgid "gecko"
-msgstr ""
+msgstr "مارمولک خانگی"
 
 #: include/monsters.h:3275
 msgctxt "monster name"
 msgid "iguana"
-msgstr ""
+msgstr "ایگوانا"
 
 #: include/monsters.h:3282
 msgctxt "monster name"
 msgid "baby crocodile"
-msgstr ""
+msgstr "بچه‌تمساح"
 
 #: include/monsters.h:3292
 msgctxt "monster name"
 msgid "lizard"
-msgstr ""
+msgstr "مارمولک"
 
 #: include/monsters.h:3299
 msgctxt "monster name"
 msgid "chameleon"
-msgstr ""
+msgstr "آفتاب‌پرست"
 
 #: include/monsters.h:3307
 msgctxt "monster name"
 msgid "crocodile"
-msgstr ""
+msgstr "تمساح"
 
 #: include/monsters.h:3316
 msgctxt "monster name"
 msgid "salamander"
-msgstr ""
+msgstr "سمندر آتشین"
 
 #: include/monsters.h:3330
 msgctxt "monster name"
 msgid "long worm tail"
-msgstr ""
+msgstr "دم کرم دراز"
 
 #: include/monsters.h:3345
 msgctxt "monster name"
 msgid "archeologist"
-msgstr ""
+msgstr "باستان‌شناس"
 
 #: include/monsters.h:3353
 msgctxt "monster name"
 msgid "barbarian"
-msgstr ""
+msgstr "بربر"
 
 #: include/monsters.h:3361
 msgctxt "monster name (male)"
 msgid "caveman"
-msgstr ""
+msgstr "مرد غارنشین"
 
 #: include/monsters.h:3361
 msgctxt "monster name (female)"
 msgid "cavewoman"
-msgstr ""
+msgstr "زن غارنشین"
 
 #: include/monsters.h:3361
 msgctxt "monster name (neuter)"
 msgid "cave dweller"
-msgstr ""
+msgstr "غارنشین"
 
 #: include/monsters.h:3370
 msgctxt "monster name"
 msgid "healer"
-msgstr ""
+msgstr "شفاگر"
 
 #: include/monsters.h:3378
 msgctxt "monster name"
 msgid "knight"
-msgstr ""
+msgstr "شوالیه"
 
 #: include/monsters.h:3386
 msgctxt "monster name"
 msgid "monk"
-msgstr ""
+msgstr "راهب"
 
 #: include/monsters.h:3396
 msgctxt "monster name (neuter)"
 msgid "cleric"
-msgstr ""
+msgstr "روحانی"
 
 #: include/monsters.h:3405
 msgctxt "monster name"
 msgid "ranger"
-msgstr ""
+msgstr "تکاور"
 
 #: include/monsters.h:3413
 msgctxt "monster name"
 msgid "rogue"
-msgstr ""
+msgstr "دزد"
 
 #: include/monsters.h:3422
 msgctxt "monster name"
 msgid "samurai"
-msgstr ""
+msgstr "سامورایی"
 
 #: include/monsters.h:3430
 msgctxt "monster name"
 msgid "tourist"
-msgstr ""
+msgstr "گردشگر"
 
 #: include/monsters.h:3443
 msgctxt "monster name"
 msgid "valkyrie"
-msgstr ""
+msgstr "والکیری"
 
 #: include/monsters.h:3452
 msgctxt "monster name"
 msgid "wizard"
-msgstr ""
+msgstr "جادوگر"
 
 #: include/monsters.h:3464
 msgctxt "monster name"
 msgid "Lord Carnarvon"
-msgstr ""
+msgstr "لرد کارناروون"
 
 #: include/monsters.h:3473
 msgctxt "monster name"
 msgid "Pelias"
-msgstr ""
+msgstr "پلیاس"
 
 #: include/monsters.h:3482
 msgctxt "monster name"
 msgid "Shaman Karnov"
-msgstr ""
+msgstr "شمن کارنوف"
 
 #: include/monsters.h:3494
 msgctxt "monster name"
 msgid "Earendil"
-msgstr ""
+msgstr "ائارندیل"
 
 #: include/monsters.h:3504
 msgctxt "monster name"
 msgid "Elwing"
-msgstr ""
+msgstr "اِلوینگ"
 
 #: include/monsters.h:3515
 msgctxt "monster name"
 msgid "Hippocrates"
-msgstr ""
+msgstr "بقراط"
 
 #: include/monsters.h:3524
 msgctxt "monster name"
 msgid "King Arthur"
-msgstr ""
+msgstr "شاه آرتور"
 
 #: include/monsters.h:3533
 msgctxt "monster name"
 msgid "Grand Master"
-msgstr ""
+msgstr "استاد اعظم"
 
 #: include/monsters.h:3544
 msgctxt "monster name"
 msgid "Arch Priest"
-msgstr ""
+msgstr "سرروحانی"
 
 #: include/monsters.h:3555
 msgctxt "monster name"
 msgid "Orion"
-msgstr ""
+msgstr "اوریون"
 
 #: include/monsters.h:3566
 msgctxt "monster name"
 msgid "Master of Thieves"
-msgstr ""
+msgstr "سرکردهٔ دزدان"
 
 #: include/monsters.h:3576
 msgctxt "monster name"
 msgid "Lord Sato"
-msgstr ""
+msgstr "لرد ساتو"
 
 #: include/monsters.h:3584
 msgctxt "monster name"
 msgid "Twoflower"
-msgstr ""
+msgstr "دوگل"
 
 #: include/monsters.h:3595
 msgctxt "monster name"
 msgid "Norn"
-msgstr ""
+msgstr "نورن"
 
 #: include/monsters.h:3604
 msgctxt "monster name"
 msgid "Neferet the Green"
-msgstr ""
+msgstr "نفرت سبز"
 
 #: include/monsters.h:3616
 msgctxt "monster name"
 msgid "Minion of Huhetotl"
-msgstr ""
+msgstr "خدمتگزار هوهتوتل"
 
 #: include/monsters.h:3627
 msgctxt "monster name"
 msgid "Thoth Amon"
-msgstr ""
+msgstr "توت آمون"
 
 #: include/monsters.h:3642
 msgctxt "monster name"
 msgid "Chromatic Dragon"
-msgstr ""
+msgstr "اژدهای رنگارنگ"
 
 #: include/monsters.h:3658
 msgctxt "monster name"
 msgid "Goblin King"
-msgstr ""
+msgstr "شاه گابلین‌ها"
 
 #: include/monsters.h:3669
 msgctxt "monster name"
 msgid "Cyclops"
-msgstr ""
+msgstr "سیکلوپ"
 
 #: include/monsters.h:3679
 msgctxt "monster name"
 msgid "Ixoth"
-msgstr ""
+msgstr "ایکسوت"
 
 #: include/monsters.h:3691
 msgctxt "monster name"
 msgid "Master Kaen"
-msgstr ""
+msgstr "استاد کائن"
 
 #: include/monsters.h:3702
 msgctxt "monster name"
 msgid "Nalzok"
-msgstr ""
+msgstr "نالزوک"
 
 #: include/monsters.h:3713
 msgctxt "monster name"
 msgid "Scorpius"
-msgstr ""
+msgstr "اسکورپیوس"
 
 #: include/monsters.h:3723
 msgctxt "monster name"
 msgid "Master Assassin"
-msgstr ""
+msgstr "استاد آدمکش‌ها"
 
 #: include/monsters.h:3736
 msgctxt "monster name"
 msgid "Ashikaga Takauji"
-msgstr ""
+msgstr "آشیکاگا تاکائوجی"
 
 #: include/monsters.h:3749
 msgctxt "monster name"
 msgid "Lord Surtur"
-msgstr ""
+msgstr "لرد سورتور"
 
 #: include/monsters.h:3759
 msgctxt "monster name"
 msgid "Dark One"
-msgstr ""
+msgstr "تاریک‌اندیش"
 
 #: include/monsters.h:3773
 msgctxt "monster name"
 msgid "student"
-msgstr ""
+msgstr "دانشجو"
 
 #: include/monsters.h:3782
 msgctxt "monster name"
 msgid "chieftain"
-msgstr ""
+msgstr "رئیس قبیله"
 
 #: include/monsters.h:3791
 msgctxt "monster name"
 msgid "neanderthal"
-msgstr ""
+msgstr "نئاندرتال"
 
 #: include/monsters.h:3801
 msgctxt "monster name"
 msgid "High-elf"
-msgstr ""
+msgstr "اِلف والا"
 
 #: include/monsters.h:3813
 msgctxt "monster name"
 msgid "attendant"
-msgstr ""
+msgstr "دستیار"
 
 #: include/monsters.h:3822
 msgctxt "monster name"
 msgid "page"
-msgstr ""
+msgstr "غلام‌بچه"
 
 #: include/monsters.h:3831
 msgctxt "monster name"
 msgid "abbot"
-msgstr ""
+msgstr "راهب‌اعظم"
 
 #: include/monsters.h:3840
 msgctxt "monster name"
 msgid "acolyte"
-msgstr ""
+msgstr "نوچه"
 
 #: include/monsters.h:3849
 msgctxt "monster name"
 msgid "hunter"
-msgstr ""
+msgstr "شکارچی"
 
 #: include/monsters.h:3858
 msgctxt "monster name"
 msgid "thug"
-msgstr ""
+msgstr "اوباش"
 
 #: include/monsters.h:3867
 msgctxt "monster name"
 msgid "ninja"
-msgstr ""
+msgstr "نینجا"
 
 #: include/monsters.h:3876
 msgctxt "monster name"
 msgid "roshi"
-msgstr ""
+msgstr "روشی"
 
 #: include/monsters.h:3885
 msgctxt "monster name"
 msgid "guide"
-msgstr ""
+msgstr "راهنما"
 
 #: include/monsters.h:3897
 msgctxt "monster name"
 msgid "warrior"
-msgstr ""
+msgstr "جنگجو"
 
 #: include/monsters.h:3906
 msgctxt "monster name"
 msgid "apprentice"
-msgstr ""
+msgstr "شاگرد"
 
 #: dat/bogusmon.txt:16
 msgctxt "hallucinatory monster name"
 msgid "jumbo shrimp"
-msgstr ""
+msgstr "میگوی جامبو"
 
 #: dat/bogusmon.txt:17
 msgctxt "hallucinatory monster name"
 msgid "giant pigmy"
-msgstr ""
+msgstr "کوتولهٔ غول‌پیکر"
 
 #: dat/bogusmon.txt:18
 msgctxt "hallucinatory monster name"
 msgid "gnu"
-msgstr ""
+msgstr "گنو"
 
 #: dat/bogusmon.txt:19
 msgctxt "hallucinatory monster name"
 msgid "killer penguin"
-msgstr ""
+msgstr "پنگوئن قاتل"
 
 #: dat/bogusmon.txt:20
 msgctxt "hallucinatory monster name"
 msgid "giant cockroach"
-msgstr ""
+msgstr "سوسک غول‌پیکر"
 
 #: dat/bogusmon.txt:21
 msgctxt "hallucinatory monster name"
 msgid "giant slug"
-msgstr ""
+msgstr "حلزون بی‌صدف غول‌پیکر"
 
 #: dat/bogusmon.txt:22
 msgctxt "hallucinatory monster name"
 msgid "maggot"
-msgstr ""
+msgstr "کرم حشره"
 
 #: dat/bogusmon.txt:23
 msgctxt "hallucinatory monster name"
 msgid "pterodactyl"
-msgstr ""
+msgstr "پتروداکتیل"
 
 #: dat/bogusmon.txt:24
 msgctxt "hallucinatory monster name"
 msgid "tyrannosaurus rex"
-msgstr ""
+msgstr "تیرانوسوروس رکس"
 
 #: dat/bogusmon.txt:25
 msgctxt "hallucinatory monster name"
 msgid "basilisk"
-msgstr ""
+msgstr "بازیلیسک"
 
 #: dat/bogusmon.txt:26
 msgctxt "hallucinatory monster name"
 msgid "beholder"
-msgstr ""
+msgstr "بیننده"
 
 #: dat/bogusmon.txt:27
 msgctxt "hallucinatory monster name"
 msgid "nightmare"
-msgstr ""
+msgstr "کابوس"
 
 #: dat/bogusmon.txt:28
 msgctxt "hallucinatory monster name"
 msgid "efreeti"
-msgstr ""
+msgstr "عفریت"
 
 #: dat/bogusmon.txt:29
 msgctxt "hallucinatory monster name"
 msgid "marid"
-msgstr ""
+msgstr "مارد"
 
 #: dat/bogusmon.txt:30
 msgctxt "hallucinatory monster name"
 msgid "rot grub"
-msgstr ""
+msgstr "کرم پوسیدگی"
 
 #: dat/bogusmon.txt:31
 msgctxt "hallucinatory monster name"
 msgid "bookworm"
-msgstr ""
+msgstr "کرم کتاب"
 
 #: dat/bogusmon.txt:32
 msgctxt "hallucinatory monster name"
 msgid "master lichen"
-msgstr ""
+msgstr "گلسنگ ارشد"
 
 #: dat/bogusmon.txt:33
 msgctxt "hallucinatory monster name"
 msgid "shadow"
-msgstr ""
+msgstr "سایه"
 
 #: dat/bogusmon.txt:34
 msgctxt "hallucinatory monster name"
 msgid "hologram"
-msgstr ""
+msgstr "هولوگرام"
 
 #: dat/bogusmon.txt:35
 msgctxt "hallucinatory monster name"
 msgid "jester"
-msgstr ""
+msgstr "دلقک دربار"
 
 #: dat/bogusmon.txt:36
 msgctxt "hallucinatory monster name"
 msgid "attorney"
-msgstr ""
+msgstr "وکیل"
 
 #: dat/bogusmon.txt:37
 msgctxt "hallucinatory monster name"
 msgid "sleazoid"
-msgstr ""
+msgstr "آدم شیاد"
 
 #: dat/bogusmon.txt:38
 msgctxt "hallucinatory monster name"
 msgid "killer tomato"
-msgstr ""
+msgstr "گوجه‌فرنگی قاتل"
 
 #: dat/bogusmon.txt:39
 msgctxt "hallucinatory monster name"
 msgid "amazon"
-msgstr ""
+msgstr "آمازون"
 
 #: dat/bogusmon.txt:40
 msgctxt "hallucinatory monster name"
 msgid "robot"
-msgstr ""
+msgstr "ربات"
 
 #: dat/bogusmon.txt:41
 msgctxt "hallucinatory monster name"
 msgid "battlemech"
-msgstr ""
+msgstr "ربات جنگی"
 
 #: dat/bogusmon.txt:42
 msgctxt "hallucinatory monster name"
 msgid "rhinovirus"
-msgstr ""
+msgstr "راینوویروس"
 
 #: dat/bogusmon.txt:43
 msgctxt "hallucinatory monster name"
 msgid "harpy"
-msgstr ""
+msgstr "هارپی"
 
 #: dat/bogusmon.txt:44
 msgctxt "hallucinatory monster name"
 msgid "lion-dog"
-msgstr ""
+msgstr "شیرسگ"
 
 #: dat/bogusmon.txt:45
 msgctxt "hallucinatory monster name"
 msgid "rat-ant"
-msgstr ""
+msgstr "موش‌مورچه"
 
 #: dat/bogusmon.txt:46
 msgctxt "hallucinatory monster name"
 msgid "Y2K bug"
-msgstr ""
+msgstr "باگ ۲۰۰۰"
 
 #: dat/bogusmon.txt:47
 msgctxt "hallucinatory monster name"
 msgid "angry mariachi"
-msgstr ""
+msgstr "ماریاچی خشمگین"
 
 #: dat/bogusmon.txt:48
 msgctxt "hallucinatory monster name"
 msgid "arch-pedant"
-msgstr ""
+msgstr "کهن‌فضل‌فروش"
 
 #: dat/bogusmon.txt:49
 msgctxt "hallucinatory monster name"
 msgid "bluebird of happiness"
-msgstr ""
+msgstr "پرندهٔ آبی خوشبختی"
 
 #: dat/bogusmon.txt:50
 msgctxt "hallucinatory monster name"
 msgid "cardboard golem"
-msgstr ""
+msgstr "گولم مقوایی"
 
 #: dat/bogusmon.txt:51
 msgctxt "hallucinatory monster name"
 msgid "duct tape golem"
-msgstr ""
+msgstr "گولم چسب‌نواری"
 
 #: dat/bogusmon.txt:52
 msgctxt "hallucinatory monster name"
 msgid "diagonally moving grid bug"
-msgstr ""
+msgstr "حشرهٔ شبکه‌ای مورب‌رو"
 
 #: dat/bogusmon.txt:53
 msgctxt "hallucinatory monster name"
 msgid "evil overlord"
-msgstr ""
+msgstr "ارباب شرور"
 
 #: dat/bogusmon.txt:54
 msgctxt "hallucinatory monster name"
 msgid "newsgroup troll"
-msgstr ""
+msgstr "ترول گروه خبری"
 
 #: dat/bogusmon.txt:55
 msgctxt "hallucinatory monster name"
 msgid "ninja pirate zombie robot"
-msgstr ""
+msgstr "ربات زامبی دزددریایی نینجا"
 
 #: dat/bogusmon.txt:56
 msgctxt "hallucinatory monster name"
 msgid "octarine dragon"
-msgstr ""
+msgstr "اژدهای هشتمین‌رنگ"
 
 #: dat/bogusmon.txt:57
 msgctxt "hallucinatory monster name"
 msgid "plaid unicorn"
-msgstr ""
+msgstr "تک‌شاخ چهارخانه"
 
 #: dat/bogusmon.txt:58
 msgctxt "hallucinatory monster name"
 msgid "gonzo journalist"
-msgstr ""
+msgstr "روزنامه‌نگار گونزو"
 
 #: dat/bogusmon.txt:59
 msgctxt "hallucinatory monster name"
 msgid "lag monster"
-msgstr ""
+msgstr "هیولای لگ"
 
 #: dat/bogusmon.txt:60
 msgctxt "hallucinatory monster name"
 msgid "loan shark"
-msgstr ""
+msgstr "کوسهٔ نزول‌خوار"
 
 #: dat/bogusmon.txt:61
 msgctxt "hallucinatory monster name"
 msgid "possessed waffle iron"
-msgstr ""
+msgstr "وافل‌ساز جن‌زده"
 
 #: dat/bogusmon.txt:62
 msgctxt "hallucinatory monster name"
 msgid "poultrygeist"
-msgstr ""
+msgstr "مرغ‌روح"
 
 #: dat/bogusmon.txt:63
 msgctxt "hallucinatory monster name"
 msgid "stuffed raccoon puppet"
-msgstr ""
+msgstr "عروسک راکون پشمالو"
 
 #: dat/bogusmon.txt:64
 msgctxt "hallucinatory monster name"
 msgid "viking"
-msgstr ""
+msgstr "وایکینگ"
 
 #: dat/bogusmon.txt:65
 msgctxt "hallucinatory monster name"
 msgid "wee green blobbie"
-msgstr ""
+msgstr "لختهٔ سبز ریزه‌میزه"
 
 #: dat/bogusmon.txt:66
 msgctxt "hallucinatory monster name"
 msgid "wereplatypus"
-msgstr ""
+msgstr "پلاتیپوس‌نما"
 
 #: dat/bogusmon.txt:67
 msgctxt "hallucinatory monster name"
 msgid "hag of bolding"
-msgstr ""
+msgstr "عجوزهٔ پررنگی"
 
 #: dat/bogusmon.txt:68
 msgctxt "hallucinatory monster name"
 msgid "blancmange"
-msgstr ""
+msgstr "بلانمانژ"
 
 #: dat/bogusmon.txt:69
 msgctxt "hallucinatory monster name"
 msgid "raging nerd"
-msgstr ""
+msgstr "خرخوان خشمگین"
 
 #: dat/bogusmon.txt:70
 msgctxt "hallucinatory monster name"
 msgid "spelling bee"
-msgstr ""
+msgstr "زنبور املا"
 
 #: dat/bogusmon.txt:71
 msgctxt "hallucinatory monster name"
 msgid "land octopus"
-msgstr ""
+msgstr "هشت‌پای خشکی"
 
 #: dat/bogusmon.txt:72
 msgctxt "hallucinatory monster name"
 msgid "frog prince"
-msgstr ""
+msgstr "شاهزادهٔ قورباغه"
 
 #: dat/bogusmon.txt:73
 msgctxt "hallucinatory monster name"
 msgid "pigasus"
-msgstr ""
+msgstr "خوک‌اسوس"
 
 #: dat/bogusmon.txt:74
 msgctxt "hallucinatory monster name"
 msgid "_Semigorgon"
-msgstr ""
+msgstr "نیمه‌گورگون"
 
 #: dat/bogusmon.txt:75
 msgctxt "hallucinatory monster name"
 msgid "conventioneer"
-msgstr ""
+msgstr "همایش‌رو"
 
 #: dat/bogusmon.txt:76
 msgctxt "hallucinatory monster name"
 msgid "large microbat"
-msgstr ""
+msgstr "میکروخفاش بزرگ"
 
 #: dat/bogusmon.txt:77
 msgctxt "hallucinatory monster name"
 msgid "small megabat"
-msgstr ""
+msgstr "مگاخفاش کوچک"
 
 #: dat/bogusmon.txt:78
 msgctxt "hallucinatory monster name"
 msgid "uberhulk"
-msgstr ""
+msgstr "ابرهالک"
 
 #: dat/bogusmon.txt:79
 msgctxt "hallucinatory monster name"
 msgid "tofurkey"
-msgstr ""
+msgstr "بوقلمون توفویی"
 
 #: dat/bogusmon.txt:80
 msgctxt "hallucinatory monster name"
 msgid "+Dudley"
-msgstr ""
+msgstr "دادلی"
 
 #: dat/bogusmon.txt:81
 msgctxt "hallucinatory monster name"
 msgid "shrinking violet"
-msgstr ""
+msgstr "بنفشهٔ کم‌رو"
 
 #: dat/bogusmon.txt:82
 msgctxt "hallucinatory monster name"
 msgid "shallow one"
-msgstr ""
+msgstr "کم‌عمقی"
 
 #: dat/bogusmon.txt:83
 msgctxt "hallucinatory monster name"
 msgid "spherical cow"
-msgstr ""
+msgstr "گاو کروی"
 
 #: dat/bogusmon.txt:84
 msgctxt "hallucinatory monster name"
 msgid "electric giraffe"
-msgstr ""
+msgstr "زرافهٔ برقی"
 
 #: dat/bogusmon.txt:85
 msgctxt "hallucinatory monster name"
 msgid "steam dragon"
-msgstr ""
+msgstr "اژدهای بخار"
 
 #: dat/bogusmon.txt:86
 msgctxt "hallucinatory monster name"
 msgid "omnibus"
-msgstr ""
+msgstr "اتوبوس همه‌کاره"
 
 #: dat/bogusmon.txt:87
 msgctxt "hallucinatory monster name"
 msgid "slinky"
-msgstr ""
+msgstr "فنر بازی"
 
 #: dat/bogusmon.txt:88
 msgctxt "hallucinatory monster name"
 msgid "maxotaur"
-msgstr ""
+msgstr "ماکسوتور"
 
 #: dat/bogusmon.txt:89
 msgctxt "hallucinatory monster name"
 msgid "millitaur"
-msgstr ""
+msgstr "میلی‌توتور"
 
 #: dat/bogusmon.txt:90
 msgctxt "hallucinatory monster name"
 msgid "octahedron"
-msgstr ""
+msgstr "هشت‌وجهی"
 
 #: dat/bogusmon.txt:91
 msgctxt "hallucinatory monster name"
 msgid "dungeon core"
-msgstr ""
+msgstr "هستهٔ سیاه‌چال"
 
 #: dat/bogusmon.txt:92
 msgctxt "hallucinatory monster name"
 msgid "quale"
-msgstr ""
+msgstr "کیفیت ذهنی"
 
 #: dat/bogusmon.txt:93
 msgctxt "hallucinatory monster name"
 msgid "holloway"
-msgstr ""
+msgstr "راه گود"
 
 #: dat/bogusmon.txt:94
 msgctxt "hallucinatory monster name"
 msgid "chiasmus"
-msgstr ""
+msgstr "قلب نحوی"
 
 #: dat/bogusmon.txt:95
 msgctxt "hallucinatory monster name"
 msgid "giant tetrapod"
-msgstr ""
+msgstr "چهارپای غول‌پیکر"
 
 #: dat/bogusmon.txt:96
 msgctxt "hallucinatory monster name"
 msgid "voussoir"
-msgstr ""
+msgstr "سنگ طاق"
 
 #: dat/bogusmon.txt:97
 msgctxt "hallucinatory monster name"
 msgid "barking spider"
-msgstr ""
+msgstr "عنکبوت پارس‌کن"
 
 #: dat/bogusmon.txt:98
 msgctxt "hallucinatory monster name"
 msgid "frog cloud"
-msgstr ""
+msgstr "ابر قورباغه"
 
 #: dat/bogusmon.txt:99
 msgctxt "hallucinatory monster name"
 msgid "toothsayer"
-msgstr ""
+msgstr "دندان‌گو"
 
 #: dat/bogusmon.txt:100
 msgctxt "hallucinatory monster name"
 msgid "third eye"
-msgstr ""
+msgstr "چشم سوم"
 
 #: dat/bogusmon.txt:101
 msgctxt "hallucinatory monster name"
 msgid "owlpug"
-msgstr ""
+msgstr "جغدپاگ"
 
 #: dat/bogusmon.txt:102
 msgctxt "hallucinatory monster name"
 msgid "pugasus"
-msgstr ""
+msgstr "پاگاسوس"
 
 #: dat/bogusmon.txt:103
 msgctxt "hallucinatory monster name"
 msgid "acorn"
-msgstr ""
+msgstr "بلوط"
 
 #: dat/bogusmon.txt:104
 msgctxt "hallucinatory monster name"
 msgid "red dot"
-msgstr ""
+msgstr "نقطهٔ قرمز"
 
 #: dat/bogusmon.txt:105
 msgctxt "hallucinatory monster name"
 msgid "robot chicken"
-msgstr ""
+msgstr "مرغ رباتی"
 
 #: dat/bogusmon.txt:106
 msgctxt "hallucinatory monster name"
 msgid "doozer"
-msgstr ""
+msgstr "دوزر"
 
 #: dat/bogusmon.txt:107
 msgctxt "hallucinatory monster name"
 msgid "poison cackler"
-msgstr ""
+msgstr "قهقهه‌زن زهرآگین"
 
 #: dat/bogusmon.txt:108
 msgctxt "hallucinatory monster name"
 msgid "lhurgoyf"
-msgstr ""
+msgstr "لورگویف"
 
 #: dat/bogusmon.txt:109
 msgctxt "hallucinatory monster name"
 msgid "phelddagrif"
-msgstr ""
+msgstr "فلداگریف"
 
 #: dat/bogusmon.txt:110
 msgctxt "hallucinatory monster name"
 msgid "tiktaalik"
-msgstr ""
+msgstr "تیکتالیک"
 
 #: dat/bogusmon.txt:111
 msgctxt "hallucinatory monster name"
 msgid "weremoustache"
-msgstr ""
+msgstr "سبیل‌نما"
 
 #: dat/bogusmon.txt:112
 msgctxt "hallucinatory monster name"
 msgid "rapier tapir"
-msgstr ""
+msgstr "تاپیر شمشیرزن"
 
 #: dat/bogusmon.txt:113
 msgctxt "hallucinatory monster name"
 msgid "choplet"
-msgstr ""
+msgstr "ساطورک"
 
 #: dat/bogusmon.txt:114
 msgctxt "hallucinatory monster name"
 msgid "pommelbug"
-msgstr ""
+msgstr "حشرهٔ قبضه"
 
 #: dat/bogusmon.txt:115
 msgctxt "hallucinatory monster name"
 msgid "quest sprout"
-msgstr ""
+msgstr "جوانهٔ مأموریت"
 
 #: dat/bogusmon.txt:118
 msgctxt "hallucinatory monster name"
 msgid "grue"
-msgstr ""
+msgstr "گرو"
 
 #: dat/bogusmon.txt:119
 msgctxt "hallucinatory monster name"
 msgid "Christmas-tree monster"
-msgstr ""
+msgstr "هیولای درخت کریسمس"
 
 #: dat/bogusmon.txt:120
 msgctxt "hallucinatory monster name"
 msgid "luck sucker"
-msgstr ""
+msgstr "بخت‌مکنده"
 
 #: dat/bogusmon.txt:121
 msgctxt "hallucinatory monster name"
 msgid "paskald"
-msgstr ""
+msgstr "پاسکالد"
 
 #: dat/bogusmon.txt:122
 msgctxt "hallucinatory monster name"
 msgid "brogmoid"
-msgstr ""
+msgstr "بروگموید"
 
 #: dat/bogusmon.txt:123
 msgctxt "hallucinatory monster name"
 msgid "dornbeast"
-msgstr ""
+msgstr "جانور دُرن"
 
 #: dat/bogusmon.txt:126
 msgctxt "hallucinatory monster name"
 msgid "Ancient Multi-Hued Dragon"
-msgstr ""
+msgstr "اژدهای کهن چندرنگ"
 
 #: dat/bogusmon.txt:127
 msgctxt "hallucinatory monster name"
 msgid "+Evil Iggy"
-msgstr ""
+msgstr "ایگی شرور"
 
 #: dat/bogusmon.txt:130
 msgctxt "hallucinatory monster name"
 msgid "rattlesnake"
-msgstr ""
+msgstr "مار زنگی"
 
 #: dat/bogusmon.txt:131
 msgctxt "hallucinatory monster name"
 msgid "ice monster"
-msgstr ""
+msgstr "هیولای یخ"
 
 #: dat/bogusmon.txt:132
 msgctxt "hallucinatory monster name"
 msgid "phantom"
-msgstr ""
+msgstr "شبح‌واره"
 
 #: dat/bogusmon.txt:133
 msgctxt "hallucinatory monster name"
 msgid "quagga"
-msgstr ""
+msgstr "کواگا"
 
 #: dat/bogusmon.txt:134
 msgctxt "hallucinatory monster name"
 msgid "aquator"
-msgstr ""
+msgstr "آکواتور"
 
 #: dat/bogusmon.txt:135
 msgctxt "hallucinatory monster name"
 msgid "griffin"
-msgstr ""
+msgstr "گریفین"
 
 #: dat/bogusmon.txt:136
 msgctxt "hallucinatory monster name"
 msgid "emu"
-msgstr ""
+msgstr "امو"
 
 #: dat/bogusmon.txt:137
 msgctxt "hallucinatory monster name"
 msgid "kestrel"
-msgstr ""
+msgstr "دلیجه"
 
 #: dat/bogusmon.txt:138
 msgctxt "hallucinatory monster name"
 msgid "xeroc"
-msgstr ""
+msgstr "زروک"
 
 #: dat/bogusmon.txt:139
 msgctxt "hallucinatory monster name"
 msgid "venus flytrap"
-msgstr ""
+msgstr "گیاه گوشت‌خوار"
 
 #: dat/bogusmon.txt:142
 msgctxt "hallucinatory monster name"
 msgid "creeping coins"
-msgstr ""
+msgstr "سکه‌های خزنده"
 
 #: dat/bogusmon.txt:145
 msgctxt "hallucinatory monster name"
 msgid "hydra"
-msgstr ""
+msgstr "هیدرا"
 
 #: dat/bogusmon.txt:146
 msgctxt "hallucinatory monster name"
 msgid "siren"
-msgstr ""
+msgstr "پری دریایی"
 
 #: dat/bogusmon.txt:149
 msgctxt "hallucinatory monster name"
 msgid "killer bunny"
-msgstr ""
+msgstr "خرگوش قاتل"
 
 #: dat/bogusmon.txt:152
 msgctxt "hallucinatory monster name"
 msgid "rodent of unusual size"
-msgstr ""
+msgstr "جوندهٔ با اندازهٔ غیرعادی"
 
 #: dat/bogusmon.txt:155
 msgctxt "hallucinatory monster name"
 msgid "were-rabbit"
-msgstr ""
+msgstr "خرگوش‌نما"
 
 #: dat/bogusmon.txt:158
 msgctxt "hallucinatory monster name"
 msgid "+Smokey Bear"
-msgstr ""
+msgstr "خرس اسموکی"
 
 #: dat/bogusmon.txt:161
 msgctxt "hallucinatory monster name"
 msgid "Luggage"
-msgstr ""
+msgstr "چمدان"
 
 #: dat/bogusmon.txt:162
 msgctxt "hallucinatory monster name"
 msgid "vampiric watermelon"
-msgstr ""
+msgstr "هندوانهٔ خون‌آشام"
 
 #: dat/bogusmon.txt:165
 msgctxt "hallucinatory monster name"
 msgid "Ent"
-msgstr ""
+msgstr "اِنت"
 
 #: dat/bogusmon.txt:168
 msgctxt "hallucinatory monster name"
 msgid "tangle tree"
-msgstr ""
+msgstr "درخت درهم‌پیچ"
 
 #: dat/bogusmon.txt:169
 msgctxt "hallucinatory monster name"
 msgid "nickelpede"
-msgstr ""
+msgstr "سکه‌پا"
 
 #: dat/bogusmon.txt:170
 msgctxt "hallucinatory monster name"
 msgid "wiggle"
-msgstr ""
+msgstr "وول‌وولک"
 
 #: dat/bogusmon.txt:173
 msgctxt "hallucinatory monster name"
 msgid "white rabbit"
-msgstr ""
+msgstr "خرگوش سفید"
 
 #: dat/bogusmon.txt:174
 msgctxt "hallucinatory monster name"
 msgid "snark"
-msgstr ""
+msgstr "اسنارک"
 
 #: dat/bogusmon.txt:177
 msgctxt "hallucinatory monster name"
 msgid "pushmi-pullyu"
-msgstr ""
+msgstr "هل‌بده‌بکش"
 
 #: dat/bogusmon.txt:180
 msgctxt "hallucinatory monster name"
 msgid "smurf"
-msgstr ""
+msgstr "اسمورف"
 
 #: dat/bogusmon.txt:183
 msgctxt "hallucinatory monster name"
 msgid "tribble"
-msgstr ""
+msgstr "تریبل"
 
 #: dat/bogusmon.txt:184
 msgctxt "hallucinatory monster name"
 msgid "Klingon"
-msgstr ""
+msgstr "کلینگان"
 
 #: dat/bogusmon.txt:185
 msgctxt "hallucinatory monster name"
 msgid "Borg"
-msgstr ""
+msgstr "بورگ"
 
 #: dat/bogusmon.txt:188
 msgctxt "hallucinatory monster name"
 msgid "Ewok"
-msgstr ""
+msgstr "ایواک"
 
 #: dat/bogusmon.txt:191
 msgctxt "hallucinatory monster name"
 msgid "Totoro"
-msgstr ""
+msgstr "توتورو"
 
 #: dat/bogusmon.txt:194
 msgctxt "hallucinatory monster name"
 msgid "ohmu"
-msgstr ""
+msgstr "اوهمو"
 
 #: dat/bogusmon.txt:197
 msgctxt "hallucinatory monster name"
 msgid "youma"
-msgstr ""
+msgstr "یوما"
 
 #: dat/bogusmon.txt:200
 msgctxt "hallucinatory monster name"
 msgid "nyaasu"
-msgstr ""
+msgstr "نیاسو"
 
 #: dat/bogusmon.txt:203
 msgctxt "hallucinatory monster name"
 msgid "-Godzilla"
-msgstr ""
+msgstr "گودزیلا"
 
 #: dat/bogusmon.txt:204
 msgctxt "hallucinatory monster name"
 msgid "+King Kong"
-msgstr ""
+msgstr "کینگ کونگ"
 
 #: dat/bogusmon.txt:207
 msgctxt "hallucinatory monster name"
 msgid "earthquake beast"
-msgstr ""
+msgstr "جانور زلزله"
 
 #: dat/bogusmon.txt:210
 msgctxt "hallucinatory monster name"
 msgid "Invid"
-msgstr ""
+msgstr "اینوید"
 
 #: dat/bogusmon.txt:213
 msgctxt "hallucinatory monster name"
 msgid "Terminator"
-msgstr ""
+msgstr "نابودگر"
 
 #: dat/bogusmon.txt:216
 msgctxt "hallucinatory monster name"
 msgid "boomer"
-msgstr ""
+msgstr "بومر"
 
 #: dat/bogusmon.txt:219
 msgctxt "hallucinatory monster name"
 msgid "Dalek"
-msgstr ""
+msgstr "دالک"
 
 #: dat/bogusmon.txt:222
 msgctxt "hallucinatory monster name"
 msgid "microscopic space fleet"
-msgstr ""
+msgstr "ناوگان فضایی میکروسکوپی"
 
 #: dat/bogusmon.txt:223
 msgctxt "hallucinatory monster name"
 msgid "Ravenous Bugblatter Beast of Traal"
-msgstr ""
+msgstr "جانور حریص باگبلاتر ترال"
 
 #: dat/bogusmon.txt:226
 msgctxt "hallucinatory monster name"
 msgid "leathery-winged avian"
-msgstr ""
+msgstr "پرندهٔ بال‌چرمی"
 
 #: dat/bogusmon.txt:229
 msgctxt "hallucinatory monster name"
 msgid "teenage mutant ninja turtle"
-msgstr ""
+msgstr "لاک‌پشت نینجای جهش‌یافتهٔ نوجوان"
 
 #: dat/bogusmon.txt:232
 msgctxt "hallucinatory monster name"
 msgid "samurai rabbit"
-msgstr ""
+msgstr "خرگوش سامورایی"
 
 #: dat/bogusmon.txt:235
 msgctxt "hallucinatory monster name"
 msgid "aardvark"
-msgstr ""
+msgstr "خرس مورچه‌خوار"
 
 #: dat/bogusmon.txt:238
 msgctxt "hallucinatory monster name"
 msgid "=Audrey II"
-msgstr ""
+msgstr "آدری دوم"
 
 #: dat/bogusmon.txt:241
 msgctxt "hallucinatory monster name"
 msgid "witch doctor"
-msgstr ""
+msgstr "جادوپزشک"
 
 #: dat/bogusmon.txt:242
 msgctxt "hallucinatory monster name"
 msgid "one-eyed one-horned flying purple people eater"
-msgstr ""
+msgstr "آدم‌خوار بنفش پرندهٔ یک‌چشم یک‌شاخ"
 
 #: dat/bogusmon.txt:245
 msgctxt "hallucinatory monster name"
 msgid "+Barney the dinosaur"
-msgstr ""
+msgstr "بارنی دایناسور"
 
 #: dat/bogusmon.txt:248
 msgctxt "hallucinatory monster name"
 msgid "+Morgoth"
-msgstr ""
+msgstr "مورگوت"
 
 #: dat/bogusmon.txt:251
 msgctxt "hallucinatory monster name"
 msgid "Vorlon"
-msgstr ""
+msgstr "وورلون"
 
 #: dat/bogusmon.txt:254
 msgctxt "hallucinatory monster name"
 msgid "questing beast"
-msgstr ""
+msgstr "جانور جست‌وجوگر"
 
 #: dat/bogusmon.txt:257
 msgctxt "hallucinatory monster name"
 msgid "Predator"
-msgstr ""
+msgstr "غارتگر"
 
 #: dat/bogusmon.txt:260
 msgctxt "hallucinatory monster name"
 msgid "dementor"
-msgstr ""
+msgstr "دمنتور"
 
 #: dat/bogusmon.txt:263
 msgctxt "hallucinatory monster name"
 msgid "mother-in-law"
-msgstr ""
+msgstr "مادرزن"
 
 #: dat/bogusmon.txt:266
 msgctxt "hallucinatory monster name"
 msgid "praying mantis"
-msgstr ""
+msgstr "آخوندک"
 
 #: dat/bogusmon.txt:267
 msgctxt "hallucinatory monster name"
 msgid "beluga whale"
-msgstr ""
+msgstr "نهنگ سفید"
 
 #: dat/bogusmon.txt:268
 msgctxt "hallucinatory monster name"
 msgid "chicken"
-msgstr ""
+msgstr "مرغ"
 
 #: dat/bogusmon.txt:269
 msgctxt "hallucinatory monster name"
 msgid "coelacanth"
-msgstr ""
+msgstr "سیلاکانت"
 
 #: dat/bogusmon.txt:270
 msgctxt "hallucinatory monster name"
 msgid "star-nosed mole"
-msgstr ""
+msgstr "موش‌کور ستاره‌بینی"
 
 #: dat/bogusmon.txt:271
 msgctxt "hallucinatory monster name"
 msgid "lungfish"
-msgstr ""
+msgstr "ماهی شش‌دار"
 
 #: dat/bogusmon.txt:272
 msgctxt "hallucinatory monster name"
 msgid "slow loris"
-msgstr ""
+msgstr "لوریس کند"
 
 #: dat/bogusmon.txt:273
 msgctxt "hallucinatory monster name"
 msgid "sea cucumber"
-msgstr ""
+msgstr "خیار دریایی"
 
 #: dat/bogusmon.txt:274
 msgctxt "hallucinatory monster name"
 msgid "tapeworm"
-msgstr ""
+msgstr "کرم کدو"
 
 #: dat/bogusmon.txt:275
 msgctxt "hallucinatory monster name"
 msgid "liger"
-msgstr ""
+msgstr "شیرببر"
 
 #: dat/bogusmon.txt:276
 msgctxt "hallucinatory monster name"
 msgid "velociraptor"
-msgstr ""
+msgstr "ولوسیراپتور"
 
 #: dat/bogusmon.txt:277
 msgctxt "hallucinatory monster name"
 msgid "corpulent porpoise"
-msgstr ""
+msgstr "گراز دریایی چاق"
 
 #: dat/bogusmon.txt:278
 msgctxt "hallucinatory monster name"
 msgid "quokka"
-msgstr ""
+msgstr "کوآکا"
 
 #: dat/bogusmon.txt:279
 msgctxt "hallucinatory monster name"
 msgid "potoo"
-msgstr ""
+msgstr "پوتو"
 
 #: dat/bogusmon.txt:280
 msgctxt "hallucinatory monster name"
 msgid "lemming"
-msgstr ""
+msgstr "لمینگ"
 
 #: dat/bogusmon.txt:281
 msgctxt "hallucinatory monster name"
 msgid "dhole"
-msgstr ""
+msgstr "سگ وحشی آسیایی"
 
 #: dat/bogusmon.txt:284
 msgctxt "hallucinatory monster name"
 msgid "wolpertinger"
-msgstr ""
+msgstr "ولپرتینگر"
 
 #: dat/bogusmon.txt:285
 msgctxt "hallucinatory monster name"
 msgid "elwedritsche"
-msgstr ""
+msgstr "الوه‌دریچه"
 
 #: dat/bogusmon.txt:286
 msgctxt "hallucinatory monster name"
 msgid "skvader"
-msgstr ""
+msgstr "اسکوادر"
 
 #: dat/bogusmon.txt:287
 msgctxt "hallucinatory monster name"
 msgid "+Nessie"
-msgstr ""
+msgstr "نسی"
 
 #: dat/bogusmon.txt:288
 msgctxt "hallucinatory monster name"
 msgid "tatzelwurm"
-msgstr ""
+msgstr "تاتزل‌وورم"
 
 #: dat/bogusmon.txt:289
 msgctxt "hallucinatory monster name"
 msgid "dahu"
-msgstr ""
+msgstr "داهو"
 
 #: dat/bogusmon.txt:292
 msgctxt "hallucinatory monster name"
 msgid "dropbear"
-msgstr ""
+msgstr "خرس افتاده"
 
 #: dat/bogusmon.txt:293
 msgctxt "hallucinatory monster name"
 msgid "wild haggis"
-msgstr ""
+msgstr "هگیس وحشی"
 
 #: dat/bogusmon.txt:294
 msgctxt "hallucinatory monster name"
 msgid "jackalope"
-msgstr ""
+msgstr "خرگوش‌شاخ"
 
 #: dat/bogusmon.txt:295
 msgctxt "hallucinatory monster name"
 msgid "flying monkey"
-msgstr ""
+msgstr "میمون پرنده"
 
 #: dat/bogusmon.txt:296
 msgctxt "hallucinatory monster name"
 msgid "flying pig"
-msgstr ""
+msgstr "خوک پرنده"
 
 #: dat/bogusmon.txt:297
 msgctxt "hallucinatory monster name"
 msgid "hippocampus"
-msgstr ""
+msgstr "اسب دریایی افسانه‌ای"
 
 #: dat/bogusmon.txt:298
 msgctxt "hallucinatory monster name"
 msgid "hippogriff"
-msgstr ""
+msgstr "هیپوگریف"
 
 #: dat/bogusmon.txt:299
 msgctxt "hallucinatory monster name"
 msgid "kelpie"
-msgstr ""
+msgstr "کلپی"
 
 #: dat/bogusmon.txt:300
 msgctxt "hallucinatory monster name"
 msgid "catoblepas"
-msgstr ""
+msgstr "کاتوبلپاس"
 
 #: dat/bogusmon.txt:301
 msgctxt "hallucinatory monster name"
 msgid "phoenix"
-msgstr ""
+msgstr "ققنوس"
 
 #: dat/bogusmon.txt:302
 msgctxt "hallucinatory monster name"
 msgid "amphisbaena"
-msgstr ""
+msgstr "مار دوسر"
 
 #: dat/bogusmon.txt:305
 msgctxt "hallucinatory monster name"
 msgid "bouncing eye"
-msgstr ""
+msgstr "چشم جهنده"
 
 #: dat/bogusmon.txt:306
 msgctxt "hallucinatory monster name"
 msgid "floating nose"
-msgstr ""
+msgstr "بینی شناور"
 
 #: dat/bogusmon.txt:307
 msgctxt "hallucinatory monster name"
 msgid "wandering eye"
-msgstr ""
+msgstr "چشم سرگردان"
 
 #: dat/bogusmon.txt:310
 msgctxt "hallucinatory monster name"
 msgid "buffer overflow"
-msgstr ""
+msgstr "سرریز بافر"
 
 #: dat/bogusmon.txt:311
 msgctxt "hallucinatory monster name"
 msgid "dangling pointer"
-msgstr ""
+msgstr "اشاره‌گر آویزان"
 
 #: dat/bogusmon.txt:312
 msgctxt "hallucinatory monster name"
 msgid "walking disk drive"
-msgstr ""
+msgstr "دیسک‌گردان پیاده"
 
 #: dat/bogusmon.txt:313
 msgctxt "hallucinatory monster name"
 msgid "floating point"
-msgstr ""
+msgstr "ممیز شناور"
 
 #: dat/bogusmon.txt:314
 msgctxt "hallucinatory monster name"
 msgid "regex engine"
-msgstr ""
+msgstr "موتور عبارت منظم"
 
 #: dat/bogusmon.txt:315
 msgctxt "hallucinatory monster name"
 msgid "netsplit"
-msgstr ""
+msgstr "شکاف شبکه"
 
 #: dat/bogusmon.txt:316
 msgctxt "hallucinatory monster name"
 msgid "wiki"
-msgstr ""
+msgstr "ویکی"
 
 #: dat/bogusmon.txt:317
 msgctxt "hallucinatory monster name"
 msgid "peer"
-msgstr ""
+msgstr "همتا"
 
 #: dat/bogusmon.txt:318
 msgctxt "hallucinatory monster name"
 msgid "COBOL"
-msgstr ""
+msgstr "کوبول"
 
 #: dat/bogusmon.txt:319
 msgctxt "hallucinatory monster name"
 msgid "wire shark"
-msgstr ""
+msgstr "کوسهٔ سیمی"
 
 #: dat/bogusmon.txt:320
 msgctxt "hallucinatory monster name"
 msgid "stray tab"
-msgstr ""
+msgstr "تب سرگردان"
 
 #: dat/bogusmon.txt:323
 msgctxt "hallucinatory monster name"
 msgid "bohrbug"
-msgstr ""
+msgstr "باگ بور"
 
 #: dat/bogusmon.txt:324
 msgctxt "hallucinatory monster name"
 msgid "mandelbug"
-msgstr ""
+msgstr "باگ ماندل"
 
 #: dat/bogusmon.txt:325
 msgctxt "hallucinatory monster name"
 msgid "schroedinbug"
-msgstr ""
+msgstr "باگ شرودینگر"
 
 #: dat/bogusmon.txt:326
 msgctxt "hallucinatory monster name"
 msgid "heisenbug"
-msgstr ""
+msgstr "باگ هایزنبرگ"
 
 #: dat/bogusmon.txt:329
 msgctxt "hallucinatory monster name"
 msgid "cacodemon"
-msgstr ""
+msgstr "کاکودیمن"
 
 #: dat/bogusmon.txt:330
 msgctxt "hallucinatory monster name"
 msgid "scrag"
-msgstr ""
+msgstr "اسکرگ"
 
 #: dat/bogusmon.txt:333
 msgctxt "hallucinatory monster name"
 msgid "+Crow T. Robot"
-msgstr ""
+msgstr "کلاغ تی. ربات"
 
 #: dat/bogusmon.txt:336
 msgctxt "hallucinatory monster name"
 msgid "chess pawn"
-msgstr ""
+msgstr "پیادهٔ شطرنج"
 
 #: dat/bogusmon.txt:337
 msgctxt "hallucinatory monster name"
 msgid "chocolate pudding"
-msgstr ""
+msgstr "پودینگ شکلاتی"
 
 #: dat/bogusmon.txt:338
 msgctxt "hallucinatory monster name"
 msgid "ooblecks"
-msgstr ""
+msgstr "اوبلک"
 
 #: dat/bogusmon.txt:339
 msgctxt "hallucinatory monster name"
 msgid "terracotta warrior"
-msgstr ""
+msgstr "جنگجوی سفالی"
 
 #: dat/bogusmon.txt:340
 msgctxt "hallucinatory monster name"
 msgid "hearse"
-msgstr ""
+msgstr "نعش‌کش"
 
 #: dat/bogusmon.txt:341
 msgctxt "hallucinatory monster name"
 msgid "roomba"
-msgstr ""
+msgstr "جاروبرقی رباتی"
 
 #: dat/bogusmon.txt:342
 msgctxt "hallucinatory monster name"
 msgid "miniature blimp"
-msgstr ""
+msgstr "بالن مینیاتوری"
 
 #: dat/bogusmon.txt:343
 msgctxt "hallucinatory monster name"
 msgid "dust speck"
-msgstr ""
+msgstr "ذرهٔ غبار"
 
 #: dat/bogusmon.txt:346
 msgctxt "hallucinatory monster name"
 msgid "gazebo"
-msgstr ""
+msgstr "آلاچیق"
 
 #: dat/bogusmon.txt:349
 msgctxt "hallucinatory monster name"
 msgid "gray goo"
-msgstr ""
+msgstr "لجن خاکستری نانو"
 
 #: dat/bogusmon.txt:350
 msgctxt "hallucinatory monster name"
 msgid "magnetic monopole"
-msgstr ""
+msgstr "تک‌قطبی مغناطیسی"
 
 #: dat/bogusmon.txt:351
 msgctxt "hallucinatory monster name"
 msgid "first category perpetual motion device"
-msgstr ""
+msgstr "ماشین حرکت دائمی نوع اول"
 
 #: dat/bogusmon.txt:352
 msgctxt "hallucinatory monster name"
 msgid "big dumb object"
-msgstr ""
+msgstr "شیء بزرگ و کودن"
 
 #: dat/bogusmon.txt:355
 msgctxt "hallucinatory monster name"
 msgid "+Lord British"
-msgstr ""
+msgstr "لرد بریتیش"
 
 #: dat/bogusmon.txt:358
 msgctxt "hallucinatory monster name"
 msgid "particle man"
-msgstr ""
+msgstr "مرد ذره‌ای"
 
 #: dat/bogusmon.txt:361
 msgctxt "hallucinatory monster name"
 msgid "kitten prospecting robot"
-msgstr ""
+msgstr "ربات بچه‌گربه‌یاب"
 
 #: dat/bogusmon.txt:364
 msgctxt "hallucinatory monster name"
 msgid "guillemet"
-msgstr ""
+msgstr "گیومه"
 
 #: dat/bogusmon.txt:365
 msgctxt "hallucinatory monster name"
 msgid "solidus"
-msgstr ""
+msgstr "خط مورب"
 
 #: dat/bogusmon.txt:366
 msgctxt "hallucinatory monster name"
 msgid "obelus"
-msgstr ""
+msgstr "علامت تقسیم"
 
 #: dat/bogusmon.txt:367
 msgctxt "hallucinatory monster name"
 msgid "dingbat"
-msgstr ""
+msgstr "نشانهٔ تزئینی"
 
 #: dat/bogusmon.txt:368
 msgctxt "hallucinatory monster name"
 msgid "bold face"
-msgstr ""
+msgstr "حروف سیاه"
 
 #: dat/bogusmon.txt:369
 msgctxt "hallucinatory monster name"
 msgid "boustrophedon"
-msgstr ""
+msgstr "گاوآهن‌نویسی"
 
 #: dat/bogusmon.txt:370
 msgctxt "hallucinatory monster name"
 msgid "ligature"
-msgstr ""
+msgstr "حرف پیوسته"
 
 #: dat/bogusmon.txt:371
 msgctxt "hallucinatory monster name"
 msgid "rebus"
-msgstr ""
+msgstr "معمای تصویری"
 
 #: dat/bogusmon.txt:372
 msgctxt "hallucinatory monster name"
 msgid "dinkus"
-msgstr ""
+msgstr "ستاره‌چین"
 
 #: dat/bogusmon.txt:375
 msgctxt "hallucinatory monster name"
 msgid "apostrophe golem"
-msgstr ""
+msgstr "گولم آپاستروف"
 
 #: dat/bogusmon.txt:376
 msgctxt "hallucinatory monster name"
 msgid "voluptuous ampersand"
-msgstr ""
+msgstr "علامت و دلربا"
 
 #: dat/bogusmon.txt:379
 msgctxt "hallucinatory monster name"
 msgid "+Bob the angry flower"
-msgstr ""
+msgstr "باب گل عصبانی"
 
 #: dat/bogusmon.txt:380
 msgctxt "hallucinatory monster name"
 msgid "+Strong Bad"
-msgstr ""
+msgstr "استرانگ بد"
 
 #: dat/bogusmon.txt:381
 msgctxt "hallucinatory monster name"
 msgid "+Magical Trevor"
-msgstr ""
+msgstr "ترور جادویی"
 
 #: dat/bogusmon.txt:384
 msgctxt "hallucinatory monster name"
 msgid "smakken"
-msgstr ""
+msgstr "اسماکن"
 
 #: dat/bogusmon.txt:385
 msgctxt "hallucinatory monster name"
 msgid "mimmoth"
-msgstr ""
+msgstr "میموت"
 
 #: dat/bogusmon.txt:388
 msgctxt "hallucinatory monster name"
 msgid "one-winged dewinged stab-bat"
-msgstr ""
+msgstr "خفاش‌خنجری یک‌بال بی‌بال"
 
 #: dat/bogusmon.txt:391
 msgctxt "hallucinatory monster name"
 msgid "Invisible Pink Unicorn"
-msgstr ""
+msgstr "تک‌شاخ صورتی نامرئی"
 
 #: dat/bogusmon.txt:392
 msgctxt "hallucinatory monster name"
 msgid "Flying Spaghetti Monster"
-msgstr ""
+msgstr "هیولای اسپاگتی پرنده"
 
 #: dat/bogusmon.txt:395
 msgctxt "hallucinatory monster name"
 msgid "three-headed monkey"
-msgstr ""
+msgstr "میمون سه‌سر"
 
 #: dat/bogusmon.txt:396
 msgctxt "hallucinatory monster name"
 msgid "+El Pollo Diablo"
-msgstr ""
+msgstr "ال پویو دیابلو"
 
 #: dat/bogusmon.txt:399
 msgctxt "hallucinatory monster name"
 msgid "little green man"
-msgstr ""
+msgstr "آدم سبز کوچولو"
 
 #: dat/bogusmon.txt:402
 msgctxt "hallucinatory monster name"
 msgid "weighted Companion Cube"
-msgstr ""
+msgstr "مکعب همدم وزنه‌دار"
 
 #: dat/bogusmon.txt:405
 msgctxt "hallucinatory monster name"
 msgid "manbearpig"
-msgstr ""
+msgstr "آدم‌خرس‌خوک"
 
 #: dat/bogusmon.txt:408
 msgctxt "hallucinatory monster name"
 msgid "bonsai-kitten"
-msgstr ""
+msgstr "بچه‌گربهٔ بونسای"
 
 #: dat/bogusmon.txt:409
 msgctxt "hallucinatory monster name"
 msgid "tie-thulu"
-msgstr ""
+msgstr "کراوات‌تولو"
 
 #: dat/bogusmon.txt:410
 msgctxt "hallucinatory monster name"
 msgid "+Domo-kun"
-msgstr ""
+msgstr "دومو-کون"
 
 #: dat/bogusmon.txt:411
 msgctxt "hallucinatory monster name"
 msgid "looooooooooooong cat"
-msgstr ""
+msgstr "گربهٔ دراااااااااااز"
 
 #: dat/bogusmon.txt:412
 msgctxt "hallucinatory monster name"
 msgid "nyan cat"
-msgstr ""
+msgstr "گربهٔ نیان"
 
 #: dat/bogusmon.txt:415
 msgctxt "hallucinatory monster name"
 msgid "ceiling cat"
-msgstr ""
+msgstr "گربهٔ سقفی"
 
 #: dat/bogusmon.txt:416
 msgctxt "hallucinatory monster name"
 msgid "basement cat"
-msgstr ""
+msgstr "گربهٔ زیرزمینی"
 
 #: dat/bogusmon.txt:417
 msgctxt "hallucinatory monster name"
 msgid "monorail cat"
-msgstr ""
+msgstr "گربهٔ مونوریل"
 
 #: dat/bogusmon.txt:420
 msgctxt "hallucinatory monster name"
 msgid "tridude"
-msgstr ""
+msgstr "سه‌یارو"
 
 #: dat/bogusmon.txt:423
 msgctxt "hallucinatory monster name"
 msgid "orcus cosmicus"
-msgstr ""
+msgstr "اورکوس کیهانی"
 
 #: dat/bogusmon.txt:426
 msgctxt "hallucinatory monster name"
 msgid "yeek"
-msgstr ""
+msgstr "ییک"
 
 #: dat/bogusmon.txt:427
 msgctxt "hallucinatory monster name"
 msgid "quylthulg"
-msgstr ""
+msgstr "کویلتولگ"
 
 #: dat/bogusmon.txt:428
 msgctxt "hallucinatory monster name"
 msgid "Greater Hell Beast"
-msgstr ""
+msgstr "جانور دوزخی بزرگ‌تر"
 
 #: dat/bogusmon.txt:431
 msgctxt "hallucinatory monster name"
 msgid "+Vendor of Yizard"
-msgstr ""
+msgstr "فروشندهٔ یزارد"
 
 #: dat/bogusmon.txt:434
 msgctxt "hallucinatory monster name"
 msgid "+Sigmund"
-msgstr ""
+msgstr "زیگموند"
 
 #: dat/bogusmon.txt:435
 msgctxt "hallucinatory monster name"
 msgid "lernaean hydra"
-msgstr ""
+msgstr "هیدرای لرنا"
 
 #: dat/bogusmon.txt:436
 msgctxt "hallucinatory monster name"
 msgid "-Ijyb"
-msgstr ""
+msgstr "ایجیب"
 
 #: dat/bogusmon.txt:437
 msgctxt "hallucinatory monster name"
 msgid "=Gloorx Vloq"
-msgstr ""
+msgstr "گلورکس ولوک"
 
 #: dat/bogusmon.txt:438
 msgctxt "hallucinatory monster name"
 msgid "+Blork the orc"
-msgstr ""
+msgstr "بلورک اورک"
 
 #: dat/bogusmon.txt:441
 msgctxt "hallucinatory monster name"
 msgid "unicorn pegasus kitten"
-msgstr ""
+msgstr "بچه‌گربهٔ تک‌شاخ پگاسوس"
 
 #: dat/bogusmon.txt:444
 msgctxt "hallucinatory monster name"
 msgid "enderman"
-msgstr ""
+msgstr "اندرمن"
 
 #: dat/bogusmon.txt:447
 msgctxt "hallucinatory monster name"
 msgid "wight supremacist"
-msgstr ""
+msgstr "شبح برتری‌طلب"
 
 #: dat/bogusmon.txt:450
 msgctxt "hallucinatory monster name"
 msgid "zergling"
-msgstr ""
+msgstr "زرگلینگ"
 
 #: dat/bogusmon.txt:453
 msgctxt "hallucinatory monster name"
 msgid "existential angst"
-msgstr ""
+msgstr "اضطراب وجودی"
 
 #: dat/bogusmon.txt:454
 msgctxt "hallucinatory monster name"
 msgid "figment of your imagination"
-msgstr ""
+msgstr "زادهٔ خیالت"
 
 #: dat/bogusmon.txt:455
 msgctxt "hallucinatory monster name"
 msgid "flash of insight"
-msgstr ""
+msgstr "جرقهٔ بینش"
 
 #: dat/bogusmon.txt:458
 msgctxt "hallucinatory monster name"
 msgid "ghoti"
-msgstr ""
+msgstr "گوتی"
 
 #: dat/bogusmon.txt:461
 msgctxt "hallucinatory monster name"
 msgid "vermicious knid"
-msgstr ""
+msgstr "کنید ورمیشس"
 
 #: dat/bogusmon.txt:464
 msgctxt "hallucinatory monster name"
 msgid "meeple"
-msgstr ""
+msgstr "میپل"
 
 #: dat/bogusmon.txt:467
 msgctxt "hallucinatory monster name"
 msgid "womble"
-msgstr ""
+msgstr "وامبل"
 
 #: dat/bogusmon.txt:470
 msgctxt "hallucinatory monster name"
 msgid "fraggle"
-msgstr ""
+msgstr "فرگل"
 
 #: dat/bogusmon.txt:473
 msgctxt "hallucinatory monster name"
 msgid "stainless steel rat"
-msgstr ""
+msgstr "موش فولاد ضدزنگ"
 
 #: dat/bogusmon.txt:476
 msgctxt "hallucinatory monster name"
 msgid "antagonistic undecagonstring"
-msgstr ""
+msgstr "ریسمان یازده‌ضلعی ستیزه‌جو"
 
 #: dat/bogusmon.txt:479
 msgctxt "hallucinatory monster name"
 msgid "mock role"
-msgstr ""
+msgstr "نقش ساختگی"
 
 #: dat/bogusmon.txt:482
 msgctxt "hallucinatory monster name"
 msgid "clown"
-msgstr ""
+msgstr "دلقک"
 
 #: dat/bogusmon.txt:483
 msgctxt "hallucinatory monster name"
 msgid "mime"
-msgstr ""
+msgstr "پانتومیم‌کار"
 
 #: dat/bogusmon.txt:484
 msgctxt "hallucinatory monster name"
 msgid "peddler"
-msgstr ""
+msgstr "دوره‌گرد"
 
 #: dat/bogusmon.txt:485
 msgctxt "hallucinatory monster name"
 msgid "haggler"
-msgstr ""
+msgstr "چانه‌زن"
 
 #: dat/bogusmon.txt:488
 msgctxt "hallucinatory monster name"
 msgid "gloating eye"
-msgstr ""
+msgstr "چشم شماتت‌گر"
 
 #: dat/bogusmon.txt:489
 msgctxt "hallucinatory monster name"
 msgid "flush golem"
-msgstr ""
+msgstr "گولم سیفون"
 
 #: dat/bogusmon.txt:490
 msgctxt "hallucinatory monster name"
 msgid "martyr orc"
-msgstr ""
+msgstr "اورک شهید"
 
 #: dat/bogusmon.txt:491
 msgctxt "hallucinatory monster name"
 msgid "mortar orc"
-msgstr ""
+msgstr "اورک خمپاره"
 
 #: dat/bogusmon.txt:492
 msgctxt "hallucinatory monster name"
 msgid "acid blog"
-msgstr ""
+msgstr "وبلاگ اسیدی"
 
 #: dat/bogusmon.txt:493
 msgctxt "hallucinatory monster name"
 msgid "acute blob"
-msgstr ""
+msgstr "لختهٔ حاد"
 
 #: dat/bogusmon.txt:494
 msgctxt "hallucinatory monster name"
 msgid "aria elemental"
-msgstr ""
+msgstr "عنصر آریا"
 
 #: dat/bogusmon.txt:495
 msgctxt "hallucinatory monster name"
 msgid "aliasing priest"
-msgstr ""
+msgstr "روحانی هم‌نام"
 
 #: dat/bogusmon.txt:496
 msgctxt "hallucinatory monster name"
 msgid "aligned parasite"
-msgstr ""
+msgstr "انگل همسو"
 
 #: dat/bogusmon.txt:497
 msgctxt "hallucinatory monster name"
 msgid "aligned parquet"
-msgstr ""
+msgstr "پارکت همسو"
 
 #: dat/bogusmon.txt:498
 msgctxt "hallucinatory monster name"
 msgid "aligned proctor"
-msgstr ""
+msgstr "مراقب امتحان همسو"
 
 #: dat/bogusmon.txt:499
 msgctxt "hallucinatory monster name"
 msgid "baby balky dragon"
-msgstr ""
+msgstr "بچه‌اژدهای لجباز"
 
 #: dat/bogusmon.txt:500
 msgctxt "hallucinatory monster name"
 msgid "baby blues dragon"
-msgstr ""
+msgstr "بچه‌اژدهای بلوز"
 
 #: dat/bogusmon.txt:501
 msgctxt "hallucinatory monster name"
 msgid "baby caricature"
-msgstr ""
+msgstr "بچه‌کاریکاتور"
 
 #: dat/bogusmon.txt:502
 msgctxt "hallucinatory monster name"
 msgid "baby crochet"
-msgstr ""
+msgstr "بچه‌قلاب‌بافی"
 
 #: dat/bogusmon.txt:503
 msgctxt "hallucinatory monster name"
 msgid "baby grainy dragon"
-msgstr ""
+msgstr "بچه‌اژدهای دانه‌دانه"
 
 #: dat/bogusmon.txt:504
 msgctxt "hallucinatory monster name"
 msgid "baby bong worm"
-msgstr ""
+msgstr "بچه‌کرم بانگ"
 
 #: dat/bogusmon.txt:505
 msgctxt "hallucinatory monster name"
 msgid "baby long word"
-msgstr ""
+msgstr "بچه‌کلمهٔ دراز"
 
 #: dat/bogusmon.txt:506
 msgctxt "hallucinatory monster name"
 msgid "baby parable worm"
-msgstr ""
+msgstr "بچه‌کرم تمثیلی"
 
 #: dat/bogusmon.txt:507
 msgctxt "hallucinatory monster name"
 msgid "barfed devil"
-msgstr ""
+msgstr "شیطان بالاآورده"
 
 #: dat/bogusmon.txt:508
 msgctxt "hallucinatory monster name"
 msgid "beer wight"
-msgstr ""
+msgstr "شبح آبجو"
 
 #: dat/bogusmon.txt:509
 msgctxt "hallucinatory monster name"
 msgid "boor wight"
-msgstr ""
+msgstr "شبح بی‌ادب"
 
 #: dat/bogusmon.txt:510
 msgctxt "hallucinatory monster name"
 msgid "brawny mold"
-msgstr ""
+msgstr "کپک قلچماق"
 
 #: dat/bogusmon.txt:511
 msgctxt "hallucinatory monster name"
 msgid "rave spider"
-msgstr ""
+msgstr "عنکبوت پارتی"
 
 #: dat/bogusmon.txt:512
 msgctxt "hallucinatory monster name"
 msgid "clue golem"
-msgstr ""
+msgstr "گولم سرنخ"
 
 #: dat/bogusmon.txt:513
 msgctxt "hallucinatory monster name"
 msgid "bust vortex"
-msgstr ""
+msgstr "گردباد ورشکسته"
 
 #: dat/bogusmon.txt:514
 msgctxt "hallucinatory monster name"
 msgid "errata elemental"
-msgstr ""
+msgstr "عنصر غلط‌نامه"
 
 #: dat/bogusmon.txt:515
 msgctxt "hallucinatory monster name"
 msgid "elastic eel"
-msgstr ""
+msgstr "مارماهی کشسان"
 
 #: dat/bogusmon.txt:516
 msgctxt "hallucinatory monster name"
 msgid "electrocardiogram eel"
-msgstr ""
+msgstr "مارماهی نوار قلب"
 
 #: dat/bogusmon.txt:517
 msgctxt "hallucinatory monster name"
 msgid "fir elemental"
-msgstr ""
+msgstr "عنصر صنوبر"
 
 #: dat/bogusmon.txt:518
 msgctxt "hallucinatory monster name"
 msgid "tire elemental"
-msgstr ""
+msgstr "عنصر لاستیک"
 
 #: dat/bogusmon.txt:519
 msgctxt "hallucinatory monster name"
 msgid "flamingo sphere"
-msgstr ""
+msgstr "گوی فلامینگو"
 
 #: dat/bogusmon.txt:520
 msgctxt "hallucinatory monster name"
 msgid "fallacy golem"
-msgstr ""
+msgstr "گولم مغالطه"
 
 #: dat/bogusmon.txt:521
 msgctxt "hallucinatory monster name"
 msgid "frizzed centaur"
-msgstr ""
+msgstr "سنتور فرفری"
 
 #: dat/bogusmon.txt:522
 msgctxt "hallucinatory monster name"
 msgid "forest centerfold"
-msgstr ""
+msgstr "پوستر جنگلی"
 
 #: dat/bogusmon.txt:523
 msgctxt "hallucinatory monster name"
 msgid "fierceness sphere"
-msgstr ""
+msgstr "گوی درنده‌خویی"
 
 #: dat/bogusmon.txt:524
 msgctxt "hallucinatory monster name"
 msgid "frosted giant"
-msgstr ""
+msgstr "غول شکرپاشی‌شده"
 
 #: dat/bogusmon.txt:525
 msgctxt "hallucinatory monster name"
 msgid "geriatric snake"
-msgstr ""
+msgstr "مار سالخورده"
 
 #: dat/bogusmon.txt:526
 msgctxt "hallucinatory monster name"
 msgid "gnat ant"
-msgstr ""
+msgstr "مورچهٔ پشه‌ای"
 
 #: dat/bogusmon.txt:527
 msgctxt "hallucinatory monster name"
 msgid "giant bath"
-msgstr ""
+msgstr "حمام غول‌پیکر"
 
 #: dat/bogusmon.txt:528
 msgctxt "hallucinatory monster name"
 msgid "grant beetle"
-msgstr ""
+msgstr "سوسک کمک‌هزینه"
 
 #: dat/bogusmon.txt:529
 msgctxt "hallucinatory monster name"
 msgid "greater snake"
-msgstr ""
+msgstr "مار بزرگ‌تر"
 
 #: dat/bogusmon.txt:530
 msgctxt "hallucinatory monster name"
 msgid "grind bug"
-msgstr ""
+msgstr "حشرهٔ آسیاب"
 
 #: dat/bogusmon.txt:531
 msgctxt "hallucinatory monster name"
 msgid "giant mango"
-msgstr ""
+msgstr "انبه غول‌پیکر"
 
 #: dat/bogusmon.txt:532
 msgctxt "hallucinatory monster name"
 msgid "glossy golem"
-msgstr ""
+msgstr "گولم براق"
 
 #: dat/bogusmon.txt:533
 msgctxt "hallucinatory monster name"
 msgid "gnome laureate"
-msgstr ""
+msgstr "گنوم برندهٔ جایزه"
 
 #: dat/bogusmon.txt:534
 msgctxt "hallucinatory monster name"
 msgid "gnome dummy"
-msgstr ""
+msgstr "آدمک گنوم"
 
 #: dat/bogusmon.txt:535
 msgctxt "hallucinatory monster name"
 msgid "gooier ooze"
-msgstr ""
+msgstr "لجن چسبناک‌تر"
 
 #: dat/bogusmon.txt:536
 msgctxt "hallucinatory monster name"
 msgid "green slide"
-msgstr ""
+msgstr "سرسرهٔ سبز"
 
 #: dat/bogusmon.txt:537
 msgctxt "hallucinatory monster name"
 msgid "guardian nacho"
-msgstr ""
+msgstr "ناچوی نگهبان"
 
 #: dat/bogusmon.txt:538
 msgctxt "hallucinatory monster name"
 msgid "hell hound pun"
-msgstr ""
+msgstr "جناس سگ دوزخی"
 
 #: dat/bogusmon.txt:539
 msgctxt "hallucinatory monster name"
 msgid "high purist"
-msgstr ""
+msgstr "ناب‌گرای اعظم"
 
 #: dat/bogusmon.txt:540
 msgctxt "hallucinatory monster name"
 msgid "hairnet devil"
-msgstr ""
+msgstr "شیطان تورموی"
 
 #: dat/bogusmon.txt:541
 msgctxt "hallucinatory monster name"
 msgid "ice trowel"
-msgstr ""
+msgstr "ماله یخی"
 
 #: dat/bogusmon.txt:542
 msgctxt "hallucinatory monster name"
 msgid "killer beet"
-msgstr ""
+msgstr "چغندر قاتل"
 
 #: dat/bogusmon.txt:543
 msgctxt "hallucinatory monster name"
 msgid "feather golem"
-msgstr ""
+msgstr "گولم پَری"
 
 #: dat/bogusmon.txt:544
 msgctxt "hallucinatory monster name"
 msgid "lounge worm"
-msgstr ""
+msgstr "کرم لم‌داده"
 
 #: dat/bogusmon.txt:545
 msgctxt "hallucinatory monster name"
 msgid "mountain lymph"
-msgstr ""
+msgstr "لنف کوهستان"
 
 #: dat/bogusmon.txt:546
 msgctxt "hallucinatory monster name"
 msgid "pager golem"
-msgstr ""
+msgstr "گولم پیجر"
 
 #: dat/bogusmon.txt:547
 msgctxt "hallucinatory monster name"
 msgid "pie fiend"
-msgstr ""
+msgstr "اهریمن پای"
 
 #: dat/bogusmon.txt:548
 msgctxt "hallucinatory monster name"
 msgid "prophylactic worm"
-msgstr ""
+msgstr "کرم پیشگیرانه"
 
 #: dat/bogusmon.txt:549
 msgctxt "hallucinatory monster name"
 msgid "sock mole"
-msgstr ""
+msgstr "موش‌کور جورابی"
 
 #: dat/bogusmon.txt:550
 msgctxt "hallucinatory monster name"
 msgid "rogue piercer"
-msgstr ""
+msgstr "سوراخ‌کن یاغی"
 
 #: dat/bogusmon.txt:551
 msgctxt "hallucinatory monster name"
 msgid "seesawing sphere"
-msgstr ""
+msgstr "گوی الاکلنگی"
 
 #: dat/bogusmon.txt:552
 msgctxt "hallucinatory monster name"
 msgid "simile mimic"
-msgstr ""
+msgstr "بدل‌نمای تشبیهی"
 
 #: dat/bogusmon.txt:553
 msgctxt "hallucinatory monster name"
 msgid "moldier ant"
-msgstr ""
+msgstr "مورچهٔ کپک‌زده‌تر"
 
 #: dat/bogusmon.txt:554
 msgctxt "hallucinatory monster name"
 msgid "stain vortex"
-msgstr ""
+msgstr "گردباد لکه"
 
 #: dat/bogusmon.txt:555
 msgctxt "hallucinatory monster name"
 msgid "scone giant"
-msgstr ""
+msgstr "غول کلوچه"
 
 #: dat/bogusmon.txt:556
 msgctxt "hallucinatory monster name"
 msgid "umbrella hulk"
-msgstr ""
+msgstr "هالک چتری"
 
 #: dat/bogusmon.txt:557
 msgctxt "hallucinatory monster name"
 msgid "vampire mace"
-msgstr ""
+msgstr "گرز خون‌آشام"
 
 #: dat/bogusmon.txt:558
 msgctxt "hallucinatory monster name"
 msgid "verbal jabberwock"
-msgstr ""
+msgstr "جابرواک کلامی"
 
 #: dat/bogusmon.txt:559
 msgctxt "hallucinatory monster name"
 msgid "water lemon"
-msgstr ""
+msgstr "لیموی آبی"
 
 #: dat/bogusmon.txt:560
 msgctxt "hallucinatory monster name"
 msgid "water melon"
-msgstr ""
+msgstr "هندوانه"
 
 #: dat/bogusmon.txt:561
 msgctxt "hallucinatory monster name"
 msgid "winged grizzly"
-msgstr ""
+msgstr "خرس گریزلی بالدار"
 
 #: dat/bogusmon.txt:562
 msgctxt "hallucinatory monster name"
 msgid "yellow wight"
-msgstr ""
+msgstr "شبح زرد"

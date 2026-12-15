@@ -1340,7 +1340,13 @@ nhfa_x_monnam(
         char rnamecode;
         char *rname = rndmonnam(&rnamecode);
 
-        Strcpy(nm, nhfa_name(rname));
+        const char *t = 0;
+
+        /* bogusmon() leaves its prefix code just before the name; the
+           catalog key is the line of dat/bogusmon.txt with that code */
+        if (rnamecode && rname[-1] == rnamecode)
+            t = nhl10n_pgettext_opt("hallucinatory monster name", rname - 1);
+        Strcpy(nm, t ? t : nhfa_name(rname));
         name_at_start = bogon_is_pname(rnamecode);
     } else if (do_name && has_mgivenname(mtmp)) {
         char *name = MGIVENNAME(mtmp);
