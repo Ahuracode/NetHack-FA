@@ -34,14 +34,14 @@ jobs:
           copy /Y dat\license binary\license
           copy /Y sys\windows\Makefile.nmake src\Makefile
 
-      - name: Build (nmake package)
+      - name: Build (nmake package, Release: DEBUGINFO=N -> /MT /O2, PDBs still emitted)
         shell: cmd
         working-directory: src
         run: |
           if "${{ matrix.l10n }}"=="on" (
-            nmake TARGET_CPU=x64 INTERNET_AVAILABLE=Y GIT_AVAILABLE=N NH_L10N=1 package
+            nmake TARGET_CPU=x64 DEBUGINFO=N INTERNET_AVAILABLE=Y GIT_AVAILABLE=N NH_L10N=1 package
           ) else (
-            nmake TARGET_CPU=x64 INTERNET_AVAILABLE=Y GIT_AVAILABLE=N package
+            nmake TARGET_CPU=x64 DEBUGINFO=N INTERNET_AVAILABLE=Y GIT_AVAILABLE=N package
           )
 
       - name: Check outputs
