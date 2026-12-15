@@ -23313,7 +23313,7 @@ msgstr ""
 #: src/zap.c:2233
 #, c-format
 msgid "%s trapped!"
-msgstr ""
+msgstr "%s در تله افتاد!"
 
 #. You()
 #: src/zap.c:2243
