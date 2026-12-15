@@ -25870,3 +25870,15 @@ msgstr ""
 #: src/zap.c:6358
 msgid "Nothing fitting that description exists in the game."
 msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "Tip: Farlooking or selecting a map location"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "take something out"
+msgstr ""
+
+#. NetHack-FA: whole format added for composed text
+msgid "put something in"
+msgstr ""

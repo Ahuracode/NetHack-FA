@@ -142,3 +142,96 @@ msgstr "می‌پیچد"
 msgctxt "god voice"
 msgid "booms"
 msgstr "می‌غرد"
+
+#. NetHack-FA: whole format added for composed text
+msgid "There is a staircase up out of the dungeon here."
+msgstr "اینجا پلکانی رو به بالا هست که از سیاه‌چال بیرون می‌رود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "There is a staircase down here."
+msgstr "اینجا پلکانی رو به پایین هست."
+
+#. NetHack-FA: whole format added for composed text
+msgid "There is a staircase up here."
+msgstr "اینجا پلکانی رو به بالا هست."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You attack thin air."
+msgstr "به هوا حمله می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You feel hungry."
+msgstr "احساس گرسنگی می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are beginning to feel hungry."
+msgstr "کم‌کم احساس گرسنگی می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are beginning to feel weak."
+msgstr "کم‌کم احساس ضعف می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You finish taking off your mail."
+msgstr "درآوردن زرهت تمام می‌شود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You hear water falling on coins."
+msgstr "صدای ریختن آب روی سکه‌ها را می‌شنوی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You feel a malignant aura surround you."
+msgstr "احساس می‌کنی هاله‌ای شوم تو را در بر گرفته."
+
+#. NetHack-FA: whole format added for composed text
+msgid "branch staircase up"
+msgstr "پلکان شاخه رو به بالا"
+
+#. NetHack-FA: whole format added for composed text
+msgid "branch staircase down"
+msgstr "پلکان شاخه رو به پایین"
+
+#. NetHack-FA: whole format added for composed text
+msgid "staircase up"
+msgstr "پلکان رو به بالا"
+
+#. NetHack-FA: whole format added for composed text
+msgid "staircase down"
+msgstr "پلکان رو به پایین"
+
+#. NetHack-FA: whole format added for composed text
+msgid "dark corridor"
+msgstr "راهروی تاریک"
+
+#. NetHack-FA: whole format added for composed text
+msgid "lit corridor"
+msgstr "راهروی روشن"
+
+#. NetHack-FA: whole format added for composed text
+msgid "open door"
+msgstr "در باز"
+
+#. NetHack-FA: whole format added for composed text
+msgid "closed door"
+msgstr "در بسته"
+
+#. NetHack-FA: whole format added for composed text
+msgid "floor of a room"
+msgstr "کف یک اتاق"
+
+#. NetHack-FA: whole format added for composed text
+msgid "The Dungeons of Doom:"
+msgstr "سیاه‌چال‌های نابودی:"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Wizard the Valkyrie's attributes:"
+msgstr "ویژگی‌های Wizard والکیری:"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Really attack %s?"
+msgstr "واقعاً به %s حمله کنی؟"
+
+#. NetHack-FA: whole format added for composed text
+msgid "the desired position"
+msgstr "مکان دلخواه"

@@ -26992,3 +26992,15 @@ msgid ""
 "You already found a monster.  Use 'm' prefix to force another search."
 msgstr ""
 "قبلاً یک هیولا پیدا کرده‌ای.  برای جست‌وجوی دوباره از پیشوند 'm' استفاده کن."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Tip: Farlooking or selecting a map location"
+msgstr "نکته: نگاه از دور یا انتخاب یک مکان روی نقشه"
+
+#. NetHack-FA: whole format added for composed text
+msgid "take something out"
+msgstr "چیزی بیرون بیاور"
+
+#. NetHack-FA: whole format added for composed text
+msgid "put something in"
+msgstr "چیزی داخلش بگذار"

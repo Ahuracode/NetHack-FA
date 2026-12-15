@@ -5849,7 +5849,7 @@ msgstr "قطع کردن درخت"
 #. other-call: BSTRCMPI()
 #: src/dig.c:1393 src/dig.c:1453 src/dungeon.c:1781 src/objnam.c:4000
 msgid "wall"
-msgstr ""
+msgstr "دیوار"
 
 #. expression: <expr>()
 #. other-call: ADDNTOBUF()
@@ -8341,7 +8341,7 @@ msgstr ""
 #. expression: <expr>()
 #: src/do_wear.c:2387
 msgid "You finish your dressing maneuver."
-msgstr ""
+msgstr "لباس پوشیدنت تمام می‌شود."
 
 #. fragment: Your()
 #. fragment: pline()
@@ -9578,7 +9578,7 @@ msgstr ""
 #. fragment: Strcpy()
 #: src/dungeon.c:1783 src/objnam.c:3919 src/pager.c:762
 msgid "doorway"
-msgstr ""
+msgstr "درگاه"
 
 #. expression: <expr>()
 #: src/dungeon.c:2125
@@ -17675,7 +17675,7 @@ msgstr ""
 #. fragment: Strcpy()
 #: src/invent.c:4056 src/pager.c:760
 msgid "broken door"
-msgstr ""
+msgstr "در شکسته"
 
 #. expression: <expr>()
 #. fragment: Strcpy()
@@ -28900,7 +28900,7 @@ msgstr ""
 #. fragment: Sprintf()
 #: src/pickup.c:3430
 msgid "both; take out, then put in"
-msgstr ""
+msgstr "هر دو؛ اول بیرون بیاور، بعد بگذار"
 
 #. fragment: Sprintf()
 #: src/pickup.c:3430
@@ -28910,7 +28910,7 @@ msgstr ""
 #. fragment: Sprintf()
 #: src/pickup.c:3436
 msgid "both reversed; put in, then take out"
-msgstr ""
+msgstr "هر دو برعکس؛ اول بگذار، بعد بیرون بیاور"
 
 #. fragment: Sprintf()
 #: src/pickup.c:3436
@@ -29249,7 +29249,7 @@ msgstr ""
 #: src/polyself.c:1689 src/uhitm.c:318
 #, c-format
 msgid "Really attack %s?"
-msgstr ""
+msgstr "واقعاً به %s حمله کنی؟"
 
 #. expression: <expr>()
 #: src/polyself.c:1741

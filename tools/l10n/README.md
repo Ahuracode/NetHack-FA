@@ -16,3 +16,21 @@ Pure Python 3 (standard library only) plus one C unit test.
 Runtime: build with `make NH_L10N=1` (Unix) or `nmake NH_L10N=1` (Windows),
 put `nhl10n-fa.mo` in the game's data directory and run with
 `NETHACK_LANG=fa` (or point `NETHACK_L10N_CATALOG` at the file).
+
+## Finding untranslated text at run time
+
+Builds with `NH_L10N=1` ship `nhl10n-fa.mo` next to the game and start in
+Persian (`NETHACK_LANG=en` gives English).  To see which visible strings still
+fall back to English, run the game with
+
+    NETHACK_L10N_MISSLOG=/tmp/miss.txt nethack
+
+Every catalog lookup that found no translation (`text`, `fmt`) and every
+final message line that still contains Latin text (`out`) is appended to that
+file, one per line, tab-separated.  Messages built from pieces are also
+looked up as whole sentences after formatting, so a common composed sentence
+can be fixed by adding it as a msgid.
+
+`localization/fa/extra.po` holds hand-written whole formats that the
+extractor does not produce (strings wrapped in `NHL_()`/`NHL_FMT()`, and
+composed sentences); it is compiled with the other components.

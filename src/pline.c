@@ -159,6 +159,9 @@ vpline(const char *line, va_list the_args)
     int msgtyp;
     boolean no_repeat;
     coord a11y_mesgxy;
+#ifdef NH_L10N
+    boolean l10n_fmt_hit = FALSE;
+#endif
 
     a11y_mesgxy = a11y.msg_loc; /* save a11y.msg_loc before reseting it */
     /* always reset a11y.msg_loc whether we end up using it or not */
@@ -170,7 +173,12 @@ vpline(const char *line, va_list the_args)
     /* NetHack-FA: look up the complete format string in the message
        catalog; a translation is used only if it consumes the same printf
        arguments (see nhl10n.c), otherwise the English format stays */
-    line = nhl10n_fmt(line);
+    {
+        const char *tline = nhl10n_fmt(line);
+
+        l10n_fmt_hit = (tline != line);
+        line = tline;
+    }
 #endif
 #ifdef HANGUPHANDLING
     if (program_state.done_hup)
@@ -242,6 +250,19 @@ vpline(const char *line, va_list the_args)
     }
     msgtyp = MSGTYP_NORMAL;
 #ifdef NH_L10N
+    /* NetHack-FA: a message assembled from pieces whose format had no
+       translation may still match a whole sentence in the catalog */
+    if (!l10n_fmt_hit && line != pbuf) {
+        line = nhl10n_gettext(line);
+    } else if (!l10n_fmt_hit) {
+        const char *w = nhl10n_gettext(pbuf);
+
+        if (w != pbuf) {
+            (void) strncpy(pbuf, w, BUFSZ - 1);
+            pbuf[BUFSZ - 1] = '\0';
+            nhl10n_utf8_trim_partial(pbuf);
+        }
+    }
     nhl10n_misslog("out", line); /* NetHack-FA debugging aid; no-op unless enabled */
 #endif
 
