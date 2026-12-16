@@ -2200,14 +2200,17 @@ fprefx(struct obj *otmp)
 #endif
         } else {
  give_feedback:
-            pline("This %s is %s", singular(otmp, xname),
-                  otmp->cursed
-                     ? (Hallucination ? "grody!" : "terrible!")
+            /* NetHack-FA: whole formats so each verdict is translatable */
+            pline(otmp->cursed
+                     ? (Hallucination ? "This %s is grody!"
+                                      : "This %s is terrible!")
                      : (otmp->otyp == CRAM_RATION
                         || otmp->otyp == K_RATION
                         || otmp->otyp == C_RATION)
-                        ? "bland."
-                        : Hallucination ? "gnarly!" : "delicious!");
+                        ? "This %s is bland."
+                        : Hallucination ? "This %s is gnarly!"
+                                        : "This %s is delicious!",
+                  singular(otmp, xname));
         }
         break; /* default */
     } /* switch */

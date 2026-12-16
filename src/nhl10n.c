@@ -25,6 +25,7 @@
 #define nhl_getenv(s) getenv(s)
 #else
 #include "hack.h"
+#include "dlb.h"
 #include "nhl10n.h"
 #define nhl_alloc(n) ((void *) alloc((unsigned) (n)))
 #define nhl_free(p) free((genericptr_t) (p))
@@ -794,6 +795,142 @@ nhl10n_isolate(char *buf, size_t bufsz, const char *s, int kind)
     buf[3 + n + 3] = '\0';
     return buf;
 }
+
+#ifndef NHL10N_STANDALONE
+/*
+ * Data files.
+ *
+ * Help-style files are shown whole by the window port; a translated copy
+ * "<name>-<lang>" (written at build time by tools/l10n/localize_data.py)
+ * is opened instead when it exists.  Files the core reads a line or a
+ * block at a time (rumors, engravings, epitaphs, oracles, data.base,
+ * tribute) are translated here at run time, keyed by the same units
+ * tools/l10n/extract.py puts in the catalog.
+ */
+void
+nhl10n_display_file(const char *fname, boolean complain)
+{
+    char lname[BUFSZ];
+    dlb *f;
+
+    if (fname && (find(""), cat.state == 1) && cat.lang[0]
+        && strlen(fname) + strlen(cat.lang) + 2 < sizeof lname) {
+        Sprintf(lname, "%s-%s", fname, cat.lang);
+        if ((f = dlb_fopen(lname, "r")) != 0) {
+            (void) dlb_fclose(f);
+            (*windowprocs.win_display_file)(lname, complain);
+            return;
+        }
+    }
+    (*windowprocs.win_display_file)(fname, complain);
+}
+
+/* one line read from a data file, translated in place when possible */
+char *
+nhl10n_data_line(char *buf, size_t bufsz)
+{
+    static const char cookie[] = "[cookie] ";
+    const char *t;
+
+    if (!buf || !*buf)
+        return buf;
+    t = nhl10n_gettext(buf);
+    if (t == buf) {
+        /* the catalog may hold the rumor without its fortune-cookie tag */
+        if (!strncmp(buf, cookie, sizeof cookie - 1)
+            && (t = nhl10n_gettext(buf + sizeof cookie - 1))
+                   != buf + sizeof cookie - 1) {
+            char tmp[BUFSZ];
+
+            Snprintf(tmp, sizeof tmp, "%s%s", cookie, t);
+            t = tmp;
+            (void) strncpy(buf, t, bufsz - 1);
+            buf[bufsz - 1] = '\0';
+            (void) nhl10n_utf8_trim_partial(buf);
+        }
+        return buf;
+    }
+    (void) strncpy(buf, t, bufsz - 1);
+    buf[bufsz - 1] = '\0';
+    (void) nhl10n_utf8_trim_partial(buf);
+    return buf;
+}
+
+/* multi-line units: collect the English lines, then show the translation
+   of the whole block, or the English lines when there is none */
+static char nhl_blk[16384];
+static size_t nhl_blen;
+static boolean nhl_blk_over;
+
+void
+nhl10n_blk_reset(void)
+{
+    nhl_blk[0] = '\0';
+    nhl_blen = 0;
+    nhl_blk_over = FALSE;
+}
+
+void
+nhl10n_blk_add(const char *line)
+{
+    size_t l = strlen(line);
+
+    if (nhl_blk_over || nhl_blen + l + 2 >= sizeof nhl_blk) {
+        nhl_blk_over = TRUE;
+        return;
+    }
+    if (nhl_blen)
+        nhl_blk[nhl_blen++] = '\n';
+    (void) memcpy(nhl_blk + nhl_blen, line, l + 1);
+    nhl_blen += l;
+}
+
+/* put the block into win; 'trim' drops leading and trailing empty lines
+   from the lookup key (the tribute passages are extracted that way);
+   'tabs' expands tabs on output (data.base); returns the last non-empty
+   line shown, in a static buffer */
+const char *
+nhl10n_blk_put(winid win, const char *ctx, boolean trim, boolean tabs)
+{
+    static char last[BUFSZ];
+    char line[BUFSZ + 8];
+    const char *key = nhl_blk, *t, *p, *q;
+    char *e;
+
+    last[0] = '\0';
+    if (nhl_blk_over) /* too long to look up: English, unchanged */
+        key = 0;
+    if (key && trim) {
+        while (*key == '\n')
+            key++;
+        e = nhl_blk + nhl_blen;
+        while (e > key && e[-1] == '\n')
+            *--e = '\0';
+    }
+    t = !key ? 0 : ctx ? nhl10n_pgettext(ctx, key) : nhl10n_gettext(key);
+    if (!t || t == key) /* untranslated: the English lines as they were */
+        t = nhl_blk;
+    for (p = t; ; p = q + 1) {
+        size_t n;
+
+        q = strchr(p, '\n');
+        n = q ? (size_t) (q - p) : strlen(p);
+        if (n > BUFSZ - 1)
+            n = nhl10n_utf8_floor(p, BUFSZ - 1);
+        (void) memcpy(line, p, n);
+        line[n] = '\0';
+        if (tabs && strchr(line, '\t'))
+            (void) tabexpand(line);
+        (*windowprocs.win_putstr)(win, 0, line);
+        if (*line)
+            Strcpy(last, line);
+        if (!q)
+            break;
+    }
+    nhl10n_blk_reset();
+    return last;
+}
+#endif /* !NHL10N_STANDALONE */
 
 #else /* !NH_L10N */
 

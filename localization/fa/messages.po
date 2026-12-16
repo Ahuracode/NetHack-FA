@@ -10433,7 +10433,7 @@ msgstr "این پیام از طرف '%s' است."
 #: src/mail.c:649 src/read.c:411 src/read.c:469 src/read.c:507
 #: src/rumors.c:570
 msgid "It reads:"
-msgstr "این‌طور خوانده می‌شود:"
+msgstr "رویش نوشته:"
 
 #: src/mail.c:678
 msgid "It appears to be all gibberish."

@@ -144,6 +144,20 @@ wipeout_text(
             s = &engr[nxt];
             if (*s == ' ')
                 continue;
+#ifdef NH_L10N
+            /* NetHack-FA: never split a UTF-8 character; a worn 2-byte
+               letter (Persian) becomes the 2-byte Arabic question mark,
+               longer sequences (joiners, marks) are left alone */
+            if ((unsigned char) *s >= 0x80) {
+                while (s > engr && ((unsigned char) *s & 0xC0) == 0x80)
+                    --s;
+                if (((unsigned char) *s & 0xE0) == 0xC0
+                    && ((unsigned char) s[1] & 0xC0) == 0x80) {
+                    s[0] = (char) 0xD8, s[1] = (char) 0x9F; /* U+061F */
+                }
+                continue;
+            }
+#endif
 
             /* rub out unreadable & small punctuation marks */
             if (strchr("?.,'`-|_", *s)) {

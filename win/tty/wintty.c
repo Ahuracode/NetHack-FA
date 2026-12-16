@@ -1805,6 +1805,26 @@ process_text_window(winid window, struct WinDesc *cw)
                 ++ttyDisplay->curx;
             }
             term_start_attr(attr);
+#if defined(NH_L10N) && !defined(WIN32CON)
+            /* NetHack-FA: UTF-8 text; columns are counted per character
+               (continuation bytes take none) and a non-ASCII first byte is
+               a letter, not a line-drawing glyph */
+            if (nhl10n_lang()[0] && strcmp(nhl10n_lang(), "en")) {
+                for (cp = &cw->data[i][1]; *cp; cp++) {
+                    unsigned char uc = (unsigned char) *cp;
+
+                    if ((uc & 0xC0) != 0x80
+                        && ++ttyDisplay->curx >= (int) ttyDisplay->cols)
+                        break;
+                    (void) putchar(*cp);
+                }
+                /* finish a character cut at the right edge */
+                while (*cp && ((unsigned char) *cp & 0xC0) == 0x80)
+                    (void) putchar(*cp++);
+                term_end_attr(attr);
+                continue;
+            }
+#endif
             for (cp = &cw->data[i][1], linestart = TRUE;
 #ifndef WIN32CON
                  *cp && (int) ++ttyDisplay->curx < (int) ttyDisplay->cols;

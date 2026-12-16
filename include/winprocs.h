@@ -135,7 +135,12 @@ extern
 #define putmixed (*windowprocs.win_putmixed)
 #define end_menu (*windowprocs.win_end_menu)
 #endif
+#ifdef NH_L10N
+/* NetHack-FA: opens "<file>-<lang>" when a translated copy exists */
+#define display_file nhl10n_display_file
+#else
 #define display_file (*windowprocs.win_display_file)
+#endif
 #define start_menu (*windowprocs.win_start_menu)
 /* 5.0: There are real add_menu() and select_menu in the core now.
  *      add_menu does some common activities, such as menu_colors.

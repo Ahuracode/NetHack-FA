@@ -4,6 +4,7 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#include "nhl10n.h"
 #include "dlb.h"
 
 /*      [Note:  this comment is fairly old, but still accurate for 3.1;
@@ -490,6 +491,9 @@ get_rnd_line(
     /* strip padding that makedefs adds to short lines */
     if (padlength)
         unpadline(buf);
+#ifdef NH_L10N
+    (void) nhl10n_data_line(buf, (size_t) bufsiz); /* NetHack-FA */
+#endif
     return buf;
 }
 
@@ -677,11 +681,21 @@ outoracle(boolean special, boolean delphi)
             putstr(tmpwin, 0, "The message reads:");
         putstr(tmpwin, 0, "");
 
+#ifdef NH_L10N
+        nhl10n_blk_reset(); /* NetHack-FA: translate the whole oracle */
+#endif
         while (dlb_fgets(line, COLNO, oracles) && strcmp(line, "---\n")) {
             if ((endp = strchr(line, '\n')) != 0)
                 *endp = 0;
+#ifdef NH_L10N
+            nhl10n_blk_add(xcrypt(line, xbuf));
+#else
             putstr(tmpwin, 0, xcrypt(line, xbuf));
+#endif
         }
+#ifdef NH_L10N
+        (void) nhl10n_blk_put(tmpwin, (char *) 0, FALSE, FALSE);
+#endif
         display_nhwindow(tmpwin, TRUE);
         destroy_nhwindow(tmpwin);
  close_oracles:

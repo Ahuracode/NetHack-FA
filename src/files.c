@@ -10,6 +10,7 @@
 #endif
 
 #include "hack.h"
+#include "nhl10n.h"
 #include "dlb.h"
 
 #ifdef SFCTOOL
@@ -3570,6 +3571,9 @@ read_tribute(const char *tribsection, const char *tribtitle,
                     scope = PASSAGESCOPE;
                     if (matchedtitle && passagenum == targetpassage) {
                         foundpassage = TRUE;
+#ifdef NH_L10N
+                        nhl10n_blk_reset();
+#endif
                         if (!nowin_buf) {
                             tribwin = create_nhwindow(NHW_MENU);
                             if (tribwin == WIN_ERR)
@@ -3598,12 +3602,25 @@ read_tribute(const char *tribsection, const char *tribtitle,
             if (foundpassage) {
                 if (!nowin_buf) {
                     /* outputting multi-line passage to text window */
+#ifdef NH_L10N
+                    nhl10n_blk_add(line); /* NetHack-FA: whole passage */
+#else
                     putstr(tribwin, 0, line);
+#endif
                     if (*line)
                         Strcpy(lastline, line);
                 } else {
                     /* fetching one-line passage into buffer */
                     copynchars(nowin_buf, line, bufsz - 1);
+#ifdef NH_L10N
+                    {
+                        const char *tl = nhl10n_pgettext("tribute passage",
+                                                         nowin_buf);
+
+                        if (tl != nowin_buf)
+                            copynchars(nowin_buf, tl, bufsz - 1);
+                    }
+#endif
                     goto cleanup; /* don't wait for "%e passage" */
                 }
             }
@@ -3623,6 +3640,15 @@ read_tribute(const char *tribsection, const char *tribtitle,
             if (*lastline) {
                 char *p;
 
+#ifdef NH_L10N
+                {
+                    const char *tl = nhl10n_blk_put(tribwin, "tribute passage", TRUE,
+                                                   FALSE);
+
+                    if (*tl && strlen(tl) < sizeof lastline - 40)
+                        Strcpy(lastline, tl);
+                }
+#endif
                 display_nhwindow(tribwin, FALSE);
                 /* put the final attribution line into message history,
                    analogous to the summary line from long quest messages */

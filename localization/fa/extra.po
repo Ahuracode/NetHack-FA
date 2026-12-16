@@ -235,3 +235,36 @@ msgstr "واقعاً به %s حمله کنی؟"
 #. NetHack-FA: whole format added for composed text
 msgid "the desired position"
 msgstr "مکان دلخواه"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "This %s is grody!"
+msgstr "این %s چندش‌آور است!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "This %s is terrible!"
+msgstr "این %s افتضاح است!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "This %s is bland."
+msgstr "این %s بی‌مزه است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "This %s is gnarly!"
+msgstr "این %s محشر است!"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "This %s is delicious!"
+msgstr "این %s خوشمزه است!"
+
+#. NetHack-FA: whole format added for composed text
+msgid "This cookie has a scrap of paper inside."
+msgstr "داخل این کلوچه تکه‌کاغذی هست."
+
+#. NetHack-FA: whole format added for composed text
+msgid "It reads:"
+msgstr "رویش نوشته:"

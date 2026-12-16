@@ -92,6 +92,11 @@ LUA_VERSION = 5.4.8
 #
 
 DATHELP = help hh cmdhelp keyhelp history opthelp optmenu usagehlp wizhelp
+# NetHack-FA: translated copies of the help files (tools/l10n/localize_data.py)
+ifeq ($(NH_L10N),1)
+DATHELP += help-fa hh-fa cmdhelp-fa keyhelp-fa history-fa opthelp-fa \
+	optmenu-fa usagehlp-fa wizhelp-fa
+endif
 
 SPEC_LEVS = asmodeus.lua baalz.lua bigrm-*.lua castle.lua fakewiz?.lua \
 	juiblex.lua knox.lua medusa-?.lua minend-?.lua minefill.lua \
@@ -275,6 +280,7 @@ check-dlb: options
 
 dlb:
 	( cd util ; $(MAKE) dlb )
+	if test "$(NH_L10N)" = 1; then python3 tools/l10n/localize_data.py; fi
 	( cd dat ; LC_ALL=C ; ../util/dlb cf nhdat $(DATDLB) )
 
 wasm:
@@ -330,6 +336,7 @@ dofiles-dlb: check-dlb
 
 dofiles-nodlb:
 # copy over the game files
+	if test "$(NH_L10N)" = 1; then python3 tools/l10n/localize_data.py; fi
 	( cd dat ; cp $(DAT) $(INSTDIR) )
 # set up their permissions
 	-( cd $(INSTDIR) ; $(CHOWN) $(GAMEUID) $(DAT) ; \

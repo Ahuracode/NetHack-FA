@@ -1753,6 +1753,8 @@ binary.tag: 	$(DAT)data $(DAT)rumors $(DAT)oracles $(DLB) \
 	copy /Y ..\fonts\OFL.txt $(GAMEDIR)fonts
 	copy /Y ..\fonts\README.md $(GAMEDIR)fonts
 	python ..\tools\l10n\compile.py -o $(GAMEDIR)nhl10n-fa.mo ..\localization\fa\*.po
+	python ..\tools\l10n\localize_data.py
+	copy /Y $(DOC)Guidebook-fa.txt $(GAMEDIR)Guidebook-fa.txt
 !ENDIF
 	-if not exist $(GAMEDIR)record. goto>$(GAMEDIR)record.
 ! IF ("$(USE_DLB)" == "Y")
@@ -2177,6 +2179,9 @@ nhdat$(NHV):	$(U)dlb.exe $(DAT)data $(DAT)oracles $(OPTIONS_FILE) $(LUA_FILES) \
 	$(DAT)history $(DAT)opthelp $(DAT)optmenu $(DAT)wizhelp $(DAT)porthelp \
 	$(DAT)license $(DAT)engrave $(DAT)epitaph $(DAT)bogusmon $(DAT)tribute
 	@echo Building $@
+!IF "$(NH_L10N)" == "1"
+	python ..\tools\l10n\localize_data.py
+!ENDIF
 	@cd $(DAT)
 	@echo data >dlb.lst
 	@echo oracles >>dlb.lst
@@ -2198,6 +2203,7 @@ nhdat$(NHV):	$(U)dlb.exe $(DAT)data $(DAT)oracles $(OPTIONS_FILE) $(LUA_FILES) \
 	@echo epitaph >>dlb.lst
 	@echo bogusmon >>dlb.lst
 	@echo tribute >>dlb.lst
+	@for %%N in (help-fa hh-fa cmdhelp-fa keyhelp-fa history-fa opthelp-fa optmenu-fa usagehlp-fa wizhelp-fa) do @if exist %%N @echo %%N >>dlb.lst
 #	@for %%N in ($(luawildcards)) do dir /b %%N >>dlb.lst
 	@for %%N in (*.lua) do @echo %%N >>dlb.lst
 	@$(U)dlb cIf dlb.lst $(SRC)nhdat
@@ -2818,7 +2824,7 @@ FILESTOZIP = $(BinDir)nethackrc.template $(BinDir)Guidebook.txt $(BinDir)license
 DBGSYMS = NetHack.PDB NetHackW.PDB $(SFCTOOLPDBNAM)
 PDBTOZIP = $(BinDir)NetHack.PDB $(BinDir)NetHackW.PDB $(SFCTOOLPDBBIN)
 !IF "$(NH_L10N)" == "1"
-PKGFILES = $(PKGFILES) fonts nhl10n-fa.mo
+PKGFILES = $(PKGFILES) fonts nhl10n-fa.mo Guidebook-fa.txt
 !ENDIF
 MAINZIP = $(PkgDir)nethack-$(NHV)-win-$(TARGET_CPU).zip
 DBGSYMZIP = $(PkgDir)nethack-$(NHV)-win-$(TARGET_CPU)-debugsymbols.zip

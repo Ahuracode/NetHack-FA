@@ -37,6 +37,14 @@ extern const char *nhl10n_gettext(const char *msgid);
 extern const char *nhl10n_pgettext(const char *ctx, const char *msgid);
 extern const char *nhl10n_fmt(const char *fmt);
 extern void nhl10n_misslog(const char *kind, const char *s);
+#ifndef NHL10N_STANDALONE
+extern void nhl10n_display_file(const char *fname, boolean complain);
+extern char *nhl10n_data_line(char *buf, size_t bufsz);
+extern void nhl10n_blk_reset(void);
+extern void nhl10n_blk_add(const char *line);
+extern const char *nhl10n_blk_put(winid win, const char *ctx, boolean trim,
+                                  boolean tabs);
+#endif
 extern const char *nhl10n_pgettext_opt(const char *ctx, const char *msgid);
 extern char *nhl10n_fa_number(char *buf, size_t bufsz, long n);
 extern int nhl10n_load_file(const char *path);

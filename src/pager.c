@@ -9,6 +9,7 @@
  */
 
 #include "hack.h"
+#include "nhl10n.h"
 #include "dlb.h"
 
 staticfn boolean is_swallow_sym(int);
@@ -1078,6 +1079,9 @@ checkfile(
                         goto checkfile_done;
 
                     datawin = create_nhwindow(NHW_MENU);
+#ifdef NH_L10N
+                    nhl10n_blk_reset(); /* NetHack-FA: whole entry */
+#endif
                     for (i = 0; i < entry_count; i++) {
                         /* room for 1-tab or 8-space prefix + BUFSZ-1 + \0 */
                         char tabbuf[BUFSZ + 8], *tp;
@@ -1102,13 +1106,20 @@ checkfile(
                         } else if (*tp) { /* empty lines are ok */
                             goto bad_data_file;
                         }
+#ifdef NH_L10N
+                        nhl10n_blk_add(tp);
+#else
                         /* if a tab after the leading one is found,
                            convert tabs into spaces; the attributions
                            at the end of quotes typically have them */
                         if (strchr(tp, '\t') != 0)
                             (void) tabexpand(tp);
                         putstr(datawin, 0, tp);
+#endif
                     }
+#ifdef NH_L10N
+                    (void) nhl10n_blk_put(datawin, "encyclopedia entry", FALSE, TRUE);
+#endif
                     display_nhwindow(datawin, FALSE);
                     destroy_nhwindow(datawin), datawin = WIN_ERR;
                 }
