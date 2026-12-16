@@ -141,3 +141,8 @@ Get-ChildItem "$outAbs\*.bmp" | ForEach-Object {
 Get-ChildItem $outAbs | Format-Table Name, Length
 if (Test-Path "$outAbs\selftest.txt") { Get-Content -Encoding UTF8 "$outAbs\selftest.txt" }
 if (-not (Test-Path "$outAbs\selftest.done")) { throw "RTL selftest did not finish" }
+# round 2 (2026-12-16): status spans must keep their attributes on GDI too
+$spans = Select-String -Path "$outAbs\selftest.txt" -Pattern "^spans "
+if (-not $spans) { throw "selftest wrote no spans results" }
+if ($spans | Where-Object { $_.Line -match "FAIL" }) { throw "status spans test failed: $($spans.Line -join '; ')" }
+if (-not ($spans | Where-Object { $_.Line -match "^spans gdi: .*PASS" })) { throw "GDI spans test missing" }

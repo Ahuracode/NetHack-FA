@@ -16,6 +16,8 @@
  *   04-yn         yn_function prompt with the isolated "[ynq] (n)"
  *   05-getlin     inline getlin with Persian typed text (UTF-8 key bytes)
  *   06-getlin-dlg getlin popup dialog (Unicode edit, mirrored dialog)
+ *   07-spans      status-line spans (color, bold, underline, background,
+ *                 hit point bar) measured with DirectWrite and with GDI
  *
  * Each step is captured while the game blocks in that window: a thread
  * timer fires inside the window's modal message loop, saves the window
@@ -312,6 +314,138 @@ keyboard_test(void)
     st_logf("keyboard: %d/%d PASS", ok, n);
 }
 
+/* 07: status-line spans (nhdw_DrawSpans) under each renderer: colors,
+   bold, underline, opaque background and the hit point bar are measured
+   in an off-screen bitmap.  Round 2 (2026-12-16): the GDI path (no
+   DirectWrite) dropped every span attribute. */
+static int
+spans_draw_count(int gdi, int bold, int *red, int *blue, int *green,
+                 int *uline, const char *shot)
+{
+    static const char txt[] = "\xD9\x82\xD8\xAF\xD8\xB1\xD8\xAA:18 " /* قدرت */
+                              "\xD8\xAC\xD8\xA7\xD9\x86:16(16) "     /* جان */
+                              "\xD8\xB2\xD8\xB1\xD9\x87:6";          /* زره */
+    const int W = 420, H = 40;
+    nhdw_span sp[3];
+    BITMAPINFO bi;
+    void *bits = NULL;
+    HDC sdc = GetDC(NULL), dc = CreateCompatibleDC(sdc);
+    HBITMAP bmp;
+    HGDIOBJ ob, of;
+    HFONT fnt;
+    RECT rc = { 4, 4, 416, 36 }, all = { 0, 0, 420, 40 };
+    int x, y, run, a, b, c, d;
+    const char *p2;
+
+    ZeroMemory(&bi, sizeof bi);
+    bi.bmiHeader.biSize = sizeof bi.bmiHeader;
+    bi.bmiHeader.biWidth = W;
+    bi.bmiHeader.biHeight = -H;
+    bi.bmiHeader.biPlanes = 1;
+    bi.bmiHeader.biBitCount = 32;
+    bi.bmiHeader.biCompression = BI_RGB;
+    bmp = CreateDIBSection(dc, &bi, DIB_RGB_COLORS, &bits, NULL, 0);
+    if (!bmp || !bits) {
+        DeleteDC(dc);
+        ReleaseDC(NULL, sdc);
+        return 0;
+    }
+    ob = SelectObject(dc, bmp);
+    fnt = CreateFontW(-20, 0, 0, 0, FW_NORMAL, 0, 0, 0, DEFAULT_CHARSET, 0, 0,
+                      ANTIALIASED_QUALITY, 0, L"Tahoma");
+    of = SelectObject(dc, fnt);
+    FillRect(dc, &all, (HBRUSH) GetStockObject(WHITE_BRUSH));
+    SetBkMode(dc, TRANSPARENT);
+    SetTextColor(dc, RGB(0, 0, 0));
+    ZeroMemory(sp, sizeof sp);
+    /* byte ranges of the three fields */
+    p2 = strchr(txt, ' ');
+    a = (int) (p2 - txt);
+    b = a + 1;
+    p2 = strchr(txt + b, ' ');
+    c = (int) (p2 - txt);
+    d = c + 1;
+    sp[0].start = 0, sp[0].len = a;
+    sp[0].fg = RGB(220, 0, 0), sp[0].bold = bold;
+    sp[1].start = b, sp[1].len = c - b;
+    sp[1].fg = RGB(0, 0, 0), sp[1].bar_percent = 50;
+    sp[1].bar = RGB(0, 0, 230), sp[1].bar_text = RGB(255, 255, 255);
+    sp[2].start = d, sp[2].len = (int) strlen(txt) - d;
+    sp[2].fg = RGB(255, 255, 255), sp[2].bg = RGB(0, 150, 0);
+    sp[2].opaque = 1, sp[2].underline = 1;
+    nhdw_force_gdi(gdi);
+    nhdw_DrawSpans(dc, txt, -1, &rc,
+                   DT_LEFT | DT_SINGLELINE | DT_NOPREFIX | DT_RTLREADING
+                       | NHDW_NATURAL,
+                   sp, 3);
+    nhdw_force_gdi(0);
+    GdiFlush();
+    *red = *blue = *green = *uline = 0;
+    for (y = 0; y < H; y++) {
+        const unsigned char *row = (const unsigned char *) bits + y * W * 4;
+
+        run = 0;
+        for (x = 0; x < W; x++) {
+            int B = row[x * 4], G = row[x * 4 + 1], R = row[x * 4 + 2];
+
+            if (R > 150 && G < 100 && B < 100)
+                (*red)++;
+            if (B > 150 && R < 90 && G < 90)
+                (*blue)++;
+            if (G > 100 && R < 70 && B < 70)
+                (*green)++;
+            /* underline: a white run inside the green box */
+            if (R > 200 && G > 200 && B > 200 && x > 0
+                && row[(x - 1) * 4 + 1] > 100 && row[(x - 1) * 4 + 2] < 70)
+                run = 1;
+            else if (run && R > 200 && G > 200 && B > 200)
+                run++;
+            else {
+                if (run >= 12)
+                    (*uline)++;
+                run = 0;
+            }
+        }
+    }
+    if (shot) {
+        SelectObject(dc, ob);
+        save_bmp(bmp, dc, W, H, shot);
+        ob = SelectObject(dc, bmp);
+    }
+    SelectObject(dc, of);
+    DeleteObject(fnt);
+    SelectObject(dc, ob);
+    DeleteObject(bmp);
+    DeleteDC(dc);
+    ReleaseDC(NULL, sdc);
+    return 1;
+}
+
+static void
+spans_test(void)
+{
+    int m;
+
+    for (m = 0; m < 2; m++) {
+        int gdi = (m == 0), r = 0, bl = 0, g = 0, u = 0, r0 = 0, x1, x2, x3,
+            ok;
+
+        if (!gdi && !nhdw_available())
+            continue;
+        if (!spans_draw_count(gdi, 1, &r, &bl, &g, &u,
+                              gdi ? "07-spans-gdi" : "07-spans-dwrite")
+            || !spans_draw_count(gdi, 0, &r0, &x1, &x2, &x3, NULL)) {
+            st_logf("spans %s: could not draw FAIL", gdi ? "gdi" : "dwrite");
+            continue;
+        }
+        ok = r > 20 && bl > 40 && g > 40 && u > 0 && r > r0;
+        st_logf("spans %s: color=%d bold=%d(>%d) bar=%d background=%d "
+                "underline=%d %s",
+                gdi ? "gdi" : "dwrite", r, r, r0, bl, g, u,
+                ok ? "PASS" : "FAIL");
+    }
+}
+
 void
 nhw_selftest_maybe_run(void)
 {
@@ -440,6 +574,12 @@ nhw_selftest_maybe_run(void)
     }
 
     keyboard_test();
+
+    /* 07: status line spans with DirectWrite and with plain GDI */
+    spans_test();
+    nhdw_force_gdi(1);
+    take_shot("07-status-gdi");
+    nhdw_force_gdi(0);
 
     st_logf("selftest finished");
     if (st_log)

@@ -32,6 +32,7 @@
 #endif
 #include <windows.h>
 #include <dwrite_3.h>
+#include <usp10.h>
 #include <string>
 #include <vector>
 #include <map>
@@ -42,6 +43,10 @@
 #include <cstdlib>
 
 #include "mhdwrite.h"
+
+#ifdef _MSC_VER
+#pragma comment(lib, "usp10.lib")
+#endif
 
 namespace {
 
@@ -71,6 +76,7 @@ IDWriteFontFallback *g_fallback;      /* may be NULL (pre-8.1) */
 IDWriteBitmapRenderTarget *g_bmrt;
 SIZE g_bmsz;
 bool g_ok;
+bool g_force_gdi; /* nhdw_force_gdi(): test the GDI path with DirectWrite */
 int g_nfiles_dw, g_nfiles_gdi;
 std::vector<std::wstring> g_gdi_files;
 char g_face[LF_FACESIZE] = "Tahoma";
@@ -867,7 +873,12 @@ nhdw_init(const char *fontdirs)
     if (g_nfiles_gdi > 0)
         strcpy(g_face, "Vazirmatn");
 
-    g_dwrite_dll = LoadLibraryW(L"dwrite.dll");
+    {
+        /* NETHACKW_NO_DWRITE=1: run as if DirectWrite were missing */
+        const char *nd = getenv("NETHACKW_NO_DWRITE");
+        g_dwrite_dll = (nd && *nd && *nd != '0') ? NULL
+                                                 : LoadLibraryW(L"dwrite.dll");
+    }
     create = g_dwrite_dll ? (PFN_DWriteCreateFactory) (void *) GetProcAddress(
                                 g_dwrite_dll, "DWriteCreateFactory")
                           : NULL;
@@ -921,6 +932,12 @@ nhdw_shutdown(void)
     g_ok = false;
 }
 
+extern "C" void
+nhdw_force_gdi(int on)
+{
+    g_force_gdi = on != 0;
+}
+
 extern "C" int
 nhdw_available(void)
 {
@@ -966,6 +983,223 @@ u16_index(const char *utf8, int byteoff)
     if (n <= 0)
         n = MultiByteToWideChar(CP_ACP, 0, utf8, byteoff, NULL, 0);
     return n > 0 ? (UINT32) n : 0;
+}
+
+/*
+ * GDI fallback for text with per-range attributes (status lines without
+ * DirectWrite).  Uniscribe lays the paragraph out once (bidi, shaping,
+ * font fallback); ScriptStringCPtoX gives each character's box, and each
+ * range is then drawn by redrawing the whole line clipped to that range's
+ * boxes in its own color: background boxes, bold (overstrike), underline,
+ * and the hit point bar (the bar's part of the range in bar_text color).
+ */
+struct GdiBox {
+    int x0, x1; /* visual pixel range, x0 < x1 */
+};
+
+static void
+range_boxes(SCRIPT_STRING_ANALYSIS ssa, int ox, UINT32 s, UINT32 l,
+            std::vector<GdiBox> &out)
+{
+    out.clear();
+    for (UINT32 i = s; i < s + l; i++) {
+        int a = 0, b = 0;
+
+        if (FAILED(ScriptStringCPtoX(ssa, (int) i, FALSE, &a))
+            || FAILED(ScriptStringCPtoX(ssa, (int) i, TRUE, &b)))
+            continue;
+        GdiBox g;
+        g.x0 = ox + (a < b ? a : b);
+        g.x1 = ox + (a < b ? b : a);
+        if (g.x1 <= g.x0)
+            continue;
+        /* merge with a touching box (characters of one visual run) */
+        bool merged = false;
+        for (size_t k = 0; k < out.size(); k++)
+            if (g.x0 <= out[k].x1 && g.x1 >= out[k].x0) {
+                if (g.x0 < out[k].x0)
+                    out[k].x0 = g.x0;
+                if (g.x1 > out[k].x1)
+                    out[k].x1 = g.x1;
+                merged = true;
+                break;
+            }
+        if (!merged)
+            out.push_back(g);
+    }
+}
+
+static HRGN
+boxes_region(const std::vector<GdiBox> &bx, int top, int bottom)
+{
+    HRGN r = CreateRectRgn(0, 0, 0, 0);
+
+    for (size_t k = 0; k < bx.size(); k++) {
+        HRGN b = CreateRectRgn(bx[k].x0, top, bx[k].x1, bottom);
+        CombineRgn(r, r, b, RGN_OR);
+        DeleteObject(b);
+    }
+    return r;
+}
+
+/* draw the laid-out line clipped to rgn (intersected with the DC's clip) */
+static void
+out_clipped(HDC hdc, SCRIPT_STRING_ANALYSIS ssa, int ox, int oy, HRGN rgn,
+            COLORREF col, bool bold)
+{
+    int sv = SaveDC(hdc);
+
+    ExtSelectClipRgn(hdc, rgn, RGN_AND);
+    SetTextColor(hdc, col);
+    SetBkMode(hdc, TRANSPARENT);
+    ScriptStringOut(ssa, ox, oy, 0, NULL, 0, 0, FALSE);
+    if (bold) /* overstrike: widths stay those of the normal font */
+        ScriptStringOut(ssa, ox + 1, oy, 0, NULL, 0, 0, FALSE);
+    RestoreDC(hdc, sv);
+}
+
+static int
+gdi_draw_spans(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags,
+               const nhdw_span *spans, int nspans)
+{
+    std::wstring w = to_wide(utf8, len);
+    int rtl = para_rtl(w, flags);
+    SCRIPT_STRING_ANALYSIS ssa = NULL;
+    SCRIPT_CONTROL sc;
+    SCRIPT_STATE ss;
+    TEXTMETRICW tm;
+    const SIZE *psz;
+    int ox, oy, width, height, k, sv;
+    COLORREF base = GetTextColor(hdc);
+    std::vector<GdiBox> bx;
+
+    if ((flags & DT_CALCRECT) || w.empty() || !(flags & DT_SINGLELINE))
+        return gdi_draw(hdc, utf8, len, rc, flags);
+    ZeroMemory(&sc, sizeof sc);
+    ZeroMemory(&ss, sizeof ss);
+    ss.uBidiLevel = rtl ? 1 : 0;
+    if (FAILED(ScriptStringAnalyse(hdc, w.c_str(), (int) w.size(),
+                                   (int) w.size() * 3 / 2 + 16, -1,
+                                   SSA_GLYPHS | SSA_FALLBACK
+                                       | (rtl ? SSA_RTL : 0),
+                                   0, &sc, &ss, NULL, NULL, NULL, &ssa))
+        || !ssa)
+        return gdi_draw(hdc, utf8, len, rc, flags);
+    psz = ScriptString_pSize(ssa);
+    width = psz ? psz->cx : 0;
+    GetTextMetricsW(hdc, &tm);
+    height = tm.tmHeight;
+    switch (visual_halign(flags, rtl)) {
+    case DT_RIGHT:
+        ox = rc->right - width;
+        break;
+    case DT_CENTER:
+        ox = rc->left + (rc->right - rc->left - width) / 2;
+        break;
+    default:
+        ox = rc->left;
+        break;
+    }
+    oy = (flags & DT_VCENTER) ? rc->top + (rc->bottom - rc->top - height) / 2
+         : (flags & DT_BOTTOM) ? rc->bottom - height
+                               : rc->top;
+
+    sv = SaveDC(hdc);
+    if (!(flags & DT_NOCLIP))
+        IntersectClipRect(hdc, rc->left, rc->top, rc->right, rc->bottom);
+    if (GetBkMode(hdc) == OPAQUE) {
+        RECT tb = { ox, oy, ox + width, oy + height };
+        HBRUSH br = CreateSolidBrush(GetBkColor(hdc));
+        FillRect(hdc, &tb, br);
+        DeleteObject(br);
+    }
+
+    /* text outside every range: the DC's color */
+    HRGN rest = CreateRectRgn(ox - 2, oy, ox + width + 2, oy + height);
+    for (k = 0; k < nspans; k++) {
+        UINT32 s16 = u16_index(utf8, spans[k].start);
+        int e = spans[k].start + spans[k].len;
+        UINT32 e16 = u16_index(utf8, e > len ? len : e);
+
+        if (e16 <= s16)
+            continue;
+        range_boxes(ssa, ox, s16, e16 - s16, bx);
+        HRGN r = boxes_region(bx, oy, oy + height);
+        CombineRgn(rest, rest, r, RGN_DIFF);
+        DeleteObject(r);
+    }
+    out_clipped(hdc, ssa, ox, oy, rest, base, false);
+    DeleteObject(rest);
+
+    for (k = 0; k < nspans; k++) {
+        const nhdw_span &sp = spans[k];
+        UINT32 s16 = u16_index(utf8, sp.start);
+        int e = sp.start + sp.len;
+        UINT32 e16 = u16_index(utf8, e > len ? len : e);
+
+        if (e16 <= s16)
+            continue;
+        range_boxes(ssa, ox, s16, e16 - s16, bx);
+        if (bx.empty())
+            continue;
+        HRGN r = boxes_region(bx, oy, oy + height);
+        if (sp.opaque) {
+            HBRUSH br = CreateSolidBrush(sp.bg);
+            FillRgn(hdc, r, br);
+            DeleteObject(br);
+        }
+        if (sp.bar_percent > 0) {
+            /* the bar grows from the range's start edge: the right edge
+               when its first character runs right-to-left */
+            int a = 0, b = 0, lo = bx[0].x0, hi = bx[0].x1, bw;
+            bool frtl;
+
+            for (size_t q = 1; q < bx.size(); q++) {
+                if (bx[q].x0 < lo)
+                    lo = bx[q].x0;
+                if (bx[q].x1 > hi)
+                    hi = bx[q].x1;
+            }
+            ScriptStringCPtoX(ssa, (int) s16, FALSE, &a);
+            ScriptStringCPtoX(ssa, (int) s16, TRUE, &b);
+            frtl = a > b;
+            bw = ((hi - lo) * (sp.bar_percent > 100 ? 100 : sp.bar_percent))
+                 / 100;
+            RECT brc = { frtl ? hi - bw : lo, oy, frtl ? hi : lo + bw,
+                         oy + height };
+            HRGN br = CreateRectRgnIndirect(&brc), outside;
+            HBRUSH bb = CreateSolidBrush(sp.bar);
+
+            CombineRgn(br, br, r, RGN_AND);
+            FillRgn(hdc, br, bb);
+            DeleteObject(bb);
+            outside = CreateRectRgn(0, 0, 0, 0);
+            CombineRgn(outside, r, br, RGN_DIFF);
+            out_clipped(hdc, ssa, ox, oy, outside, sp.fg, sp.bold != 0);
+            out_clipped(hdc, ssa, ox, oy, br, sp.bar_text, sp.bold != 0);
+            DeleteObject(outside);
+            DeleteObject(br);
+        } else {
+            out_clipped(hdc, ssa, ox, oy, r, sp.fg, sp.bold != 0);
+        }
+        if (sp.underline) {
+            HPEN pen = CreatePen(PS_SOLID, 1, sp.fg);
+            HGDIOBJ op = SelectObject(hdc, pen);
+            int uy = oy + tm.tmAscent + 1;
+
+            for (size_t q = 0; q < bx.size(); q++) {
+                MoveToEx(hdc, bx[q].x0, uy, NULL);
+                LineTo(hdc, bx[q].x1, uy);
+            }
+            SelectObject(hdc, op);
+            DeleteObject(pen);
+        }
+        DeleteObject(r);
+    }
+    RestoreDC(hdc, sv);
+    SetTextColor(hdc, base);
+    ScriptStringFree(&ssa);
+    return height;
 }
 
 static bool
@@ -1033,12 +1267,16 @@ draw_text_spans(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags,
         return 0;
     if (len < 0)
         len = (int) strlen(utf8);
-    if (!g_ok)
-        return gdi_draw(hdc, utf8, len, rc, flags);
+    if (!g_ok || g_force_gdi)
+        return nspans > 0
+                   ? gdi_draw_spans(hdc, utf8, len, rc, flags, spans, nspans)
+                   : gdi_draw(hdc, utf8, len, rc, flags);
     if (!prepare(hdc, utf8, len, rc, flags, calc, p)) {
         trace("prepare failed len=%d", len);
         SafeRelease(p.layout);
-        return gdi_draw(hdc, utf8, len, rc, flags);
+        return nspans > 0
+                   ? gdi_draw_spans(hdc, utf8, len, rc, flags, spans, nspans)
+                   : gdi_draw(hdc, utf8, len, rc, flags);
     }
     /* per-range attributes (status fields) */
     for (k = 0; k < nspans; k++) {
@@ -1098,7 +1336,9 @@ draw_text_spans(HDC hdc, const char *utf8, int len, RECT *rc, UINT flags,
     }
     if (!ensure_target(hdc, aw, ah)) {
         p.layout->Release();
-        return gdi_draw(hdc, utf8, len, rc, flags);
+        return nspans > 0
+                   ? gdi_draw_spans(hdc, utf8, len, rc, flags, spans, nspans)
+                   : gdi_draw(hdc, utf8, len, rc, flags);
     }
     HDC mem = g_bmrt->GetMemoryDC();
     DrawCtx ctx;
@@ -1197,7 +1437,7 @@ nhdw_caret_pos(HDC hdc, const char *utf8, int len, const RECT *rc,
 
     if (!pt)
         return FALSE;
-    if (!g_ok) {
+    if (!g_ok || g_force_gdi) {
         std::wstring w = to_wide(utf8, len);
         SIZE sz = { 0, 0 };
         GetTextExtentPoint32W(hdc, w.c_str(), (int) w.size(), &sz);

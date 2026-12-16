@@ -38,6 +38,7 @@ extern "C" {
 int nhdw_init(const char *fontdirs);
 void nhdw_shutdown(void);
 int nhdw_available(void);        /* DirectWrite renderer active */
+void nhdw_force_gdi(int on);     /* tests: use the GDI paths even with DirectWrite */
 int nhdw_fonts_loaded(void);     /* number of private font files loaded */
 const char *nhdw_ui_face(void);  /* "Vazirmatn", or a system fallback */
 const char *nhdw_status(void);   /* one line describing the renderer */
