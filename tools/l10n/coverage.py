@@ -100,12 +100,22 @@ def render(lang: str, pot_dir: str, po_dir: str) -> str:
         files = ", ".join(f"`{n}.pot`" for n in {**COMPONENTS, **UNTRIAGED}[comp])
         out.append(f"- **{comp}** ({files}): {DESCR[comp]}")
     out.append("")
-    out.append("Note: a catalog entry being translated does not yet mean the game "
-               "shows it. In Phase 2 only the pline message path, yn_function() "
-               "and getlin() consult the catalog (build with `NH_L10N=1`); "
-               "object/monster names, menus, help files, quest text and the "
-               "Windows renderer are wired up in later phases (see "
-               "`documentation/AUDIT.md`).")
+    out.append("Note: a catalog entry being translated does not by itself mean "
+               "the game shows it; the entry also has to sit on a wired-up "
+               "display path. With `NH_L10N=1` the catalog is currently "
+               "consulted by: the pline message path (whole-format lookup, "
+               "plus a whole-sentence fallback for composed messages), "
+               "yn_function() prompts, getlin() text entry, menus and the "
+               "status line, object/monster/spell names (Persian noun-phrase "
+               "grammar), the ^X attributes screen, role/race selection "
+               "prompts, and the Persian data files (help, Guidebook, "
+               "rumors, oracles, encyclopedia, tribute); the Windows GUI "
+               "renders the result right-to-left (see "
+               "`documentation/RTL.md`). What can still fall back to "
+               "English: composed sentences with no whole-sentence entry "
+               "and the untriaged fragments above. Translations are "
+               "machine-assisted and validated with `validate.py`, but not "
+               "yet fully human-reviewed.")
     return "\n".join(out) + "\n"
 
 
