@@ -498,6 +498,11 @@ misslog(const char *kind, const char *s)
             letters = 0;
     if (letters < 2)
         return;
+    /* text already in Arabic script was translated earlier (a window
+       port looking it up again); only English text is a miss */
+    for (p = s; *p; p++)
+        if ((unsigned char) *p >= 0xD8 && (unsigned char) *p <= 0xDB)
+            return;
     fprintf(fp, "%s\t", kind);
     for (p = s; *p; p++)
         if (*p == '\n')
@@ -524,6 +529,16 @@ nhl10n_gettext(const char *msgid)
     if (!e)
         misslog("text", msgid);
     return e ? e->str : msgid;
+}
+
+/* like nhl10n_gettext() but NULL, and no miss-log line, when the
+   catalog has no translation (for callers with further fallbacks) */
+const char *
+nhl10n_lookup(const char *msgid)
+{
+    const struct nhl_entry *e = msgid ? find(msgid) : 0;
+
+    return e ? e->str : (const char *) 0;
 }
 
 const char *
@@ -595,6 +610,83 @@ nhl10n_fmt(const char *fmt)
             cat.n_bad_fmt++;
     }
     return (e->fmt == FMT_OK) ? e->str : fmt;
+}
+
+/*
+ * Messages with numbers in them: "Your strength is 18/03." is looked up
+ * as "Your strength is %d/%d." and the numbers, as written in the
+ * English text, are put back into the translation (positional %N$d
+ * allowed).  Returns out, or NULL when the text has no numbers or the
+ * template has no usable translation.
+ */
+#define NHL_MAXNUM 8
+const char *
+nhl10n_numtr(const char *s, char *out, size_t outsz)
+{
+    char key[512], nums[NHL_MAXNUM][24];
+    const char *p, *t;
+    struct nhl_entry *e;
+    size_t k = 0, o = 0;
+    int n = 0, next = 0;
+
+    if (!s || !out || outsz < 2)
+        return (const char *) 0;
+    for (p = s; *p; ) {
+        if (k + 4 >= sizeof key)
+            return (const char *) 0;
+        if (*p >= '0' && *p <= '9') {
+            size_t l = 0;
+
+            if (n >= NHL_MAXNUM)
+                return (const char *) 0;
+            while (p[l] >= '0' && p[l] <= '9' && l < sizeof nums[0] - 1)
+                l++;
+            if (p[l] >= '0' && p[l] <= '9')
+                return (const char *) 0;
+            (void) memcpy(nums[n], p, l);
+            nums[n++][l] = '\0';
+            key[k++] = '%', key[k++] = 'd';
+            p += l;
+        } else if (*p == '%') {
+            key[k++] = '%', key[k++] = '%';
+            p++;
+        } else {
+            key[k++] = *p++;
+        }
+    }
+    key[k] = '\0';
+    if (!n || !(e = (struct nhl_entry *) find(key)))
+        return (const char *) 0;
+    if (!nhl10n_formats_compatible(key, e->str))
+        return (const char *) 0;
+    for (t = e->str; *t && o + 1 < outsz; ) {
+        const char *num = 0;
+
+        if (t[0] == '%' && t[1] == '%') {
+            out[o++] = '%';
+            t += 2;
+            continue;
+        }
+        if (t[0] == '%' && t[1] == 'd') {
+            num = (next < n) ? nums[next++] : "";
+            t += 2;
+        } else if (t[0] == '%' && t[1] >= '1' && t[1] <= '9' && t[2] == '$'
+                   && t[3] == 'd') {
+            int i = t[1] - '1';
+
+            num = (i < n) ? nums[i] : "";
+            t += 4;
+        }
+        if (num) {
+            while (*num && o + 1 < outsz)
+                out[o++] = *num++;
+            continue;
+        }
+        out[o++] = *t++;
+    }
+    out[o] = '\0';
+    (void) nhl10n_utf8_trim_partial(out);
+    return out;
 }
 
 const char *

@@ -20,6 +20,10 @@ pairs = {
     b"You see %s.": "%s را می‌بینی.".encode(),
     b"You have %d gold.": "%s طلا داری.".encode(),   # wrong type on purpose
     b"Bad utf8": b"\xc0\xaf",                       # invalid on purpose
+    b"Your strength is %d/%d.": "قدرت تو %d/%d است.".encode(),
+    b"You have %d experience points, %d needed to attain level %d.":
+        "%1$d امتیاز تجربه داری؛ برای سطح %3$d به %2$d نیاز است.".encode(),
+    b"Bad %d count": "%d %d بد".encode(),           # extra %d on purpose
 }
 open(sys.argv[1], "wb").write(build_mo(pairs.items()))
 PY

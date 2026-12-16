@@ -140,6 +140,21 @@ jobs:
           python3 tools/l10n/smoke_tty.py --game $GAME --catalog /tmp/bad.mo \
             --expect "welcome to NetHack" --expect-not "خوش آمدی"
 
+      - name: Scripted play tests (l10n=on)
+        if: matrix.l10n == 'on'
+        run: |
+          pip install --quiet pyte
+          python3 tools/l10n/play_tests.py \
+            --game $HOME/nh/install/games/lib/nethackdir/nethack --keep play-screens
+
+      - name: Upload play screens
+        if: always() && matrix.l10n == 'on'
+        uses: actions/upload-artifact@v4
+        with:
+          name: play-screens
+          path: play-screens
+          if-no-files-found: ignore
+
       - name: Catalog layer unit tests
         run: sh tools/l10n/run_tests.sh
 

@@ -131,6 +131,30 @@ main(int argc, char **argv)
               "isolate truncates on a boundary");
     }
 
+    /* round 1 (2026-12-16): numbers in ^X attribute lines */
+    {
+        char nb[BUFSIZ];
+        const char *r;
+
+        r = nhl10n_numtr("Your strength is 18/03.", nb, sizeof nb);
+        CHECK(r && !strcmp(r, "قدرت تو 18/03 است."),
+              "numtr keeps the numbers as written (18/03)");
+        r = nhl10n_numtr(
+            "You have 0 experience points, 20 needed to attain level 2.",
+            nb, sizeof nb);
+        CHECK(r && !strcmp(r, "0 امتیاز تجربه داری؛ برای سطح 2 به 20 نیاز است."),
+              "numtr with positional %N$d");
+        CHECK(!nhl10n_numtr("Your strength is high.", nb, sizeof nb),
+              "numtr: no numbers, no lookup");
+        CHECK(!nhl10n_numtr("Your wisdom is 7.", nb, sizeof nb),
+              "numtr: template not in catalog");
+        CHECK(!nhl10n_numtr("Bad 3 count", nb, sizeof nb),
+              "numtr: incompatible template rejected");
+        r = nhl10n_numtr("Your strength is 18/03.", nb, 12);
+        CHECK(r && nhl10n_utf8_valid(nb, strlen(nb)) && strlen(nb) < 12,
+              "numtr truncates on a character boundary");
+    }
+
     nhl10n_unload();
     CHECK(!strcmp(nhl10n_gettext("Hello"), "Hello"), "identity after unload");
     CHECK(nhl10n_load_file("/nonexistent/file.mo") < 0, "missing file");

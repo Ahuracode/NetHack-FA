@@ -13,6 +13,11 @@
  */
 
 #include "hack.h"
+#include "nhl10n.h"
+#ifdef NH_L10N
+/* NetHack-FA: formats looked up in the catalog (checked at load time) */
+DISABLE_WARNING_FORMAT_NONLITERAL
+#endif
 
 staticfn void enlght_out(const char *);
 staticfn void enlght_line(const char *, const char *, const char *,
@@ -114,14 +119,60 @@ static struct ll_achieve_msg achieve_msg [] = {
 #define you_have_X(something) \
     enl_msg(You_, have, (const char *) "", (something), "")
 
+#ifdef NH_L10N
+static boolean enl_translated = FALSE; /* set by enlght_line() */
+/* NetHack-FA: translated whole-line output for lines built from pieces */
+#define enl_l10n() strcmp(nhl10n_lang(), "en")
+#define L_(s) nhl10n_gettext(s)
+staticfn void enlght_out_tr(const char *);
+staticfn void
+enlght_out_tr(const char *buf)
+{
+    char tbuf[BUFSZ];
+
+    Strcpy(tbuf, buf);
+    (void) nhl10n_utf8_trim_partial(tbuf);
+    enl_translated = TRUE;
+    enlght_out(tbuf);
+}
+#endif
+
 staticfn void
 enlght_out(const char *buf)
 {
+#ifdef NH_L10N
+    /* NetHack-FA: whole line, or the line with its numbers as %d;
+       leading indentation is kept */
+    char tbuf[BUFSZ], lbuf[BUFSZ];
+
+    if (!enl_translated && strcmp(nhl10n_lang(), "en")) {
+        const char *rest = buf, *t;
+
+        while (*rest == ' ')
+            rest++;
+        if (*rest) {
+            t = nhl10n_lookup(rest);
+            if (!t)
+                t = nhl10n_numtr(rest, tbuf, sizeof tbuf);
+            if (t) {
+                Snprintf(lbuf, sizeof lbuf, "%.*s%s", (int) (rest - buf),
+                         buf, t);
+                (void) nhl10n_utf8_trim_partial(lbuf);
+                buf = lbuf;
+            } else {
+                nhl10n_misslog("enl", rest);
+            }
+        }
+    }
+    enl_translated = FALSE;
+#endif
     if (ge.en_via_menu) {
         add_menu_str(ge.en_win, buf);
     } else
         putstr(ge.en_win, 0, buf);
 }
+
+DISABLE_WARNING_FORMAT_NONLITERAL
 
 staticfn void
 enlght_line(
@@ -152,8 +203,52 @@ enlght_line(
             (void) strsubst(buf, contra[i].twowords, contra[i].contrctn);
     }
 #endif
+#ifdef NH_L10N
+    /* NetHack-FA: the whole line, or the line with its numbers as %d,
+       or the line with the trailing "because of ..." part as %s */
+    if (strcmp(nhl10n_lang(), "en")) {
+        char tbuf[BUFSZ], key[BUFSZ], pbuf[BUFSZ];
+        const char *t = nhl10n_lookup(buf + 1), *f, *tp;
+
+        if (!t)
+            t = nhl10n_numtr(buf + 1, tbuf, sizeof tbuf);
+        if (!t && *ps && !strchr(start, '%') && !strchr(middle, '%')
+            && !strchr(end, '%')) {
+            Snprintf(key, sizeof key, " %s%s%s%%s.", start, middle, end);
+#ifndef NO_ENLGHT_CONTRACTIONS
+            if (strstri(key, " not "))
+                for (i = 0; i < SIZE(contra); ++i)
+                    (void) strsubst(key, contra[i].twowords,
+                                    contra[i].contrctn);
+#endif
+            if ((f = nhl10n_lookup(key + 1)) != 0
+                && nhl10n_formats_compatible(key + 1, f)) {
+                if (!(tp = nhl10n_lookup(ps))
+                    && !(tp = nhl10n_numtr(ps, pbuf, sizeof pbuf))) {
+                    /* from_what(): " because of <your cloak>" */
+                    if (!strncmp(ps, " because of ", 12)) {
+                        Snprintf(pbuf, sizeof pbuf,
+                                 nhl10n_fmt(" because of %s"), ps + 12);
+                        tp = pbuf;
+                    } else {
+                        tp = ps;
+                    }
+                }
+                Snprintf(tbuf, sizeof tbuf, f, tp);
+                t = tbuf;
+            }
+        }
+        if (t) {
+            Snprintf(buf, sizeof buf, " %s", t);
+            (void) nhl10n_utf8_trim_partial(buf);
+            enl_translated = TRUE;
+        }
+    }
+#endif
     enlght_out(buf);
 }
+
+RESTORE_WARNING_FORMAT_NONLITERAL
 
 /* format increased chance to hit or damage or defense (Protection) */
 staticfn char *
@@ -401,6 +496,16 @@ enlightenment(
                 : gu.urole.name.m);
 
     /* title */
+#ifdef NH_L10N
+    if (enl_l10n()) {
+        Snprintf(buf, sizeof buf, nhl10n_fmt("%s the %s's attributes:"),
+                 tmpbuf,
+                 L_(((Upolyd ? u.mfemale : flags.female) && gu.urole.name.f)
+                       ? gu.urole.name.f
+                       : gu.urole.name.m));
+        enlght_out_tr(buf);
+    } else
+#endif
     enlght_out(buf); /* "Conan the Archeologist's attributes:" */
     /* background and characteristics; ^X or end-of-game disclosure */
     if (mode & BASICENLIGHTENMENT) {
@@ -512,6 +617,27 @@ background_enlightenment(int unused_mode UNUSED, int final)
         && ((gu.urole.allow & ROLE_GENDMASK) == (ROLE_MALE | ROLE_FEMALE)
             || innategend != flags.initgend))
         Sprintf(tmpbuf, "%s ", genders[innategend].adj);
+#ifdef NH_L10N
+    if (enl_l10n()) {
+        char gbuf[40];
+
+        gbuf[0] = '\0';
+        if (*tmpbuf)
+            Sprintf(gbuf, "%s ", L_(genders[innategend].adj));
+        if (!strcmpi(rank_titl, role_titl))
+            Snprintf(buf, sizeof buf,
+                     nhl10n_fmt(!final ? " You are %s, level %d %s%s."
+                                       : " You were %s, level %d %s%s."),
+                     L_(rank_titl), u.ulevel, gbuf, L_(gu.urace.noun));
+        else
+            Snprintf(buf, sizeof buf,
+                     nhl10n_fmt(!final ? " You are %s, a level %d %s%s %s."
+                                       : " You were %s, a level %d %s%s %s."),
+                     L_(rank_titl), u.ulevel, gbuf, L_(gu.urace.adj),
+                     L_(role_titl));
+        enlght_out_tr(buf);
+    } else {
+#endif
     buf[0] = '\0';
     if (Upolyd)
         Strcpy(buf, "actually "); /* "You are actually a ..." */
@@ -524,6 +650,9 @@ background_enlightenment(int unused_mode UNUSED, int final)
                 tmpbuf, gu.urace.adj, role_titl);
     }
     you_are(buf, "");
+#ifdef NH_L10N
+    }
+#endif
 
     /* report alignment (bypass you_are() in order to omit ending period);
        adverb is used to distinguish between temporary change (helm of opp.
@@ -548,6 +677,41 @@ background_enlightenment(int unused_mode UNUSED, int final)
                      /* lastly, normal case */
                      : "",
             u_gname());
+#ifdef NH_L10N
+    if (enl_l10n()) {
+        /* whole sentence; the adverbs stay as their own fragments */
+        const char *adv = (u.ualign.type != u.ualignbase[A_CURRENT])
+                             ? (!final ? "currently " : "temporarily ")
+                          : (u.ualign.type != u.ualignbase[A_ORIGINAL])
+                             ? (!final ? "now " : "belatedly ")
+                          : (!u.uconduct.gnostic && svm.moves > 1000L)
+                             ? "nominally " : "";
+        const char *oth[2];
+        int k = 0, a;
+
+        for (a = A_LAWFUL; a >= A_CHAOTIC; --a)
+            if (a != u.ualign.type && k < 2)
+                oth[k++] = (a == A_LAWFUL) ? "lawful"
+                           : (a == A_NEUTRAL) ? "neutral" : "chaotic";
+        Snprintf(buf, sizeof buf,
+                 nhl10n_fmt(!final ? " You are %s, %son a mission for %s"
+                                   : " You were %s, %son a mission for %s"),
+                 L_(align_str(u.ualign.type)), *adv ? L_(adv) : "",
+                 u_gname());
+        enlght_out_tr(buf);
+        Snprintf(buf, sizeof buf,
+                 nhl10n_fmt(!final
+                               ? " who is opposed by %s (%s) and %s (%s)."
+                               : " who was opposed by %s (%s) and %s (%s)."),
+                 align_gname(u.ualign.type == A_LAWFUL ? A_NEUTRAL
+                                                       : A_LAWFUL),
+                 L_(oth[0]),
+                 align_gname(u.ualign.type == A_CHAOTIC ? A_NEUTRAL
+                                                        : A_CHAOTIC),
+                 L_(oth[1]));
+        enlght_out_tr(buf);
+    } else {
+#endif
     enlght_out(buf);
     /* show the rest of this game's pantheon (finishes previous sentence)
        [appending "also Moloch" at the end would allow for straightforward
@@ -565,6 +729,9 @@ background_enlightenment(int unused_mode UNUSED, int final)
                 align_str(A_CHAOTIC));
     Strcat(buf, "."); /* terminate sentence */
     enlght_out(buf);
+#ifdef NH_L10N
+    }
+#endif
 
     /* show original alignment,gender,race,role if any have been changed;
        giving separate message for temporary alignment change bypasses need
@@ -1300,6 +1467,15 @@ weapon_insight(int final)
             /* [maybe include known blessed?] */
             Sprintf(buf, "wielding %s",
                     (uwep->quan == 1L) ? an(what) : makeplural(what));
+#ifdef NH_L10N
+        if (enl_l10n()) {
+            Snprintf(buf, sizeof buf,
+                     nhl10n_fmt(!final ? " You are wielding %s."
+                                       : " You were wielding %s."),
+                     nhl10n_pgettext("object name", what));
+            enlght_out_tr(buf);
+        } else
+#endif
         you_are(buf, "");
     }
 
@@ -3491,5 +3667,9 @@ ustatusline(void)
 #undef spoilerevent
 #undef UniqCritterIndx
 #undef done_stopprint
+
+#ifdef NH_L10N
+RESTORE_WARNING_FORMAT_NONLITERAL
+#endif
 
 /*insight.c*/

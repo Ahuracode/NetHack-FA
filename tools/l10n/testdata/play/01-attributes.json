@@ -1,0 +1,40 @@
+{
+  "name": "01-attributes",
+  "comment": "Round 1 (2026-12-16): the ^X attributes screen was English. Lines are looked up whole, with numbers as %d, or built from translated formats. The tty menu counted bytes as columns and cut long Persian lines mid-character (U+FFFD on screen).",
+  "role": "valkyrie",
+  "keys": [
+    " ",
+    " ",
+    "\u0018",
+    " ",
+    " ",
+    " ",
+    "\u001b",
+    "\u001b"
+  ],
+  "expect": [
+    "قدرت تو",
+    "در سطح 1",
+    "مخالف او هستند",
+    "به دست داری",
+    "در طبقهٔ 1 هستی",
+    "برای رسیدن به سطح 2 لازم داری."
+  ],
+  "expect_not": [
+    "Your strength is",
+    "Your armor class is",
+    "attributes:",
+    "on a mission for",
+    "who is opposed by",
+    "You are wielding",
+    "experience points",
+    "�"
+  ],
+  "no_miss": [
+    "Your strength",
+    "Your dexterity",
+    "Your armor class",
+    "You are a Stripling",
+    "on a mission"
+  ]
+}

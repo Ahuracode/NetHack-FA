@@ -242,6 +242,11 @@ static void status_sanity_check(void);
 #endif
 #ifdef ENHANCED_SYMBOLS
 void g_pututf8(uint8 *utf8str);
+#ifdef NH_L10N
+static int tty_u8cols(const char *);
+static void tty_u8cut(char *, int);
+#define TTY_L10N_UTF8() (nhl10n_lang()[0] && strcmp(nhl10n_lang(), "en"))
+#endif
 #endif
 
 static boolean calling_from_update_inventory = FALSE;
@@ -1456,7 +1461,18 @@ process_menu_window(winid window, struct WinDesc *cw)
                     for (n = 0, cp = curr->str;
                          *cp &&
 #ifndef WIN32CON
+#ifdef NH_L10N
+                            /* NetHack-FA: UTF-8 continuation bytes take
+                               no column, so a line is not cut in the
+                               middle of a character */
+                            ((((unsigned char) *cp & 0xC0) == 0x80
+                              && TTY_L10N_UTF8())
+                                 ? (int) ttyDisplay->curx
+                                 : (int) ++ttyDisplay->curx)
+                                < (int) ttyDisplay->cols;
+#else
                             (int) ++ttyDisplay->curx < (int) ttyDisplay->cols;
+#endif
 #else
                             (int) ttyDisplay->curx < (int) ttyDisplay->cols;
                          ttyDisplay->curx++,
@@ -1813,14 +1829,14 @@ process_text_window(winid window, struct WinDesc *cw)
                 for (cp = &cw->data[i][1]; *cp; cp++) {
                     unsigned char uc = (unsigned char) *cp;
 
+                    /* stop before a character that would not fit; the
+                       check is made on lead bytes only, so no partial
+                       character is ever written */
                     if ((uc & 0xC0) != 0x80
                         && ++ttyDisplay->curx >= (int) ttyDisplay->cols)
                         break;
                     (void) putchar(*cp);
                 }
-                /* finish a character cut at the right edge */
-                while (*cp && ((unsigned char) *cp & 0xC0) == 0x80)
-                    (void) putchar(*cp++);
                 term_end_attr(attr);
                 continue;
             }
@@ -2423,6 +2439,36 @@ tty_putstr(winid window, int attr, const char *str)
         *ob++ = (char) (attr + 1); /* avoid nuls, for convenience */
         Strcpy(ob, str);
 
+#ifdef NH_L10N
+        /* NetHack-FA: width and line breaking by columns for UTF-8 */
+        if (TTY_L10N_UTF8()) {
+            long w = (long) tty_u8cols(str) + 1L;
+
+            if (w > cw->maxcol)
+                cw->maxcol = w;
+            if (++cw->cury > cw->maxrow)
+                cw->maxrow = cw->cury;
+            if (w > CO) {
+                const char *p = str, *brk = 0;
+                int col = 0;
+
+                /* last space before column CO-1 */
+                while (*p && col < CO - 1) {
+                    if (*p == ' ' || *p == '\n')
+                        brk = p;
+                    if (((unsigned char) *p & 0xC0) != 0x80)
+                        col++;
+                    p++;
+                }
+                if (brk && brk > str) {
+                    i = (int) (brk - str) + 1;
+                    cw->data[cw->cury - 1][i] = '\0';
+                    tty_putstr(window, attr, &str[i]);
+                }
+            }
+            break;
+        }
+#endif
         if (n0 > cw->maxcol)
             cw->maxcol = n0;
         if (++cw->cury > cw->maxrow)
@@ -2746,10 +2792,23 @@ tty_end_menu(
         }
 
         /* cut off any lines that are too long */
+#ifdef NH_L10N
+        /* NetHack-FA: count columns, not bytes, and never cut a UTF-8
+           character in half */
+        if (TTY_L10N_UTF8()) {
+            len = tty_u8cols(curr->str) + 2;
+            if (len > (int) ttyDisplay->cols) {
+                tty_u8cut(curr->str, (int) ttyDisplay->cols - 2);
+                len = ttyDisplay->cols;
+            }
+        } else
+#endif
+        {
         len = strlen(curr->str) + 2; /* extra space at beg & end */
         if (len > (int) ttyDisplay->cols) {
             curr->str[ttyDisplay->cols - 2] = 0;
             len = ttyDisplay->cols;
+        }
         }
         if (len > cw->cols)
             cw->cols = len;
@@ -4518,6 +4577,29 @@ tty_u8cols(const char *s)
     return cols;
 }
 #define TTY_COLS(s) tty_u8cols(s)
+
+/* cut s so that it takes at most cols columns, on a character boundary */
+static void
+tty_u8cut(char *s, int cols)
+{
+    unsigned char *p = (unsigned char *) s;
+    int used = 0, l, k, w;
+
+    while (*p) {
+        l = tty_u8_lead_len(*p);
+        for (k = 1; k < l; k++)
+            if (!p[k])
+                break;
+        if (k < l) /* broken sequence at the end */
+            break;
+        w = tty_u8_cpwidth(p, l);
+        if (used + w > cols)
+            break;
+        used += w;
+        p += l;
+    }
+    *p = '\0';
+}
 #else
 #define TTY_COLS(s) ((int) strlen(s))
 #endif

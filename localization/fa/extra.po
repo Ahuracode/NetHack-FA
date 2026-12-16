@@ -268,3 +268,1737 @@ msgstr "داخل این کلوچه تکه‌کاغذی هست."
 #. NetHack-FA: whole format added for composed text
 msgid "It reads:"
 msgstr "رویش نوشته:"
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered the Big Room."
+msgstr "وارد اتاق بزرگ شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered the Gnomish Mines."
+msgstr "وارد معدن‌های گنوم‌ها شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You explored without being able to see."
+msgstr "بدون توانایی دیدن کاوش کردی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You fall asleep uncontrollably%s."
+msgstr "بی‌اختیار خوابت می‌برد%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You fall asleep uncontrollably."
+msgstr "بی‌اختیار خوابت می‌برد."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You fell asleep uncontrollably%s."
+msgstr "بی‌اختیار خوابت برد%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You fell asleep uncontrollably."
+msgstr "بی‌اختیار خوابت برد."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You followed a strict vegan diet."
+msgstr "از یک رژیم سخت‌گیرانه گیاه‌خواری مطلق پیروی کردی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You fumble%s."
+msgstr "دست‌پاچگی می‌کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You fumble."
+msgstr "دست‌پاچگی می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You fumbled%s."
+msgstr "دست‌پاچگی کردی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You fumbled."
+msgstr "دست‌پاچگی کردی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You gained access to Moloch's Sanctum."
+msgstr "به محراب مولوخ دسترسی پیدا کردی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had automatic searching%s."
+msgstr "جست‌وجوی خودکار داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had automatic searching."
+msgstr "جست‌وجوی خودکار داشتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had extra luck."
+msgstr "بخت اضافی داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had fixed abilities%s."
+msgstr "توانایی‌های ثابت داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had fixed abilities."
+msgstr "توانایی‌های ثابت داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had free action%s."
+msgstr "حرکت آزاد داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had free action."
+msgstr "حرکت آزاد داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had infravision%s."
+msgstr "دید فروسرخ داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had infravision."
+msgstr "دید فروسرخ داشتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had just started your adventure."
+msgstr "تازه ماجراجویی‌ات را شروع کرده بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had polymorph control%s."
+msgstr "کنترل تغییر شکل داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had polymorph control."
+msgstr "کنترل تغییر شکل داشتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had reduced luck."
+msgstr "بخت کاهش‌یافته داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had reflection%s."
+msgstr "بازتاب داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had reflection."
+msgstr "بازتاب داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had slower digestion%s."
+msgstr "هضم کندتر داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had slower digestion."
+msgstr "هضم کندتر داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You had teleport control%s."
+msgstr "کنترل دورپیمایی داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You had teleport control."
+msgstr "کنترل دورپیمایی داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have %d experience points, %d needed to attain level %d."
+msgstr ""
+"%d امتیاز تجربه داری، %d امتیاز دیگر برای رسیدن به سطح %d لازم داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have all %d energy points (spell power)."
+msgstr "تمام %d امتیاز انرژی (توان افسون) را داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have all %d hit points."
+msgstr "تمام %d میزان جان را داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have automatic searching innately."
+msgstr "به‌طور ذاتی جست‌وجوی خودکار داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have automatic searching%s."
+msgstr "جست‌وجوی خودکار داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have automatic searching."
+msgstr "جست‌وجوی خودکار داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been a pacifist."
+msgstr "صلح‌طلب بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been an atheist."
+msgstr "بی‌خدا بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You caused conflict%s."
+msgstr "تو باعث درگیری شدی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You caused conflict."
+msgstr "تو باعث درگیری شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You completed Sokoban."
+msgstr "تو سوکوبان را به پایان رساندی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You completed the Gnomish Mines."
+msgstr "تو معدن‌های گنوم‌ها را به پایان رساندی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You consulted the Oracle of Delphi."
+msgstr "تو با پیشگوی دلفی مشورت کردی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could be clairvoyant%s."
+msgstr "تو می‌توانستی غیب‌بین باشی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could be clairvoyant."
+msgstr "تو می‌توانستی غیب‌بین باشی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could breathe water%s."
+msgstr "تو می‌توانستی زیر آب نفس بکشی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could breathe water."
+msgstr "تو می‌توانستی زیر آب نفس بکشی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could cling to the ceiling."
+msgstr "تو می‌توانستی به سقف بچسبی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could have been clairvoyant%s."
+msgstr "تو می‌توانستی غیب‌بین بوده باشی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could have been clairvoyant."
+msgstr "تو می‌توانستی غیب‌بین بوده باشی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could jump%s."
+msgstr "تو می‌توانستی بپری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could jump."
+msgstr "تو می‌توانستی بپری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could lay eggs."
+msgstr "تو می‌توانستی تخم بگذاری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could recognize detrimental food."
+msgstr "تو می‌توانستی غذاهای زیان‌آور را تشخیص دهی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could see%s."
+msgstr "تو می‌توانستی ببینی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could see."
+msgstr "تو می‌توانستی ببینی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could survive without air%s."
+msgstr "تو می‌توانستی بدون هوا زنده بمانی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could survive without air."
+msgstr "تو می‌توانستی بدون هوا زنده بمانی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could swim%s."
+msgstr "تو می‌توانستی شنا کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could swim."
+msgstr "تو می‌توانستی شنا کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could teleport%s."
+msgstr "تو می‌توانستی تله‌پورت کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could teleport."
+msgstr "تو می‌توانستی تله‌پورت کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could walk on water%s."
+msgstr "تو می‌توانستی روی آب راه بروی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could walk on water."
+msgstr "تو می‌توانستی روی آب راه بروی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You could walk through walls%s."
+msgstr "تو می‌توانستی از میان دیوارها عبور کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You could walk through walls."
+msgstr "تو می‌توانستی از میان دیوارها عبور کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You couldn't change from your current form%s."
+msgstr "تو نمی‌توانستی از شکل فعلی‌ات تغییر شکل دهی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You couldn't change from your current form."
+msgstr "تو نمی‌توانستی از شکل فعلی‌ات تغییر شکل دهی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You defeated Medusa."
+msgstr "تو مدوسا را شکست دادی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You did not wear any armor."
+msgstr "تو هیچ زرهی نپوشیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You did not wish for any artifacts."
+msgstr "تو آرزوی هیچ آرتیفاکتی نکردی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You didn't encounter any bones levels."
+msgstr "تو با هیچ طبقهٔ استخوانی مواجه نشدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You do not wear any armor."
+msgstr "تو هیچ زرهی نمی‌پوشی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered Gehennom."
+msgstr "تو وارد گهنوم شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered Minetown."
+msgstr "تو وارد شهرک معدن شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered Sokoban."
+msgstr "تو وارد سوکوبان شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered a shop."
+msgstr "تو وارد یک مغازه شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You entered a temple."
+msgstr "تو وارد یک معبد شدی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are in the Dungeons of Doom, on level %d."
+msgstr "تو در سیاه‌چال‌های تباهی، در طبقهٔ %d هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are invisible to others%s."
+msgstr "تو از دید دیگران نامرئی هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are invisible to others."
+msgstr "تو از دید دیگران نامرئی هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are invisible%s."
+msgstr "تو نامرئی هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are invisible."
+msgstr "تو نامرئی هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are invulnerable%s."
+msgstr "تو آسیب‌ناپذیر هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are invulnerable."
+msgstr "تو آسیب‌ناپذیر هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are level-drain resistant%s."
+msgstr "تو در برابر کاهش طبقه مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are level-drain resistant."
+msgstr "تو در برابر کاهش طبقه مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are levitating, at will."
+msgstr "تو خودخواسته شناور هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are lucky (%d)."
+msgstr "تو دارای بخت هستی (%d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are magic-protected%s."
+msgstr "تو در برابر جادو محافظت شده‌ای%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are magic-protected."
+msgstr "تو در برابر جادو محافظت شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are nauseated."
+msgstr "تو دچار حالت تهوع هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are nominally aligned."
+msgstr "تو به طور صوری دارای جهت‌گیری هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are normally left-handed."
+msgstr "تو به طور معمول چپ‌دست هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are normally right-handed."
+msgstr "تو به طور معمول راست‌دست هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are poison resistant innately."
+msgstr "تو به طور ذاتی در برابر سم مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are poison resistant%s."
+msgstr "تو در برابر سم مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are poison resistant."
+msgstr "تو در برابر سم مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are polymorphing periodically%s."
+msgstr "تو به طور دوره‌ای تغییر شکل می‌دهی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are polymorphing periodically."
+msgstr "تو به طور دوره‌ای تغییر شکل می‌دهی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are protected from shape changers%s."
+msgstr "تو در برابر تغییرشکل‌دهندگان محافظت شده‌ای%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are protected from shape changers."
+msgstr "تو در برابر تغییرشکل‌دهندگان محافظت شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are running in debug mode."
+msgstr "تو در حالت اشکال‌زدایی بازی می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are shock resistant%s."
+msgstr "تو در برابر شوک مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are shock resistant."
+msgstr "تو در برابر شوک مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are sleep resistant innately."
+msgstr "تو به طور ذاتی در برابر خواب مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are sleep resistant%s."
+msgstr "تو در برابر خواب مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are sleep resistant."
+msgstr "تو در برابر خواب مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are stealthy innately."
+msgstr "تو به طور ذاتی پنهان‌کار هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are stealthy%s."
+msgstr "تو پنهان‌کار هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are stealthy."
+msgstr "تو پنهان‌کار هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are stunned."
+msgstr "تو منگ هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are telepathic%s."
+msgstr "تو دورآگاه هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are telepathic."
+msgstr "تو دورآگاه هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are terminally sick from food poisoning."
+msgstr "تو بر اثر مسمومیت غذایی دچار بیماری کشنده شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are terminally sick from illness."
+msgstr "تو بر اثر بیماری دچار حالت مرگبار شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are turning into slime."
+msgstr "تو داری به لجن تبدیل می‌شوی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are turning to stone."
+msgstr "تو داری به سنگ تبدیل می‌شوی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Autopickup is off."
+msgstr "Autopickup خاموش است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Bad luck did not time out for you."
+msgstr "بخت بد برای تو منقضی نشد."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Bad luck does not time out for you."
+msgstr "بخت بد برای تو منقضی نمی‌شود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Good luck did not time out for you."
+msgstr "بخت خوب برای تو منقضی نشد."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Good luck does not time out for you."
+msgstr "بخت خوب برای تو منقضی نمی‌شود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "It is nighttime."
+msgstr "شب است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "It is the midnight hour."
+msgstr "ساعت نیمه‌شب است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "It was nighttime."
+msgstr "شب بود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "It was the midnight hour."
+msgstr "ساعت نیمه‌شب بود."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Total elapsed playing time is %d second."
+msgstr "زمان کل بازی %d ثانیه است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Total elapsed playing time is %d seconds."
+msgstr "زمان کل بازی %d ثانیه است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You aggravate monsters%s."
+msgstr "تو هیولاها را خشمگین می‌کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You aggravate monsters."
+msgstr "تو هیولاها را خشمگین می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You aggravated monsters%s."
+msgstr "تو هیولاها را خشمگین کردی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You aggravated monsters."
+msgstr "تو هیولاها را خشمگین کردی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are bare handed."
+msgstr "تو دست‌خالی هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are buried."
+msgstr "تو مدفون شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are clairvoyant%s."
+msgstr "تو روشن‌بین هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are clairvoyant."
+msgstr "تو روشن‌بین هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are cold resistant innately."
+msgstr "تو به‌طور ذاتی در برابر سرما مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are cold resistant%s."
+msgstr "تو در برابر سرما مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are cold resistant."
+msgstr "تو در برابر سرما مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are confused."
+msgstr "تو گیج هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are deaf%s."
+msgstr "تو ناشنوا هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are deaf."
+msgstr "تو ناشنوا هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are disintegration resistant%s."
+msgstr "تو در برابر متلاشی‌شدن مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are disintegration resistant."
+msgstr "تو در برابر متلاشی‌شدن مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are displaced%s."
+msgstr "تو دارای جابه‌جایی هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are displaced."
+msgstr "تو دارای جابه‌جایی هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are empty handed."
+msgstr "دست‌های تو خالی است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are exploring without being able to see."
+msgstr "تو بدون این‌که بتوانی ببینی در حال کاوش هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are fast innately."
+msgstr "تو به‌طور ذاتی سریع هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are fervently aligned."
+msgstr "تو به‌شدت هم‌سو هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are fire resistant%s."
+msgstr "تو در برابر آتش مقاوم هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are fire resistant."
+msgstr "تو در برابر آتش مقاوم هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are guarded."
+msgstr "از تو محافظت می‌شود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are hallucinating."
+msgstr "تو دچار توهم هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are harmed by silver."
+msgstr "نقره به تو آسیب می‌زند."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are immune to sickness%s."
+msgstr "تو در برابر بیماری مصون هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are immune to sickness."
+msgstr "تو در برابر بیماری مصون هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are underwater."
+msgstr "تو زیر آب هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are unencumbered <-%d>."
+msgstr "تو بار اضافی نداری <-%d>."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are unskilled in bare handed combat."
+msgstr "تو در مبارزه با دست خالی مهارت نداری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are visible%s."
+msgstr "تو مرئی هستی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are visible."
+msgstr "تو مرئی هستی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are warded."
+msgstr "تو حفاظت‌شده هستی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are warned of undead%s."
+msgstr "وجود مردگان متحرک به تو هشدار داده می‌شود%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are warned of undead."
+msgstr "وجود مردگان متحرک به تو هشدار داده می‌شود."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You are warned%s."
+msgstr "به تو هشدار داده می‌شود%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are warned."
+msgstr "به تو هشدار داده می‌شود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You are wielding two weapons at once."
+msgstr "تو هم‌زمان دو سلاح به دست گرفته‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You aren't hungry <%d>."
+msgstr "تو گرسنه نیستی <%d>."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You aren't subject to light-induced blindness%s."
+msgstr "تو دچار کوری ناشی از نور نمی‌شوی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You aren't subject to light-induced blindness."
+msgstr "تو دچار کوری ناشی از نور نمی‌شوی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You aren't wearing any armor."
+msgstr "تو هیچ زره‌ای نپوشیده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can breathe water%s."
+msgstr "تو می‌توانی زیر آب تنفس کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can breathe water."
+msgstr "تو می‌توانی زیر آب تنفس کنی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can cling to the ceiling."
+msgstr "تو می‌توانی به سقف بچسبی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can jump intrinsically."
+msgstr "تو به‌طور ذاتی می‌توانی بپری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can jump%s."
+msgstr "تو می‌توانی بپری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can jump."
+msgstr "تو می‌توانی بپری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can lay eggs."
+msgstr "تو می‌توانی تخم بگذاری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can recognize detrimental food."
+msgstr "تو می‌توانی غذای زیان‌آور را تشخیص دهی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can see%s."
+msgstr "تو می‌توانی ببینی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can see."
+msgstr "تو می‌توانی ببینی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can survive without air%s."
+msgstr "تو می‌توانی بدون هوا زنده بمانی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can survive without air."
+msgstr "تو می‌توانی بدون هوا زنده بمانی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can swim%s."
+msgstr "تو می‌توانی شنا کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can swim."
+msgstr "تو می‌توانی شنا کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can teleport%s."
+msgstr "تو می‌توانی تله‌پورت کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can teleport."
+msgstr "تو می‌توانی تله‌پورت کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can walk on water%s."
+msgstr "تو می‌توانی روی آب راه بروی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can walk on water."
+msgstr "تو می‌توانی روی آب راه بروی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can walk through walls%s."
+msgstr "تو می‌توانی از میان دیوارها عبور کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can walk through walls."
+msgstr "تو می‌توانی از میان دیوارها عبور کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can't change from your current form%s."
+msgstr "تو نمی‌توانی شکل فعلی خود را تغییر دهی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You can't change from your current form."
+msgstr "تو نمی‌توانی شکل فعلی خود را تغییر دهی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You can't safely pray (%d)."
+msgstr "تو نمی‌توانی با ایمنی دعا کنی (%d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You cause conflict%s."
+msgstr "تو باعث درگیری می‌شوی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You cause conflict."
+msgstr "تو باعث درگیری می‌شوی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have read from a Discworld novel."
+msgstr "تو یک رمان دیسک‌ورلد خوانده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have reduced luck."
+msgstr "تو بخت کاهش‌یافته داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have reflection%s."
+msgstr "تو بازتاب داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have reflection."
+msgstr "تو بازتاب داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have slower digestion%s."
+msgstr "تو هضم کندتری داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have slower digestion."
+msgstr "تو هضم کندتری داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have teleport control%s."
+msgstr "تو کنترل تله‌پورت داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have teleport control."
+msgstr "تو کنترل تله‌پورت داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have used no wishes."
+msgstr "تو از هیچ آرزویی استفاده نکرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You haven't encountered any bones levels."
+msgstr "تو با هیچ طبقهٔ استخوانی مواجه نشده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You haven't wished for any artifacts."
+msgstr "تو هیچ آرتیفکتی آرزو نکرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You hunger rapidly%s."
+msgstr "تو به‌سرعت گرسنه می‌شوی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You hunger rapidly."
+msgstr "تو به‌سرعت گرسنه می‌شوی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You hungered rapidly%s."
+msgstr "تو به‌سرعت گرسنه شدی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You hungered rapidly."
+msgstr "تو به‌سرعت گرسنه شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You learned the tune to open and close the Castle's drawbridge."
+msgstr "تو ملودی باز کردن و بستن پل متحرک قلعه را یاد گرفتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You never changed form."
+msgstr "تو هرگز تغییر شکل ندادی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You never genocided any monsters."
+msgstr "تو هرگز هیچ هیولایی را نسل‌کشی نکردی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You never had a pet."
+msgstr "تو هرگز حیوان همراهی نداشتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You never hit with a wielded weapon."
+msgstr "تو هرگز با سلاحِ در دست ضربه نزدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You never polymorphed an object."
+msgstr "تو هرگز شیئی را دگرگون نکردی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You reached the Astral Plane."
+msgstr "تو به سطح اختری رسیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You reached the Elemental Planes."
+msgstr "تو به سطوح عنصری رسیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You read from a Discworld novel."
+msgstr "تو یک رمان دیسک‌ورلد را خواندی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You regenerate%s."
+msgstr "تو بازسازی می‌شوی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You regenerate."
+msgstr "تو بازسازی می‌شوی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You regenerated%s."
+msgstr "تو بازسازی شدی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You regenerated."
+msgstr "تو بازسازی شدی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You resist hallucinations%s."
+msgstr "تو در برابر توهم مقاومت می‌کنی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You resist hallucinations."
+msgstr "تو در برابر توهم مقاومت می‌کنی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You resisted hallucinations%s."
+msgstr "تو در برابر توهم مقاومت کردی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You resisted hallucinations."
+msgstr "تو در برابر توهم مقاومت کردی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You saw invisible%s."
+msgstr "تو نامرئی را می‌دیدی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You saw invisible."
+msgstr "تو نامرئی را می‌دیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You see invisible innately."
+msgstr "تو به‌طور ذاتی نامرئی را می‌بینی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You see invisible%s."
+msgstr "تو نامرئی را می‌بینی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You see invisible."
+msgstr "تو نامرئی را می‌بینی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You take reduced poison gas damage."
+msgstr "تو آسیب کمتری از گاز سمی می‌بینی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You took reduced poison gas damage."
+msgstr "تو آسیب کمتری از گاز سمی دیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You used no wishes."
+msgstr "تو از هیچ آرزویی استفاده نکردی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were polymorphing periodically%s."
+msgstr "تو به طور دوره‌ای تغییر شکل می‌دادی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were polymorphing periodically."
+msgstr "تو به طور دوره‌ای تغییر شکل می‌دادی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were protected from shape changers%s."
+msgstr "تو در برابر تغییرشکل‌دهندگان محافظت می‌شدی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were protected from shape changers."
+msgstr "تو در برابر تغییرشکل‌دهندگان محافظت می‌شدی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were shock resistant%s."
+msgstr "تو در برابر شوک مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were shock resistant."
+msgstr "تو در برابر شوک مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were sleep resistant%s."
+msgstr "تو در برابر خواب مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were sleep resistant."
+msgstr "تو در برابر خواب مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were stealthy%s."
+msgstr "تو پنهان‌کار بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were stealthy."
+msgstr "تو پنهان‌کار بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were stunned."
+msgstr "تو منگ بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were telepathic%s."
+msgstr "تو تله‌پاتیک بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were telepathic."
+msgstr "تو تله‌پاتیک بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were terminally sick from food poisoning."
+msgstr "تو بر اثر مسمومیت غذایی دچار بیماری مهلک بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were terminally sick from illness."
+msgstr "تو بر اثر بیماری دچار بیماری مهلک بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were turning into slime."
+msgstr "تو داشتی به لجن تبدیل می‌شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were turning to stone."
+msgstr "تو داشتی به سنگ تبدیل می‌شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were underwater."
+msgstr "تو زیر آب بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were vegetarian."
+msgstr "تو گیاه‌خوار بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were visible%s."
+msgstr "تو مرئی بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were visible."
+msgstr "تو مرئی بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were warned of undead%s."
+msgstr "تو دربارهٔ مردگان متحرک هشدار داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were warned of undead."
+msgstr "تو دربارهٔ مردگان متحرک هشدار داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were warned%s."
+msgstr "تو هشدار داشتی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were warned."
+msgstr "تو هشدار داشتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were wielding two weapons at once."
+msgstr "تو هم‌زمان دو سلاح به دست داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You weren't subject to light-induced blindness%s."
+msgstr "تو دچار کوری ناشی از نور نمی‌شدی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You weren't subject to light-induced blindness."
+msgstr "تو دچار کوری ناشی از نور نمی‌شدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You weren't wearing any armor."
+msgstr "تو هیچ زرهی نپوشیده بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You will see invisible when not blind."
+msgstr "وقتی کور نباشی، ناپدیدها را خواهی دید."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You would have seen invisible if not blind."
+msgstr "اگر کور نبودی، ناپدیدها را می‌دیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You would have seen invisible when not blind."
+msgstr "وقتی کور نبودی، ناپدیدها را می‌دیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You would see invisible if not blind."
+msgstr "اگر کور نبودی، ناپدیدها را می‌دیدی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your alignment is %d."
+msgstr "گرایش تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your armor class is %d."
+msgstr "ردهٔ زره تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your charisma is %d (current; limit:%d)."
+msgstr "جذابیت تو %d است (کنونی؛ حد:%d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your charisma is %d."
+msgstr "جذابیت تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your constitution is %d (current; limit:%d)."
+msgstr "بنیهٔ تو %d است (کنونی؛ حد:%d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your constitution is %d."
+msgstr "بنیهٔ تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your dexterity is %d."
+msgstr "چابکی تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been blind from birth."
+msgstr "تو از بدو تولد کور بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been deaf from birth."
+msgstr "تو از بدو تولد ناشنوا بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been faithfully nudist."
+msgstr "تو همیشه وفادارانه برهنه بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been illiterate."
+msgstr "تو بی‌سواد بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have been vegetarian."
+msgstr "تو گیاه‌خوار بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have both energy points (spell power)."
+msgstr "تو امتیازهای انرژی (توان افسون) داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have completed Sokoban."
+msgstr "تو سوکوبان را کامل کرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have completed the Gnomish Mines."
+msgstr "تو معدن‌های گنوم‌ها را کامل کرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have consulted the Oracle of Delphi."
+msgstr "تو با پیشگوی دلفی مشورت کرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have defeated Medusa."
+msgstr "تو مدوسا را شکست داده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered Gehennom."
+msgstr "تو وارد گهنوم شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered Minetown."
+msgstr "تو وارد شهرک معدن شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered Sokoban."
+msgstr "تو وارد سوکوبان شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered a shop."
+msgstr "تو وارد یک مغازه شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered a temple."
+msgstr "تو وارد یک معبد شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered the Big Room."
+msgstr "تو وارد اتاق بزرگ شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have entered the Gnomish Mines."
+msgstr "تو وارد معدن‌های گنوم‌ها شده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have extra luck."
+msgstr "تو بخت مضاعف داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have fixed abilities%s."
+msgstr "تو توانایی‌های ضدزنگ داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have fixed abilities."
+msgstr "تو توانایی‌های ضدزنگ داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have followed a strict vegan diet."
+msgstr "تو از رژیم غذایی سخت‌گیرانه وگان پیروی کرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have free action%s."
+msgstr "تو آزادی عمل داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have free action."
+msgstr "تو آزادی عمل داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have gained access to Moloch's Sanctum."
+msgstr "تو به پناهگاه مولوک دسترسی پیدا کرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have gone without any armor."
+msgstr "تو بدون هیچ زرهی بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have gone without food."
+msgstr "تو بدون غذا بوده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have infravision innately."
+msgstr "تو ذاتاً دید فروسرخ داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have infravision%s."
+msgstr "تو دید فروسرخ داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have infravision."
+msgstr "تو دید فروسرخ داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have just started your adventure."
+msgstr "تو به‌تازگی ماجراجویی‌ات را آغاز کرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have learned the tune to open and close the Castle's drawbridge."
+msgstr "تو آهنگ باز و بسته کردن پل متحرک قلعه را یاد گرفته‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have never changed form."
+msgstr "تو هرگز تغییر شکل نداده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have never genocided any monsters."
+msgstr "تو هرگز هیچ هیولایی را نسل‌کشی نکرده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have never had a pet."
+msgstr "تو هرگز حیوان همراه نداشته‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have never hit with a wielded weapon."
+msgstr "تو هرگز با سلاح به دست گرفته ضربه‌ای نزده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have never polymorphed an object."
+msgstr "تو هرگز شیئی را تغییر شکل نداده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You have polymorph control%s."
+msgstr "تو کنترل تغییر شکل داری%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have polymorph control."
+msgstr "تو کنترل تغییر شکل داری."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have reached the Astral Plane."
+msgstr "تو به سطح اختری رسیده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You have reached the Elemental Planes."
+msgstr "تو به سطوح عنصری رسیده‌ای."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You went without any armor."
+msgstr "تو بدون هیچ زره‌ای رفتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You went without food."
+msgstr "تو بدون غذا رفتی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were a pacifist."
+msgstr "تو صلح‌طلب بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were an atheist."
+msgstr "تو خداناباور بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were blind from birth."
+msgstr "تو از بدو تولد کور بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were buried."
+msgstr "تو دفن شده بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were clairvoyant%s."
+msgstr "تو روشن‌بین بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were clairvoyant."
+msgstr "تو روشن‌بین بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were cold resistant%s."
+msgstr "تو در برابر سرما مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were cold resistant."
+msgstr "تو در برابر سرما مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were confused."
+msgstr "تو گیج بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were deaf from birth."
+msgstr "تو از بدو تولد ناشنوا بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were deaf%s."
+msgstr "تو ناشنوا بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were deaf."
+msgstr "تو ناشنوا بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were disintegration resistant%s."
+msgstr "تو در برابر فروپاشی مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were disintegration resistant."
+msgstr "تو در برابر فروپاشی مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were displaced%s."
+msgstr "تو جابه‌جا شده بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were displaced."
+msgstr "تو جابه‌جا شده بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were faithfully nudist."
+msgstr "تو صادقانه برهنه بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were fire resistant%s."
+msgstr "تو در برابر آتش مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were fire resistant."
+msgstr "تو در برابر آتش مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were hallucinating."
+msgstr "تو دچار توهم بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were harmed by silver."
+msgstr "تو از نقره آسیب می‌دیدی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were illiterate."
+msgstr "تو بی‌سواد بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were immune to sickness%s."
+msgstr "تو در برابر بیماری مصون بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were immune to sickness."
+msgstr "تو در برابر بیماری مصون بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were invisible to others%s."
+msgstr "تو برای دیگران نامرئی بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were invisible to others."
+msgstr "تو برای دیگران نامرئی بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were invisible%s."
+msgstr "تو نامرئی بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were invisible."
+msgstr "تو نامرئی بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were invulnerable%s."
+msgstr "تو آسیب‌ناپذیر بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were invulnerable."
+msgstr "تو آسیب‌ناپذیر بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were level-drain resistant%s."
+msgstr "تو در برابر تخلیه طبقه مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were level-drain resistant."
+msgstr "تو در برابر تخلیه طبقه مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were levitating, at will."
+msgstr "تو به اراده خود معلق بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were magic-protected%s."
+msgstr "تو در برابر جادو محافظت شده بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were magic-protected."
+msgstr "تو در برابر جادو محافظت شده بودی."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were nauseated."
+msgstr "تو حالت تهوع داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "You were poison resistant%s."
+msgstr "تو در برابر سم مقاوم بودی%s."
+
+#. NetHack-FA: whole format added for composed text
+msgid "You were poison resistant."
+msgstr "تو در برابر سم مقاوم بودی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your intelligence is %d (current; limit:%d)."
+msgstr "هوش تو %d است (فعلی؛ حد: %d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your intelligence is %d."
+msgstr "هوش تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Your life will be saved."
+msgstr "جان تو نجات خواهد یافت."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Your life would have been saved."
+msgstr "جان تو نجات یافته بود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Your luck is zero."
+msgstr "بخت تو صفر است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Your luck was zero."
+msgstr "بخت تو صفر بود."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Your spell casting is enhanced by wearing a robe."
+msgstr "افسون خواندن تو با پوشیدن یک ردا تقویت می‌شود."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your strength is %d (current; limit:%d)."
+msgstr "قدرت تو %d است (فعلی؛ حد: %d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your strength is %d (current; limit:%d/%d)."
+msgstr "قدرت تو %d است (فعلی؛ حد: %d/%d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your strength is %d."
+msgstr "قدرت تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your strength is %d/%d (current; limit:%d/%d)."
+msgstr "قدرت تو %d/%d است (فعلی؛ حد: %d/%d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your strength is %d/%d."
+msgstr "قدرت تو %d/%d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your wallet contains %d zorkmids."
+msgstr "کیف پول تو حاوی %d زورکمید است."
+
+#. NetHack-FA: whole format added for composed text
+msgid "Your wallet is empty."
+msgstr "کیف پول تو خالی است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your wisdom is %d (current; limit:%d)."
+msgstr "خرد تو %d است (فعلی؛ حد: %d)."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Your wisdom is %d."
+msgstr "خرد تو %d است."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s the %s's attributes:"
+msgstr "ویژگی‌های %s، %s:"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You are %s, level %d %s%s."
+msgstr " تو %1$s هستی؛ %3$s%4$s در سطح %2$d."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You were %s, level %d %s%s."
+msgstr " تو %1$s بودی؛ %3$s%4$s در سطح %2$d."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You are %s, %son a mission for %s"
+msgstr " تو %s هستی، %sدر مأموریتی برای %s"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You were %s, %son a mission for %s"
+msgstr " تو %s بودی، %sدر مأموریتی برای %s"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " who is opposed by %s (%s) and %s (%s)."
+msgstr " و %s (%s) و %s (%s) مخالف او هستند."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " who was opposed by %s (%s) and %s (%s)."
+msgstr " و %s (%s) و %s (%s) مخالف او بودند."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You are wielding %s."
+msgstr " تو %s به دست داری."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You were wielding %s."
+msgstr " تو %s به دست داشتی."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " because of %s"
+msgstr " به دلیل %s"
+
+#. NetHack-FA: whole format added for composed text
+msgid " from birth"
+msgstr " از بدو تولد"
+
+#. NetHack-FA: whole format added for composed text
+msgid " innately"
+msgstr " ذاتاً"
+
+#. NetHack-FA: whole format added for composed text
+msgid " intrinsically"
+msgstr " به طور ذاتی"
+
+#. NetHack-FA: whole format added for composed text
+msgid " because of your experience"
+msgstr " به دلیل تجربه‌ات"
+
+#. NetHack-FA: whole format added for composed text
+msgid " due to your lycanthropy"
+msgstr " به دلیل گرگینگی‌ات"
+
+#. NetHack-FA: whole format added for composed text
+msgid " from your creature form"
+msgstr " از فرم موجودت"
+
+#. NetHack-FA: whole format added for composed text
+msgid "temporarily "
+msgstr "موقتاً "
+
+#. NetHack-FA: whole format added for composed text
+msgid "belatedly "
+msgstr "با تأخیر "
+
+#. NetHack-FA: whole format added for composed text
+msgid "now "
+msgstr "اکنون "
+
+#. NetHack-FA: whole format added for composed text
+msgid "nominally "
+msgstr "اسماً "
+
+#. NetHack-FA: whole format added for composed text
+msgid "currently "
+msgstr "در حال حاضر "
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You are %s, a level %d %s%s %s."
+msgstr " تو %1$s هستی؛ %5$s %3$s%4$s در سطح %2$d."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid " You were %s, a level %d %s%s %s."
+msgstr " تو %1$s بودی؛ %5$s %3$s%4$s در سطح %2$d."
