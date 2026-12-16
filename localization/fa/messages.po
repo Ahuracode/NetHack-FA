@@ -2767,7 +2767,7 @@ msgstr "خواب می‌بینی که صدای بلند *گرومپ* می‌شن
 #: src/dbridge.c:970
 #, c-format
 msgid "%s blown apart by flying debris."
-msgstr "%s بر اثر قطعات پرتاب شده تکه‌تکه شد."
+msgstr "%s بر اثر قطعات پرتاب‌شده تکه‌تکه شد."
 
 #: src/dbridge.c:992
 #, c-format
@@ -3655,7 +3655,7 @@ msgstr "%s به دست گرفته‌ات %s%c"
 #: src/dig.c:2152
 #, c-format
 msgid "Your %s %s away%c"
-msgstr "%s %s%c"
+msgstr "%s %s به طرفی پرت شد%c"
 
 #. pline_The()
 #: src/dig.c:2190
@@ -5148,13 +5148,13 @@ msgstr "تو از قبل مجموعه‌ای کامل از زره‌ها را پ
 #: src/do_wear.c:2449
 #, c-format
 msgid "Your ring-%s are full, and you're already wearing an amulet and %s."
-msgstr "انگشتر-%sهایت پر شده‌اند، و تو از قبل یک تعویذ و %s پوشیده‌ای."
+msgstr "انگشتر-%sهایت پر شده‌اند، و تو از قبل یک گردن‌آویز و %s پوشیده‌ای."
 
 #. Your()
 #: src/do_wear.c:2449
 #, c-format
 msgid "Your %s are full, and you're already wearing an amulet and %s."
-msgstr "%sهایت پر شده‌اند، و تو از قبل یک تعویذ و %s پوشیده‌ای."
+msgstr "%sهایت پر شده‌اند، و تو از قبل یک گردن‌آویز و %s پوشیده‌ای."
 
 #. Your()
 #: src/do_wear.c:2536
@@ -5393,7 +5393,7 @@ msgstr "%s از نگاه کردن به تو اجتناب می‌کند."
 #: src/dogmove.c:287
 #, c-format
 msgid "%s digs in."
-msgstr "%s پاهایش را در زمین فرو می‌کند."
+msgstr "%s با اشتها شروع به خوردن می‌کند."
 
 #: src/dogmove.c:293
 #, c-format
@@ -5475,7 +5475,7 @@ msgstr "%s، %s را برمی‌دارد."
 #. You()
 #: src/dogmove.c:1058 src/monmove.c:369
 msgid "You get released!"
-msgstr "آزاد شدی!"
+msgstr "آزاد می‌شوی!"
 
 #. pline_mon()
 #: src/dogmove.c:1281
@@ -6347,7 +6347,7 @@ msgstr "خواب می‌بینی که صدای خرد شدن %s را می‌شن
 #: src/dothrow.c:2634
 #, c-format
 msgid "%s shatter%s%s!"
-msgstr "%1$s%2$s %3$s خرد می‌شود!"
+msgstr "%s خرد می‌شود%s%s!"
 
 #: src/dothrow.c:2639 src/uhitm.c:1251 src/uhitm.c:1274 src/uhitm.c:1301
 msgid "Splat!"
@@ -8389,12 +8389,12 @@ msgstr "حس مورمور عجیبی در %s تو می‌پیچد."
 #. You_feel()
 #: src/fountain.c:499
 msgid "You feel a sudden chill."
-msgstr "سرما ناگهانی را حس می‌کنی."
+msgstr "سرمای ناگهانی حس می‌کنی."
 
 #. You_feel()
 #: src/fountain.c:499
 msgid "You dream that you feel a sudden chill."
-msgstr "خواب می‌بینی که سرما ناگهانی را حس می‌کنی."
+msgstr "خواب می‌بینی که سرمای ناگهانی حس می‌کنی."
 
 #: src/fountain.c:502
 msgid "An urge to take a bath overwhelms you."
