@@ -4,6 +4,14 @@
 /* NetHack may be freely redistributed.  See license for details. */
 
 #include "hack.h"
+#ifdef NH_L10N
+#include "nhl10n.h"
+/* NetHack-FA: role selection prompts are built from pieces; with a
+   translation they are built as whole Persian sentences instead */
+#define ROLE_L10N() strcmp(nhl10n_lang(), "en")
+#define L_(s) nhl10n_gettext(s)
+DISABLE_WARNING_FORMAT_NONLITERAL
+#endif
 
 /*** Table of all roles ***/
 /* According to AD&D, HD for some classes (ex. Wizard) should be smaller
@@ -1591,6 +1599,47 @@ build_plselection_prompt(
     if (buflen < QBUFSZ)
         return (char *) defprompt;
 
+#ifdef NH_L10N
+    if (ROLE_L10N()) {
+        /* "Shall I pick the race, gender and alignment of your Ranger
+           for you? [ynaq] " */
+        const char *what[4];
+        char list[BUFSZ];
+        int nw = 0, i;
+
+        if (flags.initrace == ROLE_NONE)
+            what[nw++] = "race";
+        if (flags.initrole == ROLE_NONE)
+            what[nw++] = "role";
+        if (flags.initgend == ROLE_NONE)
+            what[nw++] = "gender";
+        if (flags.initalign == ROLE_NONE)
+            what[nw++] = "alignment";
+        if (!nw || (nw == 4 && !validrole(rolenum)))
+            return (char *) L_(defprompt);
+        list[0] = '\0';
+        for (i = 0; i < nw; i++) {
+            if (i)
+                Strcat(list, L_(i == nw - 1 ? " and " : ", "));
+            Strcat(list, L_(what[i]));
+        }
+        Snprintf(buf, buflen,
+                 nhl10n_fmt("Shall I pick the %s of your %s for you? [ynaq] "),
+                 list,
+                 validrole(rolenum)
+                    ? L_((gendnum == 1 && roles[rolenum].name.f)
+                             ? roles[rolenum].name.f
+                             : roles[rolenum].name.m)
+                 : (racenum >= 0 && racenum < SIZE(races) - 1)
+                    ? L_(races[racenum].noun)
+                    : L_("character"));
+        (void) nhl10n_utf8_trim_partial(buf);
+        nhUse(tmpbuf);
+        nhUse(p);
+        nhUse(num_post_attribs);
+        return buf;
+    }
+#endif
     Strcpy(tmpbuf, "Shall I pick ");
     if (racenum != ROLE_NONE || validrole(rolenum))
         Strcat(tmpbuf, "your ");
@@ -2670,6 +2719,12 @@ genl_player_setup(int screenheight)
         add_menu(win, &nul_glyphinfo, &any, 'q', 0,
                  ATR_NONE, clr, "Quit", MENU_ITEMFLAGS_NONE);
         Sprintf(pbuf,iflags.renameallowed ? "Is this ok? [ynaq]" : "Is this ok? [ynq]");
+#ifdef NH_L10N
+        if (ROLE_L10N())
+            Snprintf(pbuf, sizeof pbuf, "%s",
+                     L_(iflags.renameallowed ? "Is this ok? [ynaq]"
+                                             : "Is this ok? [ynq]"));
+#endif
         end_menu(win, pbuf);
         n = select_menu(win, PICK_ONE, &selected);
         /* [pick-one menus with a preselected entry behave oddly...] */
@@ -2814,6 +2869,22 @@ plsel_startmenu(int ttyrows, int aspect)
     rolename = (ROLE < 0) ? "<role>"
                : (GEND == 1 && roles[ROLE].name.f) ? roles[ROLE].name.f
                  : roles[ROLE].name.m;
+#ifdef NH_L10N
+    if (ROLE_L10N()) {
+        if (!svp.plname[0] || ROLE < 0 || RACE < 0 || GEND < 0 || ALGN < 0)
+            Snprintf(qbuf, sizeof qbuf, nhl10n_fmt("%s %s %s %s"),
+                     L_(rolename),
+                     L_((RACE < 0) ? "<race>" : races[RACE].noun),
+                     L_((GEND < 0) ? "<gender>" : genders[GEND].adj),
+                     L_((ALGN < 0) ? "<alignment>" : aligns[ALGN].adj));
+        else
+            Snprintf(qbuf, sizeof qbuf,
+                     nhl10n_fmt("%s the %s %s %s %s"), svp.plname,
+                     L_(aligns[ALGN].adj), L_(genders[GEND].adj),
+                     L_(races[RACE].adj), L_(rolename));
+        (void) nhl10n_utf8_trim_partial(qbuf);
+    } else
+#endif
     if (!svp.plname[0] || ROLE < 0 || RACE < 0 || GEND < 0 || ALGN < 0) {
         /* "<role> <race.noun> <gender> <alignment>" */
         Sprintf(qbuf, "%.20s %.20s %.20s %.20s",
@@ -3020,3 +3091,7 @@ genl_player_setup(int screenheight UNUSED)
 #endif /* ?TTY_GRAPHICS */
 
 /* role.c */
+
+#ifdef NH_L10N
+RESTORE_WARNING_FORMAT_NONLITERAL
+#endif

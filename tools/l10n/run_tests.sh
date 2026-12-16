@@ -52,6 +52,15 @@ msgstr "%s را می‌بینی."
 
 msgid "You have %d gold."
 msgstr "%s طلا داری."
+
+msgid "Your strength is %d/%d."
+msgstr "قدرت تو %d/%d است."
+
+msgid "You have %d experience points, %d needed to attain level %d."
+msgstr "%1$d امتیاز تجربه داری؛ برای سطح %3$d به %2$d نیاز است."
+
+msgid "Bad %d count"
+msgstr "%d %d بد"
 PO
     msgfmt -o "$tmp/gnu.mo" "$tmp/t.po"
     echo "== catalog written by GNU msgfmt (invalid-UTF-8 case not representable; 2 checks expected to differ)"

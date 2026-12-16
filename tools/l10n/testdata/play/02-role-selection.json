@@ -1,0 +1,9 @@
+{
+  "name": "02-role-selection",
+  "comment": "Round 3 (2026-12-16): the role selection prompts ('Shall I pick your Ranger's race, gender and alignment for you?', 'Is this ok?' and the '<name> the <alignment> <gender> <race> <role>' line) were English: they are built from pieces in role.c.",
+  "role": "ranger",
+  "keys": ["y", "y", " ", " "],
+  "expect": ["تو را من انتخاب کنم؟", "نژاد، جنسیت و گرایش تکاور", "این خوب است؟", "wizard، تکاور"],
+  "expect_not": ["Shall I pick", "Is this ok?", "Ranger's", " the chaotic", " the neutral", " the lawful"],
+  "no_miss": ["Shall I pick", "Is this ok"]
+}

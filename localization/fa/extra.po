@@ -2002,3 +2002,74 @@ msgstr " تو %1$s هستی؛ %5$s %3$s%4$s در سطح %2$d."
 #, c-format
 msgid " You were %s, a level %d %s%s %s."
 msgstr " تو %1$s بودی؛ %5$s %3$s%4$s در سطح %2$d."
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "Shall I pick the %s of your %s for you? [ynaq] "
+msgstr "%1$s %2$s تو را من انتخاب کنم؟ [ynaq] "
+
+#. NetHack-FA: whole format added for composed text
+msgid "Shall I pick a character for you? [ynaq] "
+msgstr "شخصیتت را من انتخاب کنم؟ [ynaq] "
+
+#. NetHack-FA: whole format added for composed text
+msgid "race"
+msgstr "نژاد"
+
+#. NetHack-FA: whole format added for composed text
+msgid "role"
+msgstr "حرفه"
+
+#. NetHack-FA: whole format added for composed text
+msgid "gender"
+msgstr "جنسیت"
+
+#. NetHack-FA: whole format added for composed text
+msgid "alignment"
+msgstr "گرایش"
+
+#. NetHack-FA: whole format added for composed text
+msgid "character"
+msgstr "شخصیت"
+
+#. NetHack-FA: whole format added for composed text
+msgid " and "
+msgstr " و "
+
+#. NetHack-FA: whole format added for composed text
+msgid ", "
+msgstr "، "
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s the %s %s %s %s"
+msgstr "%1$s، %5$s %4$s %3$s %2$s"
+
+#. NetHack-FA: whole format added for composed text
+#, c-format
+msgid "%s %s %s %s"
+msgstr "%1$s %2$s %3$s %4$s"
+
+#. NetHack-FA: whole format added for composed text
+msgid "<role>"
+msgstr "<حرفه>"
+
+#. NetHack-FA: whole format added for composed text
+msgid "<race>"
+msgstr "<نژاد>"
+
+#. NetHack-FA: whole format added for composed text
+msgid "<gender>"
+msgstr "<جنسیت>"
+
+#. NetHack-FA: whole format added for composed text
+msgid "<alignment>"
+msgstr "<گرایش>"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Is this ok? [ynaq]"
+msgstr "این خوب است؟ [ynaq]"
+
+#. NetHack-FA: whole format added for composed text
+msgid "Is this ok? [ynq]"
+msgstr "این خوب است؟ [ynq]"
