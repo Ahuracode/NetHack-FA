@@ -30,7 +30,7 @@ DESCR = {
     "Quests": "quest text (dat/quest.lua) and quest level messages",
     "Help": "dat/help, hh, cmdhelp, keyhelp, opthelp, optmenu, usagehlp, wizhelp, history, tutorial, data.base",
     "Documentation": "doc/Guidebook.txt paragraphs",
-    "Fragments (untriaged)": "C literals passed to Sprintf/Strcpy/an()/tables etc. that still need triage (some are player-visible, many are not)",
+    "Fragments (triaged)": "C literals passed to Sprintf/Strcpy/an()/tables etc.; triaged 2026-12-16: player-visible entries translated, remaining 1567 are internal identifiers, config/file names and debug strings intentionally left untranslated",
 }
 
 
@@ -89,7 +89,7 @@ def render(lang: str, pot_dir: str, po_dir: str) -> str:
                f"**{grand['trw']}** | **{pct(grand['trw'], grand['words'])}** | "
                f"**{grand['fuzzy']}** |")
     out.append("")
-    out.append("Not included in the total (needs triage first):\n")
+    out.append("Not included in the total (triaged separately; remainder is internal/non-visible):\n")
     out.append("| Bucket | Entries | Translated | Words |")
     out.append("|---|---:|---:|---:|")
     for comp, c in unt:
@@ -113,7 +113,7 @@ def render(lang: str, pot_dir: str, po_dir: str) -> str:
                "renders the result right-to-left (see "
                "`documentation/RTL.md`). What can still fall back to "
                "English: composed sentences with no whole-sentence entry "
-               "and the untriaged fragments above. Translations are "
+               "and internal fragments above. Translations are "
                "machine-assisted and validated with `validate.py`, but not "
                "yet fully human-reviewed.")
     return "\n".join(out) + "\n"

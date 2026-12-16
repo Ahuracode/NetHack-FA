@@ -17,11 +17,11 @@ Translated = non-empty, non-fuzzy `msgstr`. Fuzzy = glossary suggestions awaitin
 | Documentation | 1420 | 1420 | 100.0% | 40965 | 40965 | 100.0% | 0 |
 | **Total** | **13310** | **13310** | **100.0%** | **221217** | **221217** | **100.0%** | **0** |
 
-Not included in the total (needs triage first):
+Not included in the total (triaged separately; remainder is internal/non-visible):
 
 | Bucket | Entries | Translated | Words |
 |---|---:|---:|---:|
-| Fragments (untriaged) | 8316 | 1920 | 20897 |
+| Fragments (triaged) | 8316 | 6749 | 20897 |
 
 ## What each component contains
 
@@ -34,6 +34,6 @@ Not included in the total (needs triage first):
 - **Quests** (`quests.pot`): quest text (dat/quest.lua) and quest level messages
 - **Help** (`help.pot`): dat/help, hh, cmdhelp, keyhelp, opthelp, optmenu, usagehlp, wizhelp, history, tutorial, data.base
 - **Documentation** (`guidebook.pot`): doc/Guidebook.txt paragraphs
-- **Fragments (untriaged)** (`fragments.pot`): C literals passed to Sprintf/Strcpy/an()/tables etc. that still need triage (some are player-visible, many are not)
+- **Fragments (triaged)** (`fragments.pot`): C literals passed to Sprintf/Strcpy/an()/tables etc.; triaged 2026-12-16: player-visible entries translated, remaining 1567 are internal identifiers, config/file names and debug strings intentionally left untranslated
 
-Note: a catalog entry being translated does not by itself mean the game shows it; the entry also has to sit on a wired-up display path. With `NH_L10N=1` the catalog is currently consulted by: the pline message path (whole-format lookup, plus a whole-sentence fallback for composed messages), yn_function() prompts, getlin() text entry, menus and the status line, object/monster/spell names (Persian noun-phrase grammar), the ^X attributes screen, role/race selection prompts, and the Persian data files (help, Guidebook, rumors, oracles, encyclopedia, tribute); the Windows GUI renders the result right-to-left (see `documentation/RTL.md`). What can still fall back to English: composed sentences with no whole-sentence entry and the untriaged fragments above. Translations are machine-assisted and validated with `validate.py`, but not yet fully human-reviewed.
+Note: a catalog entry being translated does not by itself mean the game shows it; the entry also has to sit on a wired-up display path. With `NH_L10N=1` the catalog is currently consulted by: the pline message path (whole-format lookup, plus a whole-sentence fallback for composed messages), yn_function() prompts, getlin() text entry, menus and the status line, object/monster/spell names (Persian noun-phrase grammar), the ^X attributes screen, role/race selection prompts, and the Persian data files (help, Guidebook, rumors, oracles, encyclopedia, tribute); the Windows GUI renders the result right-to-left (see `documentation/RTL.md`). What can still fall back to English: composed sentences with no whole-sentence entry and internal fragments above. Translations are machine-assisted and validated with `validate.py`, but not yet fully human-reviewed.

@@ -25,7 +25,7 @@ COMPONENTS: Dict[str, List[str]] = {
     "Help": ["help"],
     "Documentation": ["guidebook"],
 }
-UNTRIAGED = {"Fragments (untriaged)": ["fragments"]}
+UNTRIAGED = {"Fragments (triaged)": ["fragments"]}
 
 # ---------------------------------------------------------------- printf specs
 # C printf conversion specification (subset NetHack uses, incl. positional).
