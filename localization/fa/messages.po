@@ -8828,7 +8828,7 @@ msgstr "%s! %s %s مین زمینی."
 #: src/hack.c:542
 #, c-format
 msgid "Kerplunk!  You no longer feel %s."
-msgstr "تق! دیگر احساس %s نمی‌کنی."
+msgstr "تلپ! دیگر %s را حس نمی‌کنی."
 
 #: src/hack.c:545
 #, c-format
@@ -8844,7 +8844,7 @@ msgstr "%s از تو دور می‌شود!"
 #: src/hack.c:655
 #, c-format
 msgid "You hurt your teeth on the %s."
-msgstr "دندان‌هایت را روی %s زخمی کردی."
+msgstr "دندان‌هایت روی %s صدمه دید."
 
 #. You()
 #: src/hack.c:666
@@ -8861,13 +8861,13 @@ msgstr "شروع به جویدن %s %s می‌کنی."
 #: src/hack.c:699
 #, c-format
 msgid "You continue chewing on the %s."
-msgstr "تو همچنان به جویدن %s ادامه می‌دهی."
+msgstr "به جویدن %s ادامه می‌دهی."
 
 #. You()
 #: src/hack.c:699
 #, c-format
 msgid "You begin chewing on the %s."
-msgstr "تو شروع به جویدن %s می‌کنی."
+msgstr "شروع به جویدن %s می‌کنی."
 
 #. You()
 #: src/hack.c:727
@@ -8877,7 +8877,7 @@ msgstr "تخته‌سنگ را می‌خوری."
 #. You()
 #: src/hack.c:845
 msgid "You wobble unsteadily for a moment."
-msgstr "لحظه‌ای متزلزل می‌شوی."
+msgstr "لحظه‌ای تلوتلو می‌خوری."
 
 #. You()
 #: src/hack.c:846
@@ -15948,7 +15948,7 @@ msgstr "%s به خواب می‌رود."
 #: src/potion.c:1827 src/potion.c:1864
 #, c-format
 msgid "%s %s in pain!"
-msgstr "%s %s از درد!"
+msgstr "%1$s از درد %2$s!"
 
 #: src/potion.c:1840
 #, c-format
@@ -15957,7 +15957,7 @@ msgstr "%s سالم‌تر به نظر می‌رسد."
 
 #: src/potion.c:1940
 msgid "Some vapor passes harmlessly around you."
-msgstr "بخواهی بی‌خطر از اطراف تو عبور می‌کند."
+msgstr "بخاری بی‌خطر از اطراف تو عبور می‌کند."
 
 #: src/potion.c:1946
 msgid "Ulch!  That potion smells terrible!"
@@ -16083,7 +16083,7 @@ msgstr "یک لایه پوشش از روی %s از بین می‌رود."
 #: src/potion.c:2640
 #, c-format
 msgid "The potion spills and covers your %s with oil."
-msgstr "معجون می‌ریزد و %s شما را با روغن می‌پوشاند."
+msgstr "معجون می‌ریزد و %s تو را با روغن می‌پوشاند."
 
 #: src/potion.c:2654
 #, c-format
@@ -17260,7 +17260,7 @@ msgstr "چون گیج هستی، کلمات جادویی را بد تلفظ می
 #: src/read.c:655 src/read.c:666 src/read.c:924
 #, c-format
 msgid "%s briefly."
-msgstr "%s به طور خلاصه."
+msgstr "%s برای لحظه‌ای."
 
 #: src/read.c:672
 #, c-format
@@ -17280,7 +17280,7 @@ msgstr "%s لحظه‌ای، سپس %s!"
 #: src/read.c:815
 #, c-format
 msgid "%s spins %sclockwise for a moment."
-msgstr "%s برای لحظه‌ای می‌چرخد %s."
+msgstr "%s برای لحظه‌ای %sدر جهت عقربه‌های ساعت می‌چرخد."
 
 #. Your()
 #: src/read.c:860
@@ -17771,11 +17771,11 @@ msgstr "%d هیولا %s نابود شد."
 
 #: src/read.c:2709
 msgid "That symbol does not represent any monster."
-msgstr "آن نماد نماینده‌ی هیچ هیولایی نیست."
+msgstr "آن نماد نشان‌دهنده‌ی هیچ هیولایی نیست."
 
 #: src/read.c:2709
 msgid "That response does not represent any monster."
-msgstr "آن پاسخ نماینده‌ی هیچ هیولایی نیست."
+msgstr "آن پاسخ نشان‌دهنده‌ی هیچ هیولایی نیست."
 
 #: src/read.c:2740
 #, c-format
@@ -17791,30 +17791,30 @@ msgstr "می‌میری."
 #: src/read.c:2763 src/read.c:2973
 #, c-format
 msgid "You feel %s inside."
-msgstr "احساس می‌کنی درون خود %s داری."
+msgstr "احساس می‌کنی از درون %s هستی."
 
 #. You_feel()
 #: src/read.c:2763 src/read.c:2973
 #, c-format
 msgid "You dream that you feel %s inside."
-msgstr "خواب می‌بینی که احساس می‌کنی درون خود %s داری."
+msgstr "خواب می‌بینی که احساس می‌کنی از درون %s هستی."
 
 #: src/read.c:2772
 #, c-format
 msgid "%s are already nonexistent."
-msgstr "%s از قبل وجود ندارد."
+msgstr "%s از قبل وجود ندارند."
 
 #. You()
 #: src/read.c:2794
 #, c-format
 msgid "You aren't permitted to genocide the %s."
-msgstr "به تو اجازه داده نشده که نسل %s را منقرض کنی."
+msgstr "اجازه نداری نسل %s را منقرض کنی."
 
 #. You()
 #: src/read.c:2794
 #, c-format
 msgid "You aren't permitted to genocide %s."
-msgstr "به تو اجازه داده نشده که نسل %s را منقرض کنی."
+msgstr "اجازه نداری نسل %s را منقرض کنی."
 
 #: src/read.c:2880
 msgid "Such creatures do not exist in this world."
@@ -17872,7 +17872,7 @@ msgstr "می‌خواهی ابر را کجا متمرکز کنی؟"
 
 #: src/read.c:3082
 msgid "Ugh... someone cut the cheese."
-msgstr "اووو... یکی باد در کرده."
+msgstr "پیف... یکی باد در کرده."
 
 #: src/read.c:3084
 msgid "The scroll crumbles with a whiff of rotten eggs."
@@ -17895,25 +17895,25 @@ msgstr "ابر گاز پیرامونت پراکنده می‌شود."
 #: src/region.c:469
 #, c-format
 msgid "You see a gas cloud%s dissipate."
-msgstr "می‌بینی که یک ابر گازی%s از بین می‌رود."
+msgstr "می‌بینی که یک ابر گازی%s پراکنده می‌شود."
 
 #. You_see()
 #: src/region.c:469
 #, c-format
 msgid "You dream that you see a gas cloud%s dissipate."
-msgstr "خواب می‌بینی که می‌بینی یک ابر گازی%s از بین می‌رود."
+msgstr "خواب می‌بینی که می‌بینی یک ابر گازی%s پراکنده می‌شود."
 
 #. You_see()
 #: src/region.c:469
 #, c-format
 msgid "You see some gas cloud%s dissipate."
-msgstr "می‌بینی که مقری ابر گازی%s از بین می‌رود."
+msgstr "می‌بینی که مقداری ابر گازی%s پراکنده می‌شود."
 
 #. You_see()
 #: src/region.c:469
 #, c-format
 msgid "You dream that you see some gas cloud%s dissipate."
-msgstr "خواب می‌بینی که می‌بینی مقری ابر گازی%s از بین می‌رود."
+msgstr "خواب می‌بینی که می‌بینی مقداری ابر گازی%s پراکنده می‌شود."
 
 #. You()
 #: src/region.c:988
@@ -17944,7 +17944,7 @@ msgstr "%s دارد %s تو را می‌سوزاند!"
 #. You()
 #: src/region.c:1117 src/timeout.c:884
 msgid "You cough and spit blood!"
-msgstr "سرفه می‌کنی و خون بیرون می‌ریزی!"
+msgstr "سرفه می‌کنی و خون تف می‌کنی!"
 
 #. You()
 #: src/region.c:1126
@@ -17960,7 +17960,7 @@ msgstr "%s سرفه می‌کند!"
 #: src/region.c:1195
 #, c-format
 msgid "You are enveloped in a cloud of %s!"
-msgstr "در ابری از %s احاطه می‌شوی!"
+msgstr "ابری از %s تو را احاطه می‌کند!"
 
 #. You_feel()
 #: src/region.c:1390
@@ -17980,7 +17980,7 @@ msgstr "ابر گازی که احاطه‌ات کرده پراکنده می‌ش
 #. pline_The()
 #: src/region.c:1397
 msgid "The gas cloud has dissipated."
-msgstr "ابر گاز پراکنده شده است."
+msgstr "ابر گازی پراکنده شده است."
 
 #. raw_printf()
 #: src/report.c:128
@@ -18095,7 +18095,7 @@ msgstr "باز کردن فایل ذخیره ممکن نیست."
 
 #: src/save.c:341
 msgid "Probably someone removed it."
-msgstr "احتمالاً کسی آن را برداشته است."
+msgstr "احتمالاً کسی آن را حذف کرده است."
 
 #: src/sfstruct.c:581
 #, c-format
@@ -18114,12 +18114,12 @@ msgstr "اما به نظر می‌رسد هیچ‌کس به آن پاسخی نم
 #. pline_The()
 #: src/shk.c:547
 msgid "The Keystone Kops appear!"
-msgstr "پلیس‌های کینگستون ظاهر می‌شوند!"
+msgstr "پلیس‌های کی‌استون ظاهر می‌شوند!"
 
 #. pline_The()
 #: src/shk.c:554
 msgid "The Keystone Kops are after you!"
-msgstr "پلیس‌های کینگستون به دنبالت هستند!"
+msgstr "پلیس‌های کی‌استون به دنبالت هستند!"
 
 #. verbalize()
 #: src/shk.c:612
@@ -18142,13 +18142,13 @@ msgstr "%s %s که باید قبل از خروج پرداخت کنی%s"
 #: src/shk.c:660
 #, c-format
 msgid "Your %s by %ld %s."
-msgstr "%s شما به وسیله %ld %s."
+msgstr "%s تو به میزان %ld %s."
 
 #. Your()
 #: src/shk.c:698
 #, c-format
 msgid "Your credit of %ld %s is used to cover your shopping bill."
-msgstr "اعتبار %ld %s شما برای تسویه حساب خریدتان استفاده شد."
+msgstr "اعتبار %ld %s تو برای تسویه حساب خریدت استفاده شد."
 
 #. You()
 #: src/shk.c:702
@@ -18195,13 +18195,13 @@ msgstr "\"پس، %s، جرات کردی به %s %s برگردی؟!\""
 #: src/shk.c:821
 #, c-format
 msgid "%s seems %s over your return to %s %s!"
-msgstr "%s به نظر می‌رسد از بازگشتت به %s %s %s است!"
+msgstr "%1$s از بازگشتت به %3$s %4$s %2$s به نظر می‌رسد!"
 
 #. verbalize()
 #: src/shk.c:828
 #, c-format
 msgid "\"Back again, %s?  I've got my %s on you.\""
-msgstr "«دوباره برگشتی، %s؟  %s من به توست.»"
+msgstr "\"دوباره برگشتی، %s؟  %s من به توست.\""
 
 #. pline_The()
 #: src/shk.c:831
@@ -18379,7 +18379,7 @@ msgstr "%s علاقه‌ای به گرفتن پول تو ندارد."
 #: src/shk.c:1846
 #, c-format
 msgid "%s is too far to receive your payment."
-msgstr "%s خیلی دور است تا پولت را بگیرد."
+msgstr "%s دورتر از آن است که پولت را بگیرد."
 
 #. You()
 #: src/shk.c:1873 src/shk.c:1903
@@ -18400,7 +18400,7 @@ msgstr "اما مقداری طلا پنهان کرده‌ای."
 #: src/shk.c:1880
 #, c-format
 msgid "You give %s the %ld gold piece%s %s asked for."
-msgstr "تو به %s مبلغ %ld سکه طلا%s که %s خواست دادی."
+msgstr "تو به %s مبلغ %ld سکه طلا%s را که %s خواسته بود می‌دهی."
 
 #. You()
 #: src/shk.c:1884
@@ -18435,7 +18435,7 @@ msgstr "تو تا حدی خسارت‌های %s را به %s جبران می‌�
 #: src/shk.c:1917
 #, c-format
 msgid "you compensate %s for %s losses."
-msgstr "تو %s را برای %s خسارت جبران می‌کنی."
+msgstr "تو خسارت‌های %2$s را به %1$s جبران می‌کنی."
 
 #: src/shk.c:1924
 #, c-format
@@ -18544,7 +18544,7 @@ msgstr "\"لطفاً پیش از خرید %2$s، برای %1$s دیگر پول �
 #: src/shk.c:2440
 #, c-format
 msgid "%s %s%s your bill for the other %s first."
-msgstr "%s ابتدا صورت‌حساب تو را برای %s دیگر %s%s."
+msgstr "%1$s ابتدا صورت‌حساب تو را برای %4$s دیگر %2$s%3$s."
 
 #. You()
 #: src/shk.c:2464
@@ -18582,7 +18582,7 @@ msgstr "%s با قدرشناسی تمام دارایی‌هایت را به ار
 #: src/shk.c:2645
 #, c-format
 msgid "%s %s all your possessions."
-msgstr "%s %s تمام دارایی‌هایت."
+msgstr "%1$s تمام دارایی‌هایت را %2$s."
 
 #: src/shk.c:2651
 #, c-format
@@ -18661,7 +18661,7 @@ msgstr "هیچ اعتباری برایت باقی نمانده است."
 #: src/shk.c:3856
 #, c-format
 msgid "%s booms: \"%s, you are a thief!\""
-msgstr "%sریزش صدا می‌دهد: \"%s، تو یک دزدی!\""
+msgstr "%s با صدای رسا فریاد می‌زند: \"%s، تو دزدی!\""
 
 #. Your()
 #: src/shk.c:3886
@@ -18710,7 +18710,7 @@ msgstr "%s بی‌علاقه به نظر می‌رسد."
 msgid ""
 "\"Thank you for your contribution to restock this recently plundered shop.\""
 msgstr ""
-"\"از کمک شما برای پر کردن مجدد این مغازه که اخیراً غارت شده بود سپاسگزارم.\""
+"\"از کمکت برای پر کردن مجدد این مغازه که اخیراً غارت شده بود سپاسگزارم.\""
 
 #: src/shk.c:4031
 #, c-format
@@ -18735,7 +18735,7 @@ msgstr "%s به چابکی%s %s را می‌گیرد."
 #: src/shk.c:4560
 #, c-format
 msgid "%s whispers %s."
-msgstr "%s زمزمه می‌کند %s."
+msgstr "%s %s را زمزمه می‌کند."
 
 #. You_hear()
 #: src/shk.c:4564
@@ -18812,7 +18812,7 @@ msgstr "\"%s، %s! یادت رفت پول بدهی؟\""
 #: src/shk.c:4912
 #, c-format
 msgid "%s holds out %s upturned %s."
-msgstr "%s دستش را با کف دست رو به بالا به طرف %s دراز می‌کند %s."
+msgstr "%1$s %3$sِ رو به بالای %2$s را دراز می‌کند."
 
 #: src/shk.c:4918
 #, c-format
@@ -18832,17 +18832,17 @@ msgstr "خواب می‌بینی که حس یک دزد معمولی را دار�
 #. verbalize()
 #: src/shk.c:5041
 msgid "\"Be careful, madam, or you might fall through the floor.\""
-msgstr "«مادام، مراقب باش، وگرنه ممکن است از کف زمین به پایین سقوط کنی.»"
+msgstr "\"مادام، مراقب باش، وگرنه ممکن است از کف زمین به پایین سقوط کنی.\""
 
 #. verbalize()
 #: src/shk.c:5041
 msgid "\"Be careful, sir, or you might fall through the floor.\""
-msgstr "«آقا، مراقب باش، وگرنه ممکن است از کف زمین به پایین سقوط کنی.»"
+msgstr "\"آقا، مراقب باش، وگرنه ممکن است از کف زمین به پایین سقوط کنی.\""
 
 #. verbalize()
 #: src/shk.c:5043
 msgid "\"Madam, do not damage the floor here!\""
-msgstr "«مادام، به کف زمین اینجا آسیب نزن!»"
+msgstr "\"مادام، به کف زمین اینجا آسیب نزن!\""
 
 #. verbalize()
 #: src/shk.c:5043
@@ -19014,35 +19014,35 @@ msgstr "%s دربارهٔ مشکل دزدان مغازه صحبت می‌کند.
 #: src/shk.c:5612
 #, c-format
 msgid "The Kop%s (disappointed) vanish%s into thin air."
-msgstr "پلیس%s (ناامید) در هوا محو می‌ش%s."
+msgstr "پلیس%s (ناامید) در هوا محو می‌شود%s."
 
 #. Your()
 #: src/shk.c:5757
 #, c-format
 msgid "Your credit is reduced by %ld %s."
-msgstr "اعتبار شما به میزان %ld %s کاهش می‌یابد."
+msgstr "اعتبارت به میزان %ld %s کاهش می‌یابد."
 
 #. Your()
 #: src/shk.c:5759 src/shk.c:5766
 msgid "Your credit is erased."
-msgstr "اعتبار شما پاک شد."
+msgstr "اعتبارت پاک شد."
 
 #. Your()
 #: src/shk.c:5768
 #, c-format
 msgid "Your debt increases by %ld %s."
-msgstr "بدهی شما به میزان %ld %s افزایش می‌یابد."
+msgstr "بدهی‌ات به میزان %ld %s افزایش می‌یابد."
 
 #: src/shk.c:5806 src/shk.c:5843
 #, c-format
 msgid "%s%s blocks your way!"
-msgstr "%s%s راه شما را مسدود می‌کند!"
+msgstr "%s%s راهت را مسدود می‌کند!"
 
 #. pline_The()
 #: src/shk.c:6071
 #, c-format
 msgid "The donated %s %spays off your debt."
-msgstr "%s اهدایی %sبدهی شما را تسویه می‌کند."
+msgstr "%s اهدایی %sبدهی‌ات را تسویه می‌کند."
 
 #. pline_The()
 #: src/shk.c:6084
@@ -19060,7 +19060,8 @@ msgstr "%s مقدار %ld %s %s %ld %s اضافه کرد."
 #: src/shk.c:6109
 #, c-format
 msgid "\"You owe me %ld %s for my %s that you %s with your%s\""
-msgstr "\"تو %ld %s به خاطر %s من که با %s خود آن را %s بدهکار هستی\""
+msgstr ""
+"\"تو %1$ld %2$s به خاطر %3$s من که با %5$s خود آن را %4$s، بدهکار هستی\""
 
 #. verbalize()
 #: src/shk.c:6132
@@ -19281,7 +19282,7 @@ msgstr "تخت پادشاهی با اسید پوشیده شده است!"
 
 #: src/sit.c:343
 msgid "As you sit on the throne, your body and mind start to warp."
-msgstr "وقتی روی تخت پادشاهی می‌نشینی، تن و روانت شروع به دگرگونی می‌کند."
+msgstr "وقتی روی تخت پادشاهی می‌نشینی، تن و روانت شروع به دگرگونی می‌کنند."
 
 #: src/sit.c:359
 msgid "You may think you are a platypus, but a male still can't lay eggs!"
@@ -19299,7 +19300,7 @@ msgstr "انرژی کافی برای گذاشتن تخم نداری."
 
 #: src/sit.c:366
 msgid "A splash tetra you are not."
-msgstr "تو ماهی چهارچشم نیستی."
+msgstr "تو یک تترای اسپلش نیستی."
 
 #. You()
 #: src/sit.c:372
@@ -19330,17 +19331,17 @@ msgstr "اینجا هیچ صندلی‌ای وجود ندارد!"
 #. You()
 #: src/sit.c:413
 msgid "You are sitting on air."
-msgstr "داری رو به هوا می‌نشینی."
+msgstr "روی هوا نشسته‌ای."
 
 #: src/sit.c:419
 #, c-format
 msgid "%s won't offer %s lap."
-msgstr "%s نمی‌خواهد %s پای خود را در اختیار بگذارد."
+msgstr "%1$s زانوی %2$s خود را در اختیارت نمی‌گذارد."
 
 #: src/sit.c:421
 #, c-format
 msgid "%s has no lap."
-msgstr "%s پایی ندارد."
+msgstr "%s زانویی ندارد."
 
 #. You()
 #: src/sit.c:437
@@ -19380,7 +19381,7 @@ msgstr "زیاد راحت نیست..."
 #: src/sit.c:463
 #, c-format
 msgid "You can't sit down with your %s in the bear trap."
-msgstr "نمی‌توانی در حالی که %sت در تله خرسی گیر کرده بنوشی/بنشینی."
+msgstr "نمی‌توانی در حالی که %sت در تله خرس گیر کرده بنشینی."
 
 #. You()
 #: src/sit.c:468
@@ -19479,12 +19480,12 @@ msgstr "خواب می‌بینی که احساس می‌کنی گرم‌تر ش�
 #. You_feel()
 #: src/sit.c:653
 msgid "You feel less jumpy."
-msgstr "کمتر احساس پریدن می‌کنی."
+msgstr "احساس جهندگی کمتری می‌کنی."
 
 #. You_feel()
 #: src/sit.c:653
 msgid "You dream that you feel less jumpy."
-msgstr "خواب می‌بینی که کمتر احساس پریدن می‌کنی."
+msgstr "خواب می‌بینی که احساس جهندگی کمتری می‌کنی."
 
 #. You_feel()
 #: src/sit.c:662
@@ -19499,7 +19500,7 @@ msgstr "خواب می‌بینی که کمی احساس بیماری می‌کن
 #. Your()
 #: src/sit.c:673
 msgid "Your senses fail!"
-msgstr "حواست از کار می‌افتند!"
+msgstr "حواست از کار می‌افتد!"
 
 #. You_feel()
 #: src/sit.c:682
@@ -19641,7 +19642,7 @@ msgstr "صدای کسی را می‌شنوی که دارد سکه‌های طل�
 #. You_hear()
 #: src/sounds.c:256
 msgid "You barely hear someone counting gold coins."
-msgstr "به سختی صدای کسی را می‌شنوی که دارد سکه‌های طلا را می‌شمارد."
+msgstr "به‌سختی صدای کسی را می‌شنوی که دارد سکه‌های طلا را می‌شمارد."
 
 #. You_hear()
 #: src/sounds.c:256
@@ -19657,7 +19658,7 @@ msgstr "صدای کوارتربک را می‌شنوی که در حال اعلا
 #. You_hear()
 #: src/sounds.c:257
 msgid "You barely hear the quarterback calling the play."
-msgstr "به سختی صدای کوارتربک را می‌شنوی که در حال اعلام نقشه بازی است."
+msgstr "به‌سختی صدای کوارتربک را می‌شنوی که در حال اعلام نقشه بازی است."
 
 #. You_hear()
 #: src/sounds.c:257
@@ -19673,7 +19674,7 @@ msgstr "صدای کسی را می‌شنوی که در حال جست‌وجو ا
 #. You_hear()
 #: src/sounds.c:260
 msgid "You barely hear someone searching."
-msgstr "به سختی صدای کسی را می‌شنوی که در حال جست‌وجو است."
+msgstr "به‌سختی صدای کسی را می‌شنوی که در حال جست‌وجو است."
 
 #. You_hear()
 #: src/sounds.c:260
@@ -19688,7 +19689,7 @@ msgstr "صدای قدم‌های نگهبانی را در حال گشت‌زنی
 #. You_hear()
 #: src/sounds.c:269
 msgid "You barely hear the footsteps of a guard on patrol."
-msgstr "به سختی صدای قدم‌های نگهبانی را در حال گشت‌زنی می‌شنوی."
+msgstr "به‌سختی صدای قدم‌های نگهبانی را در حال گشت‌زنی می‌شنوی."
 
 #. You_hear()
 #: src/sounds.c:269
@@ -19703,7 +19704,7 @@ msgstr "صدای ابنزر اسکروچ را می‌شنوی!"
 #. You_hear()
 #: src/sounds.c:272
 msgid "You barely hear Ebenezer Scrooge!"
-msgstr "به سختی صدای ابنزر اسکروچ را می‌شنوی!"
+msgstr "به‌سختی صدای ابنزر اسکروچ را می‌شنوی!"
 
 #. You_hear()
 #: src/sounds.c:272
@@ -19743,12 +19744,12 @@ msgstr "%1$s درباره‌ی کلکسیون جواهرات %2$s لاف می‌
 #. verbalize()
 #: src/sounds.c:1128
 msgid "\"Just the facts, Ma'am.\""
-msgstr "\"فقط حقایق، بانو.\""
+msgstr "«فقط حقایق، بانو.»"
 
 #. verbalize()
 #: src/sounds.c:1128
 msgid "\"Just the facts, Sir.\""
-msgstr "\"فقط حقایق، آقا.\""
+msgstr "«فقط حقایق، آقا.»"
 
 #: src/sounds.c:1260
 #, c-format
@@ -19810,18 +19811,18 @@ msgstr "%s با سر و صدا در حال خوردن است."
 #: src/sounds.c:1398
 #, c-format
 msgid "Any response from %s %s."
-msgstr "هیچ پاسخی از %s %s."
+msgstr "هر پاسخی از %s %s."
 
 #: src/sounds.c:1398
 #, c-format
 msgid "Any response%s %s."
-msgstr "هیچ پاسخی%s %s."
+msgstr "هر پاسخی%s %s."
 
 #. You()
 #: src/sounds.c:1444
 #, c-format
 msgid "You briefly doff your %s."
-msgstr "لحظه‌ای %s خود را برمی‌داری."
+msgstr "لحظه‌ای %s خود را درمی‌آوری."
 
 #: src/sounds.c:1453
 msgid "There's no one up there."
@@ -19852,7 +19853,7 @@ msgstr "%s دست تکان می‌دهد."
 #: src/sounds.c:1505
 #, c-format
 msgid "%s grasps %s %s but can't remove it."
-msgstr "%1$s %3$sِ %2$s را می‌گیرد اما نمی‌تواند آن را بردارد."
+msgstr "%1$s %3$sِ %2$s را می‌گیرد اما نمی‌تواند آن را درآورد."
 
 #: src/sounds.c:1509
 #, c-format
@@ -20094,7 +20095,7 @@ msgstr "%s از دست تو لیز می‌خورد."
 #: src/steed.c:345
 #, c-format
 msgid "You slip while trying to get on %s."
-msgstr "موقع تلاش برای سوار شدن بر %s لیز خوردی."
+msgstr "موقع تلاش برای سوار شدن بر %s لیز می‌خوری."
 
 #: src/steed.c:362 src/trap.c:3978
 #, c-format
@@ -20163,7 +20164,7 @@ msgstr "نمی‌توانی. جایی برای ایستادن تو نیست."
 #: src/steed.c:643
 #, c-format
 msgid "You've been through the dungeon on %s with no name."
-msgstr "تو با %s بی‌نام در سیاه‌چال بوده‌ای."
+msgstr "تو سوار بر %s بی‌نام در سیاه‌چال بوده‌ای."
 
 #: src/steed.c:646
 msgid "It felt good to get out of the rain."
@@ -20281,7 +20282,7 @@ msgstr "این یک دورنوردی خزانه است، فقط یک بار قا
 #: src/teleport.c:1068
 #, c-format
 msgid "You %s onto the teleportation trap."
-msgstr "تو %s روی تله دورنوردی می‌روی."
+msgstr "تو %s روی تله دورنوردی."
 
 #: src/teleport.c:1218
 msgid "Oops..."
@@ -20358,7 +20359,7 @@ msgstr "متأسفانه، تو پرواز کردن بلد نیستی."
 #. You()
 #: src/teleport.c:1355
 msgid "You plummet a few thousand feet to your death."
-msgstr "تو چند هزار پا سقوط می‌کنی تا به مرگ برسی."
+msgstr "تو چند هزار پا سقوط می‌کنی و می‌میری."
 
 #. You()
 #: src/teleport.c:1463
@@ -20380,12 +20381,12 @@ msgstr ""
 #: src/teleport.c:1548
 #, c-format
 msgid "You %s a level teleport trap!"
-msgstr "تو %s یک تله دورنوردی طبقه هستی!"
+msgstr "تو یک تله دورنوردی طبقه را %s!"
 
 #. You()
 #: src/teleport.c:1562
 msgid "You briefly feel oriented."
-msgstr "برای لحظه‌ای احساس جهتبیانی می‌کنی."
+msgstr "برای لحظه‌ای احساس جهت‌یابی می‌کنی."
 
 #. You()
 #: src/teleport.c:1562
@@ -20395,12 +20396,12 @@ msgstr "برای لحظه‌ای احساس تعادل می‌کنی."
 #. You_feel()
 #: src/teleport.c:1564
 msgid "You feel even more disoriented."
-msgstr "حتی بیشتر احساس بی‌جهتی می‌کنی."
+msgstr "حتی بیشتر احساس سردرگمی می‌کنی."
 
 #. You_feel()
 #: src/teleport.c:1564
 msgid "You dream that you feel even more disoriented."
-msgstr "خواب می‌بینی که حتی بیشتر احساس بی‌جهتی می‌کنی."
+msgstr "خواب می‌بینی که حتی بیشتر احساس سردرگمی می‌کنی."
 
 #. You_feel()
 #: src/teleport.c:1564
@@ -20537,7 +20538,7 @@ msgstr "تو دیگر نامرئی نیستی."
 #. You()
 #: src/timeout.c:763
 msgid "You can no longer see through yourself."
-msgstr "تو دیگر نمی‌توانی درون خودت را ببینی."
+msgstr "تو دیگر نمی‌توانی آن‌سوی خودت را ببینی."
 
 #. You()
 #: src/timeout.c:822
@@ -20608,12 +20609,12 @@ msgstr "خواب می‌بینی که می‌بینی %s از کوله‌پشت�
 #: src/timeout.c:1116
 #, c-format
 msgid "Their %s %s like \"%s%s\""
-msgstr "%s آن‌ها مثل \"%s%s\" %s"
+msgstr "%1$s آن‌ها مثل \"%3$s%4$s\" %2$s"
 
 #: src/timeout.c:1116
 #, c-format
 msgid "Its %s %s like \"%s%s\""
-msgstr "%s آن مثل \"%s%s\" %s"
+msgstr "%1$s آن مثل \"%3$s%4$s\" %2$s"
 
 #. verbalize()
 #: src/timeout.c:1122
@@ -20653,7 +20654,7 @@ msgstr "ای وای! %1$s %3$s تو را گاز می‌گیرد%2$s!"
 #: src/timeout.c:1250
 #, c-format
 msgid "You trip over %s."
-msgstr "پایت به %s گیر کرد."
+msgstr "پایت به %s گیر می‌کند."
 
 #: src/timeout.c:1262
 #, c-format
@@ -20663,13 +20664,13 @@ msgstr "%1$s %3$s یخ %2$s."
 #. You()
 #: src/timeout.c:1281
 msgid "You lose your balance."
-msgstr "تعادلت را از دست دادی."
+msgstr "تعادلت را از دست می‌دهی."
 
 #. You()
 #: src/timeout.c:1300
 #, c-format
 msgid "You trip over your own %s."
-msgstr "پایت به %s خودت گیر کرد."
+msgstr "پایت به %s خودت گیر می‌کند."
 
 #. You()
 #: src/timeout.c:1304
@@ -20695,7 +20696,7 @@ msgstr "تلوتلو خوردی."
 #: src/timeout.c:1320
 #, c-format
 msgid "Your %s slip out of the stirrups."
-msgstr "%s تو از رکاب‌ها در رفت."
+msgstr "%s تو از رکاب‌ها دررفتند."
 
 #. You()
 #: src/timeout.c:1324
@@ -20727,7 +20728,7 @@ msgstr "می‌بینی که %1$s سوسو می‌زند%2$s."
 #: src/timeout.c:1348
 #, c-format
 msgid "You dream that you see %s flicker%s."
-msgstr "خواب می‌بینی که می‌بینی %1$s سوسو می‌زند%2$s."
+msgstr "خواب می‌بینی که %1$s سوسو می‌زند%2$s."
 
 #. Your()
 #: src/timeout.c:1360
@@ -20746,7 +20747,7 @@ msgstr "می‌بینی که فانوسی دارد کم‌نور می‌شود."
 #. You_see()
 #: src/timeout.c:1365
 msgid "You dream that you see a lantern getting dim."
-msgstr "خواب می‌بینی که می‌بینی فانوسی دارد کم‌نور می‌شود."
+msgstr "خواب می‌بینی که فانوسی دارد کم‌نور می‌شود."
 
 #: src/timeout.c:1368
 #, c-format
@@ -20766,7 +20767,7 @@ msgstr "می‌بینی که یک معجون روغن در حال سوختن خ�
 #. You_see()
 #: src/timeout.c:1450
 msgid "You dream that you see a burning potion of oil go out."
-msgstr "خواب می‌بینی که می‌بینی یک معجون روغن در حال سوختن خاموش شد."
+msgstr "خواب می‌بینی که یک معجون روغن در حال سوختن خاموش شد."
 
 #: src/timeout.c:1492
 #, c-format
@@ -20783,12 +20784,12 @@ msgstr "می‌بینی که %s در حال خاموش شدن است."
 #: src/timeout.c:1495
 #, c-format
 msgid "You dream that you see %s about to go out."
-msgstr "خواب می‌بینی که می‌بینی %s در حال خاموش شدن است."
+msgstr "خواب می‌بینی که %s در حال خاموش شدن است."
 
 #: src/timeout.c:1512
 #, c-format
 msgid "%slantern has run out of power."
-msgstr "توان فانوس %s تمام شده است."
+msgstr "توان %sفانوس تمام شده است."
 
 #: src/timeout.c:1514
 #, c-format
@@ -20803,7 +20804,7 @@ msgstr "می‌بینی که توان یک فانوس تمام شد."
 #. You_see()
 #: src/timeout.c:1518
 msgid "You dream that you see a lantern run out of power."
-msgstr "خواب می‌بینی که می‌بینی توان یک فانوس تمام شد."
+msgstr "خواب می‌بینی که توان یک فانوس تمام شد."
 
 #. You_see()
 #: src/timeout.c:1520
@@ -20815,7 +20816,7 @@ msgstr "می‌بینی که %s خاموش شد."
 #: src/timeout.c:1520
 #, c-format
 msgid "You dream that you see %s go out."
-msgstr "خواب می‌بینی که می‌بینی %s خاموش شد."
+msgstr "خواب می‌بینی که %s خاموش شد."
 
 #: src/timeout.c:1550
 #, c-format
@@ -20832,7 +20833,7 @@ msgstr "می‌بینی که %1$sشمع%2$s دارد کوتاه می‌شود."
 #: src/timeout.c:1555
 #, c-format
 msgid "You dream that you see %scandle%s getting short."
-msgstr "خواب می‌بینی که می‌بینی %1$sشمع%2$s دارد کوتاه می‌شود."
+msgstr "خواب می‌بینی که %1$sشمع%2$s دارد کوتاه می‌شود."
 
 #: src/timeout.c:1568
 #, c-format
@@ -20885,25 +20886,25 @@ msgstr "%s %s نابود شد!"
 #: src/timeout.c:1614
 #, c-format
 msgid "You see some %s consumed!"
-msgstr "می‌بینی که مقداری %s خورده می‌شود!"
+msgstr "می‌بینی که مقداری %s از بین می‌رود!"
 
 #. You_see()
 #: src/timeout.c:1614
 #, c-format
 msgid "You dream that you see some %s consumed!"
-msgstr "خواب می‌بینی که می‌بینی مقداری %s خورده می‌شود!"
+msgstr "خواب می‌بینی که مقداری %s از بین می‌رود!"
 
 #. You_see()
 #: src/timeout.c:1614
 #, c-format
 msgid "You see %s consumed!"
-msgstr "می‌بینی که %s خورده می‌شود!"
+msgstr "می‌بینی که %s از بین می‌رود!"
 
 #. You_see()
 #: src/timeout.c:1614
 #, c-format
 msgid "You dream that you see %s consumed!"
-msgstr "خواب می‌بینی که می‌بینی %s خورده می‌شود!"
+msgstr "خواب می‌بینی که %s از بین می‌رود!"
 
 #: src/timeout.c:1875
 msgid "Kaboom!!!  Boom!!  Boom!!"
@@ -20928,7 +20929,7 @@ msgstr "خواب می‌بینی که صدای غرشی می‌شنوی."
 #: src/topten.c:1209
 #, c-format
 msgid "prscore: bad arguments (%d)"
-msgstr "prscore: بد آرگومان‌ها (%d)"
+msgstr "prscore: آرگومان‌های نادرست (%d)"
 
 #. raw_printf()
 #: src/topten.c:1336
@@ -21055,13 +21056,13 @@ msgstr "خواب می‌بینی که احساس پشیمانی می‌کنی ک
 #: src/trap.c:986 src/trap.c:2140
 #, c-format
 msgid "You %s %s spider web!"
-msgstr "تو %s تار عنکبوت %s!"
+msgstr "تو %s %s تار عنکبوت!"
 
 #. pline_mon()
 #: src/trap.c:991
 #, c-format
 msgid "%s %s %s spider web!"
-msgstr "%s %s تار عنکبوت %s!"
+msgstr "%s %s %s تار عنکبوت!"
 
 #. You()
 #: src/trap.c:1001
@@ -21103,7 +21104,7 @@ msgstr "یک تیر به سمت تو شلیک می‌شود!"
 #: src/trap.c:1229 src/trap.c:1300
 #, c-format
 msgid "%s triggers a trap but nothing happens."
-msgstr "%s یک تله را فعال کرد اما اتفاقی نیفتاد."
+msgstr "%s یک تله را فعال می‌کند اما اتفاقی نمی‌افتد."
 
 #. You_hear()
 #: src/trap.c:1262
@@ -21122,7 +21123,7 @@ msgstr "خواب می‌بینی که صدای کلیک آرامی را می‌�
 
 #: src/trap.c:1269
 msgid "A little dart shoots out at you!"
-msgstr "یک دارت کوچک به سمتت پرتاب شد!"
+msgstr "یک دارت کوچک به سمتت پرتاب می‌شود!"
 
 #: src/trap.c:1332
 #, c-format
@@ -21224,7 +21225,7 @@ msgstr "%s از پای تو محافظت می‌کند."
 #: src/trap.c:1532
 #, c-format
 msgid "%s is caught in %s bear trap!"
-msgstr "%s در تله‌ی خرس %s گرفتار شد!"
+msgstr "%s در تله‌ی خرس %s گرفتار می‌شود!"
 
 #. You_hear()
 #: src/trap.c:1539
@@ -21239,18 +21240,18 @@ msgstr "به‌سختی صدای غرش یک خرس خشمگین را می‌ش�
 #. You_hear()
 #: src/trap.c:1539
 msgid "You dream that you hear the roaring of an angry bear!"
-msgstr "خواب می‌بینی که صدای غرش یک خرس خشمگین را می‌شنوی."
+msgstr "خواب می‌بینی که صدای غرش یک خرس خشمگین را می‌شنوی!"
 
 #. pline_mon()
 #: src/trap.c:1545
 #, c-format
 msgid "%s evades %s bear trap!"
-msgstr "%s از تله‌ی خرس %s فرار می‌کند!"
+msgstr "%s از تله‌ی خرس %s جاخالی می‌دهد!"
 
 #. You()
 #: src/trap.c:1568
 msgid "You are enveloped in a cloud of gas!"
-msgstr "در ابری از گاز محصور شدی!"
+msgstr "در ابری از گاز محشور می‌شوی!"
 
 #: src/trap.c:1571
 msgid "A cloud of gas puts you to sleep!"
@@ -21265,7 +21266,7 @@ msgstr "%s ناگهان به خواب می‌رود!"
 #: src/trap.c:1609
 #, c-format
 msgid "%s you on the %s!"
-msgstr "%s تو را روی %s!"
+msgstr "%1$s به %2$s تو!"
 
 #: src/trap.c:1613
 #, c-format
@@ -21280,13 +21281,13 @@ msgstr "%s %s راست تو را!"
 #. You()
 #: src/trap.c:1647
 msgid "You are covered with rust!"
-msgstr "پوشیده از زنگار شدی!"
+msgstr "پوشیده از زنگار می‌شوی!"
 
 #. pline_mon()
 #: src/trap.c:1664
 #, c-format
 msgid "%s %s on the %s!"
-msgstr "%s %s را روی %s!"
+msgstr "%1$s %2$s را به %3$s!"
 
 #. pline_mon()
 #: src/trap.c:1672
@@ -21305,7 +21306,7 @@ msgstr "%s %s راستِ %s را!"
 #: src/uhitm.c:2396
 #, c-format
 msgid "%s %s to pieces!"
-msgstr "%s %s تکه‌تکه شد!"
+msgstr "%s %s تکه‌تکه!"
 
 #. pline_mon()
 #: src/trap.c:1745
@@ -21317,25 +21318,25 @@ msgstr "یک %s از %s زیر پای %s فوران می‌کند!"
 #: src/trap.c:1749
 #, c-format
 msgid "You see a %s erupt from the %s!"
-msgstr "می‌بینی که یک %s از %s بیرون می‌زند!"
+msgstr "می‌بینی که یک %s از %s فوران می‌کند!"
 
 #. You_see()
 #: src/trap.c:1749
 #, c-format
 msgid "You dream that you see a %s erupt from the %s!"
-msgstr "خواب می‌بینی که یک %s از %s بیرون می‌زند!"
+msgstr "خواب می‌بینی که یک %s از %s فوران می‌کند!"
 
 #. You_see()
 #: src/trap.c:1852
 #, c-format
 msgid "You see %s %spit below you."
-msgstr "می‌بینی که %s %s در زیر پایت است."
+msgstr "می‌بینی که %s %sگودال در زیر پایت است."
 
 #. You_see()
 #: src/trap.c:1852
 #, c-format
 msgid "You dream that you see %s %spit below you."
-msgstr "خواب می‌بینی که %s %s در زیر پایت است."
+msgstr "خواب می‌بینی که %s %sگودال در زیر پایت است."
 
 #: src/trap.c:1855
 #, c-format
@@ -21371,7 +21372,7 @@ msgstr "تو %s به داخل گودال %s می‌افتی!"
 
 #: src/trap.c:1892
 msgid "Fortunately it has a bottom after all..."
-msgstr "خوشبختانه بالاخره تهی دارد..."
+msgstr "خوشبختانه بالاخره ته دارد..."
 
 #: src/trap.c:1895 src/trap.c:1993
 msgid "How pitiful.  Isn't that the pits?"
@@ -21392,7 +21393,7 @@ msgstr "%s قدم برمی‌داری!"
 #: src/trap.c:1909
 #, c-format
 msgid "You land %s!"
-msgstr "%s فرود می‌آِیی!"
+msgstr "%s فرود می‌آیی!"
 
 #. pline_mon()
 #: src/trap.c:1977
@@ -21520,7 +21521,7 @@ msgstr "خواب می‌بینی که احساس تنبلی می‌کنی."
 #: src/trap.c:2473
 #, c-format
 msgid "You %s a polymorph trap!"
-msgstr "تو %s یک تله تغییر شکل هستی!"
+msgstr "تو یک تلهٔ تغییر شکل را %s!"
 
 #: src/trap.c:2476
 #, c-format
@@ -21550,7 +21551,7 @@ msgstr "بووومز!!! جریان‌های هوا باعث فعال شدن %s%s
 #: src/trap.c:2566
 #, c-format
 msgid "KAABLAMM!!!  You triggered %s land mine!"
-msgstr "بوم!!! تو یک مین زمینی %s را فعال کردی!"
+msgstr "بوووم!!! تو %s مین زمینی را فعال کردی!"
 
 #. pline_mon()
 #: src/trap.c:2606
@@ -21572,13 +21573,13 @@ msgstr "جریان‌های هوا باعث انفجار آن می‌شوند!"
 #: src/trap.c:2618
 #, c-format
 msgid "KAABLAMM!!!  %s triggers %s land mine!"
-msgstr "بووومز!!! %s مین زمینی %s را فعال می‌کند!"
+msgstr "بوووم!!! %1$s %2$s مین زمینی را فعال می‌کند!"
 
 #. pline_mon()
 #: src/trap.c:2618
 #, c-format
 msgid "%s triggers %s land mine!"
-msgstr "%s مین زمینی %s را فعال می‌کند!"
+msgstr "%1$s %2$s مین زمینی را فعال می‌کند!"
 
 #: src/trap.c:2622
 #, c-format
@@ -21635,7 +21636,7 @@ msgstr "تو می‌بینی که زمین %s می‌لرزد."
 #: src/trap.c:2745
 #, c-format
 msgid "You dream that you see the ground vibrate %s."
-msgstr "خواب می‌بینی که می‌بینی زمین %s می‌لرزد."
+msgstr "خواب می‌بینی که زمین %s می‌لرزد."
 
 #: src/trap.c:3009
 #, c-format
@@ -21646,7 +21647,7 @@ msgstr "جریان‌های هوا تو را به درون %s %s می‌کشند
 #: src/trap.c:3016
 #, c-format
 msgid "You %s over %s %s."
-msgstr "تو روی %s %s %s می‌کنی."
+msgstr "تو از روی %2$s %3$s %1$s می‌کنی."
 
 #. You()
 #: src/trap.c:3027
@@ -21721,17 +21722,17 @@ msgstr "ناگهان تخته‌سنگ غلتان ناپدید می‌شود!"
 #. You_hear()
 #: src/trap.c:3459
 msgid "You hear a rumbling stop abruptly."
-msgstr "صدای غرش ناگهانی قطع می‌شود."
+msgstr "صدای قطع شدن ناگهانی غرش را می‌شنوی."
 
 #. You_hear()
 #: src/trap.c:3459
 msgid "You barely hear a rumbling stop abruptly."
-msgstr "به‌سختی صدای غرش ناگهانی قطع می‌شود."
+msgstr "به‌سختی صدای قطع شدن ناگهانی غرش را می‌شنوی."
 
 #. You_hear()
 #: src/trap.c:3459
 msgid "You dream that you hear a rumbling stop abruptly."
-msgstr "خواب می‌بینی که صدای غرش ناگهانی قطع می‌شود."
+msgstr "خواب می‌بینی که صدای قطع شدن ناگهانی غرش را می‌شنوی."
 
 #. You_hear()
 #: src/trap.c:3507
@@ -21839,7 +21840,7 @@ msgstr "احساس می‌کنی انگار مقداری وزن کم کرده‌
 #: src/trap.c:3965
 #, c-format
 msgid "You float away from the %s."
-msgstr "تو از %s دور و شناور می‌شوی."
+msgstr "شناورکنان از %s دور می‌شوی."
 
 #. You()
 #: src/trap.c:3967
@@ -21886,12 +21887,12 @@ msgstr "از حالت معلق خارج شدی و اکنون در حال پرو�
 #. You()
 #: src/trap.c:4052
 msgid "You float down, but you are still swallowed."
-msgstr "شناور پایین می‌روی، اما هنوز بلعیده شده‌ای."
+msgstr "شناورکنان پایین می‌روی، اما هنوز بلعیده شده‌ای."
 
 #. You()
 #: src/trap.c:4052
 msgid "You float down, but you are still engulfed."
-msgstr "شناور پایین می‌روی، اما هنوز در محاصره هستی."
+msgstr "شناورکنان پایین می‌روی، اما هنوز در میان گرفته شده‌ای."
 
 #. You()
 #: src/trap.c:4073
@@ -21921,7 +21922,7 @@ msgstr "خواب می‌بینی که احساس سنگینی می‌کنی."
 
 #: src/trap.c:4112
 msgid "Bummer!  You've crashed."
-msgstr "چه بد!  سقوط کردی."
+msgstr "ای وای! سقوط کردی."
 
 #. You()
 #: src/trap.c:4114
@@ -22076,7 +22077,7 @@ msgstr "دوباره می‌توانی خودت را ببینی!"
 #. You_cant()
 #: src/trap.c:4351
 msgid "You can't see through yourself anymore."
-msgstr "دیگر نمی‌توانی از میان خودت ببینی."
+msgstr "دیگر نمی‌توانی آن‌سوی خودت را ببینی."
 
 #. You_feel()
 #: src/trap.c:4355
@@ -22101,22 +22102,22 @@ msgstr "خواب می‌بینی که احساس می‌کنی کمی بیشتر
 #: src/trap.c:4366
 #, c-format
 msgid "A shiver runs up and down your %s!"
-msgstr "لرزه‌ای در %s تو بالا و پایین می‌رود!"
+msgstr "لرزه‌ای در %s تو می‌افتد!"
 
 #. You_hear()
 #: src/trap.c:4369
 msgid "You hear the moon howling at you."
-msgstr "صدای زوزه ماه را می‌شنوی که برایت زوزه می‌کشد."
+msgstr "می‌شنوی که ماه برایت زوزه می‌کشد."
 
 #. You_hear()
 #: src/trap.c:4369
 msgid "You barely hear the moon howling at you."
-msgstr "به‌سختی صدای زوزه ماه را می‌شنوی که برایت زوزه می‌کشد."
+msgstr "به‌سختی می‌شنوی که ماه برایت زوزه می‌کشد."
 
 #. You_hear()
 #: src/trap.c:4369
 msgid "You dream that you hear the moon howling at you."
-msgstr "خواب می‌بینی که صدای زوزه ماه را می‌شنوی که برایت زوزه می‌کشد."
+msgstr "خواب می‌بینی که می‌شنوی ماه برایت زوزه می‌کشد."
 
 #. You_hear()
 #: src/trap.c:4370
@@ -22193,12 +22194,12 @@ msgstr "دود از %s برمی‌خیزد."
 #: src/trap.c:4582
 #, c-format
 msgid "They %s up!"
-msgstr "آن‌ها %s بالا می‌کشند!"
+msgstr "آن‌ها کاملاً %s!"
 
 #: src/trap.c:4582
 #, c-format
 msgid "It %s up!"
-msgstr "آن %s بالا می‌کشد!"
+msgstr "آن کاملاً %s!"
 
 #. You_see()
 #: src/trap.c:4585
@@ -22244,37 +22245,37 @@ msgstr "بخار از %s برمی‌خیزد."
 #: src/trap.c:4810
 #, c-format
 msgid "Your %s %s further."
-msgstr "%s تو %s بیشتر می‌شود."
+msgstr "%s تو بیشتر %s."
 
 #. You()
 #: src/trap.c:5003
 #, c-format
 msgid "You %s %s of %s."
-msgstr "تو %s %s از %s را حس می‌کنی."
+msgstr "تو %2$s از %3$s را %1$s."
 
 #. You()
 #: src/trap.c:5009
 #, c-format
 msgid "You %s in %s."
-msgstr "تو در %s %s."
+msgstr "تو در %2$s %1$s."
 
 #. You()
 #: src/trap.c:5021
 #, c-format
 msgid "You %s on top of %s."
-msgstr "تو بر فراز %s %s."
+msgstr "تو بر فراز %2$s %1$s."
 
 #. You()
 #: src/trap.c:5059
 #, c-format
 msgid "You plunge into the %s%c"
-msgstr "به درون %s%c شیرجه می‌زنی"
+msgstr "به درون %s شیرجه می‌زنی%c"
 
 #. You()
 #: src/trap.c:5059
 #, c-format
 msgid "You fall into the %s%c"
-msgstr "به درون %s%c می‌افتی"
+msgstr "به درون %s می‌افتی%c"
 
 #. You()
 #: src/trap.c:5063
@@ -22452,7 +22453,7 @@ msgstr "تو تله %s را خنثی می‌کنی."
 #: src/trap.c:5663
 #, c-format
 msgid "%s is %s for you to lift."
-msgstr "%s برای بلند کردن توسط تو %s است."
+msgstr "%s برای بلند کردنت %s است."
 
 #: src/trap.c:5670
 #, c-format
@@ -22558,7 +22559,7 @@ msgstr "تو نمی‌توانی به %s رسیدگی کنی در حالی که 
 #. You()
 #: src/trap.c:5958
 msgid "You are already on the edge of the pit."
-msgstr "تو همین حالا هم در لبه‌ی گودال هستی."
+msgstr "تو همین حالا هم روی لبه‌ی گودال هستی."
 
 #: src/trap.c:5962
 msgid "Try filling the pit instead."
@@ -22586,7 +22587,7 @@ msgstr "تو از هیچ تله‌ای در آنجا خبر نداری."
 
 #: src/trap.c:6034
 msgid "This door is safely open."
-msgstr "این در با ایمنی باز است."
+msgstr "این در باز و بی‌خطر است."
 
 #. You()
 #: src/trap.c:6044
@@ -22739,12 +22740,12 @@ msgstr "تو هنوز در حال سوختن هستی."
 #: src/trap.c:6948
 #, c-format
 msgid "You sink into the %s%s!"
-msgstr "تو در %s%s سینک می‌شوی!"
+msgstr "تو در %s%s فرو می‌روی!"
 
 #. urgent_pline()
 #: src/trap.c:6991
 msgid "You sink below the surface and die."
-msgstr "تو به زیر سطح سینک می‌شوی و می‌میری."
+msgstr "تو به زیر سطح فرو می‌روی و می‌میری."
 
 #. You()
 #: src/uhitm.c:92
@@ -22770,7 +22771,7 @@ msgstr "یک %s اهلی %s!"
 #: src/uhitm.c:286
 #, c-format
 msgid "A wild %s %s!"
-msgstr "یک %s %s وحشی!"
+msgstr "یک %s وحشی %s!"
 
 #: src/uhitm.c:290
 msgid "Wait!  There's a hidden monster there!"
@@ -22856,18 +22857,18 @@ msgstr "تو در نابود کردن %s موفق شدی. تبریک می‌گو
 #: src/uhitm.c:1155
 #, c-format
 msgid "You hit %s with %s."
-msgstr "تو با %s به %s ضربه می‌زنی."
+msgstr "تو با %2$s به %1$s ضربه می‌زنی."
 
 #: src/uhitm.c:1206
 #, c-format
 msgid "Splat!  You hit %s with %s %s egg%s!"
-msgstr "تق! تو با %s %s تخم%s به %s ضربه می‌زنی!"
+msgstr "تق! تو با %2$s %3$s تخم%4$s به %1$s ضربه می‌زنی!"
 
 #. You()
 #: src/uhitm.c:1229
 #, c-format
 msgid "You hit %s with %s egg%s."
-msgstr "تو با %s تخم%s به %s ضربه می‌زنی."
+msgstr "تو با %2$s تخم%3$s به %1$s ضربه می‌زنی."
 
 #. pline_The()
 #: src/uhitm.c:1232
@@ -22884,7 +22885,7 @@ msgstr "زهر %s%s را کور می‌کند!"
 #: src/uhitm.c:1290
 #, c-format
 msgid "%s %s over %s!"
-msgstr "%s روی %s %s!"
+msgstr "%1$s روی %3$s %2$s!"
 
 #. Your()
 #: src/uhitm.c:1321
@@ -22962,7 +22963,7 @@ msgstr "از روی %s %s %s لیز می‌خوری!"
 #: src/uhitm.c:2076
 #, c-format
 msgid "You grab, but cannot hold onto %s %s %s!"
-msgstr "می‌گیری، امﺎ نمی‌توانی به %s %s %s بچسبی!"
+msgstr "می‌گیری، اما نمی‌توانی به %s %s %s بچسبی!"
 
 #: src/uhitm.c:2137
 msgid "Some hell-p has arrived!"
@@ -22984,7 +22985,7 @@ msgstr "تو %s را اغوا می‌کنی و %s شروع به درآوردن �
 #: src/uhitm.c:2241
 #, c-format
 msgid "%s finishes taking off %s suit."
-msgstr "%s درآوردن %s لباسش را تمام می‌کند."
+msgstr "%s درآوردن زره %s را تمام می‌کند."
 
 #. You()
 #: src/uhitm.c:2382
@@ -23055,7 +23056,7 @@ msgstr "به نظر نمی‌رسد یخ‌زدگی %s را سرد کند!"
 #: src/uhitm.c:2695
 #, c-format
 msgid "%s is zapped!"
-msgstr "%s با چوبدستی هدف قرار می‌گیرد!"
+msgstr "%s دچار برق‌گرفتگی می‌شود!"
 
 #. pline_The()
 #: src/uhitm.c:2698 src/uhitm.c:2730
@@ -23066,7 +23067,7 @@ msgstr "به‌کار انداختن چوبدستی %s را شوکه نمی‌ک
 #. You()
 #: src/uhitm.c:2708
 msgid "You get zapped!"
-msgstr "تو با چوبدستی هدف قرار می‌گیری!"
+msgstr "تو دچار برق‌گرفتگی می‌شوی!"
 
 #. pline_The()
 #: src/uhitm.c:2710
@@ -23077,28 +23078,28 @@ msgstr "به‌کار انداختن چوبدستی تو را شوکه نمی‌
 #: src/uhitm.c:2727
 #, c-format
 msgid "%s gets zapped!"
-msgstr "%s با چوبدستی هدف قرار می‌گیرد!"
+msgstr "%s مورد اصابت پرتو قرار می‌گیرد!"
 
 #: src/uhitm.c:2753
 #, c-format
 msgid "You're covered in %s, but it seems harmless."
-msgstr "تو با %s پوشیده شده‌ای، اما به نظر بی‌ضرر می‌رسد."
+msgstr "تو پوشیده از %s شده‌ای، اما به نظر بی‌ضرر می‌رسد."
 
 #: src/uhitm.c:2758
 #, c-format
 msgid "You're covered in %s!  It burns!"
-msgstr "تو با %s پوشیده شده‌ای! می‌سوزاند!"
+msgstr "تو پوشیده از %s شده‌ای!  می‌سوزاند!"
 
 #: src/uhitm.c:2772
 #, c-format
 msgid "%s is covered in %s, but it seems harmless."
-msgstr "%s با %s پوشیده شده است، اما به نظر بی‌ضرر می‌رسد."
+msgstr "%s پوشیده از %s شده است، اما به نظر بی‌ضرر می‌رسد."
 
 #. pline_mon()
 #: src/uhitm.c:2776
 #, c-format
 msgid "%s is covered in %s!"
-msgstr "%s با %s پوشیده شده است!"
+msgstr "%s پوشیده از %s شده است!"
 
 #: src/uhitm.c:2777
 #, c-format
@@ -23202,7 +23203,7 @@ msgstr "%s آسیب‌دیده به نظر نمی‌رسد."
 #. You()
 #: src/uhitm.c:3196
 msgid "You suck in some slime and don't feel very well."
-msgstr "مقداری لجن می‌مکی و احساس خوبی نداری."
+msgstr "مقداری لجن می‌مکی و احساس چندان خوبی نداری."
 
 #: src/uhitm.c:3206
 #, c-format
@@ -23268,13 +23269,13 @@ msgstr "تو به %s برخورد می‌کنی."
 #: src/uhitm.c:3367
 #, c-format
 msgid "You brush against %s %s."
-msgstr "تو به %s %s برخورد می‌کنی."
+msgstr "تو به %2$s %1$s برخورد می‌کنی."
 
 #. urgent_pline()
 #: src/uhitm.c:3381
 #, c-format
 msgid "%s %s itself around you!"
-msgstr "%s %s خودش را دور تو می‌پیچد!"
+msgstr "%1$s خودش را دور تو %2$s!"
 
 #. urgent_pline()
 #: src/uhitm.c:3393
@@ -23355,7 +23356,7 @@ msgstr "از آسیب فرار می‌کنی."
 #. pline_The()
 #: src/uhitm.c:3558
 msgid "The slime burns away!"
-msgstr "لایه‌ی لزج می‌سوزد و نابود می‌شود!"
+msgstr "لجن می‌سوزد و از بین می‌رود!"
 
 #. You()
 #: src/uhitm.c:3562
@@ -23511,7 +23512,7 @@ msgstr "%s به نظر می‌رسد که برایت بوسه می‌فرستد.
 #: src/uhitm.c:4223
 #, c-format
 msgid "%s seems to grimace."
-msgstr "%s به نظر می‌رسد که شکلک در می‌آورد."
+msgstr "%s به نظر می‌رسد چهره درهم می‌کشد."
 
 #. urgent_pline()
 #: src/uhitm.c:4277
@@ -23532,18 +23533,18 @@ msgstr "\"دکتر، تا وقتی همکاری نکنی نمی‌توانم ک�
 #: src/uhitm.c:4446
 #, c-format
 msgid "%s tries to reach your %s %s!"
-msgstr "%s سعی می‌کند به %s %s تو برسد!"
+msgstr "%1$s سعی می‌کند به %3$s %2$s تو برسد!"
 
 #. pline_mon()
 #: src/uhitm.c:4449
 #, c-format
 msgid "%s nuzzles against your %s %s!"
-msgstr "%s خودش را به %s %s تو می‌مالد!"
+msgstr "%1$s خودش را به %3$s %2$s تو می‌مالد!"
 
 #: src/uhitm.c:4456
 #, c-format
 msgid "%s pricks the exposed part of your %s %s!"
-msgstr "%s قسمت در معرض %s %s تو را نیش می‌زند!"
+msgstr "%1$s قسمت بی‌حفاظ %3$s %2$s تو را نیش می‌زند!"
 
 #: src/uhitm.c:4459
 #, c-format
@@ -23558,7 +23559,7 @@ msgstr "%s چکمه %s تو را می‌خراشد!"
 #: src/uhitm.c:4468
 #, c-format
 msgid "%s pricks your %s %s!"
-msgstr "%s %s %s تو را نیش می‌زند!"
+msgstr "%1$s با %3$s به %2$s تو نیش می‌زند!"
 
 #. verbalize()
 #: src/uhitm.c:4528
@@ -23579,7 +23580,7 @@ msgstr "%s می‌کوشد با %s کردن، %s را با خود ببرد و ب
 #: src/uhitm.c:4719
 #, c-format
 msgid "%s steals %s from %s!"
-msgstr "%s، %s را از %s می‌دزدد!"
+msgstr "%s %s را از %s می‌دزدد!"
 
 #. You_feel()
 #: src/uhitm.c:4865
@@ -23610,7 +23611,7 @@ msgstr "%s تحت تأثیر نور خیره‌کننده‌ی تو قرار م�
 #: src/uhitm.c:4988
 #, c-format
 msgid "You %s it, then %s it."
-msgstr "تو آن را %s، سپس %s می‌کنی."
+msgstr "آن را %s و سپس %s."
 
 #. You()
 #: src/uhitm.c:5020
@@ -23632,7 +23633,7 @@ msgstr "متأسفانه، هضم کردن هر بخش از آن مرگبار ا
 #: src/uhitm.c:5061
 #, c-format
 msgid "You hurriedly regurgitate the sizzling in your %s."
-msgstr "با عجله محتویات در حال جلزوولزه را از %s خود بالا می‌آوری."
+msgstr "با عجله محتویات در حال جلزوولیز را از %s خود بالا می‌آوری."
 
 #. You()
 #: src/uhitm.c:5079
@@ -23694,7 +23695,7 @@ msgstr "%s کمی داغ به نظر می‌رسد."
 #: src/uhitm.c:5164
 #, c-format
 msgid "%s is burning to a crisp!"
-msgstr "%s دارد ذغال می‌شود!"
+msgstr "%s دارد جزغاله می‌شود!"
 
 #: src/uhitm.c:5184
 #, c-format
@@ -23716,18 +23717,18 @@ msgstr "ظاهر دوستانه‌ای به خود می‌گیری تا با %s 
 #: src/uhitm.c:5204
 #, c-format
 msgid "You miss %s."
-msgstr "به %s ضربه نمی‌زنی (خطا می‌کنی)."
+msgstr "ضربه‌ات به %s نخورد."
 
 #. You()
 #: src/uhitm.c:5206
 msgid "You miss it."
-msgstr "به آن ضربه نمی‌زنی."
+msgstr "ضربه‌ات به آن نمی‌خورد."
 
 #. You()
 #: src/uhitm.c:5343
 #, c-format
 msgid "You %sdon't budge."
-msgstr "تو %sتکوان نمی‌خوری."
+msgstr "تو %sتکان نمی‌خوری."
 
 #: src/uhitm.c:5345 src/zap.c:411
 #, c-format
@@ -23821,12 +23822,12 @@ msgstr "%s نمی‌تواند از خودش دفاع کند."
 #. You_feel()
 #: src/uhitm.c:6065
 msgid "You feel a mild chill."
-msgstr "سرما ملایمی حس می‌کنی."
+msgstr "سرمای ملایمی حس می‌کنی."
 
 #. You_feel()
 #: src/uhitm.c:6065
 msgid "You dream that you feel a mild chill."
-msgstr "خواب می‌بینی که سرما ملایمی حس می‌کنی."
+msgstr "خواب می‌بینی که سرمای ملایمی حس می‌کنی."
 
 #. You()
 #: src/uhitm.c:6071
@@ -23836,12 +23837,12 @@ msgstr "ناگهان خیلی سردت می‌شود!"
 #. You_feel()
 #: src/uhitm.c:6088
 msgid "You feel mildly warm."
-msgstr "گرما ملایمی حس می‌کنی."
+msgstr "گرمای ملایمی حس می‌کنی."
 
 #. You_feel()
 #: src/uhitm.c:6088
 msgid "You dream that you feel mildly warm."
-msgstr "خواب می‌بینی که گرما ملایمی حس می‌کنی."
+msgstr "خواب می‌بینی که گرمای ملایمی حس می‌کنی."
 
 #. You()
 #: src/uhitm.c:6094
@@ -23987,12 +23988,12 @@ msgstr "«اوه، بله، البته. شرمنده که مزاحمت شدم.»
 #: src/vault.c:529
 #, c-format
 msgid "%s mouths something and looks very angry!"
-msgstr "%s چیزی زیر لب می‌گوید و بسیار عصبانی به نظر می‌رسد!"
+msgstr "%s بی‌صدا لب می‌زند و بسیار عصبانی به نظر می‌رسد!"
 
 #. verbalize()
 #: src/vault.c:534
 msgid "\"Back from the dead, are you?  I'll remedy that!\""
-msgstr "«از مرده برگشته‌ای، هان؟ من چاره‌اش می‌کنم!»"
+msgstr "«از دنیای مردگان برگشته‌ای، هان؟ من چاره‌اش می‌کنم!»"
 
 #: src/vault.c:545
 #, c-format
@@ -24156,7 +24157,7 @@ msgstr "%s، گیج، ناپدید می‌شود."
 #: src/vault.c:1024
 #, c-format
 msgid "%s holds out %s palm demandingly!"
-msgstr "%s با اصرار %s خود را دراز می‌کند!"
+msgstr "%s با اصرار کف دست %s را دراز می‌کند!"
 
 #. verbalize()
 #: src/vault.c:1028
@@ -24171,7 +24172,7 @@ msgstr "%1$s با شادی‌ای خشمگینانه دست‌های %2$s را �
 #. verbalize()
 #: src/vault.c:1038
 msgid "\"So be it, rogue!\""
-msgstr "«همان‌طور که باشد، ای دزد!»"
+msgstr "«باشد، ای دزد!»"
 
 #. verbalize()
 #: src/vault.c:1066
@@ -24214,7 +24215,7 @@ msgstr "مقایسه بایت‌های حیاتی در %d (%s) مطابقت ند
 #: src/version.c:774
 #, c-format
 msgid "critical byte counts do not match, file:%d, critical_sizes:%d."
-msgstr "تعداد بایت‌های حیاتی مطابقت ندارند، فایل:%d، اندازه‌های_حیاتی:%d."
+msgstr "تعداد بایت‌های حیاتی مطابقت ندارد، فایل:%d، اندازه‌های_حیاتی:%d."
 
 #. You_feel()
 #: src/weapon.c:78
@@ -24275,12 +24276,12 @@ msgstr "نور شروع به تابیدن %s می‌کند."
 #: src/weapon.c:1053
 #, c-format
 msgid "%s gets %s."
-msgstr "%s %s را به دست می‌آورد."
+msgstr "%s %s می‌شود."
 
 #: src/weapon.c:1056
 #, c-format
 msgid "%s %s gets %s."
-msgstr "%s %s، %s را به دست می‌آورد."
+msgstr "%s %s %s می‌شود."
 
 #: src/weapon.c:1078
 #, c-format
@@ -24333,19 +24334,19 @@ msgstr "%s در %s %s %s می‌درخشد."
 #: src/were.c:36
 #, c-format
 msgid "You hear a %s howling at the moon."
-msgstr "صدای زوزه %s را به ماه می‌شنوی."
+msgstr "صدای زوزه %s رو به ماه را می‌شنوی."
 
 #. You_hear()
 #: src/were.c:36
 #, c-format
 msgid "You barely hear a %s howling at the moon."
-msgstr "به سختی صدای زوزه %s را به ماه می‌شنوی."
+msgstr "به سختی صدای زوزه %s رو به ماه را می‌شنوی."
 
 #. You_hear()
 #: src/were.c:36
 #, c-format
 msgid "You dream that you hear a %s howling at the moon."
-msgstr "خواب می‌بینی که صدای زوزه %s را به ماه می‌شنوی."
+msgstr "خواب می‌بینی که صدای زوزه %s رو به ماه را می‌شنوی."
 
 #: src/were.c:114
 #, c-format
@@ -24378,7 +24379,7 @@ msgstr ""
 #: src/wield.c:203
 #, c-format
 msgid "%s%s %s to your %s%s!"
-msgstr "%s%s %s به %s%s تو!"
+msgstr "%1$s%2$s به %4$s%5$s تو %3$s!"
 
 #. You()
 #: src/wield.c:225
@@ -24388,7 +24389,7 @@ msgstr "تو بند را محکم می‌کنی."
 #: src/wield.c:248
 #, c-format
 msgid "%s to shine %s!"
-msgstr "%s برای درخشیدن %s!"
+msgstr "%1$s به درخشیدن %2$s!"
 
 #. You()
 #: src/wield.c:256
@@ -24463,12 +24464,13 @@ msgstr "%s%s %s به دست گرفته شد."
 #: src/wield.c:694
 #, c-format
 msgid "You can't %s %s while wearing %s."
-msgstr "تو نمی‌توانی در حالی که %s پوشیده‌ای، %s %s را انجام دهی."
+msgstr "تو نمی‌توانی در حالی که %3$s پوشیده‌ای، %2$s را %1$s."
 
 #: src/wield.c:707
 #, c-format
 msgid "Since your weapon is welded to your %s, you cannot %s %s %s."
-msgstr "از آنجایی که سلاح تو به %s تو جوش خورده است، نمی‌توانی %s %s %s."
+msgstr ""
+"از آنجایی که سلاح تو به %1$s تو جوش خورده است، نمی‌توانی %3$s %4$s را %2$s."
 
 #. You_cant()
 #: src/wield.c:710
@@ -24489,7 +24491,7 @@ msgstr "نمی‌توانی آن را به‌اندازه کافی محکم نگ
 #: src/wield.c:720
 #, c-format
 msgid "You cannot %s a two-handed %s while wearing a shield."
-msgstr "نمی‌توانی در حالی که سپر پوشیده‌ای، یک %s دو‌دستی را %s."
+msgstr "تو نمی‌توانی در حالی که سپر پوشیده‌ای، یک %2$s دودستی را %1$s."
 
 #. You()
 #: src/wield.c:739
@@ -24531,7 +24533,7 @@ msgstr "در حالی که سپر پوشیده‌ای نمی‌توانی از �
 #: src/wield.c:787
 #, c-format
 msgid "%s being held second to another weapon!"
-msgstr "%s که به عنوان سلاح دوم در کنار سلاح دیگر نگه داشته شده است!"
+msgstr "%s به عنوان سلاح دوم نگه داشته شده است!"
 
 #: src/wield.c:816
 #, c-format
@@ -24552,7 +24554,7 @@ msgstr "%s تو منقبض می‌شود و %s را می‌اندازد!"
 #. You()
 #: src/wield.c:844
 msgid "You switch to your primary weapon."
-msgstr "تو به سلاح اصلی‌ات سوییچ می‌کنی."
+msgstr "تو به سلاح اصلی‌ات تغییر سلاح می‌دهی."
 
 #. You()
 #: src/wield.c:853
@@ -24563,13 +24565,13 @@ msgstr "تو مبارزه با دو سلاح را آغاز می‌کنی."
 #: src/wield.c:949
 #, c-format
 msgid "Your %s %s much sharper now."
-msgstr "%s تو حالا %s بسیار تیزتر است."
+msgstr "%s تو اکنون بسیار تیزتر %s."
 
 #. Your()
 #: src/wield.c:970
 #, c-format
 msgid "Your %s %s much duller now."
-msgstr "%s تو حالا %s بسیار کندتر است."
+msgstr "%s تو اکنون بسیار کندتر %s."
 
 #: src/wield.c:997
 #, c-format
@@ -24579,7 +24581,7 @@ msgstr "%s برای مدتی %s و سپس %s."
 #: src/wield.c:1008
 #, c-format
 msgid "%s %s for a %s."
-msgstr "%s برای یک %s %s."
+msgstr "%1$s برای یک %3$s %2$s."
 
 #. Your()
 #: src/wield.c:1032
@@ -24769,7 +24771,7 @@ msgstr "به نظر می‌رسد آن هیولا هیچ بویی از خود س
 #. You()
 #: src/wizcmds.c:931
 msgid "You don't smell any monster there."
-msgstr "تو هیچ هیولایی را آنجا بو نمی‌کنی."
+msgstr "تو بوی هیچ هیولایی را آنجا حس نمی‌کنی."
 
 #: src/wizcmds.c:1074
 #, c-format
@@ -24880,12 +24882,12 @@ msgstr "%s از زره %s بیرون می‌زند!"
 #. You_hear()
 #: src/worn.c:1198
 msgid "You hear a cracking sound."
-msgstr "تو صدای شکستن می‌شنوی."
+msgstr "صدای شکستن می‌شنوی."
 
 #. You_hear()
 #: src/worn.c:1198
 msgid "You barely hear a cracking sound."
-msgstr "تو به سختی صدای شکستن می‌شنوی."
+msgstr "به‌سختی صدای شکستن می‌شنوی."
 
 #. You_hear()
 #: src/worn.c:1198
@@ -24956,7 +24958,7 @@ msgstr "%s %s بدون تکیه‌گاه می‌افتد!"
 #: src/worn.c:1249
 #, c-format
 msgid "%s shrinks out of %s %s!"
-msgstr "%s از درون %s %s بیرون می‌خزد!"
+msgstr "%1$s کوچک شده و از %3$s %2$s بیرون می‌افتد!"
 
 #. pline_mon()
 #: src/worn.c:1258
@@ -24974,7 +24976,7 @@ msgstr "%s برای پیراهن %s خیلی کوچک می‌شود!"
 #: src/worn.c:1271
 #, c-format
 msgid "%s drops %s gloves%s!"
-msgstr "%s %s دستکش%s را می‌اندازد!"
+msgstr "%1$s دستکش‌های %2$s را%3$s می‌اندازد!"
 
 #. pline_mon()
 #: src/worn.c:1279
@@ -24985,17 +24987,17 @@ msgstr "%s دیگر نمی‌تواند سپر %s را نگه دارد!"
 #. You_hear()
 #: src/worn.c:1282 src/worn.c:1294
 msgid "You hear a clank."
-msgstr "صدای خِرت‌خِرت می‌شنوی."
+msgstr "صدای جرینگ می‌شنوی."
 
 #. You_hear()
 #: src/worn.c:1282 src/worn.c:1294
 msgid "You barely hear a clank."
-msgstr "به‌سختی صدای خِرت‌خِرت می‌شنوی."
+msgstr "به‌سختی صدای جرینگ می‌شنوی."
 
 #. You_hear()
 #: src/worn.c:1282 src/worn.c:1294
 msgid "You dream that you hear a clank."
-msgstr "خواب می‌بینی که صدای خِرت‌خِرت می‌شنوی."
+msgstr "خواب می‌بینی که صدای جرینگ می‌شنوی."
 
 #. pline_mon()
 #: src/worn.c:1291
@@ -25013,7 +25015,7 @@ msgstr "چکمه‌های %s می‌افتند!"
 #: src/worn.c:1305
 #, c-format
 msgid "%s boots %s off %s feet!"
-msgstr "چکمه‌های %s از پای %s %s می‌افتند!"
+msgstr "چکمه‌های %1$s از پای %3$s %2$s!"
 
 #. pline_mon()
 #: src/worn.c:1316
@@ -25046,7 +25048,7 @@ msgstr "آن %s خالی نیست!"
 #: src/write.c:207
 #, c-format
 msgid "There is no such %s!"
-msgstr "هیچ %s چنین وجود ندارد!"
+msgstr "چنین %sی وجود ندارد!"
 
 #. You_cant()
 #: src/write.c:212
@@ -25181,7 +25183,7 @@ msgstr "%s به روی %s می‌افتد."
 #: src/zap.c:428
 #, c-format
 msgid "%s falls off."
-msgstr "%s سقوط می‌کند."
+msgstr "%s پایین می‌افتد."
 
 #: src/zap.c:458
 #, c-format
@@ -25196,12 +25198,12 @@ msgstr "%s ناگهان ضعیف‌تر به نظر می‌رسد!"
 #. You_feel()
 #: src/zap.c:589
 msgid "You feel a sudden rush of air!"
-msgstr "حس می‌کنی جریان هوای ناگهانی وزید!"
+msgstr "احساس وزش ناگهانی هوا می‌کنی!"
 
 #. You_feel()
 #: src/zap.c:589
 msgid "You dream that you feel a sudden rush of air!"
-msgstr "خواب می‌بینی که حس می‌کنی جریان هوای ناگهانی وزید!"
+msgstr "خواب می‌بینی که احساس وزش ناگهانی هوا می‌کنی!"
 
 #. You()
 #: src/zap.c:607
@@ -25217,7 +25219,7 @@ msgstr "%s هیچ چیزی با خود حمل نمی‌کند%s."
 #: src/zap.c:970
 #, c-format
 msgid "%s twitches feebly."
-msgstr "%s ضعیف تکان می‌خورد."
+msgstr "%s تکان ضعیفی می‌خورد."
 
 #: src/zap.c:1048
 #, c-format
@@ -25313,12 +25315,12 @@ msgstr "صدای خرد شدن می‌شنوی."
 #. You_hear()
 #: src/zap.c:2284 src/zap.c:2294
 msgid "You barely hear a crumbling sound."
-msgstr "به‌سختی صدای خرد شدنی می‌شنوی."
+msgstr "به‌سختی صدای خرد شدن را می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2284 src/zap.c:2294
 msgid "You dream that you hear a crumbling sound."
-msgstr "در خواب می‌بینی که صدای خرد شدنی می‌شنوی."
+msgstr "خواب می‌بینی که صدای خرد شدن را می‌شنوی."
 
 #. pline_The()
 #: src/zap.c:2290
@@ -25351,28 +25353,28 @@ msgstr "صدای زنده شدن %s را می‌شنوی."
 #: src/zap.c:2376
 #, c-format
 msgid "You barely hear %s reviving."
-msgstr "به‌سختی صدای احیای %s را می‌شنوی."
+msgstr "به‌سختی صدای زنده شدن %s را می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2376
 #, c-format
 msgid "You dream that you hear %s reviving."
-msgstr "خواب می‌بینی که صدای احیای %s را می‌شنوی."
+msgstr "خواب می‌بینی که صدای زنده شدن %s را می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2378
 msgid "You hear a defibrillator."
-msgstr "صدای یک دستگاه شوک‌دهنده (دفیبریلاتور) را می‌شنوی."
+msgstr "صدای یک دستگاه شوک را می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2378
 msgid "You barely hear a defibrillator."
-msgstr "به‌سختی صدای یک دستگاه شوک‌دهنده را می‌شنوی."
+msgstr "به‌سختی صدای یک دستگاه شوک را می‌شنوی."
 
 #. You_hear()
 #: src/zap.c:2378
 msgid "You dream that you hear a defibrillator."
-msgstr "خواب می‌بینی که صدای یک دستگاه شوک‌دهنده را می‌شنوی."
+msgstr "خواب می‌بینی که صدای یک دستگاه شوک را می‌شنوی."
 
 #. You()
 #: src/zap.c:2518
@@ -25416,12 +25418,13 @@ msgstr "به خودت شوک وارد می‌کنی!"
 #. You()
 #: src/zap.c:2739
 msgid "You zap yourself, but seem unharmed."
-msgstr "به خودت شلیک می‌کنی، اما به نظر می‌رسد آسیبی ندیده‌ای."
+msgstr ""
+"چوبدستی را روی خودت به‌کار می‌اندازی، اما به نظر می‌رسد آسیبی ندیده‌ای."
 
 #. You()
 #: src/zap.c:2748
 msgid "You explode a fireball on top of yourself!"
-msgstr "یک گوی آتشین را روی سر خودت منفجر می‌کنی!"
+msgstr "یک گوی آتشین را روی خودت منفجر می‌کنی!"
 
 #. You_feel()
 #: src/zap.c:2757
@@ -25493,12 +25496,12 @@ msgstr "آخ، آن نور آزاردهنده است%c"
 #. You_feel()
 #: src/zap.c:3187
 msgid "You feel dark headed."
-msgstr "احساس سرگیجه می‌کنی."
+msgstr "احساس تاریکی در سر می‌کنی."
 
 #. You_feel()
 #: src/zap.c:3187
 msgid "You dream that you feel dark headed."
-msgstr "خواب می‌بینی که احساس سرگیجه می‌کنی."
+msgstr "خواب می‌بینی که احساس تاریکی در سر می‌کنی."
 
 #. You_feel()
 #: src/zap.c:3187
@@ -25565,7 +25568,7 @@ msgstr "مقداری گرد و غبار زیر پایت می‌چرخد."
 
 #: src/zap.c:3346
 msgid "A trapdoor appears beneath you."
-msgstr "یک درِ مخفی‌ در زیر پایت پدیدار می‌شود."
+msgstr "یک دریچه تله زیر پای تو پدیدار می‌شود."
 
 #: src/zap.c:3358
 #, c-format
@@ -25614,7 +25617,7 @@ msgstr "جست‌وجو یک راهروِ مخفی را نمایان می‌کن
 #: src/zap.c:3787
 #, c-format
 msgid "You find %s%c"
-msgstr "%s%c را پیدا می‌کنی"
+msgstr "%s را پیدا می‌کنی%c"
 
 #: src/zap.c:3929
 #, c-format
@@ -25625,24 +25628,24 @@ msgstr "%s در یک تار گیر می‌کند!"
 #: src/zap.c:3950
 #, c-format
 msgid "You hear %s skip."
-msgstr "می‌شنوی که %s جا می‌افتد."
+msgstr "می‌شنوی که %s می‌پرد."
 
 #. You_hear()
 #: src/zap.c:3950
 #, c-format
 msgid "You barely hear %s skip."
-msgstr "به‌سختی می‌شنوی که %s جا می‌افتد."
+msgstr "به‌سختی می‌شنوی که %s می‌پرد."
 
 #. You_hear()
 #: src/zap.c:3950
 #, c-format
 msgid "You dream that you hear %s skip."
-msgstr "خواب می‌بینی که می‌شنوی %s جا می‌افتد."
+msgstr "خواب می‌بینی که می‌شنوی %s می‌پرد."
 
 #: src/zap.c:3963
 #, c-format
 msgid "%s %s over %s."
-msgstr "%s %s روی %s."
+msgstr "%1$s روی %3$s %2$s."
 
 #: src/zap.c:4107
 #, c-format
@@ -25713,7 +25716,7 @@ msgstr "%s تجزیه می‌شود!"
 #: src/zap.c:4808
 #, c-format
 msgid "%s rips into %s%s"
-msgstr "%s به درون %s%s پاره می‌شود"
+msgstr "%s %s%s را می‌درد"
 
 #: src/zap.c:4888
 #, c-format
@@ -25859,7 +25862,7 @@ msgstr "در سنگِ در حال خنک شدن گیر کرده‌ای."
 #: src/zap.c:5350
 #, c-format
 msgid "The %s %s somewhat but remain intact."
-msgstr "%s %s کمی آسیب می‌بیند اما سالم می‌ماند."
+msgstr "%1$s کمی %2$s، اما سالم می‌ماند."
 
 #. Norep()
 #: src/zap.c:5357
@@ -25913,7 +25916,7 @@ msgstr "بوی دود به مشامت می‌رسد."
 #: src/zap.c:5545
 #, c-format
 msgid "You fracture %s %s."
-msgstr "تو %s %s را می‌شکنی."
+msgstr "تو %2$sِ %1$s را می‌شکنی."
 
 #. You_feel()
 #: src/zap.c:5595
@@ -25972,10 +25975,10 @@ msgid "A sharp crack shatters %s%s."
 msgstr "صدای شکست تیز و بلندی %s%s را خرد می‌کند."
 
 msgid "%s welded to %s %s%c"
-msgstr "%s به %s جوش خورده است %s%c"
+msgstr "%s به %s %s جوش خورده است%c"
 
 msgid "There's %ssticky goop all over your %s."
-msgstr "همه‌جای %s تو را مادهٔ چسبناک %s گرفته است."
+msgstr "%sمادهٔ چسبناک همه‌جای %s تو را گرفته است."
 
 msgid "The%s ink in this spellbook is %s."
 msgstr "جوهر%s این کتاب افسون %s است."
@@ -25984,10 +25987,10 @@ msgid "The ice-cold blade %s %s%c"
 msgstr "تیغهٔ یخین %s %s%c"
 
 msgid "The massive hammer hits%s %s%c"
-msgstr "پتک سنگین %sبه %s ضربه می‌زند%c"
+msgstr "پتک سنگین %s به %s ضربه می‌زند%c"
 
 msgid "The imaginary widget hits%s %s%c"
-msgstr "ابزارک خیالی %sبه %s ضربه می‌زند%c"
+msgstr "ابزارک خیالی %s به %s ضربه می‌زند%c"
 
 msgid "You feel an %s drain your %s!"
 msgstr "احساس می‌کنی یک %s، %s تو را تخلیه می‌کند!"
@@ -26023,7 +26026,7 @@ msgid "The beam bounces off the %s and hits the %s."
 msgstr "پرتو از %s کمانه می‌کند و به %s اصابت می‌کند."
 
 msgid "Your %s%s %s away%c"
-msgstr "%s%s تو به سمت %s می‌رود%c"
+msgstr "%s%s تو %s دور می‌شود%c"
 
 msgid "%s boulder %s into the pit%s."
 msgstr "%s تخته‌سنگ %s به داخل گودال%s."
@@ -26032,7 +26035,7 @@ msgid "The boulder %s%s."
 msgstr "تخته‌سنگ %s%s."
 
 msgid "%s %s up%s the %s."
-msgstr "%s %s بالا می‌رود%s %s."
+msgstr "%1$s از %4$s بالا %2$s%3$s."
 
 msgid "%s %s can't be assigned a type name."
 msgstr "%s %s نمی‌تواند نام نوع داشته باشد."
@@ -26053,7 +26056,7 @@ msgid "Your %s off your %s."
 msgstr "%s تو از %s تو."
 
 msgid "%s %s%s %s%s from your %s%s."
-msgstr "%s %s%s %s%s از %s%s تو."
+msgstr "%1$s %2$s%3$s از %6$s%7$s تو %4$s%5$s."
 
 msgid "%s %s are too slippery to take off."
 msgstr "%s %s خیلی لغزنده هستند و نمی‌شود آن‌ها را درآورد."
@@ -26092,10 +26095,10 @@ msgid "Your %s as %s..."
 msgstr "%s تو به عنوان %s..."
 
 msgid "%s can't reach the %s."
-msgstr "دست %s به %s نمی‌رسد."
+msgstr "%s به %s نمی‌رسد."
 
 msgid "Some text has been %s into the %s here."
-msgstr "متنی اینجا در %s %s شده است."
+msgstr "متنی اینجا روی %2$s %1$s شده است."
 
 msgid "Welcome %sto experience level %d."
 msgstr "به سطح تجربه %2$d %1$sخوش آمدی."
@@ -26119,7 +26122,7 @@ msgid "With %s effort you move %s."
 msgstr "با تلاش %s، %s را جابه‌جا می‌کنی."
 
 msgid "You aren't skilled enough to %s %s from %s."
-msgstr "به اندازه کافی مهارت نداری تا %s %s را از %s."
+msgstr "به اندازه کافی مهارت نداری تا %2$s را از %3$s %1$s."
 
 msgid "However, you %s%s."
 msgstr "با این حال، تو %s%s."
@@ -26134,7 +26137,7 @@ msgid "It %s rather %s down here."
 msgstr "این پایین %s نسبتاً %s."
 
 msgid "You don't have anything %sto %s."
-msgstr "چیزی برای %s نداری که %s."
+msgstr "چیزی %1$sبرای %2$s نداری."
 
 msgid "You %s to %s what is lying in %s."
 msgstr "تو %s که %s آنچه را که در %s افتاده است."
@@ -26149,13 +26152,13 @@ msgid "There %s %s under the %s here."
 msgstr "اینجا زیر %3$s، %1$s %2$s وجود دارد."
 
 msgid "%sour %s broke!"
-msgstr "%s %s شما شکست!"
+msgstr "%s %s تو شکست!"
 
 msgid "You can't %sunlock %s."
-msgstr "نمی‌توانی قفل %s را %sباز کنی."
+msgstr "نمی‌توانی %1$sقفل %2$s را باز کنی."
 
 msgid "You %s %s shatter!"
-msgstr "%s %s تو خرد می‌شود!"
+msgstr "تو %1$s که %2$s خرد می‌شود!"
 
 msgid "The %s%s coalesce%s."
 msgstr "%s%s به هم می‌پیوندند%s."
@@ -26308,7 +26311,7 @@ msgid "%s %s up!"
 msgstr "%s %s بالا!"
 
 msgid "You %s into the %s%c"
-msgstr "تو به درون %s %s می‌افتی%c"
+msgstr "تو به درون %2$s %1$s%3$c"
 
 msgid "The leash%s slip%s loose."
 msgstr "قلاده%s شل می‌شود%s."
@@ -26317,19 +26320,19 @@ msgid "There %s %s %s but you can't reach %s%s."
 msgstr "آنجا %s %s %s اما دستت به %s%s نمی‌رسد."
 
 msgid "You %s yourself around %s!"
-msgstr "تو دور %2$s می‌چرخی و %1$s می‌کنی!"
+msgstr "تو خود را دور %2$s %1$s!"
 
 msgid "You forget %syour training in %s."
 msgstr "تو %sآموزش خود در %s را فراموش می‌کنی."
 
 msgid "You %s to write the Great Yendorian Novel, but %s inspiration."
-msgstr "تو %s که رمان بزرگ یندوریایی را بنویسی، اما %s الهام."
+msgstr "تو %1$s که رمان بزرگ یندوریایی را بنویسی، اما الهام %2$s."
 
 msgid "You %sproduce really %s fan-fiction."
 msgstr "تو %s داستان‌های هواداری واقعاً %s تولید می‌کنی."
 
 msgid "Blood %ss %s your %s."
-msgstr "خون %s %s %s تو را."
+msgstr "خون %2$s %3$s تو را %1$s."
 
 msgid "%s %s reveals a secret door."
 msgstr "%s %s یک در مخفی را آشکار می‌کند."
@@ -26341,10 +26344,10 @@ msgid "You fail to %sleash something."
 msgstr "موفق نمی‌شوی چیزی را %sبه قلاده ببندی."
 
 msgid "You %s smoke."
-msgstr "تو %s دود."
+msgstr "تو دود %s."
 
 msgid "You jump up and %s back down."
-msgstr "به بالا می‌پری و %s به پایین برمی‌گردی."
+msgstr "به بالا می‌پری و دوباره به پایین %s."
 
 msgid "You suddenly feel %s."
 msgstr "ناگهان احساس %s می‌کنی."
@@ -26521,7 +26524,7 @@ msgid "\"Thanks for the tip, %s.\""
 msgstr "«ممنون بابت انعام، %s.»"
 
 msgid "You %sget forcefully wedged into a crevice."
-msgstr "تو %sget با شدت در یک شکاف گیر می‌کنی."
+msgstr "تو %s با شدت در یک شکاف گیر می‌کنی."
 
 msgid "You %s in the opposite direction."
 msgstr "در جهت مخالف %s."
@@ -26657,7 +26660,7 @@ msgid "You produce a frightful, grave%s sound."
 msgstr "صدایی ترسناک و حزن‌انگیز%s تولید می‌کنی."
 
 msgid "You beat a %sdeafening row!"
-msgstr "سر و صدای گوش‌خراشی با %s به پا می‌کنی!"
+msgstr "سر و صدای %sگوش‌خراشی به پا می‌کنی!"
 
 msgid "A %sfountain."
 msgstr "یک چشمه‌ی %s."
@@ -26684,10 +26687,10 @@ msgid "There are %s objects here."
 msgstr "%s شیء اینجا وجود دارد."
 
 msgid "You %s move a handspan with this load!"
-msgstr "با این بار %s می‌توانی به اندازه یک وجب حرکت کنی!"
+msgstr "با این بار %s به اندازه یک وجب حرکت کنی!"
 
 msgid "You are no longer stuck in the %s."
-msgstr "دیگر در %s گیر نافتاده‌ای."
+msgstr "دیگر در %s گیر نیفتاده‌ای."
 
 msgid "You drop your gloves%s!"
 msgstr "دستکش‌هایت را می‌اندازی%s!"
@@ -26708,7 +26711,7 @@ msgid "You feel less %s now."
 msgstr "حالا حس می‌کنی کمتر %s هستی."
 
 msgid "You dream that you feel less %s now."
-msgstr "خواب می‌بینی که حالا کمتر حس می‌کنی %s هستی."
+msgstr "خواب می‌بینی که حالا حس می‌کنی کمتر %s هستی."
 
 msgid "You feel %s now."
 msgstr "حالا حس می‌کنی %s هستی."
@@ -26750,7 +26753,7 @@ msgid "The mixture bubbles%s."
 msgstr "مخلوط قل‌قل می‌کند%s."
 
 msgid "You are suddenly moving %sfaster."
-msgstr "ناگهان داری %sسریع‌تر حرکت می‌کنی."
+msgstr "ناگهان %sسریع‌تر حرکت می‌کنی."
 
 msgid "\"Then die, %s!\""
 msgstr "«پس بمیر، %s!»"
@@ -26777,7 +26780,7 @@ msgid "Being confused, you %s the magic words..."
 msgstr "از آنجا که گیج هستی، کلمات جادویی را %s..."
 
 msgid "Nothing interesting %s."
-msgstr "چیز جالب %s."
+msgstr "هیچ چیز جالبی %s."
 
 msgid "You're not carrying anything%s to be identified."
 msgstr "چیزی%s برای شناسایی حمل نمی‌کنی."
@@ -26795,10 +26798,10 @@ msgid "That %s does not represent any monster."
 msgstr "آن %s نماینده هیچ هیولایی نیست."
 
 msgid "Such creatures %s exist in this world."
-msgstr "چنین موجوداتی در این دنیا %s وجود دارند."
+msgstr "چنین موجوداتی در این دنیا %s وجود ندارند."
 
 msgid "Where do you want to center the %scloud?"
-msgstr "می‌خواهی مرکز %sابر را کجا قرار دهی؟"
+msgstr "می‌خواهی مرکز ابر %sرا کجا قرار دهی؟"
 
 msgid "%s a whiff of rotten eggs."
 msgstr "%s بوی تخم‌مرغ گندیده."
@@ -26813,7 +26816,7 @@ msgid "You %shave no gold."
 msgstr "تو هیچ طلایی %s نداری."
 
 msgid "You %shave no gold or credit left."
-msgstr "دیگر هیچ طلا یا اعتباری برایت باقی نمانده است %s."
+msgstr "دیگر %sهیچ طلا یا اعتباری برایت باقی نمانده است."
 
 msgid "Your debt is %spaid off."
 msgstr "بدهی تو %sتسویه شده است."
@@ -26834,7 +26837,7 @@ msgid "\"By thine Imperious order, %s...\""
 msgstr "\"به فرمان آمرانهٔ تو، %s...\""
 
 msgid "The throne %s in a puff of logic."
-msgstr "تخت پادشاهی %s در ابری از منطق."
+msgstr "تخت پادشاهی در ابری از منطق %s."
 
 msgid "%s can't lay eggs!"
 msgstr "%s نمی‌تواند تخم بگذارد!"
@@ -26858,13 +26861,13 @@ msgid "\"Just the facts, %s.\""
 msgstr "\"فقط حقایق، %s.\""
 
 msgid "They won't hear you %s there."
-msgstr "آن‌ها صدایت را %s آنجا نخواهند شنید."
+msgstr "آن‌ها صدای تو را در آنجا %s نخواهند شنید."
 
 msgid "There's no one %s there."
 msgstr "هیچ‌کس %s آنجا نیست."
 
 msgid "That %screature is ignoring you!"
-msgstr "آن موجودِ %s دارد تو را نادیده می‌گیرد!"
+msgstr "آن موجود %s تو را نادیده می‌گیرد!"
 
 msgid "You can't.  The saddle %s cursed."
 msgstr "نمی‌توانی. زین %s نفرین‌شده است."
@@ -26876,11 +26879,10 @@ msgid "You materialize in %s location!"
 msgstr "تو در مکان %s ظاهر می‌شوی!"
 
 msgid "You %s in agony as your body begins to warp..."
-msgstr ""
-"تو در حالی که بدنت شروع به تغییر شکل می‌کند، %s از درد به خود می‌پیچی..."
+msgstr "تو در حالی که بدنت شروع به تغییر شکل می‌کند، از درد %s..."
 
 msgid "Your body rematerializes%s."
-msgstr "بدنت دوباره پدیدار می‌شود%s."
+msgstr "بدنت %s دوباره پدیدار می‌شود."
 
 msgid "You briefly feel %s."
 msgstr "تو برای لحظه‌ای احساس %s می‌کنی."
@@ -26901,13 +26903,13 @@ msgid "You cough%s"
 msgstr "تو سرفه می‌کنی%s"
 
 msgid "You slip %s."
-msgstr "تو %s لیز خوردی."
+msgstr "تو %s لیز می‌خوری."
 
 msgid "You see a candelabrum's flame%s die."
-msgstr "می‌بینی که شعلهٔ شمعدان %s خاموش می‌شود."
+msgstr "می‌بینی که شعله%s شمعدان خاموش می‌شود."
 
 msgid "You dream that you see a candelabrum's flame%s die."
-msgstr "خواب می‌بینی که می‌بینی شعلهٔ شمعدان %s خاموش می‌شود."
+msgstr "خواب می‌بینی که شعله%s شمعدان خاموش می‌شود."
 
 msgid "You stumble over debris%s."
 msgstr "پایت به آوار%s گیر می‌کند."
