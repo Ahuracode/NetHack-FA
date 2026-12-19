@@ -22285,7 +22285,7 @@ msgstr "مثل تایتانیک غرق می‌شوی."
 #. You()
 #: src/trap.c:5063
 msgid "You sink like a rock."
-msgstr "مثل یک سنگ غرق می‌شوی."
+msgstr "مثل یک سنگ فرو می‌روی."
 
 #. You()
 #: src/trap.c:5071 src/uhitm.c:2304
@@ -22336,7 +22336,7 @@ msgstr "مقداری از وسایلت را برای کاهش وزن بیرون 
 
 #: src/trap.c:5143
 msgid "Pheew!  That was close."
-msgstr "اووف! خیلی نزدیک بود."
+msgstr "اووف!  به‌خیر گذشت."
 
 #: src/trap.c:5148
 msgid "But in vain."
@@ -22419,7 +22419,7 @@ msgstr "تو تله خرس %s را خنثی می‌کنی."
 #: src/trap.c:5560
 #, c-format
 msgid "%s %s through %s web!"
-msgstr "%s از میان تار %s %s!"
+msgstr "%1$s از میان تار %3$s %2$s!"
 
 #. You()
 #: src/trap.c:5563
@@ -26410,25 +26410,25 @@ msgid "A mysterious force %s cave around you!"
 msgstr "نیرویی مرموز غار اطراف تو را %s می‌کند!"
 
 msgid "The boulder settles into the %spit."
-msgstr "تخته‌سنگ در %sگودال قرار می‌گیرد."
+msgstr "تخته‌سنگ در گودال %sقرار می‌گیرد."
 
 msgid "You cannot stay under%s long enough."
 msgstr "نمی‌توانی به اندازه کافی زیر%s بمانی."
 
 msgid "You hear a%s splash."
-msgstr "صدای آب‌بازی%sی می‌شنوی."
+msgstr "صدای شلپ%s می‌شنوی."
 
 msgid "You barely hear a%s splash."
-msgstr "به‌سختی صدای آب‌بازی%sی می‌شنوی."
+msgstr "به‌سختی صدای شلپ%s می‌شنوی."
 
 msgid "You dream that you hear a%s splash."
-msgstr "خواب می‌بینی که صدای آب‌بازی%sی می‌شنوی."
+msgstr "خواب می‌بینی که صدای شلپ%s می‌شنوی."
 
 msgid "%s from the heat!"
 msgstr "%s از گرما!"
 
 msgid "The water's force seems %ser now."
-msgstr "فشار آب اکنون %ser به نظر می‌رسد."
+msgstr "فشار آب اکنون %sتر به نظر می‌رسد."
 
 msgid "The sink %svanishes."
 msgstr "سینک %sناپدید می‌شود."
@@ -26458,19 +26458,19 @@ msgid "It is %s here."
 msgstr "اینجا %s است."
 
 msgid "You %s smoke..."
-msgstr "تو بوی دود %s..."
+msgstr "تو دود %s..."
 
 msgid "The heat %s gone."
 msgstr "گرما %s رفته است."
 
 msgid "You feel %sless hassled."
-msgstr "احساس می‌کنی دردسر کمتری %sداری."
+msgstr "احساس می‌کنی %sدردسر کمتری داری."
 
 msgid "You dream that you feel %sless hassled."
-msgstr "خواب می‌بینی که احساس می‌کنی دردسر کمتری %sداری."
+msgstr "خواب می‌بینی که احساس می‌کنی %sدردسر کمتری داری."
 
 msgid "There doesn't seem to be any object %s."
-msgstr "به نظر نمی‌رسد شیء %sی وجود داشته باشد."
+msgstr "به نظر نمی‌رسد هیچ شیئی %s وجود داشته باشد."
 
 msgid "You feel that monsters%s have difficulty pinpointing your location."
 msgstr "احساس می‌کنی هیولاها%s در تشخیص دقیق موقعیتت دچار مشکل می‌شوند."
@@ -26597,7 +26597,7 @@ msgid "You aren't carrying anything %s."
 msgstr "تو هیچ‌چیز %s حمل نمی‌کنی."
 
 msgid "There isn't any sort of lock up %s."
-msgstr "هیچ‌گونه قفلی بالا %s وجود ندارد."
+msgstr "هیچ‌گونه قفلی %s بالا وجود ندارد."
 
 msgid "You %s no lock on the drawbridge."
 msgstr "هیچ قفلی روی پل متحرک %s."

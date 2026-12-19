@@ -78,7 +78,7 @@ msgstr "یک ساکوبوس بیشتر از یک نیمف پیشروی خواه�
 
 #: dat/rumors.tru:15
 msgid "A wand can exorcize a past explorer's ghost."
-msgstr "یک عصای جادویی می‌تواند روح یک کاوشگر گذشته را احضار یا دفع کند."
+msgstr "یک عصای جادویی می‌تواند روح یک کاوشگر گذشته را دفع کند."
 
 #: dat/rumors.tru:16
 msgid "Acid blobs should be attacked bare-handed."
@@ -308,7 +308,7 @@ msgstr "جواهرات بسیار ارزشمندتر از آن هستند که �
 
 #: dat/rumors.tru:70
 msgid "Getting hungry?  Stop wearing rings!"
-msgstr "گرسنه می‌شوی؟ دیگر انگشترها را نپوش!"
+msgstr "گرسنه می‌شوی؟ دیگر انگشتر دست نکن!"
 
 #: dat/rumors.tru:71
 msgid ""
@@ -334,7 +334,7 @@ msgstr "سوالی داری؟ rec.games.roguelike.nethack را امتحان کن
 
 #: dat/rumors.tru:76
 msgid "Grave robbers sometimes get rich."
-msgstr "گورکن‌ها گاهی ثروتمند می‌شوند."
+msgstr "دزدان گور گاهی ثروتمند می‌شوند."
 
 #: dat/rumors.tru:77
 msgid "Guy Montag keeps his scrolls in a bag."
@@ -378,7 +378,7 @@ msgstr "توصیه نمی‌کنم با یک غول، توپ‌بازی کنی."
 
 #: dat/rumors.tru:87
 msgid "I'm watching you.  -- The Wizard of Yendor"
-msgstr "من تو را زیر نظر دارم. -- جادوگر یندر"
+msgstr "من تو را زیر نظر دارم. -- جادوگر یندور"
 
 #: dat/rumors.tru:88
 msgid "Ice boxes keep your food fresh."
@@ -394,7 +394,7 @@ msgstr "اگر جادوگر را بکشی، به مقام نیمه‌خدا ار
 
 #: dat/rumors.tru:91
 msgid "If you need a wand of digging, kindly ask the minotaur."
-msgstr "اگر به عصای حفاری نیاز داری، با مهربانی از مینوتور بپرس."
+msgstr "اگر به عصای حفاری نیاز داری، با مهربانی از مینوتور بخواه."
 
 #: dat/rumors.tru:92
 msgid "If you want to hit, use a dagger."
@@ -471,7 +471,7 @@ msgstr "سلاح‌هایت را از اسیدها دور نگه دار."
 
 #: dat/rumors.tru:109
 msgid "Kill a unicorn of your color and you kill your luck."
-msgstr "تک‌شاخی از رنگ خودت را بکش تا بخت خودت را کشته باشی."
+msgstr "تک‌شاخی هم‌رنگ خودت را بکش و بختت را می‌کشی."
 
 #: dat/rumors.tru:110
 msgid "Leather is waterproof.  Ever see a cow with an umbrella?"
@@ -527,7 +527,7 @@ msgstr "همه چکمه‌ها برای راه رفتن ساخته نشده‌ا
 #: dat/rumors.tru:122
 msgid "Nurses are trained to touch naked persons:  they don't harm them."
 msgstr ""
-"پرستارها آموزش دیده‌اند تا افراد برهنه را لمس کنند: آن‌ها به کسی آسیب "
+"پرستارها آموزش دیده‌اند تا افراد برهنه را لمس کنند: آن‌ها به آن‌ها آسیبی "
 "نمی‌رسانند."
 
 #: dat/rumors.tru:123
@@ -540,13 +540,12 @@ msgstr "روزی سگ کوچکت سگ بزرگی خواهد شد و تو به آ
 
 #: dat/rumors.tru:125
 msgid "Only female monsters can lay eggs."
-msgstr "فقط هیولاهای زن می‌توانند تخم بگذارند."
+msgstr "فقط هیولاهای ماده می‌توانند تخم بگذارند."
 
 #: dat/rumors.tru:126
 msgid ""
 "Only the most confused adventurers would read cursed destroy armor scrolls."
-msgstr ""
-"فقط ماجراجویان بسیار گیج ممکن است طومارهای نفرین‌شده نابودی زره را بخوانند."
+msgstr "فقط گیج‌ترین ماجراجویان طومارهای نفرین‌شده نابودی زره را می‌خوانند."
 
 #: dat/rumors.tru:127
 msgid ""
@@ -598,7 +597,7 @@ msgstr "هیس! این کار با آینه‌ها انجام می‌شود!"
 #: dat/rumors.tru:138
 msgid ""
 "Put on a ring of teleportation:  it will take you away from onslaught."
-msgstr "یک انگشتر تله‌پورت به تن کن: تو را از هجوم دشمن دور می‌کند."
+msgstr "یک انگشتر تله‌پورت به دست کن: تو را از هجوم دور می‌کند."
 
 #: dat/rumors.tru:139
 msgid "Rays aren't boomerangs, of course, but still..."
@@ -635,8 +634,7 @@ msgstr ""
 #: dat/rumors.tru:146
 msgid ""
 "Sacks protect contents from temperatures up to 452 degrees fahrenheit."
-msgstr ""
-"کیسه‌ها محتویات خود را در برابر دما تا ۴۵۲ درجه فارنهایت محافظت می‌کنند."
+msgstr "کیسه‌ها از محتویات خود تا دمای ۴۵۲ درجه فارنهایت محافظت می‌کنند."
 
 #: dat/rumors.tru:147
 msgid "Scrolls fading?  It's not the heat, it's the humidity."
@@ -670,7 +668,7 @@ msgstr "مغازه‌دارها ممکن است قیمت‌هایشان را ب�
 
 #: dat/rumors.tru:154
 msgid "Shopkeepers value money more than revenge."
-msgstr "مغازه‌دارها پول را بیش از انتقام ارزش می‌نهند."
+msgstr "مغازه‌دارها برای پول بیش از انتقام ارزش قائلند."
 
 #: dat/rumors.tru:155
 msgid "Some monsters can be tamed.  I once saw a hacker with a tame dragon!"
@@ -690,7 +688,7 @@ msgstr "کسی یک بار گفت آنچه بالا می‌رود < ممکن ا�
 
 #: dat/rumors.tru:158
 msgid "Someone's been spiking the pits!"
-msgstr "کسی گودال‌ها را میخ‌کوبی کرده است!"
+msgstr "کسی در گودال‌ها میخ کار گذاشته است!"
 
 #: dat/rumors.tru:159
 msgid ""
@@ -772,7 +770,7 @@ msgstr "همیشه چیزی اسرارآمیز درباره آینه‌ها وج
 
 #: dat/rumors.tru:176
 msgid "There is a Mastermind deep in the dungeon."
-msgstr "یک استاد بزرگ در اعماق سیاه‌چال وجود دارد."
+msgstr "یک مغز متفکر در اعماق سیاه‌چال وجود دارد."
 
 #: dat/rumors.tru:177
 msgid "There is a big treasure hidden in the zoo!"
@@ -823,7 +821,7 @@ msgstr "می‌گویند که یک کیف نگهداری نمی‌تواند ه
 
 #: dat/rumors.tru:188
 msgid "They say that a blessed tin of quasit meat is a quick meal."
-msgstr "می‌گویند که یک قوطی متبرک از گوشت کوزیت یک وعده غذایی سریع است."
+msgstr "می‌گویند که یک کنسرو متبرک گوشت کوزیت یک وعده غذایی سریع است."
 
 #: dat/rumors.tru:189
 msgid "They say that a cat avoids traps."
@@ -881,7 +879,7 @@ msgstr "می‌گویند که سنگ آهنربا جاذبه عجیبی دار�
 
 #: dat/rumors.tru:201
 msgid "They say that a lock pick by any other name is still a lock pick."
-msgstr "می‌گویند که شاه‌کلید با هر نام دیگری، باز هم همان شاه‌کلید است."
+msgstr "می‌گویند که قفل‌بازکن با هر نام دیگری، باز هم همان قفل‌بازکن است."
 
 #: dat/rumors.tru:202
 msgid "They say that a lucky amulet will block poisoned arrows."
@@ -1319,8 +1317,7 @@ msgstr ""
 #: dat/rumors.tru:291
 msgid "They say that sinks and armor don't mix, take your cloak off now!"
 msgstr ""
-"می‌گویند که سینک و زره‌ها با هم جور در نمی‌آیند، همین حالا شنل خود را در "
-"بیاور!"
+"می‌گویند که سینک و زره‌ها با هم جور در نمی‌آیند، همین حالا شنلت را در بیاور!"
 
 #: dat/rumors.tru:292
 msgid "They say that sinks run hot and cold and many flavors in between."
@@ -1346,8 +1343,7 @@ msgstr ""
 
 #: dat/rumors.tru:297
 msgid "They say that some fire ants will make you a hot meal."
-msgstr ""
-"می‌گویند که برخی مورچه‌های آتشین برای تو یک وعده غذای داغ درست می‌کنند."
+msgstr "می‌گویند که برخی مورچه‌های آتشین از تو یک وعده غذای داغ می‌سازند."
 
 #: dat/rumors.tru:298
 msgid ""
@@ -1982,8 +1978,8 @@ msgid ""
 "David London sez, \"Hey guys, *WIELD* a lizard corpse against a "
 "cockatrice!\""
 msgstr ""
-"دیوید لندن می‌گوید: «هی بچه‌ها، یک جسد مارمولک را در برابر کوکاتریس به دست "
-"بگیر!»"
+"دیوید لندن می‌گوید: «هی بچه‌ها، یک جسد مارمولک را در برابر کوکاتریس *به دست "
+"بگیرید*!»"
 
 #: dat/rumors.fal:48
 msgid "Death is just life's way of telling you you've been fired."
@@ -2860,8 +2856,7 @@ msgstr "می‌گویند که یک هکر بدشانس یک بار کنار م�
 
 #: dat/rumors.fal:235
 msgid "They say that and they say this but they never say never, never!"
-msgstr ""
-"می‌گویند که این را می‌گویند و آن را می‌گویند، اما هرگز نمی‌گویند هرگز، هرگز!"
+msgstr "می‌گویند این را و می‌گویند آن را، اما هرگز نمی‌گویند هرگز، هرگز!"
 
 #: dat/rumors.fal:236
 msgid "They say that any quantum mechanic knows that speed kills."
@@ -2882,7 +2877,8 @@ msgstr "می‌گویند که ساختن یک سیاه‌چال یک تلاش �
 
 #: dat/rumors.fal:240
 msgid "They say that chaotic characters never get a kick out of altars."
-msgstr "می‌گویند که شخصیت‌های آشوب‌گرا هرگز از محراب‌ها لذتی نمی‌برند."
+msgstr ""
+"می‌گویند که شخصیت‌های آشوب‌گرا هرگز از لگد زدن به محراب‌ها لذتی نمی‌برند."
 
 #: dat/rumors.fal:241
 msgid "They say that collapsing a dungeon often creates a panic."
