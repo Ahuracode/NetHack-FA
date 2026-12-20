@@ -26206,7 +26206,7 @@ msgid "You %s %s disappear!"
 msgstr "می‌بینی که %s %s ناپدید می‌شود!"
 
 msgid "You don't have anything%s to %s."
-msgstr "چیزی%s نداری که به آن %s."
+msgstr "چیزی%s نداری که %s."
 
 msgid "%s into %s."
 msgstr "%s به درون %s."
@@ -26221,7 +26221,7 @@ msgid "You are %s upon %s to turn aside evilness."
 msgstr "تو در حال %s بر %s هستی تا بدی را دفع کنی."
 
 msgid "A%s ghost appears next to you%c"
-msgstr "یک ارواح %s در کنار تو ظاهر می‌شود%c"
+msgstr "یک روح %s در کنار تو ظاهر می‌شود%c"
 
 msgid "%s shirt is obscured by %s%s."
 msgstr "پیراهن %s با %s%s پوشیده شده است."
@@ -26242,10 +26242,10 @@ msgid "Sent in %s%s."
 msgstr "%s%s فرستاده شد."
 
 msgid "You see %s gas cloud%s dissipate."
-msgstr "می‌بینی که %s ابر گاز%s پراکنده می‌شود."
+msgstr "می‌بینی که %s ابر گازی%s پراکنده می‌شود."
 
 msgid "You dream that you see %s gas cloud%s dissipate."
-msgstr "خواب می‌بینی که می‌بینی %s ابر گاز%s پراکنده می‌شود."
+msgstr "خواب می‌بینی که %s ابر گازی%s پراکنده می‌شود."
 
 msgid "This shop %s %s."
 msgstr "این مغازه %s %s."
@@ -26254,7 +26254,7 @@ msgid "you %scompensate %s for %s losses."
 msgstr "تو %sبه %s بابت خسارت‌های %s غرامت می‌پردازی."
 
 msgid "But you don't%s have enough gold%s."
-msgstr "اما طلا%s کافی برای این کار نداری%s."
+msgstr "اما طلای%s کافی نداری%s."
 
 msgid "You %shave no gold or credit%s."
 msgstr "تو %sطلا یا اعتباری نداری%s."
@@ -26266,7 +26266,7 @@ msgid "\"%s for the other %s before buying %s.\""
 msgstr "\"%s برای %s دیگر قبل از خرید %s.\""
 
 msgid "You don't%s have gold%s enough to pay for %s."
-msgstr "طلای کافی%s نداری تا هزینه %s را بپردازی%s."
+msgstr "طلای کافی%1$s نداری تا هزینه %3$s را بپردازی%2$s."
 
 msgid "You have %sestablished %ld %s credit."
 msgstr "تو %s%ld %s اعتبار ایجاد کرده‌ای."
@@ -26284,13 +26284,13 @@ msgid "You see %s%s consumed!"
 msgstr "می‌بینی که %s %s نابود شد!"
 
 msgid "You dream that you see %s%s consumed!"
-msgstr "خواب می‌بینی که می‌بینی %s %s نابود شد!"
+msgstr "خواب می‌بینی که %s %s نابود شد!"
 
 msgid "You %s down %s!"
-msgstr "تو به پایین %s %s!"
+msgstr "تو به پایین %2$s %1$s!"
 
 msgid "You %s down a %s%sshaft!"
-msgstr "تو به پایین یک %s%sچاه %s!"
+msgstr "تو به پایین یک %2$s%3$sچاه %1$s!"
 
 msgid "A board beneath you %s%s%s."
 msgstr "تخته‌ای زیر پای تو %s%s%s."
@@ -26939,7 +26939,7 @@ msgid "You sink like %s."
 msgstr "تو مانند %s غرق می‌شوی."
 
 msgid "Fortunately, you don't move %s it."
-msgstr "خوشبختانه، تو به %s آن حرکت نمی‌کنی."
+msgstr "خوشبختانه، %s آن حرکت نمی‌کنی."
 
 msgid "You cannot disable %s trap."
 msgstr "تو نمی‌توانی تله‌ی %s را غیرفعال کنی."
@@ -26963,10 +26963,10 @@ msgid "You %s to write that."
 msgstr "تو %s که آن را بنویسی."
 
 msgid "You feel frightened and %sstunned."
-msgstr "احساس ترس و %sمنگ بودن می‌کنی."
+msgstr "احساس ترس و %sمنگی می‌کنی."
 
 msgid "You dream that you feel frightened and %sstunned."
-msgstr "خواب می‌بینی که احساس ترس و %sمنگ بودن می‌کنی."
+msgstr "خواب می‌بینی که احساس ترس و %sمنگی می‌کنی."
 
 msgid "The figurine %sanimates!"
 msgstr "مجسمه %s جان می‌گیرد!"
