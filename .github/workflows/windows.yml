@@ -32,12 +32,17 @@ jobs:
         with:
           arch: x64
 
-      - name: Prepare tree (what sys\windows\nhsetup.bat does, minus its pause)
+      - name: Prepare tree (what sys\windows\nhsetup.bat does, minus its pause; fetch pdcursesmod)
         shell: cmd
         run: |
           if not exist binary mkdir binary
           copy /Y dat\license binary\license
           copy /Y sys\windows\Makefile.nmake src\Makefile
+          rem 5.0.1: pdcursesmod is fetched by sys\windows\fetch.cmd
+          rem (build-nmake.txt step 3), no longer by Makefile.nmake;
+          rem run from the top so that it creates and fills .\lib
+          call sys\windows\fetch.cmd pdcursesmod
+          if not exist lib\pdcursesmod\curses.h exit /b 1
 
       - name: "Build (nmake package, Release: DEBUGINFO=N -> /MT /O2, PDBs still emitted)"
         shell: cmd
