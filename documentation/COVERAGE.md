@@ -6,22 +6,22 @@ Translated = non-empty, non-fuzzy `msgstr`. Fuzzy = glossary suggestions awaitin
 
 | Component | Entries | Translated | % entries | Words | Translated words | % words | Fuzzy |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Interface | 1500 | 1500 | 100.0% | 5088 | 5088 | 100.0% | 0 |
-| Messages | 6836 | 6836 | 100.0% | 98055 | 98055 | 100.0% | 0 |
+| Interface | 1522 | 1508 | 99.1% | 5281 | 5154 | 97.6% | 0 |
+| Messages | 7108 | 7039 | 99.0% | 99867 | 99414 | 99.5% | 0 |
 | Monsters | 792 | 792 | 100.0% | 1313 | 1313 | 100.0% | 0 |
 | Objects | 652 | 652 | 100.0% | 1227 | 1227 | 100.0% | 0 |
-| Grammar | 516 | 516 | 100.0% | 856 | 856 | 100.0% | 0 |
+| Grammar | 517 | 517 | 100.0% | 857 | 857 | 100.0% | 0 |
 | Spells | 169 | 169 | 100.0% | 663 | 663 | 100.0% | 0 |
-| Quests | 488 | 488 | 100.0% | 13311 | 13311 | 100.0% | 0 |
-| Help | 937 | 937 | 100.0% | 59739 | 59739 | 100.0% | 0 |
-| Documentation | 1420 | 1420 | 100.0% | 40965 | 40965 | 100.0% | 0 |
-| **Total** | **13310** | **13310** | **100.0%** | **221217** | **221217** | **100.0%** | **0** |
+| Quests | 489 | 489 | 100.0% | 13423 | 13423 | 100.0% | 0 |
+| Help | 939 | 939 | 100.0% | 59789 | 59789 | 100.0% | 0 |
+| Documentation | 1420 | 1375 | 96.8% | 41064 | 39290 | 95.7% | 0 |
+| **Total** | **13608** | **13480** | **99.1%** | **223484** | **221130** | **98.9%** | **0** |
 
 Not included in the total (triaged separately; remainder is internal/non-visible):
 
 | Bucket | Entries | Translated | Words |
 |---|---:|---:|---:|
-| Fragments (triaged) | 8316 | 6763 | 20897 |
+| Fragments (triaged) | 8296 | 6625 | 21621 |
 
 ## What each component contains
 

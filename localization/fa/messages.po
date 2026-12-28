@@ -1,9 +1,9 @@
-# Persian (fa) translation of NetHack 5.0.0 — component: messages
+# Persian (fa) translation of NetHack 5.0.1 — component: messages
 # This file is distributed under the same license as NetHack.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Project-Id-Version: NetHack-FA 5.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: NetHack-FA team\n"
@@ -27005,3 +27005,52 @@ msgstr "چیزی بیرون بیاور"
 #. NetHack-FA: whole format added for composed text
 msgid "put something in"
 msgstr "چیزی داخلش بگذار"
+
+# ---- NetHack 5.0.1 (new/changed upstream strings) ----
+
+#: src/dothrow.c:1726 src/dothrow.c:1746 src/dothrow.c:1846
+#, c-format
+msgid "The tether comes off your %s."
+msgstr "بند از %s تو جدا می‌شود."
+
+#: src/dothrow.c:1796
+#, c-format
+msgid "Your tethered %s snaps back but the tether slips from your %s."
+msgstr "%s بسته‌شده‌ات برمی‌گردد اما بند از %s تو لیز می‌خورد."
+
+#. Your()
+#: src/dothrow.c:1810
+#, c-format
+msgid "Your tethered %s returns and hits your %s!"
+msgstr "%s بسته‌شده‌ات برمی‌گردد و به %s تو می‌خورد!"
+
+#. pline_The()
+#: src/dothrow.c:1835
+#, c-format
+msgid "The %s tether comes off your %s."
+msgstr "بند %s از %s تو جدا می‌شود."
+
+#: src/minion.c:302
+#, c-format
+msgid "%s %s something."
+msgstr "%s چیزی %s."
+
+#: src/rumors.c:561
+#, c-format
+msgid "True to her word, the Oracle %s%s: "
+msgstr "پیشگو، وفادار به حرفش، %s%s: "
+
+#. You()
+#: src/trap.c:5842
+#, c-format
+msgid "You know %s is not trapped."
+msgstr "می‌دانی که %s تله ندارد."
+
+#: src/wield.c:284
+#, c-format
+msgid "%s %s \"You be careful with my %s!\""
+msgstr "%s %s: «با %s من با احتیاط رفتار کن!»"
+
+#: src/wizcmds.c:458 src/wizcmds.c:485
+msgid "That file name is too long."
+msgstr "آن نام فایل خیلی بلند است."

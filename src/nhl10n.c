@@ -1,4 +1,4 @@
-/* NetHack-FA 5.0.0	nhl10n.c	message catalog (localization) layer */
+/* NetHack-FA 5.0.1	nhl10n.c	message catalog (localization) layer */
 /* Copyright (c) NetHack-FA contributors, 2026.                         */
 /* NetHack may be freely redistributed.  See license for details.       */
 

@@ -1,9 +1,9 @@
-# Persian (fa) translation of NetHack 5.0.0 — component: fragments
+# Persian (fa) translation of NetHack 5.0.1 — component: fragments
 # This file is distributed under the same license as NetHack.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Project-Id-Version: NetHack-FA 5.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: NetHack-FA team\n"
@@ -44150,3 +44150,104 @@ msgstr "انفجار %s"
 
 msgid "What do you want to %s?"
 msgstr "چه چیزی را برای %s انتخاب می‌کنی؟"
+
+# ---- NetHack 5.0.1 (new/changed upstream strings) ----
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#. fragment: Sprintf()
+#: src/botl.c:4576
+#, c-format
+msgid "(%d defined)"
+msgstr " (%d تعریف‌شده)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#. fragment: pline()
+#. fragment: You()
+#: src/explode.c:527 src/explode.c:559 src/explode.c:625
+msgid " explosion"
+msgstr "انفجار"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#. fragment: Sprintf()
+#: src/pickup.c:3974
+#, c-format
+msgid "on the %s"
+msgstr " روی %s"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#. other-call: memset()
+#: src/read.c:3192
+msgid "segment "
+msgstr "بخش"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#. expression: <expr>()
+#: src/wizcmds.c:2056
+msgid "glyph\tglyph identifier\tsym\tclr\tcustomcolor\tunicode\tutf8"
+msgstr "    گلیف  شناسه گلیف                             نماد   رنگ رنگ‌سفارشی یونیکد یوتی‌اف۸"
+
+#. other-call: mcmd_addmenu()
+#: src/cmd.c:4550
+msgid "Pray here"
+msgstr "این‌جا دعا کن"
+
+#. other-call: mcmd_addmenu()
+#: src/cmd.c:4551
+msgid "Engrave here"
+msgstr "این‌جا حکاکی کن"
+
+#. other-call: mcmd_addmenu()
+#: src/cmd.c:4552
+msgid "View attributes"
+msgstr "دیدن ویژگی‌ها"
+
+#. other-call: mcmd_addmenu()
+#: src/cmd.c:4553
+msgid "Access memories"
+msgstr "مرور خاطرات"
+
+#. other-call: mcmd_addmenu()
+#: src/cmd.c:4564
+msgid "Jump"
+msgstr "پریدن"
+
+#. other-call: mcmd_addmenu()
+#: src/cmd.c:4663
+msgid "Move here"
+msgstr "به این‌جا برو"
+
+#. fragment: pline()
+#: src/eat.c:1991
+msgid "funny."
+msgstr "خنده‌دار است."
+
+#. fragment: pline()
+#: src/eat.c:1991
+msgid "remarkable!"
+msgstr "فوق‌العاده است!"
+
+#. fragment: Strcpy()
+#: src/iactions.c:336
+msgid "Attach this leash to a pet"
+msgstr "این قلاده را به یک حیوان خانگی ببند"
+
+#. fragment: Sprintf()
+#: src/iactions.c:341
+#, c-format
+msgid "Detach this leash from %s"
+msgstr "این قلاده را از %s باز کن"
+
+#. fragment: Sprintf()
+#: src/options.c:9247
+msgid "Enter a target string and invert all matching entries"
+msgstr "یک رشتهٔ هدف وارد کن و همهٔ موارد منطبق را وارونه کن"
+
+#. expression: <expr>()
+#: src/shk.c:2084
+msgid "signs"
+msgstr "با اشاره می‌گوید"
+
+#. fragment: pline()
+#: src/sounds.c:709
+msgid "makes no sound."
+msgstr "صدایی درنمی‌آورد."

@@ -1,4 +1,4 @@
-/* NetHack-FA 5.0.0	mhdwrite.h	DirectWrite text renderer (C interface) */
+/* NetHack-FA 5.0.1	mhdwrite.h	DirectWrite text renderer (C interface) */
 /* Copyright (c) NetHack-FA contributors, 2026.                          */
 /* NetHack may be freely redistributed.  See license for details.        */
 

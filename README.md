@@ -4,11 +4,13 @@
 
 ## فارسی
 
-**NetHack-FA** نسخهٔ فارسی‌شدهٔ بازی کلاسیک [NetHack 5.0.0](https://www.nethack.org/) است؛
+**NetHack-FA** نسخهٔ فارسی‌شدهٔ بازی کلاسیک [NetHack 5.0.1](https://www.nethack.org/) است؛
 یک roguelike سیاه‌چال‌گردی که در آن با یک قهرمان (جادوگر، والکیری، تکاور و…)
 وارد سیاه‌چال‌های تباهی می‌شوی تا طلسم یندور را پیدا کنی. موتور بازی، قواعد،
 نقشه، کاشی‌ها و کلیدهای فرمان دقیقاً همان نسخهٔ اصلی‌اند؛ فقط متن بازی فارسی
 شده و رابط گرافیکی ویندوز راست‌به‌چپ واقعی دارد.
+
+نسخهٔ فعلی: **5.0.1-fa.1** (بر پایهٔ NetHack 5.0.1، منتشرشده در ۲۳ دسامبر ۲۰۲۶ با بیش از ۲۰۰ رفع اشکال و رفع مشکل امنیتی).
 
 ### ویژگی‌ها
 
@@ -64,14 +66,13 @@ nmake TARGET_CPU=x64 DEBUGINFO=N INTERNET_AVAILABLE=Y GIT_AVAILABLE=N NH_L10N=1 
 ```
 
 خروجی در پوشهٔ `binary` و بستهٔ zip در پوشهٔ `package` ساخته می‌شود.
-`INTERNET_AVAILABLE=Y` باعث می‌شود Lua و pdcursesmod خودکار دانلود شوند.
+از 5.0.1 کد Lua در خود مخزن است (`nhlua/lua`) و دانلود نمی‌شود.
 
 **لینوکس (tty):**
 
 ```sh
 sudo apt-get install libncurses-dev gettext
-cd sys/unix && sh setup.sh hints/linux.500 && cd ../..
-make fetch-lua
+cd sys/unix && sh setup.sh hints/linux.501 && cd ../..
 make WANT_WIN_TTY=1 NH_L10N=1 all
 make WANT_WIN_TTY=1 NH_L10N=1 install
 ```
@@ -103,7 +104,7 @@ make WANT_WIN_TTY=1 NH_L10N=1 install
 - [`documentation/RTL.md`](documentation/RTL.md) — نمایش راست‌به‌چپ در ویندوز
 - [`documentation/AUDIT.md`](documentation/AUDIT.md) — ممیزی متن و کد بالادستی
 - [`tools/l10n/README.md`](tools/l10n/README.md) — ابزارهای استخراج/ترجمه/اعتبارسنجی
-- [`README`](README) — README اصلی بالادستی NetHack 5.0.0 (انگلیسی، دست‌نخورده)
+- [`README`](README) — README اصلی بالادستی NetHack 5.0.1 (انگلیسی، دست‌نخورده)
 
 ### مجوز و انتساب
 
@@ -118,9 +119,11 @@ NetHack © Stichting Mathematisch Centrum و M. Stephenson و دیگر دارن�
 ## English
 
 **NetHack-FA** is a Persian (Farsi) localization of the classic roguelike
-[NetHack 5.0.0](https://www.nethack.org/). The game engine, rules, map, tiles
+[NetHack 5.0.1](https://www.nethack.org/). The game engine, rules, map, tiles
 and command keys are exactly upstream's; what changes is the language of the
 text and a true right-to-left Windows GUI.
+
+Current version: **5.0.1-fa.1** (based on NetHack 5.0.1, released 2026-12-23 with 200+ bug and security fixes).
 
 ### Features
 
@@ -175,14 +178,13 @@ nmake TARGET_CPU=x64 DEBUGINFO=N INTERNET_AVAILABLE=Y GIT_AVAILABLE=N NH_L10N=1 
 ```
 
 Output lands in `binary`, the zip package in `package`.
-`INTERNET_AVAILABLE=Y` lets the build fetch Lua and pdcursesmod itself.
+Since 5.0.1 Lua ships in the tree (`nhlua/lua`); nothing is downloaded for it.
 
 **Linux (tty):**
 
 ```sh
 sudo apt-get install libncurses-dev gettext
-cd sys/unix && sh setup.sh hints/linux.500 && cd ../..
-make fetch-lua
+cd sys/unix && sh setup.sh hints/linux.501 && cd ../..
 make WANT_WIN_TTY=1 NH_L10N=1 all
 make WANT_WIN_TTY=1 NH_L10N=1 install
 ```
@@ -214,7 +216,7 @@ From the automated RTL rendering selftest in CI (Windows GUI):
 - [`documentation/RTL.md`](documentation/RTL.md) — RTL rendering on Windows
 - [`documentation/AUDIT.md`](documentation/AUDIT.md) — upstream text/code audit
 - [`tools/l10n/README.md`](tools/l10n/README.md) — extraction/translation/validation tools
-- [`README`](README) — original upstream NetHack 5.0.0 README (unchanged)
+- [`README`](README) — original upstream NetHack 5.0.1 README (unchanged)
 
 ### License and attribution
 

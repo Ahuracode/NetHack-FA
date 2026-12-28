@@ -24,12 +24,12 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from nhl10n_common import REPO, Entry, read_po, write_po  # noqa: E402
 
-HEADER = """# Persian (fa) translation of NetHack 5.0.0 — component: {name}
+HEADER = """# Persian (fa) translation of NetHack 5.0.1 — component: {name}
 # This file is distributed under the same license as NetHack.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: NetHack-FA 5.0.0\\n"
+"Project-Id-Version: NetHack-FA 5.0.1\\n"
 "Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\\n"
 "Last-Translator: NetHack-FA team\\n"

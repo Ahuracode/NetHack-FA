@@ -1,4 +1,4 @@
-/* NetHack-FA 5.0.0	mhdwrite.cpp	DirectWrite text renderer          */
+/* NetHack-FA 5.0.1	mhdwrite.cpp	DirectWrite text renderer          */
 /* Copyright (c) NetHack-FA contributors, 2026.                          */
 /* NetHack may be freely redistributed.  See license for details.        */
 

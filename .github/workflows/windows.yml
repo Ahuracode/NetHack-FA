@@ -9,10 +9,15 @@ on:
 permissions:
   contents: read
 
+env:
+  # NetHack-FA release version (upstream NetHack 5.0.1 + Persian l10n)
+  FA_VERSION: 5.0.1-fa.1
+  FA_ZIP: NetHack-FA-5.0.1-win-x64.zip
+
 jobs:
   windows-x64:
-    # Official method: sys/windows/build-nmake.txt (Makefile.nmake, which
-    # fetches Lua 5.4.8 and pdcursesmod itself when INTERNET_AVAILABLE=Y).
+    # Official method: sys/windows/build-nmake.txt (Makefile.nmake; since
+    # 5.0.1 Lua is in the tree under nhlua/lua).
     name: Windows x64 Release (NetHackW.exe) l10n=${{ matrix.l10n }}
     runs-on: windows-latest
     strategy:
@@ -63,6 +68,14 @@ jobs:
           $z = Get-ChildItem package/*.zip | Where-Object { $_.Name -notlike "*debugsymbols*" } | Select-Object -First 1
           tar -tf $z.FullName | Select-String "fonts/"
 
+      - name: Release zip ${{ env.FA_ZIP }} (l10n=on)
+        if: matrix.l10n == 'on'
+        shell: pwsh
+        run: |
+          $z = Get-ChildItem package/*.zip | Where-Object { $_.Name -notlike "*debugsymbols*" } | Select-Object -First 1
+          Copy-Item $z.FullName "package/$env:FA_ZIP"
+          Get-Item "package/$env:FA_ZIP"
+
       - name: RTL rendering selftest with screenshots (l10n=on)
         if: matrix.l10n == 'on'
         shell: powershell
@@ -104,10 +117,9 @@ jobs:
           sudo apt-get -qq -y update
           sudo apt-get -qq -y install libncurses-dev gettext
 
-      - name: Configure (hints/linux.500) and fetch Lua
+      - name: Configure (hints/linux.501; Lua is in the tree since 5.0.1)
         run: |
-          cd sys/unix && sh setup.sh hints/linux.500 && cd ../..
-          make fetch-lua
+          cd sys/unix && sh setup.sh hints/linux.501 && cd ../..
 
       - name: Build and install
         run: |
@@ -117,11 +129,11 @@ jobs:
 
       - name: Sanity
         run: |
-          GAME=$HOME/nh/install/games/lib/nethackdir/nethack
+          GAME=$GITHUB_WORKSPACE/playground/nethack
           $GAME --version
           if [ "${{ matrix.l10n }}" = "on" ]; then
             # the l10n build ships nhl10n-fa.mo and starts in Persian
-            test -f $HOME/nh/install/games/lib/nethackdir/nhl10n-fa.mo
+            test -f $GITHUB_WORKSPACE/playground/nhl10n-fa.mo
             python3 tools/l10n/smoke_tty.py --game $GAME \
               --expect "خوش آمدی" --expect-not "Do not know what to do"
           else
@@ -132,7 +144,7 @@ jobs:
       - name: Catalog smoke tests (l10n=on)
         if: matrix.l10n == 'on'
         run: |
-          GAME=$HOME/nh/install/games/lib/nethackdir/nethack
+          GAME=$GITHUB_WORKSPACE/playground/nethack
           python3 tools/l10n/compile.py -o /tmp/ok.mo tools/l10n/testdata/smoke-fa.po
           python3 tools/l10n/compile.py --keep-invalid -o /tmp/bad.mo tools/l10n/testdata/smoke-bad-fa.po
           python3 tools/l10n/smoke_tty.py --game $GAME --catalog /tmp/ok.mo \
@@ -145,7 +157,7 @@ jobs:
         run: |
           pip install --quiet pyte
           python3 tools/l10n/play_tests.py \
-            --game $HOME/nh/install/games/lib/nethackdir/nethack --keep play-screens
+            --game $GITHUB_WORKSPACE/playground/nethack --keep play-screens
 
       - name: Upload play screens
         if: always() && matrix.l10n == 'on'

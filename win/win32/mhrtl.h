@@ -1,4 +1,4 @@
-/* NetHack-FA 5.0.0	mhrtl.h	UTF-8 / right-to-left glue for the GUI      */
+/* NetHack-FA 5.0.1	mhrtl.h	UTF-8 / right-to-left glue for the GUI      */
 /* Copyright (c) NetHack-FA contributors, 2026.                          */
 /* NetHack may be freely redistributed.  See license for details.        */
 

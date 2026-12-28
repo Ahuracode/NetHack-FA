@@ -1,9 +1,9 @@
-# Persian (fa) translation of NetHack 5.0.0 — component: help
+# Persian (fa) translation of NetHack 5.0.1 — component: help
 # This file is distributed under the same license as NetHack.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Project-Id-Version: NetHack-FA 5.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: NetHack-FA team\n"
@@ -17953,3 +17953,70 @@ msgstr "کتاب افسون را با ' بخوان"
 #: dat/tut-1.lua:329
 msgid "You \"quaff\" potions with '"
 msgstr "تو معجون‌ها را با ' \"می‌نوشی\""
+
+# ---- NetHack 5.0.1 (new/changed upstream strings) ----
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: dat/history:332
+msgid ""
+"People that contributed to the Windows port of NetHack 5.0 since the\n"
+"development of NetHack 5.0 began over eleven years ago, included\n"
+"Michael Allison, David Cohrs, Bart House, Pasi Kallinen, Alex Kompel,\n"
+"Dion Nicolaas, Derek S. Ray and Yitzhak Sapir."
+msgstr ""
+"          افرادی که از زمان آغاز توسعه NetHack 5.0 در بیش از یازده سال پیش،\n"
+"     در پورت ویندوز NetHack 5.0 مشارکت داشتند، شامل\n"
+"     مایکل آلیسون، دیوید کورز، بارت هاوس، پاسی کالینن، الکس کومپل،\n"
+"     دیون نیکولاس، درک اس. ری و اسحاق ساپیر بودند."
+
+#: dat/history:341
+msgid ""
+"NetHack 5.0.1 was released on December 23, 2026 containing over 200 bug\n"
+"and security fixes. NetHack 5.0.1 brought back support for old\n"
+"m68k Mac and Atari, and for PowerPC Mac thanks to Ingo Paschke.\n"
+"Ray Chason provided some needed modernization to X11 font-handling.\n"
+"Joris Goosen added a Nintendo 3DS port."
+msgstr ""
+"نت‌هک 5.0.1 در ۲۳ دسامبر ۲۰۲۶ با بیش از ۲۰۰ رفع اشکال\n"
+"و رفع مشکل امنیتی منتشر شد. نت‌هک 5.0.1 پشتیبانی از مک‌های قدیمی\n"
+"m68k و آتاری، و به لطف Ingo Paschke از مک PowerPC را بازگرداند.\n"
+"Ray Chason مدیریت قلم‌های X11 را به‌روز کرد.\n"
+"Joris Goosen نسخه‌ای برای Nintendo 3DS افزود."
+
+# 5.0.1: small upstream change, translation carried over
+#. keys: angel*
+#: dat/data.base:173
+msgctxt "encyclopedia entry"
+msgid ""
+"He answered and said unto them, he that soweth the good seed\n"
+"is the Son of man; the field is the world, and the good seed\n"
+"are the children of the kingdom; but the weeds are the\n"
+"children of the wicked one; the enemy that sowed them is the\n"
+"devil; the harvest is the end of the world; and the reapers\n"
+"are the angels.  As therefore the weeds are gathered and\n"
+"burned in the fire; so shall it be in the end of this world.\n"
+"[...]  So shall it be at the end of the world; the angels\n"
+"shall come forth, and sever the wicked from among the just,\n"
+"and shall cast them into the furnace of fire; there shall be\n"
+"wailing and gnashing of teeth.\n"
+"\t[ The Gospel According to Matthew, 13:37-40, 49-50 ]"
+msgstr ""
+"او پاسخ داد و به ایشان گفت: آن که بذر نیکو می‌کارد، پسر انسان است؛ مزرعه، جهان است و بذر نیکو، فرزندان پادشاهی هستند؛ اما علف‌های هرز، فرزندان شریر هستند؛ دشمنی که آن‌ها را کاشت، ابلیس است؛ درو، پایان جهان است و دروگران، فرشتگان هستند. پس همان‌طور که علف‌های هرز جمع‌آوری شده و در آتش سوزانده می‌شوند، در پایان این جهان نیز چنین خواهد بود.\n"
+"[...] پس در پایان جهان چنین خواهد شد؛ فرشتگان بیرون خواهند آمد و شریران را از میان عادلان جدا کرده و آنان را در کوره آتش خواهند انداخت؛ در آنجا گریه و دندان قروچه خواهد بود.\n"
+"\t[ انجیل به روایت متی، ۱۳:۳۷-۴۲، ۴۹-۵۰ ]"
+
+# 5.0.1: small upstream change, translation carried over
+#. keys: anu
+#: dat/data.base:223
+msgctxt "encyclopedia entry"
+msgid ""
+"Anu was the Babylonian god of the heavens, the monarch of\n"
+"the north star.  He was the oldest of the Babylonian gods,\n"
+"the father of all gods, and the ruler of heaven and destiny.\n"
+"Anu features strongly in the _akitu_ festival in\n"
+"Babylon, Uruk and other cities."
+msgstr "«آنو» خدای آسمان‌های بابلی و پادشاه ستاره قطبی بود. او قدیمی‌ترین خدایان بابلی، پدر همه خدایان و حاکم آسمان و سرنوشت بود. آنو در جشنواره «آتیکو» در بابل، اوروک و شهرهای دیگر نقش پررنگی دارد."
+
+#: dat/tut-1.lua:311
+msgid "Drop multiple items with '"
+msgstr "چند شیء را با ' بینداز"

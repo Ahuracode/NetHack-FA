@@ -1,9 +1,9 @@
-# Persian (fa) translation of NetHack 5.0.0 — component: interface
+# Persian (fa) translation of NetHack 5.0.1 — component: interface
 # This file is distributed under the same license as NetHack.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Project-Id-Version: NetHack-FA 5.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: NetHack-FA team\n"
@@ -7717,3 +7717,26 @@ msgstr "اینجا آرمیده است..."
 msgctxt "Windows resource"
 msgid "Welcome to NetHack"
 msgstr "به نت‌هک خوش آمدی"
+
+# ---- NetHack 5.0.1 (new/changed upstream strings) ----
+
+#. paranoid_query() prompt
+#: src/allmain.c:871
+msgid "Continue rerolling?"
+msgstr "تاس‌ریزی دوباره را ادامه می‌دهی؟"
+
+#. config_error_add() prompt
+#: src/cfgfiles.c:986
+msgid "Illegal value in MAX_REROLL_RATE (maximum is 255)"
+msgstr "مقدار غیرمجاز در MAX_REROLL_RATE (حداکثر ۲۵۵ است)"
+
+#. config_error_add() prompt
+#: src/symbols.c:837
+#, c-format
+msgid "%s=%s: value (%zu chars) is too long"
+msgstr "%s=%s: مقدار (%zu نویسه) خیلی بلند است"
+
+#: include/optlist.h:164
+msgctxt "option description"
+msgid "treat ALT+c as M-c (Meta+c, 8th bit set)"
+msgstr "ALT+c را M-c در نظر بگیر (Meta+c، بیت هشتم روشن)"

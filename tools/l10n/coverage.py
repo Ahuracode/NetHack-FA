@@ -8,7 +8,9 @@
 Counts come straight from localization/pot/*.pot (what exists to translate)
 and localization/<lang>/*.po (what is translated).  "Translated" means a
 non-empty, non-fuzzy msgstr; fuzzy suggestions are reported separately and
-are not counted.  Word counts are English words in the msgid, which is the
+are not counted.  All components compile into one runtime catalog, so a
+msgid translated in another component (e.g. a whole format in extra.po)
+counts as translated too.  Word counts are English words in the msgid, which is the
 fair measure for long texts (help, Guidebook) where one entry is a paragraph.
 """
 from __future__ import annotations
@@ -34,8 +36,26 @@ DESCR = {
 }
 
 
+_ANY = {}
+
+
+def any_translated(po_dir: str) -> dict:
+    """msgid keys translated in any .po of po_dir (one runtime catalog)."""
+    if po_dir not in _ANY:
+        d = {}
+        for f in sorted(os.listdir(po_dir)):
+            if f.endswith(".po"):
+                _, pent, _ = read_po(os.path.join(po_dir, f))
+                for e in pent:
+                    if not e.obsolete and e.translated:
+                        d.setdefault(e.key, e)
+        _ANY[po_dir] = d
+    return _ANY[po_dir]
+
+
 def count(pot_dir: str, po_dir: str, names):
     tot = dict(entries=0, words=0, tr=0, trw=0, fuzzy=0)
+    anyt = any_translated(po_dir) if os.path.isdir(po_dir) else {}
     for n in names:
         pot = os.path.join(pot_dir, n + ".pot")
         if not os.path.exists(pot):
@@ -51,6 +71,8 @@ def count(pot_dir: str, po_dir: str, names):
             tot["entries"] += 1
             tot["words"] += w
             e = tr.get(t.key)
+            if (e is None or not e.translated) and t.key in anyt:
+                e = anyt[t.key]
             if e is not None and e.translated:
                 tot["tr"] += 1
                 tot["trw"] += w

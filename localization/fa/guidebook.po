@@ -1,9 +1,9 @@
-# Persian (fa) translation of NetHack 5.0.0 — component: guidebook
+# Persian (fa) translation of NetHack 5.0.1 — component: guidebook
 # This file is distributed under the same license as NetHack.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: NetHack-FA 5.0.0\n"
+"Project-Id-Version: NetHack-FA 5.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/Ahuracode/NetHack-FA/issues\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
 "Last-Translator: NetHack-FA team\n"
@@ -17984,6 +17984,2651 @@ msgstr ""
 msgid ""
 "          Brand  and  product names are trademarks or registered "
 "trademarks\n"
+"     of their respective holders."
+msgstr ""
+"          نام‌های تجاری و محصولات، علائم تجاری یا علائم تجاری ثبت‌شده\n"
+"     متعلق به صاحبان مربوطه می‌باشند."
+
+# ---- NetHack 5.0.1 (new/changed upstream strings) ----
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:15
+msgid ""
+"                       Original version - Eric S. Raymond\n"
+"     (Edited and expanded for NetHack 5.0.1 by Mike Stephenson and others)"
+msgstr ""
+"                       نسخه اصلی - اریک اس. ریموند\n"
+"     (ویرایش و گسترش‌یافته برای NetHack 5.0.1 توسط مایک استفنسون و دیگران)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4856
+msgid ""
+"     news\n"
+"       Read the NetHack news file, if present (default on).  Since the news\n"
+"       is shown at the beginning of the game, there's no point  in  setting\n"
+"       this with the `O' command."
+msgstr ""
+"     news\n"
+"       فایل اخبار NetHack را در صورت وجود بخوانید (پیش‌فرض روشن). از آنجا که اخبار در ابتدای بازی نمایش داده می‌شود، تنظیم این مورد با دستور `O' فایده‌ای ندارد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4900
+msgid ""
+"     packorder\n"
+"       Specify   the   order   to   list   object   types    in    (default\n"
+"       \"\")[%?+!=/(*`0_\").  The value of this option should be a string con-\n"
+"       taining the symbols for the various object types.  Any omitted types\n"
+"       are filled in at the end from the previous order."
+msgstr ""
+"     packorder\n"
+"       ترتیب فهرست کردن انواع اشیاء در کوله‌پشتی را مشخص کنید (پیش‌فرض \"\")[%?+!=/(*`0_\"). مقدار این گزینه باید رشته‌ای شامل نمادهای انواع مختلف اشیاء باشد. هر نوع حذف‌شده‌ای در پایان از ترتیب قبلی پر می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4906
+msgid ""
+"     paranoid_confirmation\n"
+"       A  space  separated  list  of  specific  situations  where alternate\n"
+"       prompting is desired.  The  default  is  \"paranoid_confirmation:pray\n"
+"       swim trap\"."
+msgstr ""
+"     paranoid_confirmation\n"
+"       فهرستی با جداکننده فاصله از موقعیت‌های خاص که در آن‌ها پرسش جایگزین مورد نظر است. پیش‌فرض \"paranoid_confirmation:pray swim trap\" است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4962
+msgid ""
+"       By default, the pray, swim, and trap choices are enabled, the others\n"
+"       disabled.  To disable them without setting any of the other choices,\n"
+"       use  paranoid_confirmation:none.  To keep them enabled while setting\n"
+"       any of the others, you can include them in the  new  list,  such  as\n"
+"       paranoid_confirmation:attack pray swim Remove or you can precede the\n"
+"       first entry  in  the  list  with  a  plus  sign,  paranoid_confirma-\n"
+"       tion:+attack  Remove.   To  remove an entry that has been previously\n"
+"       set without removing others, precede the first  entry  in  the  list\n"
+"       with  a  minus  sign, paranoid_confirmation:-swim.  To both add some\n"
+"       new entries and remove some old ones, you  can  use  multiple  para-\n"
+"       noid_confirmation  option  settings, or you can use the `+' form and\n"
+"       list entries to be added by their name and entries to be removed  by\n"
+"       `!' and name.  The positive (no `!') and negative (with `!') entries\n"
+"       can be intermixed."
+msgstr "       به طور پیش‌فرض، گزینه‌های pray، swim و trap فعال هستند و بقیه غیرفعالند. برای غیرفعال کردن آن‌ها بدون تنظیم هیچ‌یک از گزینه‌های دیگر، از paranoid_confirmation:none استفاده کنید. برای فعال نگه داشتن آن‌ها در حین تنظیم هر یک از موارد دیگر، می‌توانید آن‌ها را در فهرست جدید بگنجانید، مانند paranoid_confirmation:attack pray swim Remove یا می‌توانید قبل از اولین ورودی در فهرست، یک علامت مثبت قرار دهید، paranoid_confirmation:+attack Remove. برای حذف ورودی که قبلاً تنظیم شده بدون حذف دیگران، قبل از اولین ورودی در فهرست یک علامت منفی قرار دهید، paranoid_confirmation:-swim. برای افزودن برخی ورودی‌های جدید و حذف برخی قدیمی، می‌توانید از چندین تنظیم گزینه paranoid_confirmation استفاده کنید، یا می‌توانید از فرم `+' استفاده کنید و ورودی‌هایی که قرار است اضافه شوند را با نامشان و ورودی‌هایی که قرار است حذف شوند را با `!' و نامشان فهرست کنید. ورودی‌های مثبت (بدون `!') و منفی (با `!') می‌توانند با هم ترکیب شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4977
+msgid ""
+"     pauper\n"
+"       Start the character with no possessions  (default  false).   Persis-\n"
+"       tent."
+msgstr ""
+"     pauper\n"
+"       شخصیت را بدون هیچ دارایی شروع کن (پیش‌فرض false). پایدار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4981
+msgid ""
+"       Also  start  with  no  spells  or skills, which are tied to starting\n"
+"       equipment.  Does not inhibit acquiring and using items, spells,  and\n"
+"       skills once play has started."
+msgstr "       همچنین بدون هیچ افسون یا مهارتی شروع کن، که به تجهیزات شروع وابسته هستند. مانع از به دست آوردن و استفاده از آیتم‌ها، افسون‌ها و مهارت‌ها پس از شروع بازی نمی‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4985
+msgid ""
+"     perm_invent\n"
+"       If  true, always display your current inventory in a window (default\n"
+"       false)."
+msgstr ""
+"     perm_invent\n"
+"       اگر true باشد، همیشه کوله‌بار فعلی خود را در یک پنجره نمایش بده (پیش‌فرض false)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:4989
+msgid ""
+"       This only makes sense for windowing system interfaces that implement\n"
+"       this  feature.   For  those  that do, the perminv_mode option can be\n"
+"       used to refine what gets displayed for perm_invent.  Setting that to\n"
+"       a value other than none while perm_invent is false will change it to\n"
+"       true."
+msgstr "       این فقط برای رابط‌های سیستم پنجره‌ای که این ویژگی را پیاده‌سازی می‌کنند منطقی است. برای آن‌هایی که این کار را می‌کنند، از گزینه perminv_mode می‌توان برای اصلاح آنچه برای perm_invent نمایش داده می‌شود استفاده کرد. تنظیم آن روی مقداری غیر از none در حالی که perm_invent برابر false است، آن را به true تغییر می‌دهد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5029
+msgid ""
+"     pettype\n"
+"       Specify the type of your initial pet, if you are playing a character\n"
+"       class that uses multiple types of pets; or choose to have no initial\n"
+"       pet  at all.  Possible values are \"cat\", \"dog\", \"horse\", and \"none\".\n"
+"       If the choice is not allowed for the role you are currently playing,\n"
+"       it will be silently ignored.  For example, \"horse\" will only be hon-\n"
+"       ored when playing a knight.  Cannot be set with the `O' command."
+msgstr ""
+"     pettype\n"
+"       نوع حیوان همراه اولیه خود را مشخص کن، اگر با حرفه‌ای بازی می‌کنی که از چندین نوع حیوان همراه استفاده می‌کند؛ یا انتخاب کن که اصلاً حیوان همراه اولیه‌ای نداشته باشی. مقادیر ممکن \"cat\"، \"dog\"، \"horse\" و \"none\" هستند. اگر این انتخاب برای حرفه‌ای که در حال حاضر با آن بازی می‌کنی مجاز نباشد، نادیده گرفته می‌شود. برای مثال، \"horse\" فقط هنگام بازی به عنوان شوالیه پذیرفته می‌شود. این گزینه با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5037
+msgid ""
+"     pickup_burden\n"
+"       When you pick up an item that would exceed  this  encumbrance  level\n"
+"       (Unencumbered,  Burdened,  streSsed,  straiNed,  overTaxed, or over-\n"
+"       Loaded), you will be asked if you want to continue.  (Default  `S').\n"
+"       Persistent."
+msgstr ""
+"     pickup_burden\n"
+"       هنگامی که آیتمی را برمی‌داری که باعث عبور از این سطح بار (سنگین‌بار، تحت فشار، در تقلا، از پا افتاده، یا بیش از حد بار) شود، از تو پرسیده می‌شود که آیا می‌خواهی ادامه دهی یا خیر. (پیش‌فرض `S'). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5043
+msgid ""
+"     pickup_stolen\n"
+"       If  this  option  is  on  and  autopickup is also on, try to pick up\n"
+"       things that a monster  stole  from  you,  even  if  they  aren't  in\n"
+"       pickup_types or match an autopickup exception.  Default is on.  Per-\n"
+"       sistent."
+msgstr ""
+"     pickup_stolen\n"
+"       اگر این گزینه فعال باشد و autopickup نیز روشن باشد، سعی کن چیزهایی را که هیولایی از تو دزدیده است برداری، حتی اگر در pickup_types نباشند یا با استثنای autopickup مطابقت نداشته باشند. پیش‌فرض روشن است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5049
+msgid ""
+"     pickup_thrown\n"
+"       If this option is on and autopickup is  also  on,  try  to  pick  up\n"
+"       things  that you threw, even if they aren't in pickup_types or match\n"
+"       an autopickup exception.  Default is on.  Persistent."
+msgstr ""
+"     pickup_thrown\n"
+"       اگر این گزینه فعال باشد و autopickup نیز روشن باشد، سعی کن چیزهایی را که پرتاب کرده‌ای برداری، حتی اگر در pickup_types نباشند یا با استثنای autopickup مطابقت نداشته باشند. پیش‌فرض روشن است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5054
+msgid ""
+"     pickup_types\n"
+"       Specify the object types to be picked  up  when  autopickup  is  on.\n"
+"       Default is all types.  Persistent."
+msgstr ""
+"     pickup_types\n"
+"       انواع اشیایی را که هنگام روشن بودن autopickup باید برداشته شوند، مشخص کن. پیش‌فرض همه انواع است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5058
+msgid ""
+"       The  value  is a list of object symbols, such as pickup_types:$?! to\n"
+"       pick up gold, scrolls, and potions.  You can  use  autopickup_excep-\n"
+"       tion configuration file lines to further refine autopickup behavior."
+msgstr "       مقدار آن فهرستی از نمادهای اشیاء است، مانند pickup_types:$?! برای برداشتن طلا، طومارها و معجون‌ها. می‌توانی از خطوط فایل پیکربندی autopickup_exception برای اصلاح بیشتر رفتار autopickup استفاده کنی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5062
+msgid ""
+"       There  is  no  way to set pickup_types to \"none\".  (Setting it to an\n"
+"       empty value reverts to \"all\".)  If you want to  avoid  automatically\n"
+"       picking  up  any types of items but do want to have autopickup on in\n"
+"       order to have autopickup_exception settings control what you do  and\n"
+"       don't  pick  up,  you can set pickup_types to `.'.  That is the type\n"
+"       symbol for venom and you won't come across any venom items so  won't\n"
+"       unintentionally pick such up."
+msgstr "       راهی برای تنظیم pickup_types روی \"none\" وجود ندارد. (تنظیم آن روی یک مقدار خالی به \"all\" برمی‌گردد.) اگر می‌خواهی از برداشتن خودکار هر نوع آیتمی جلوگیری کنی اما می‌خواهی autopickup روشن باشد تا تنظیمات autopickup_exception کنترل کنند چه چیزی را برداری و چه چیزی را برنداری، می‌توانی pickup_types را روی `.' تنظیم کنی. این نماد نوع برای زهر است و تو با هیچ آیتم زهری برخورد نخواهی کرد، بنابراین ناخواسته چنین چیزی را برنمی‌داری."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5070
+msgid ""
+"     pile_limit\n"
+"       When  walking  across  a  pile of objects on the floor, threshold at\n"
+"       which the message \"there are few/several/many objects here\" is given\n"
+"       instead  of  showing  a  popup  list of those objects.  A value of 0\n"
+"       means \"no limit\" (always list the objects); a value of 1 effectively\n"
+"       means \"never show the objects\" since the pile size will always be at\n"
+"       least that big; default value is 5.  Persistent."
+msgstr ""
+"     pile_limit\n"
+"       هنگام راه رفتن روی توده‌ای از اشیاء روی زمین، حد آستانه‌ای که در آن پیام «there are few/several/many objects here» به جای نمایش فهرست بازشو از آن اشیاء نمایش داده می‌شود. مقدار 0 به معنی «بدون محدودیت» (همیشه اشیاء را فهرست کن)؛ مقدار 1 عملاً به معنی «هرگز اشیاء را نشان نده» است زیرا اندازه توده همیشه حداقل به آن بزرگی خواهد بود؛ مقدار پیش‌فرض 5 است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5089
+msgid ""
+"     playmode\n"
+"       Values are \"normal\", \"explore\", or  \"debug\".   Allows  selection  of\n"
+"       explore  mode  (also  known  as  discovery mode) or debug mode (also\n"
+"       known as wizard mode) instead of normal play.  Debug mode might only\n"
+"       be  allowed  for  someone logged in under a particular user name (on\n"
+"       multi-user systems) or specifying a particular  character  name  (on\n"
+"       single-user  systems)  or it might be disabled entirely.  Requesting\n"
+"       it when not allowed or not possible results in explore mode instead.\n"
+"       Default is normal play."
+msgstr ""
+"     playmode\n"
+"       مقادیر \"normal\"، \"explore\" یا \"debug\" هستند. امکان انتخاب حالت کاوش (که به حالت کشف نیز معروف است) یا حالت اشکال‌زدایی (که به حالت جادوگر نیز معروف است) را به جای بازی عادی فراهم می‌کند. حالت اشکال‌زدایی ممکن است فقط برای کسی که با نام کاربری خاصی وارد شده (در سیستم‌های چندکاربره) یا نام شخصیت خاصی را مشخص کرده (در سیستم‌های تک‌کاربره) مجاز باشد یا ممکن است کاملاً غیرفعال باشد. درخواست آن در صورتی که مجاز یا ممکن نباشد، منجر به حالت کاوش می‌شود. پیش‌فرض بازی عادی است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5099
+msgid ""
+"     price_quotes\n"
+"       Whenever the game mentions the name of an object you haven't identi-\n"
+"       fied yet, it also mentions the range of buy and sell prices you have\n"
+"       seen  for  that  item  (to  help narrow down what it could be).  The\n"
+"       price shown is the unit price for one item (even when you are  look-\n"
+"       ing  at  a  stack of multiple items).  Many players may want to turn\n"
+"       this on while identifying objects, and then turn it back  off  again\n"
+"       for general play.  Default is off."
+msgstr ""
+"     price_quotes\n"
+"       هر زمان که بازی نام شیئی را که هنوز شناسایی نکرده‌ای ذکر می‌کند، محدوده قیمت خرید و فروشی را که برای آن آیتم دیده‌ای نیز ذکر می‌کند (تا به محدود کردن آنچه ممکن است باشد کمک کند). قیمت نشان داده شده، قیمت واحد برای یک آیتم است (حتی زمانی که به دسته‌ای از چندین آیتم نگاه می‌کنی). بسیاری از بازیکنان ممکن است بخواهند این گزینه را هنگام شناسایی اشیاء روشن کنند و سپس برای بازی عمومی دوباره آن را خاموش کنند. پیش‌فرض خاموش است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5108
+msgid ""
+"     pushweapon\n"
+"       Using the `w' (wield) command when already wielding something pushes\n"
+"       the old item into your alternate weapon slot (default  off).   Like-\n"
+"       wise  for  the  `a' (apply) command if it causes the applied item to\n"
+"       become wielded.  Persistent."
+msgstr ""
+"     pushweapon\n"
+"       استفاده از دستور `w' (به دست گرفتن) در حالی که قبلاً چیزی در دست داری، آیتم قدیمی را به شکاف سلاح جایگزین تو می‌فرستد (پیش‌فرض خاموش). همین امر برای دستور `a' (به‌کار بردن) نیز صادق است اگر باعث شود آیتم به‌کار برده شده به دست گرفته شود. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5117
+msgid ""
+"     quick_farsight\n"
+"       When set, usually prevents the \"you sense your surroundings\" message\n"
+"       where  play pauses to allow you to browse the map whenever clairvoy-\n"
+"       ance randomly activates.  Some situations, such as being  underwater\n"
+"       or  engulfed,  ignore this option.  It does not affect the clairvoy-\n"
+"       ance spell where pausing to examine revealed objects or monsters  is\n"
+"       less intrusive.  Default is off.  Persistent."
+msgstr ""
+"     quick_farsight\n"
+"       در صورت فعال بودن، معمولاً از نمایش پیام «تو محیط اطرافت را حس می‌کنی» که بازی را متوقف می‌کند تا بتوانید هنگام فعال شدن تصادفی روشن‌بینی، نقشه را مرور کنید، جلوگیری می‌کند. در برخی شرایط، مانند زیر آب بودن یا بلعیده شدن، این گزینه نادیده گرفته می‌شود. این گزینه بر افسون روشن‌بینی که در آن توقف برای بررسی اشیاء یا هیولاهای آشکار شده مزاحمت کمتری دارد، تأثیری نمی‌گذارد. پیش‌فرض خاموش است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5125
+msgid ""
+"     race\n"
+"       Selects  your  race  (for  example, race:human).  Choices are human,\n"
+"       dwarf, elf, gnome, and orc but most roles restrict which of the non-\n"
+"       human  races  are allowed.  See role for a description of how to use\n"
+"       negation to exclude choices."
+msgstr ""
+"     race\n"
+"       نژاد شخصیت خود را انتخاب می‌کند (برای مثال، race:human). گزینه‌ها شامل انسان، کوتوله، اِلف، گنوم و اورک هستند، اما بیشتر حرفه‌ها نژادهای غیرانسانی مجاز را محدود می‌کنند. برای توضیحات نحوه استفاده از نقیض برای حذف گزینه‌ها، به role مراجعه کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5131
+msgid ""
+"       If race is not specified, there is no default value; player will  be\n"
+"       prompted  unless  role forces a choice for race.  Cannot be set with\n"
+"       the `O' command.  Persistent."
+msgstr "       اگر race مشخص نشده باشد، مقدار پیش‌فرضی وجود ندارد؛ مگر اینکه حرفه، نژاد خاصی را تحمیل کند، از بازیکن پرسیده خواهد شد. با دستور `O' قابل تنظیم نیست. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5135
+msgid ""
+"     reroll\n"
+"       Allows rerolling your character's starting inventory and  attributes\n"
+"       (default false).  Persistent."
+msgstr ""
+"     reroll\n"
+"       اجازه می‌دهد کوله‌بار و ویژگی‌های آغازین شخصیت خود را دوباره تاس بریزید (پیش‌فرض نادرست). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5139
+msgid ""
+"       Note  that rerolling your character is not a recommended way to play\n"
+"       if aiming merely to win (a lucky start has a much smaller  influence\n"
+"       on  whether  or  not you win the game than your actions later in the\n"
+"       game).  This option exists partly as an  acknowledgement  that  some"
+msgstr "       توجه داشته باشید که اگر صرفاً هدف شما بردن بازی است، دوباره تاس ریختن برای شخصیت توصیه نمی‌شود (یک شروع خوش‌شانس تأثیر بسیار کمتری بر بردن یا نبردن بازی نسبت به اعمال شما در ادامه بازی دارد). این گزینه تا حدی به این دلیل وجود دارد که بپذیریم برخی"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5158
+msgid ""
+"     rest_on_space\n"
+"       Make the space bar a synonym for the `.'  (#wait)  command  (default\n"
+"       off).  Persistent."
+msgstr ""
+"     rest_on_space\n"
+"       کلید فاصله را به مترادفی برای دستور `.' (#wait) تبدیل می‌کند (پیش‌فرض خاموش). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5162
+msgid ""
+"     role\n"
+"       Pick your type of character (for example, role:Samurai); synonym for\n"
+"       character.  See name for an  alternate  method  of  specifying  your\n"
+"       role."
+msgstr ""
+"     role\n"
+"       نوع شخصیت خود را انتخاب کنید (برای مثال، role:Samurai)؛ مترادفی برای character. برای روش جایگزین جهت مشخص کردن حرفه خود، به name مراجعه کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5167
+msgid ""
+"       This  option can also be used to limit selection when role is chosen\n"
+"       randomly.  Use a space-separated list of  roles  and  either  negate\n"
+"       each  one  or  negate the option itself instead.  Negation is accom-\n"
+"       plished in the same manner as with boolean options, by prefixing the\n"
+"       option or its value(s) with `!' or \"no\".\n"
+"       Examples:"
+msgstr ""
+"       این گزینه همچنین می‌تواند برای محدود کردن انتخاب هنگام انتخاب تصادفی حرفه استفاده شود. از فهرستی از حرفه‌ها که با فاصله جدا شده‌اند استفاده کنید و یا هر کدام را نفی کنید یا خود گزینه را نفی کنید. نفی به همان روش گزینه‌های بولی، با پیشوند قرار دادن `!' یا \"no\" قبل از گزینه یا مقدار(های) آن انجام می‌شود.\n"
+"       مثال‌ها:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5177
+msgid ""
+"       There  can  be  multiple instances of the role option if they're all\n"
+"       negations."
+msgstr "       اگر همه نفی باشند، می‌تواند چندین نمونه از گزینه role وجود داشته باشد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5180
+msgid ""
+"       If role is not specified, there is no default value; player will  be\n"
+"       prompted.  Cannot be set with the `O' command.  Persistent."
+msgstr "       اگر role مشخص نشده باشد، مقدار پیش‌فرضی وجود ندارد؛ از بازیکن پرسیده خواهد شد. با دستور `O' قابل تنظیم نیست. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5188
+msgid ""
+"     rlecomp\n"
+"       When  writing out a save file, perform run length compression of the\n"
+"       map.  Not all ports support run length compression. It has no effect\n"
+"       on reading an existing save file."
+msgstr ""
+"     rlecomp\n"
+"       هنگام نوشتن فایل ذخیره، فشرده‌سازی طول اجرا (RLE) را روی نقشه انجام دهید. همه درگاه‌ها از فشرده‌سازی طول اجرا پشتیبانی نمی‌کنند. این گزینه تأثیری بر خواندن فایل ذخیره موجود ندارد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5193
+msgid ""
+"     runmode\n"
+"       Controls  the  amount  of  screen  updating  for the map window when\n"
+"       engaged in multi-turn movement (running via shift+direction or  con-\n"
+"       trol+direction  and  so  forth,  or  via the travel command or mouse\n"
+"       click).  The possible values are:"
+msgstr ""
+"     runmode\n"
+"       میزان به‌روزرسانی صفحه برای پنجره نقشه را هنگام حرکت چند نوبتی کنترل می‌کند (دویدن از طریق shift+جهت یا control+جهت و غیره، یا از طریق دستور سفر یا کلیک ماوس). مقادیر ممکن عبارتند از:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5204
+msgid ""
+"       This option only affects the game's screen display, not  the  actual\n"
+"       results  of  moving.   The default is \"run\"; versions prior to 3.4.1\n"
+"       used \"teleport\" only.  Whether or not the effect is noticeable  will\n"
+"       depend  upon  the window port used or on the type of terminal.  Per-\n"
+"       sistent."
+msgstr "       این گزینه فقط بر نمایش صفحه بازی تأثیر می‌گذارد، نه نتایج واقعی حرکت. پیش‌فرض \"run\" است؛ نسخه‌های قبل از 3.4.1 فقط از \"teleport\" استفاده می‌کردند. اینکه آیا این اثر قابل توجه است یا خیر، به درگاه پنجره استفاده شده یا نوع ترمینال بستگی دارد. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5225
+msgid ""
+"     safe_wait\n"
+"       Prevents  you  from waiting or searching when next to a hostile mon-\n"
+"       ster (default on). Persistent."
+msgstr ""
+"     safe_wait\n"
+"       از انتظار یا جست‌وجوی شما در کنار یک هیولای متخاصم جلوگیری می‌کند (پیش‌فرض روشن). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5229
+msgid ""
+"     sanity_check\n"
+"       Evaluate monsters, objects, and map  prior  to  each  turn  (default\n"
+"       off).  Debug mode only."
+msgstr ""
+"     sanity_check\n"
+"       ارزیابی هیولاها، اشیاء و نقشه قبل از هر نوبت (پیش‌فرض خاموش). فقط در حالت اشکال‌زدایی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5233
+msgid ""
+"     scores\n"
+"       Control  what  parts of the score list you are shown at the end (for\n"
+"       example \"scores:5 top scores/4 around my score/own  scores\").   Only\n"
+"       the  first  letter of each category (`t', `a', or `o') is necessary.\n"
+"       Persistent."
+msgstr ""
+"     scores\n"
+"       کنترل اینکه چه بخش‌هایی از فهرست امتیازات در پایان به شما نشان داده شود (برای مثال \"scores:5 top scores/4 around my score/own scores\"). فقط اولین حرف هر دسته (`t'، `a'، یا `o') لازم است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5239
+msgid ""
+"     showdamage\n"
+"       Whenever your character takes damage, show a message of  the  damage\n"
+"       taken, and the amount of hit points left."
+msgstr ""
+"     showdamage\n"
+"       هر زمان که شخصیت شما آسیب ببیند، پیامی از میزان آسیب وارد شده و مقدار جان باقی‌مانده نشان داده می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5243
+msgid ""
+"     showexp\n"
+"       Show  your  accumulated  experience  points  on bottom line (default\n"
+"       off).  Persistent."
+msgstr ""
+"     showexp\n"
+"       نمایش امتیازات تجربه انباشته شده شما در خط پایین (پیش‌فرض خاموش). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5247
+msgid ""
+"     showrace\n"
+"       Display yourself as the glyph for your race, rather than  the  glyph\n"
+"       for  your  role  (default off).  Note that this setting affects only\n"
+"       the appearance of the display, not the  way  the  game  treats  you.\n"
+"       Persistent."
+msgstr ""
+"     showrace\n"
+"       خودتان را به عنوان گلیف نژادتان نمایش دهید، نه گلیف حرفه‌تان (پیش‌فرض خاموش). توجه داشته باشید که این تنظیم فقط بر ظاهر نمایش تأثیر می‌گذارد، نه نحوه رفتار بازی با شما. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5253
+msgid ""
+"     showscore\n"
+"       Show  your  approximate  accumulated  score  on bottom line (default\n"
+"       off).  By default, this feature is suppressed when building the pro-\n"
+"       gram.  Persistent."
+msgstr ""
+"     showscore\n"
+"       نمایش امتیاز تقریبی جمع‌آوری‌شده در خط پایین (پیش‌فرض خاموش). به‌طور پیش‌فرض، این ویژگی هنگام ساخت برنامه غیرفعال است. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5258
+msgid ""
+"     showvers\n"
+"       Include the game's version number on the status lines (default off).\n"
+"       Potentially useful if you switch between different versions or vari-\n"
+"       ants,  or  you are making screenshots or streaming video.  Using the\n"
+"       statuslines:3 option is recommended so that there will be more  room\n"
+"       available  for  status information, unless you're using NetHack's Qt\n"
+"       interface or your terminal emulator window displays  fewer  than  25\n"
+"       lines.  Persistent."
+msgstr ""
+"     showvers\n"
+"       گنجاندن شماره نسخه بازی در خطوط وضعیت (پیش‌فرض خاموش). اگر بین نسخه‌ها یا گونه‌های مختلف جابه‌جا می‌شوید، یا در حال گرفتن اسکرین‌شات یا استریم ویدیو هستید، احتمالاً مفید است. استفاده از گزینه statuslines:3 توصیه می‌شود تا فضای بیشتری برای اطلاعات وضعیت در دسترس باشد، مگر اینکه از رابط کاربری Qt در NetHack استفاده می‌کنید یا پنجره شبیه‌ساز ترمینال شما کمتر از ۲۵ خط نمایش می‌دهد. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5267
+msgid ""
+"       The  versinfo  option provides limited control over what information\n"
+"       showvers displays."
+msgstr "       گزینه versinfo کنترل محدودی بر اطلاعاتی که showvers نمایش می‌دهد، فراهم می‌کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5291
+msgid ""
+"       o - list  object  types  by  class,  in  discovery order within each\n"
+"           class; default;\n"
+"       s - list object types by sortloot classification: by class, by  sub-\n"
+"           class  within class for classes which have substantial groupings\n"
+"           (like helmets, boots, gloves, and  so  forth  for  armor),  with\n"
+"           object  types  partly-discovered via assigned name coming before\n"
+"           fully identified types;\n"
+"       c - list by class, alphabetically within each class;\n"
+"       a - list alphabetically across all classes."
+msgstr ""
+"       o - فهرست کردن انواع اشیاء بر اساس کلاس، به ترتیب کشف در هر کلاس؛ پیش‌فرض؛\n"
+"       s - فهرست کردن انواع اشیاء بر اساس طبقه‌بندی sortloot: بر اساس کلاس، و زیرکلاس در هر کلاس برای کلاس‌هایی که گروه‌بندی‌های قابل‌توجهی دارند (مانند کلاه‌خودها، پوتین‌ها، دستکش‌ها و غیره برای زره‌ها)، با انواع اشیائی که تا حدی از طریق نام انتسابی کشف شده‌اند قبل از انواع کاملاً شناسایی‌شده؛\n"
+"       c - فهرست کردن بر اساس کلاس، به ترتیب الفبایی در هر کلاس؛\n"
+"       a - فهرست کردن به ترتیب الفبایی در تمام کلاس‌ها."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5301
+msgid ""
+"       Can be interactively set via the `O' command or via  using  the  `m'\n"
+"       prefix before the `\\' or ``' command."
+msgstr "       می‌توان به‌صورت تعاملی از طریق دستور `O' یا با استفاده از پیشوند `m' قبل از دستور `\\' یا ``' تنظیم کرد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5304
+msgid ""
+"     sortloot\n"
+"       Controls  the sorting behavior of the pickup lists for inventory and\n"
+"       #loot commands and some others.  Persistent."
+msgstr ""
+"     sortloot\n"
+"       کنترل رفتار مرتب‌سازی فهرست‌های برداشتن برای دستورات کوله‌بار و #loot و برخی دیگر. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5310
+msgid ""
+"       full - always sort the lists;\n"
+"       loot - only sort the lists that don't use  inventory  letters,  like\n"
+"              with the #loot and pickup commands;\n"
+"       none - show lists the traditional way without sorting; default."
+msgstr ""
+"       full - همیشه فهرست‌ها را مرتب کن؛\n"
+"       loot - فقط فهرست‌هایی را مرتب کن که از حروف کوله‌بار استفاده نمی‌کنند، مانند دستورات #loot و برداشتن؛\n"
+"       none - نمایش فهرست‌ها به روش سنتی بدون مرتب‌سازی؛ پیش‌فرض."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5315
+msgid ""
+"     sortpack\n"
+"       Sort  the  pack  contents by type when displaying inventory (default\n"
+"       on).  Persistent."
+msgstr ""
+"     sortpack\n"
+"       مرتب‌سازی محتویات کوله‌پشتی بر اساس نوع هنگام نمایش کوله‌بار (پیش‌فرض روشن). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5325
+msgid ""
+"       t - traditional--order by monster level; ties are broken by internal\n"
+"           monster index; default;\n"
+"       d - order by monster difficulty  rating;  ties  broken  by  internal\n"
+"           index;\n"
+"       a - order  alphabetically,  first  any  unique monsters then all the\n"
+"           others;\n"
+"       c - order by monster class, by low to high level within each class;\n"
+"       n - order by count, high to low; ties are broken by internal monster\n"
+"           index;\n"
+"       z - order by count, low to high; ties broken by internal index."
+msgstr ""
+"       t - سنتی--مرتب‌سازی بر اساس سطح هیولا؛ تساوی‌ها با شاخص داخلی هیولا شکسته می‌شوند؛ پیش‌فرض؛\n"
+"       d - مرتب‌سازی بر اساس درجه سختی هیولا؛ تساوی‌ها با شاخص داخلی شکسته می‌شوند؛\n"
+"       a - مرتب‌سازی الفبایی، ابتدا هر هیولای منحصربه‌فرد و سپس بقیه؛\n"
+"       c - مرتب‌سازی بر اساس کلاس هیولا، از سطح پایین به بالا در هر کلاس؛\n"
+"       n - مرتب‌سازی بر اساس تعداد، از زیاد به کم؛ تساوی‌ها با شاخص داخلی هیولا شکسته می‌شوند؛\n"
+"       z - مرتب‌سازی بر اساس تعداد، از کم به زیاد؛ تساوی‌ها با شاخص داخلی شکسته می‌شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5336
+msgid ""
+"       Can  be interactively set via the `m O' command or via using the `m'\n"
+"       prefix before either the #vanquished command or the #genocided  com-\n"
+"       mand."
+msgstr "       می‌توان به‌صورت تعاملی از طریق دستور `m O' یا با استفاده از پیشوند `m' قبل از دستور #vanquished یا #genocided تنظیم کرد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5357
+msgid ""
+"     sparkle\n"
+"       Display a sparkly effect when a monster (including yourself) is  hit\n"
+"       by an attack to which it is resistant (default on).  Persistent."
+msgstr ""
+"     sparkle\n"
+"       نمایش یک جلوه درخشان هنگام برخورد حمله به هیولایی (از جمله خودتان) که نسبت به آن مقاوم است (پیش‌فرض روشن). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5372
+msgid ""
+"     status_updates\n"
+"       Allow  updates  to  the  status  lines  at  the bottom of the screen\n"
+"       (default true)."
+msgstr ""
+"     status_updates\n"
+"       اجازه به‌روزرسانی خطوط وضعیت در پایین صفحه (پیش‌فرض درست)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5376
+msgid ""
+"     suppress_alert\n"
+"       This option may be set to a NetHack version level to suppress  alert\n"
+"       notification  messages about feature changes for that and prior ver-\n"
+"       sions (for example \"suppress_alert:3.3.1\")."
+msgstr ""
+"     suppress_alert\n"
+"       این گزینه ممکن است روی یک سطح نسخه NetHack تنظیم شود تا پیام‌های اطلاع‌رسانی هشدار درباره تغییرات ویژگی برای آن نسخه و نسخه‌های قبلی سرکوب شود (برای مثال \"suppress_alert:3.3.1\")."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5381
+msgid ""
+"     symset\n"
+"       This option may be used to select one of the named symbol sets found\n"
+"       within  \"symbols\" to alter the symbols displayed on the screen.  Use\n"
+"       \"symset:default\" to explicitly select the default symbols."
+msgstr ""
+"     symset\n"
+"       این گزینه ممکن است برای انتخاب یکی از مجموعه‌های نماد نام‌گذاری‌شده موجود در \"symbols\" برای تغییر نمادهای نمایش داده شده در صفحه استفاده شود. از \"symset:default\" برای انتخاب صریح نمادهای پیش‌فرض استفاده کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5386
+msgid ""
+"     terrainstatus\n"
+"       Display an extra status condition describing the  spot  beneath  the\n"
+"       hero's feet (default off, not supported by all interfaces)."
+msgstr ""
+"     terrainstatus\n"
+"       نمایش یک وضعیت اضافی که مکان زیر پای قهرمان را توصیف می‌کند (پیش‌فرض خاموش، توسط همه رابط‌ها پشتیبانی نمی‌شود)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5390
+msgid ""
+"     time\n"
+"       Show  the  elapsed  game time in turns on bottom line (default off).\n"
+"       Persistent."
+msgstr ""
+"     time\n"
+"       نمایش زمان سپری‌شده بازی بر حسب نوبت در خط پایین (پیش‌فرض خاموش). ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5394
+msgid ""
+"     timed_delay\n"
+"       When pausing momentarily for display effect, such as with explosions\n"
+"       and moving objects, use a timer rather than sending extra characters\n"
+"       to the screen.  (Applies to  \"tty\"  and  \"curses\"  interfaces  only;\n"
+"       \"X11\"  interface always uses a timer-based delay.  The default is on\n"
+"       if configured into the program.)  Persistent."
+msgstr ""
+"     timed_delay\n"
+"       هنگام مکث لحظه‌ای برای جلوه‌های نمایشی، مانند انفجارها و اشیاء متحرک، به جای ارسال کاراکترهای اضافی به صفحه، از یک زمان‌سنج استفاده کن. (فقط برای رابط‌های \"tty\" و \"curses\" اعمال می‌شود؛ رابط \"X11\" همیشه از تأخیر مبتنی بر زمان‌سنج استفاده می‌کند. مقدار پیش‌فرض در صورت پیکربندی در برنامه، روشن است.) ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5419
+msgid ""
+"     toptenwin\n"
+"       Put the ending display in a NetHack  window  instead  of  on  stdout\n"
+"       (default  off).   Setting  this  option makes the score list visible\n"
+"       when a windowing version of NetHack is started without a parent win-\n"
+"       dow, but it no longer leaves the score list around after game end on\n"
+"       a terminal or emulating window."
+msgstr ""
+"     toptenwin\n"
+"       نمایش پایان بازی را به جای خروجی استاندارد (stdout) در یک پنجره NetHack قرار بده (پیش‌فرض خاموش است). تنظیم این گزینه باعث می‌شود که فهرست امتیازها هنگام شروع نسخه پنجره‌ای NetHack بدون پنجره والد قابل مشاهده باشد، اما پس از پایان بازی در ترمینال یا پنجره شبیه‌ساز، دیگر فهرست امتیازها را باقی نمی‌گذارد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5426
+msgid ""
+"     travel\n"
+"       Allow the travel command via mouse click (default on).  Turning this\n"
+"       option off will prevent the game from attempting unintended moves if\n"
+"       you make inadvertent mouse clicks  on  the  map  window.   Does  not\n"
+"       affect traveling via the `_' (\"#travel\") command.  Persistent."
+msgstr ""
+"     travel\n"
+"       اجازه دادن به دستور سفر از طریق کلیک ماوس (پیش‌فرض روشن است). خاموش کردن این گزینه از حرکات ناخواسته در صورت کلیک‌های تصادفی ماوس در پنجره نقشه جلوگیری می‌کند. این گزینه بر سفر از طریق دستور `_' (\"#travel\") تأثیری ندارد. ماندگار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5442
+msgid ""
+"     weaponstatus\n"
+"       Display an extra status condition which describes currently  wielded\n"
+"       weapon (default off, not supported by all interfaces)."
+msgstr ""
+"     weaponstatus\n"
+"       نمایش یک وضعیت اضافی که سلاح به دست گرفته شده فعلی را توصیف می‌کند (پیش‌فرض خاموش است، توسط همه رابط‌ها پشتیبانی نمی‌شود)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5452
+msgid ""
+"     whatis_coord\n"
+"       When  using  the  `/' or `;' commands to look around on the map with\n"
+"       autodescribe on, display coordinates after  the  description.   Also\n"
+"       works in other situations where you are asked to pick a location."
+msgstr ""
+"     whatis_coord\n"
+"       هنگام استفاده از دستورات `/' یا `;' برای نگاه کردن به اطراف در نقشه با روشن بودن autodescribe، مختصات را پس از توضیحات نمایش بده. همچنین در موقعیت‌های دیگری که از تو خواسته می‌شود مکانی را انتخاب کنی، کار می‌کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5465
+msgid ""
+"       The  whatis_coord option is also used with the \"/m\", \"/M\", \"/o\", and\n"
+"       \"/O\" sub-commands of `/', where the  \"none\"  setting  is  overridden\n"
+"       with \"map\"."
+msgstr "       گزینه whatis_coord همچنین با زیر-دستورهای \"/m\"، \"/M\"، \"/o\" و \"/O\" از `/' استفاده می‌شود، که در آن تنظیم \"none\" با \"map\" جایگزین می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5469
+msgid ""
+"     whatis_filter\n"
+"       When  getting  a  location  on  the map, and using the keys to cycle\n"
+"       through next and previous targets,  allows  filtering  the  possible\n"
+"       targets."
+msgstr ""
+"     whatis_filter\n"
+"       هنگام دریافت یک مکان روی نقشه و استفاده از کلیدها برای چرخش بین اهداف بعدی و قبلی، امکان فیلتر کردن اهداف ممکن را فراهم می‌کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5489
+msgid ""
+"       The  area-filter tries to be slightly predictive--if you're standing\n"
+"       on a doorway, it will consider the area on the side of the door  you\n"
+"       were last moving towards."
+msgstr "       فیلتر منطقه سعی می‌کند کمی پیش‌بینانه عمل کند--اگر روی یک در ایستاده باشی، منطقه‌ای را در نظر می‌گیرد که در سمتی از در قرار دارد که آخرین بار به آن سمت حرکت می‌کردی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5496
+msgid ""
+"     whatis_menu\n"
+"       When getting a location on the map, and using a key to cycle through\n"
+"       next  and  previous  targets,  use  a menu instead to pick a target.\n"
+"       (default off)"
+msgstr ""
+"     whatis_menu\n"
+"       هنگام دریافت مکان روی نقشه و استفاده از کلید برای چرخش بین اهداف بعدی و قبلی، به جای آن از یک فهرست برای انتخاب هدف استفاده کن. (پیش‌فرض خاموش است)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5501
+msgid ""
+"     whatis_moveskip\n"
+"       When getting a location on the map, and using shifted movement  keys\n"
+"       or  meta-digit  keys  to  fast-move,  instead of moving 8 units at a\n"
+"       time, move by skipping the same glyphs.  (default off)"
+msgstr ""
+"     whatis_moveskip\n"
+"       هنگام دریافت مکان روی نقشه و استفاده از کلیدهای حرکتی تغییریافته (shifted) یا کلیدهای عددی متا برای حرکت سریع، به جای حرکت ۸ واحد در هر بار، با پرش از روی همان نمادها حرکت کن. (پیش‌فرض خاموش است)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5506
+msgid ""
+"     windowtype\n"
+"       When the program has been  built  to  support  multiple  interfaces,\n"
+"       select  which one to use, such as \"tty\" or \"X11\" (default depends on\n"
+"       build-time settings; use \"#version\" to check).  Cannot be  set  with\n"
+"       the `O' command."
+msgstr ""
+"     windowtype\n"
+"       هنگامی که برنامه برای پشتیبانی از رابط‌های چندگانه ساخته شده است، انتخاب کن که کدام یک استفاده شود، مانند \"tty\" یا \"X11\" (پیش‌فرض به تنظیمات زمان ساخت بستگی دارد؛ برای بررسی از \"#version\" استفاده کن). با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5512
+msgid ""
+"       When  used,  it should be the first option set since its value might\n"
+"       enable or disable the availability of various  other  options.   For\n"
+"       multiple lines in a configuration file, that would be the first non-\n"
+"       comment line.  For a comma-separated list in  NETHACKOPTIONS  or  an\n"
+"       OPTIONS  line  in  a configuration file, that would be the rightmost\n"
+"       option in the list."
+msgstr "       هنگام استفاده، باید اولین گزینه تنظیم شده باشد زیرا مقدار آن ممکن است در دسترس بودن سایر گزینه‌ها را فعال یا غیرفعال کند. برای چندین خط در یک فایل پیکربندی، این اولین خط غیر توضیحی خواهد بود. برای یک فهرست جدا شده با کاما در NETHACKOPTIONS یا یک خط OPTIONS در یک فایل پیکربندی، این سمت راست‌ترین گزینه در فهرست خواهد بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5519
+msgid ""
+"     wizweight\n"
+"       Augment object descriptions  with  their  objects'  weight  (default\n"
+"       off).  Debug mode only."
+msgstr ""
+"     wizweight\n"
+"       توصیفات اشیاء را با وزن آن‌ها تکمیل کن (پیش‌فرض خاموش است). فقط در حالت اشکال‌زدایی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5523
+msgid ""
+"     zerocomp\n"
+"       When  writing  out a save file, perform zero-comp compression of the\n"
+"       contents. Not all ports support zero-comp  compression.  It  has  no\n"
+"       effect on reading an existing save file."
+msgstr ""
+"     zerocomp\n"
+"       هنگام نوشتن یک فایل ذخیره، فشرده‌سازی zero-comp محتویات را انجام بده. همه پورت‌ها از فشرده‌سازی zero-comp پشتیبانی نمی‌کنند. این گزینه بر خواندن یک فایل ذخیره موجود تأثیری ندارد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5530
+msgid ""
+"          Here  are  explanations  of  the various options that are used to\n"
+"     customize and change the characteristics of the  windowtype  that  you\n"
+"     have  chosen.   Character  strings that are too long may be truncated.\n"
+"     Not all window ports will adjust for all settings  listed  here.   You\n"
+"     can safely add any of these options to your configuration file, and if\n"
+"     the window port is capable of adjusting to suit your  preferences,  it\n"
+"     will  attempt  to  do so. If it can't it will silently ignore it.  You\n"
+"     can find out if an option is supported by the window port that you are\n"
+"     currently using by checking to see if it shows up in the Options list."
+msgstr ""
+"          در اینجا توضیحاتی در مورد گزینه‌های مختلفی آمده است که برای\n"
+"     سفارشی‌سازی و تغییر ویژگی‌های نوع پنجره‌ای که انتخاب کرده‌اید استفاده می‌شوند.\n"
+"     رشته‌های متنی که بیش از حد طولانی باشند ممکن است کوتاه شوند.\n"
+"     همه درگاه‌های پنجره با تمام تنظیمات ذکر شده در اینجا سازگار نیستند.\n"
+"     شما می‌توانید با خیال راحت هر یک از این گزینه‌ها را به فایل پیکربندی خود اضافه کنید، و اگر\n"
+"     درگاه پنجره قادر به تنظیم بر اساس ترجیحات شما باشد،\n"
+"     تلاش خواهد کرد این کار را انجام دهد. اگر نتواند، آن را نادیده می‌گیرد. شما\n"
+"     می‌توانید با بررسی اینکه آیا یک گزینه در فهرست گزینه‌ها ظاهر می‌شود یا خیر، بفهمید که آیا آن گزینه توسط درگاه پنجره‌ای که\n"
+"     در حال حاضر استفاده می‌کنید پشتیبانی می‌شود یا خیر."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5554
+msgid ""
+"     align_message\n"
+"       Where  to  align  or place the message window (top, bottom, left, or\n"
+"       right)"
+msgstr ""
+"     align_message\n"
+"       محل تراز کردن یا قرار دادن پنجره پیام (بالا، پایین، چپ، یا\n"
+"       راست)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5558
+msgid ""
+"     align_status\n"
+"       Where to align or place the status window  (top,  bottom,  left,  or\n"
+"       right)."
+msgstr ""
+"     align_status\n"
+"       محل تراز کردن یا قرار دادن پنجره وضعیت (بالا، پایین، چپ، یا\n"
+"       راست)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5562
+msgid ""
+"     ascii_map\n"
+"       If  NetHack  can,  it should display the map using simple characters\n"
+"       (letters and punctuation)  rather  than  tiles  graphics.   In  some\n"
+"       cases,  characters  can  be augmented with line-drawing symbols; use\n"
+"       the symset option to select a symbol  set  such  as  DECgraphics  or\n"
+"       IBMgraphics  if  your  display  supports them.  Setting ascii_map to\n"
+"       True forces tiled_map to be False."
+msgstr ""
+"     ascii_map\n"
+"       اگر NetHack بتواند، باید نقشه را با استفاده از نویسه‌های ساده\n"
+"       (حروف و علائم نگارشی) به جای گرافیک کاشی‌ها نمایش دهد. در برخی\n"
+"       موارد، نویسه‌ها می‌توانند با نمادهای ترسیم خط تقویت شوند؛ از\n"
+"       گزینه symset برای انتخاب مجموعه‌ای از نمادها مانند DECgraphics یا\n"
+"       IBMgraphics استفاده کنید، اگر نمایشگر شما از آن‌ها پشتیبانی می‌کند. تنظیم ascii_map بر روی\n"
+"       True باعث می‌شود tiled_map به False تغییر یابد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5574
+msgid ""
+"     eight_bit_tty\n"
+"       If NetHack can, it should pass eight-bit character values (for exam-\n"
+"       ple, specified with the traps option) straight through to your  ter-\n"
+"       minal (default off)."
+msgstr ""
+"     eight_bit_tty\n"
+"       اگر NetHack بتواند، باید مقادیر نویسه هشت‌بیتی (برای مثال،\n"
+"       مشخص شده با گزینه traps) را مستقیماً به ترمینال شما ارسال کند (پیش‌فرض خاموش است)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5579
+msgid ""
+"     font_map\n"
+"       if  NetHack can, it should use a font by the chosen name for the map\n"
+"       window."
+msgstr ""
+"     font_map\n"
+"       اگر NetHack بتواند، باید از قلمی با نام انتخاب‌شده برای پنجره\n"
+"       نقشه استفاده کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5583
+msgid ""
+"     font_menu\n"
+"       If NetHack can, it should use a font by the  chosen  name  for  menu\n"
+"       windows."
+msgstr ""
+"     font_menu\n"
+"       اگر NetHack بتواند، باید از قلمی با نام انتخاب‌شده برای پنجره‌های\n"
+"       فهرست استفاده کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5595
+msgid ""
+"     font_text\n"
+"       If  NetHack  can,  it  should use a font by the chosen name for text\n"
+"       windows."
+msgstr ""
+"     font_text\n"
+"       اگر NetHack بتواند، باید از قلمی با نام انتخاب‌شده برای پنجره‌های\n"
+"       متن استفاده کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5630
+msgid ""
+"     guicolor\n"
+"       Use  color  text and/or highlighting attributes when displaying some\n"
+"       non-map data (such as  menu  selector  letters).   Curses  interface\n"
+"       only; default is on."
+msgstr ""
+"     guicolor\n"
+"       هنگام نمایش برخی داده‌های غیرنقشه‌ای (مانند حروف انتخابگر فهرست)، از متن رنگی و/یا ویژگی‌های برجسته‌سازی استفاده کنید.\n"
+"       فقط برای رابط Curses؛ پیش‌فرض روشن است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5641
+msgid ""
+"     player_selection\n"
+"       If  NetHack  can,  it should pop up dialog boxes, or use prompts for\n"
+"       character selection."
+msgstr ""
+"     player_selection\n"
+"       اگر NetHack بتواند، باید کادرهای محاوره‌ای باز کند یا از اعلان‌ها برای\n"
+"       انتخاب شخصیت استفاده کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5648
+msgid ""
+"     preload_tiles\n"
+"       If NetHack can, it should preload tiles into memory.   For  example,\n"
+"       in the protected mode MS-DOS version, control whether tiles get pre-\n"
+"       loaded into RAM at the start of the game.  Doing so enhances perfor-\n"
+"       mance  of  the  tile  graphics,  but uses more memory. (default on).\n"
+"       Cannot be set with the `O' command."
+msgstr ""
+"     preload_tiles\n"
+"       اگر NetHack بتواند، باید کاشی‌ها را از قبل در حافظه بارگذاری کند. برای مثال،\n"
+"       در نسخه MS-DOS حالت محافظت‌شده، کنترل کنید که آیا کاشی‌ها در شروع بازی در RAM بارگذاری می‌شوند یا خیر. انجام این کار عملکرد گرافیک کاشی‌ها را بهبود می‌بخشد، اما حافظه بیشتری مصرف می‌کند. (پیش‌فرض روشن است).\n"
+"       نمی‌توان با دستور `O' تنظیم کرد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5668
+msgid ""
+"     softkeyboard\n"
+"       Display an onscreen keyboard.  Handhelds are most likely to  support\n"
+"       this option."
+msgstr ""
+"     softkeyboard\n"
+"       یک صفحه‌کلید روی صفحه نمایش دهید. دستگاه‌های دستی به احتمال زیاد از\n"
+"       این گزینه پشتیبانی می‌کنند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5683
+msgid ""
+"     splash_screen\n"
+"       If  NetHack  can, it should display an opening splash screen when it\n"
+"       starts up (default yes)."
+msgstr ""
+"     splash_screen\n"
+"       اگر NetHack بتواند، باید هنگام شروع، یک صفحه خوش‌آمدگویی نمایش دهد (پیش‌فرض بله است)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5691
+msgid ""
+"       When set to 3, the tty interface moves some fields around and mainly\n"
+"       shows status conditions on their own line.   A  display  capable  of\n"
+"       showing  at least 25 lines is recommended.  The value can be toggled\n"
+"       back and forth during the game with the `O' command."
+msgstr ""
+"       وقتی روی ۳ تنظیم شود، رابط tty برخی از فیلدها را جابه‌جا کرده و عمدتاً\n"
+"       شرایط وضعیت را در خطی جداگانه نمایش می‌دهد. نمایشگری که حداقل ۲۵ خط را\n"
+"       پشتیبانی کند توصیه می‌شود. این مقدار را می‌توان در طول بازی با دستور `O' تغییر داد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5699
+msgid ""
+"       The  Qt  interface  already displays more than 3 lines for status so\n"
+"       uses the statuslines value differently.  A value of 3 renders status\n"
+"       in the Qt interface's original format, with the status window spread\n"
+"       out vertically.  A value of 2 makes status  be  slightly  condensed,\n"
+"       moving  some  fields to different lines to eliminate one whole line,\n"
+"       reducing the height needed.  (If NetHack has been built using a ver-\n"
+"       sion  of  Qt  older  than qt-5.9, statuslines can only be set in the\n"
+"       run-time configuration file or via NETHACKOPTIONS, not  during  play\n"
+"       with the `O' command.)"
+msgstr "       رابط Qt از قبل بیش از ۳ خط برای وضعیت نمایش می‌دهد، بنابراین از مقدار statuslines به شکل متفاوتی استفاده می‌کند. مقدار ۳ وضعیت را در قالب اصلی رابط Qt نمایش می‌دهد که پنجره وضعیت به صورت عمودی گسترده شده است. مقدار ۲ وضعیت را کمی فشرده‌تر می‌کند و برخی فیلدها را به خطوط دیگر منتقل می‌کند تا یک خط کامل حذف شده و ارتفاع مورد نیاز کاهش یابد. (اگر NetHack با نسخه‌ای از Qt قدیمی‌تر از qt-5.9 ساخته شده باشد، statuslines فقط در فایل پیکربندی زمان اجرا یا از طریق NETHACKOPTIONS قابل تنظیم است، نه در حین بازی با دستور `O'.)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5711
+msgid ""
+"     term_rows\n"
+"       Curses  interface  only.   Number of columns and rows to use for the\n"
+"       display.  Curses will attempt to resize to the values specified  but\n"
+"       will  settle  for smaller sizes if they are too big.  Default is the\n"
+"       current window size."
+msgstr ""
+"     term_rows\n"
+"       فقط رابط Curses. تعداد ستون‌ها و ردیف‌هایی که برای نمایش استفاده می‌شود.\n"
+"       Curses تلاش می‌کند اندازه را به مقادیر مشخص‌شده تغییر دهد اما اگر مقادیر\n"
+"       خیلی بزرگ باشند، به اندازه‌های کوچک‌تر بسنده می‌کند. پیش‌فرض، اندازه فعلی پنجره است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5717
+msgid ""
+"     tile_file\n"
+"       Specify the name  of  an  alternative  tile  file  to  override  the\n"
+"       default."
+msgstr ""
+"     tile_file\n"
+"       نام یک فایل کاشی جایگزین را برای نادیده گرفتن فایل پیش‌فرض مشخص کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5721
+msgid ""
+"       Note:  the  X11  interface  uses  X  resources rather than NetHack's\n"
+"       options to select an alternate tile file.  See NetHack.ad, the  sam-\n"
+"       ple X \"application defaults\" file."
+msgstr "       توجه: رابط X11 به جای گزینه‌های NetHack از منابع X برای انتخاب فایل کاشی جایگزین استفاده می‌کند. به NetHack.ad، فایل نمونه \"پیش‌فرض‌های برنامه\" X مراجعه کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5731
+msgid ""
+"     tiled_map\n"
+"       If  NetHack  can,  it  should  display  the map using tiles graphics\n"
+"       rather than simple characters  (letters  and  punctuation,  possibly\n"
+"       augmented  by  line-drawing  symbols).   Setting  tiled_map  to True\n"
+"       forces ascii_map to be False."
+msgstr ""
+"     tiled_map\n"
+"       اگر NetHack بتواند، باید نقشه را به جای کاراکترهای ساده (حروف و علائم نگارشی، که احتمالاً با نمادهای ترسیم خط تقویت شده‌اند) با استفاده از گرافیک کاشی نمایش دهد. تنظیم tiled_map روی True باعث می‌شود ascii_map روی False تنظیم شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5752
+msgid ""
+"     use_inverse\n"
+"       If NetHack can, it should display inverse when  the  game  specifies\n"
+"       it."
+msgstr ""
+"     use_inverse\n"
+"       اگر NetHack بتواند، باید هنگام مشخص شدن توسط بازی، نمایش معکوس (inverse) را اعمال کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5756
+msgid ""
+"     vary_msgcount\n"
+"       If  NetHack can, it should display this number of messages at a time\n"
+"       in the message window."
+msgstr ""
+"     vary_msgcount\n"
+"       اگر NetHack بتواند، باید این تعداد پیام را در هر لحظه در پنجره پیام نمایش دهد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5760
+msgid ""
+"     windowborders\n"
+"       Whether to draw boxes around the map, status area, message area, and\n"
+"       persistent  inventory  window  if  enabled.   Curses interface only.\n"
+"       Acceptable values are"
+msgstr ""
+"     windowborders\n"
+"       اینکه آیا دور نقشه، ناحیه وضعیت، ناحیه پیام و پنجره کوله‌بار دائمی (در صورت فعال بودن) کادر کشیده شود یا خیر. فقط رابط Curses. مقادیر قابل قبول عبارتند از"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5771
+msgid ""
+"       (The 26x82 size threshold for `2' refers to number of rows and  col-\n"
+"       umns of the display.  A width of at least 110 columns (80+2+26+2) is\n"
+"       needed to show borders if align_status is set to left or right.)"
+msgstr "       (آستانه اندازه 26x82 برای `2' به تعداد ردیف‌ها و ستون‌های نمایشگر اشاره دارد. عرض حداقل ۱۱۰ ستون (26+2+80+2) برای نمایش کادرها در صورت تنظیم align_status روی left یا right مورد نیاز است.)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5775
+msgid ""
+"       The persistent inventory window, when enabled, can grow until it  is\n"
+"       too big to fit on most displays, resulting in truncation of its con-\n"
+"       tents.  If borders are forced on (1) or the display is big enough to\n"
+"       show them (2), setting the value to 3 or 4 instead will keep borders\n"
+"       for the map, message, and status windows but have room for two addi-\n"
+"       tional lines of inventory plus widen each inventory line by two col-\n"
+"       umns."
+msgstr "       پنجره کوله‌بار دائمی، هنگامی که فعال باشد، می‌تواند تا حدی رشد کند که برای اکثر نمایشگرها بیش از حد بزرگ شود و منجر به قطع شدن محتوای آن گردد. اگر کادرها اجباری روشن باشند (1) یا نمایشگر به اندازه کافی بزرگ باشد که آن‌ها را نشان دهد (2)، تنظیم مقدار روی 3 یا 4 باعث می‌شود کادرها برای پنجره‌های نقشه، پیام و وضعیت حفظ شوند اما فضای کافی برای دو خط اضافی کوله‌بار فراهم شده و هر خط کوله‌بار دو ستون عریض‌تر شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5783
+msgid ""
+"     windowcolors\n"
+"       If NetHack can, it should display all windows of a particular  style\n"
+"       with  the  specified  foreground and background colors.  Windows GUI\n"
+"       and curses windowport only.  The format is"
+msgstr ""
+"     windowcolors\n"
+"       اگر NetHack بتواند، باید تمام پنجره‌های یک سبک خاص را با رنگ‌های پیش‌زمینه و پس‌زمینه مشخص‌شده نمایش دهد. فقط برای رابط گرافیکی ویندوز و پورت پنجره curses. قالب آن به صورت زیر است"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5790
+msgid ""
+"       where style is one of \"menu\", \"message\", \"status\",  or  \"text\",  and\n"
+"       foreground and background are colors, either numeric (hash sign fol-\n"
+"       lowed by three pairs of hexadecimal digits,  #rrggbb),  one  of  the\n"
+"       named colors (black, red, green, brown, blue, magenta, cyan, orange,\n"
+"       bright-green,  yellow,  bright-blue,  bright-magenta,   bright-cyan,\n"
+"       white,  gray,  purple,  silver,  maroon, fuchsia, lime, olive, navy,\n"
+"       teal, aqua), or (for Windows only) one of Windows UI  colors  (true-\n"
+"       black,  activeborder,  activecaption, appworkspace, background, btn-\n"
+"       face, btnshadow, btntext,  captiontext,  graytext,  greytext,  high-\n"
+"       light,  highlighttext,  inactiveborder, inactivecaption, menu, menu-\n"
+"       text, scrollbar, window, windowframe, windowtext)."
+msgstr "       که در آن style یکی از \"menu\"، \"message\"، \"status\" یا \"text\" است و foreground و background رنگ‌ها هستند، یا به صورت عددی (علامت هشتگ به دنبال سه جفت رقم هگزادسیمال، #rrggbb)، یا یکی از رنگ‌های نام‌گذاری شده (black, red, green, brown, blue, magenta, cyan, orange, bright-green, yellow, bright-blue, bright-magenta, bright-cyan, white, gray, purple, silver, maroon, fuchsia, lime, olive, navy, teal, aqua)، یا (فقط برای ویندوز) یکی از رنگ‌های رابط کاربری ویندوز (true-black, activeborder, activecaption, appworkspace, background, btnface, btnshadow, btntext, captiontext, graytext, greytext, highlight, highlighttext, inactiveborder, inactivecaption, menu, menutext, scrollbar, window, windowframe, windowtext)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5815
+msgid ""
+"     wraptext\n"
+"       If NetHack can, it should wrap long lines of text if they don't  fit\n"
+"       in the visible area of the window."
+msgstr ""
+"     wraptext\n"
+"       اگر NetHack بتواند، باید خطوط طولانی متن را در صورتی که در ناحیه قابل مشاهده پنجره جا نمی‌شوند، بشکند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5821
+msgid ""
+"          Please  note  that NetHack does not send any information off your\n"
+"     computer unless you manually click submit on a form."
+msgstr "          لطفاً توجه داشته باشید که NetHack هیچ اطلاعاتی را از رایانه شما ارسال نمی‌کند مگر اینکه شخصاً روی دکمه ارسال در یک فرم کلیک کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5826
+msgid ""
+"          OPTION=crash_name:your_name\n"
+"            These options are used only to save  you  some  typing  on  the\n"
+"            crash report and #bugreport forms."
+msgstr ""
+"          OPTION=crash_name:نام_شما\n"
+"            این گزینه‌ها فقط برای صرفه‌جویی در تایپ کردن شما در گزارش خرابی و فرم‌های #bugreport استفاده می‌شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5830
+msgid ""
+"          OPTION=crash_urlmax:bytes\n"
+"            This  option  is used to limit the length of the URLs generated\n"
+"            and is only needed if your browser  cannot  handle  arbitrarily\n"
+"            long URLs."
+msgstr ""
+"          OPTION=crash_urlmax:بایت‌ها\n"
+"            این گزینه برای محدود کردن طول URLهای تولید شده استفاده می‌شود و تنها در صورتی نیاز است که مرورگر شما نتواند URLهای بسیار طولانی را مدیریت کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5837
+msgid ""
+"          Here  are explanations of options that are used by specific plat-\n"
+"     forms or ports to customize and change the port behavior."
+msgstr "          در اینجا توضیحاتی درباره گزینه‌هایی آمده است که توسط پلتفرم‌ها یا پورت‌های خاص برای سفارشی‌سازی و تغییر رفتار پورت استفاده می‌شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5840
+msgid ""
+"     altkeyhandling\n"
+"       Select an alternate way to  handle  keystrokes  (Win32  tty  NetHack\n"
+"       only).   The  name  of the handling type is one of \"default\", \"ray\",\n"
+"       \"340\"."
+msgstr ""
+"     altkeyhandling\n"
+"       یک روش جایگزین برای مدیریت ضربات کلید انتخاب کنید (فقط برای Win32 tty NetHack). نام نوع مدیریت یکی از \"default\"، \"ray\" یا \"340\" است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5845
+msgid ""
+"     altmeta\n"
+"       On systems where this option is available, it can  be  set  to  tell\n"
+"       NetHack  to convert a two character sequence beginning with ESC into\n"
+"       a meta-shifted version of the second character (default off)."
+msgstr ""
+"     altmeta\n"
+"       در سیستم‌هایی که این گزینه در دسترس است، می‌توان آن را تنظیم کرد تا به NetHack بگوید دنباله دو کاراکتری که با ESC شروع می‌شود را به نسخه meta-shifted کاراکتر دوم تبدیل کند (پیش‌فرض خاموش است)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5850
+msgid ""
+"       This conversion is only done  for  commands,  not  for  other  input\n"
+"       prompts.   Note  that  typing  one  or more digits as a count prefix\n"
+"       prior to a command--preceded by n if the number_pad option is  set--\n"
+"       is also subject to this conversion, so attempting to abort the count\n"
+"       by typing ESC will leave NetHack waiting for  another  character  to\n"
+"       complete  the  two  character sequence.  Type a second ESC to finish\n"
+"       cancelling such a count.  At other prompts a single ESC suffices."
+msgstr "       این تبدیل فقط برای دستورات انجام می‌شود، نه برای سایر اعلان‌های ورودی. توجه داشته باشید که تایپ یک یا چند رقم به عنوان پیشوند تعداد قبل از یک دستور--که اگر گزینه number_pad تنظیم شده باشد با n پیش‌وند می‌شود--نیز مشمول این تبدیل است، بنابراین تلاش برای لغو تعداد با تایپ ESC باعث می‌شود NetHack منتظر کاراکتر دیگری برای تکمیل دنباله دو کاراکتری بماند. برای لغو چنین تعدادی، یک ESC دوم تایپ کنید. در سایر اعلان‌ها، یک ESC کافی است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5858
+msgid ""
+"     BIOS\n"
+"       Use BIOS calls to update the screen display quickly and to read  the\n"
+"       keyboard  (allowing  the use of arrow keys to move) on machines with\n"
+"       an IBM PC compatible BIOS ROM (default off, OS/2, PC, and ST NetHack\n"
+"       only)."
+msgstr ""
+"     BIOS\n"
+"       از فراخوانی‌های BIOS برای به‌روزرسانی سریع نمایشگر و خواندن صفحه‌کلید (که امکان استفاده از کلیدهای جهت‌نما برای حرکت را فراهم می‌کند) در دستگاه‌های دارای BIOS سازگار با IBM PC استفاده کنید (پیش‌فرض خاموش است، فقط برای OS/2، PC و ST NetHack)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5864
+msgid ""
+"     rawio\n"
+"       Force  raw  (non-cbreak) mode for faster output and more bulletproof\n"
+"       input (MS-DOS sometimes treats `^P' as a printer toggle without  it)\n"
+"       (default  off,  OS/2, PC, and ST NetHack only).  Note:  DEC Rainbows\n"
+"       hang if this is turned on.  Cannot be set with the `O' command."
+msgstr ""
+"     rawio\n"
+"       حالت raw (غیر cbreak) را برای خروجی سریع‌تر و ورودی مطمئن‌تر اجبار کنید (MS-DOS بدون این گزینه گاهی `^P' را به عنوان ضامن چاپگر در نظر می‌گیرد) (پیش‌فرض خاموش است، فقط برای OS/2، PC و ST NetHack). توجه: DEC Rainbows در صورت روشن بودن این گزینه هنگ می‌کنند. با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5881
+msgid ""
+"     subkeyvalue\n"
+"       (Win32 tty NetHack only).  May be used to alter the  value  of  key-\n"
+"       strokes that the operating system returns to NetHack to help compen-\n"
+"       sate for international keyboard issues.   OPTIONS=subkeyvalue:171/92\n"
+"       will  return  92  to  NetHack,  if  171  was  originally going to be\n"
+"       returned.  You can use multiple subkeyvalue assignments in the  con-\n"
+"       figuration file if needed.  Cannot be set with the `O' command."
+msgstr ""
+"     subkeyvalue\n"
+"       (فقط برای Win32 tty NetHack). ممکن است برای تغییر مقدار ضربات کلیدی که سیستم‌عامل به NetHack برمی‌گرداند استفاده شود تا به جبران مشکلات صفحه‌کلیدهای بین‌المللی کمک کند. OPTIONS=subkeyvalue:171/92 مقدار 92 را به NetHack برمی‌گرداند، اگر قرار بود 171 برگردانده شود. در صورت نیاز می‌توانید از چندین انتساب subkeyvalue در فایل پیکربندی استفاده کنید. با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5889
+msgid ""
+"     video\n"
+"       Set the video mode used (PC NetHack only).  Values are \"autodetect\",\n"
+"       \"default\", \"vga\", or \"vesa\".  Setting \"vesa\" will cause the game  to\n"
+"       display  tiles, using the full capability of the VGA hardware.  Set-\n"
+"       ting \"vga\" will cause the game to display tiles, fixed at 640x480 in\n"
+"       16  colors,  a  mode that is compatible with all VGA hardware. Third\n"
+"       party  tilesets  will  probably  not  work.   Setting   \"autodetect\"\n"
+"       attempts  \"vesa\",  then \"vga\", and finally sets \"default\" if neither\n"
+"       of those modes works.  Cannot be set with the `O' command."
+msgstr ""
+"     video\n"
+"       حالت ویدیویی مورد استفاده را تنظیم کنید (فقط برای PC NetHack). مقادیر \"autodetect\"، \"default\"، \"vga\" یا \"vesa\" هستند. تنظیم \"vesa\" باعث می‌شود بازی کاشی‌ها (tiles) را با استفاده از تمام قابلیت‌های سخت‌افزار VGA نمایش دهد. تنظیم \"vga\" باعث می‌شود بازی کاشی‌ها را با رزولوشن ثابت 640x480 در 16 رنگ نمایش دهد، حالتی که با تمام سخت‌افزارهای VGA سازگار است. مجموعه‌کاشی‌های شخص ثالث احتمالاً کار نخواهند کرد. تنظیم \"autodetect\" ابتدا \"vesa\"، سپس \"vga\" را امتحان می‌کند و در نهایت اگر هیچ‌کدام از این حالت‌ها کار نکرد، \"default\" را تنظیم می‌کند. با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5905
+msgid ""
+"     videocolors\n"
+"       Set the  color  palette  for  PC  systems  using  NO_TERMS  (default\n"
+"       4-2-6-1-5-3-15-12-10-14-9-13-11,  (PC  NetHack  only).  The order of\n"
+"       colors is red, green,  brown,  blue,  magenta,  cyan,  bright.white,\n"
+"       bright.red,  bright.green,  yellow, bright.blue, bright.magenta, and\n"
+"       bright.cyan.  Cannot be set with the `O' command."
+msgstr ""
+"     videocolors\n"
+"       پالت رنگ را برای سیستم‌های PC با استفاده از NO_TERMS تنظیم کنید (پیش‌فرض 4-2-6-1-5-3-15-12-10-14-9-13-11، فقط برای PC NetHack). ترتیب رنگ‌ها قرمز، سبز، قهوه‌ای، آبی، سرخابی، فیروزه‌ای، سفید روشن، قرمز روشن، سبز روشن، زرد، آبی روشن، سرخابی روشن و فیروزه‌ای روشن است. با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5912
+msgid ""
+"     videoshades\n"
+"       Set the intensity level of the three gray scales available  (default\n"
+"       dark  normal light, PC NetHack only).  If the game display is diffi-\n"
+"       cult to read, try adjusting these scales; if this does  not  correct\n"
+"       the problem, try !color.  Cannot be set with the `O' command."
+msgstr ""
+"     videoshades\n"
+"       سطح شدت سه مقیاس خاکستری موجود را تنظیم کنید (پیش‌فرض تیره معمولی روشن، فقط برای PC NetHack). اگر خواندن صفحه بازی دشوار است، سعی کنید این مقیاس‌ها را تنظیم کنید؛ اگر این کار مشکل را حل نکرد، !color را امتحان کنید. با دستور `O' قابل تنظیم نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5920
+msgid ""
+"          Regular  expressions  are normally POSIX extended regular expres-\n"
+"     sions. It is possible to compile NetHack  without  regular  expression\n"
+"     support  on  a  platform where there is no regular expression library.\n"
+"     While this is not true of any modern platform,  if  your  NetHack  was\n"
+"     built  this  way, patterns are instead glob patterns; regardless, this\n"
+"     document refers to both as `regular  expressions.'   This  applies  to\n"
+"     Autopickup exceptions, Message types, Menu colors, and User sounds."
+msgstr "          عبارات منظم معمولاً عبارات منظم توسعه‌یافته POSIX هستند. امکان کامپایل NetHack بدون پشتیبانی از عبارات منظم در پلتفرمی که کتابخانه عبارات منظم ندارد وجود دارد. اگرچه این مورد در هیچ پلتفرم مدرنی صادق نیست، اگر NetHack شما به این صورت ساخته شده باشد، الگوها در عوض الگوهای glob هستند؛ صرف‌نظر از این، این سند به هر دو به عنوان «عبارات منظم» اشاره می‌کند. این مورد برای استثناهای Autopickup، انواع پیام، رنگ‌های فهرست و صداهای کاربر اعمال می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5930
+msgid ""
+"          You  can  further  refine  the  behavior of the autopickup option\n"
+"     beyond what is available through the pickup_types option."
+msgstr "          شما می‌توانید رفتار گزینه autopickup را فراتر از آنچه از طریق گزینه pickup_types در دسترس است، دقیق‌تر کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5933
+msgid ""
+"          By placing autopickup_exception lines in your configuration file,\n"
+"     you  can  define  patterns  to  be  checked  when the game is about to"
+msgstr ""
+"          با قرار دادن خطوط autopickup_exception در فایل پیکربندی خود،\n"
+"     می‌توانید الگوهایی را تعریف کنید که هنگام بررسی بازی برای"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5949
+msgid ""
+"     autopickup_exception\n"
+"       Sets an exception to the pickup_types option.  The autopickup_excep-\n"
+"       tion option should be followed by a regular expression to be used as\n"
+"       a pattern to match against the singular form of the  description  of\n"
+"       an object at your location."
+msgstr ""
+"     autopickup_exception\n"
+"       استثنایی برای گزینه pickup_types تعیین می‌کند. گزینه autopickup_excep-\n"
+"       tion باید با یک عبارت منظم دنبال شود که به عنوان الگویی برای مطابقت\n"
+"       با شکل مفرد توصیف یک شیء در موقعیت شما استفاده می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5955
+msgid ""
+"       In  addition, some characters are treated specially if they occur as\n"
+"       the first character in the pattern, specifically:"
+msgstr ""
+"       علاوه بر این، برخی نویسه‌ها اگر به عنوان اولین نویسه در الگو ظاهر شوند،\n"
+"       به طور خاصی رفتار می‌شوند، به ویژه:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5961
+msgid ""
+"       The autopickup_exception rules are processed in the order  in  which\n"
+"       they  appear  in your configuration file, thus allowing a later rule\n"
+"       to override an earlier rule."
+msgstr ""
+"       قوانین autopickup_exception به ترتیبی که در فایل پیکربندی شما ظاهر\n"
+"       می‌شوند پردازش می‌گردند، بنابراین به یک قانون بعدی اجازه می‌دهند تا\n"
+"       قانون قبلی را لغو کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5965
+msgid ""
+"       Exceptions can be set with the `O' command, but because they are not\n"
+"       included  in your configuration file, they won't be in effect if you\n"
+"       save and then restore your game.  autopickup_exception rules and not\n"
+"       saved with the game."
+msgstr ""
+"       استثناها را می‌توان با دستور `O' تنظیم کرد، اما از آنجا که در فایل\n"
+"       پیکربندی شما گنجانده نشده‌اند، اگر بازی خود را ذخیره و سپس بازیابی کنید،\n"
+"       اعمال نخواهند شد. قوانین autopickup_exception با بازی ذخیره نمی‌شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5976
+msgid ""
+"          The  first example above will result in autopickup of any type of\n"
+"     arrow.  The second example results in the exclusion of any corpse from\n"
+"     autopickup.   The last example results in the exclusion of items known\n"
+"     to be cursed from autopickup."
+msgstr ""
+"          اولین مثال بالا منجر به برداشتن خودکار هر نوع تیر (arrow) می‌شود.\n"
+"     مثال دوم منجر به حذف هر جسد از برداشتن خودکار می‌شود. آخرین مثال منجر به\n"
+"     حذف اقلامی می‌شود که می‌دانیم نفرین‌شده هستند از برداشتن خودکار."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5983
+msgid ""
+"          It is possible to change the default key bindings of some special\n"
+"     commands,  menu accelerator keys, and extended commands, by using BIND\n"
+"     stanzas in the configuration file.  Format is  key,  followed  by  the\n"
+"     command  to  bind  to,  separated by a colon.  The key can be a single\n"
+"     character (\"x\"), a control key (\"^X\", \"C-x\"), a meta  key  (\"M-x\"),  a\n"
+"     mouse button, or a three-digit decimal ASCII code."
+msgstr ""
+"          تغییر کلیدهای پیش‌فرض برخی دستورات ویژه، کلیدهای شتاب‌دهنده فهرست،\n"
+"     و دستورات گسترده با استفاده از بخش‌های BIND در فایل پیکربندی امکان‌پذیر\n"
+"     است. قالب به صورت کلید، به دنبال آن دستور مورد نظر برای اتصال، که با\n"
+"     دونقطه جدا شده‌اند، می‌باشد. کلید می‌تواند یک نویسه تکی (\"x\")، یک کلید\n"
+"     کنترل (\"^X\"، \"C-x\")، یک کلید متا (\"M-x\")، یک دکمه ماوس، یا یک کد\n"
+"     ده‌دهی سه رقمی ASCII باشد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:5996
+msgid ""
+"     Extended command keys\n"
+"       You  can  bind multiple keys to the same extended command.  Unbind a\n"
+"       key by using \"nothing\" as the extended command to bind to.  You  can\n"
+"       also bind the \"<esc>\", \"<enter>\", and \"<space>\" keys."
+msgstr ""
+"     کلیدهای دستور گسترده\n"
+"       شما می‌توانید چندین کلید را به یک دستور گسترده متصل کنید. با استفاده از\n"
+"       \"nothing\" به عنوان دستور گسترده برای اتصال، اتصال یک کلید را لغو کنید.\n"
+"       همچنین می‌توانید کلیدهای \"<esc>\"، \"<enter>\" و \"<space>\" را متصل کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6013
+msgid ""
+"     Menu accelerator keys\n"
+"       The menu control or accelerator keys can also be rebound via OPTIONS\n"
+"       lines in the configuration file.  You cannot bind object symbols  or\n"
+"       selection letters into menu accelerators.  Some interfaces only sup-\n"
+"       port some of the menu accelerators."
+msgstr ""
+"     کلیدهای شتاب‌دهنده فهرست\n"
+"       کلیدهای کنترل یا شتاب‌دهنده فهرست نیز می‌توانند از طریق خطوط OPTIONS\n"
+"       در فایل پیکربندی دوباره متصل شوند. شما نمی‌توانید نمادهای اشیاء یا حروف\n"
+"       انتخاب را به شتاب‌دهنده‌های فهرست متصل کنید. برخی رابط‌ها فقط از برخی\n"
+"       شتاب‌دهنده‌های فهرست پشتیبانی می‌کنند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6019
+msgid ""
+"     Mouse buttons\n"
+"       You can bind \"mouse1\"  or  \"mouse2\"  to  \"nothing\",  \"therecmdmenu\",\n"
+"       \"clicklook\", or \"mouseaction\"."
+msgstr ""
+"     دکمه‌های ماوس\n"
+"       شما می‌توانید \"mouse1\" یا \"mouse2\" را به \"nothing\"، \"therecmdmenu\"،\n"
+"       \"clicklook\" یا \"mouseaction\" متصل کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6023
+msgid ""
+"     Special command keys\n"
+"       Below  are the special commands you can rebind.  Some of them can be\n"
+"       bound to same keys with no problems, others are in  the  same  \"con-\n"
+"       text\", and if bound to same keys, only one of those commands will be\n"
+"       available.  Special command can only be bound to a single key."
+msgstr ""
+"     کلیدهای دستور ویژه\n"
+"       در زیر دستورات ویژه‌ای که می‌توانید دوباره متصل کنید آمده است. برخی از\n"
+"       آنها را می‌توان بدون مشکل به کلیدهای یکسان متصل کرد، برخی دیگر در یک\n"
+"       \"زمینه\" یکسان هستند و اگر به کلیدهای یکسان متصل شوند، تنها یکی از آن\n"
+"       دستورات در دسترس خواهد بود. دستور ویژه فقط می‌تواند به یک کلید تکی متصل شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6029
+msgid ""
+"     count\n"
+"       Prefix key to start a count, to repeat a command  this  many  times.\n"
+"       With number_pad only.  Default is `n'."
+msgstr ""
+"     count\n"
+"       کلید پیشوند برای شروع یک شمارش، جهت تکرار یک دستور به این تعداد دفعات.\n"
+"       فقط با number_pad. پیش‌فرض `n' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6033
+msgid ""
+"     getdir.help\n"
+"       When  asked  for  a direction, the key to show the help.  Default is\n"
+"       `?'."
+msgstr ""
+"     getdir.help\n"
+"       هنگامی که جهت پرسیده می‌شود، کلیدی برای نمایش راهنما. پیش‌فرض `?' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6037
+msgid ""
+"     getdir.mouse\n"
+"       When asked for a direction, the key to initiate  a  simulated  mouse\n"
+"       click.   You  will  be  asked to pick a location.  Use movement key-\n"
+"       strokes to move the cursor  around  the  map,  then  type  the  get-\n"
+"       pos.pick.once key (default `,') or the getpos.pick key (default `.')\n"
+"       to finish as if performing a left or right click.  Only useful  when\n"
+"       using the #therecmdmenu command.  Default is `_'."
+msgstr ""
+"     getdir.mouse\n"
+"       هنگامی که جهت پرسیده می‌شود، کلیدی برای شروع یک کلیک ماوس شبیه‌سازی‌شده.\n"
+"       از شما خواسته می‌شود یک موقعیت را انتخاب کنید. از کلیدهای حرکتی برای\n"
+"       حرکت دادن مکان‌نما در اطراف نقشه استفاده کنید، سپس کلید getpos.pick.once\n"
+"       (پیش‌فرض `,') یا کلید getpos.pick (پیش‌فرض `.') را بزنید تا کار تمام شود،\n"
+"       انگار که یک کلیک چپ یا راست انجام داده‌اید. فقط هنگام استفاده از دستور\n"
+"       #therecmdmenu مفید است. پیش‌فرض `_' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6045
+msgid ""
+"     getdir.self\n"
+"       When  asked for a direction, the key to target yourself.  Default is\n"
+"       `.'."
+msgstr ""
+"     getdir.self\n"
+"       هنگامی که جهت پرسیده می‌شود، کلیدی برای هدف قرار دادن خودتان. پیش‌فرض `.' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6049
+msgid ""
+"     getdir.self2\n"
+"       When asked for a direction, an alternate  key  to  target  yourself.\n"
+"       Default is `s'."
+msgstr ""
+"     getdir.self2\n"
+"       هنگامی که جهت پرسیده می‌شود، یک کلید جایگزین برای هدف قرار دادن خودتان.\n"
+"       پیش‌فرض `s' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6053
+msgid ""
+"     getpos.autodescribe\n"
+"       When  asked for a location, the key to toggle autodescribe.  Default\n"
+"       is `#'."
+msgstr ""
+"     getpos.autodescribe\n"
+"       هنگامی که موقعیت پرسیده می‌شود، کلیدی برای تغییر وضعیت توصیف خودکار.\n"
+"       پیش‌فرض `#' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6061
+msgid ""
+"     getpos.all.prev\n"
+"       When  asked for a location, the key to go to previous closest inter-\n"
+"       esting thing.  Default is `A'."
+msgstr ""
+"     getpos.all.prev\n"
+"       هنگامی که موقعیت پرسیده می‌شود، کلیدی برای رفتن به نزدیک‌ترین چیز جالب قبلی.\n"
+"       پیش‌فرض `A' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6065
+msgid ""
+"     getpos.door.next\n"
+"       When asked for a location, the key to go to  next  closest  door  or"
+msgstr ""
+"     getpos.door.next\n"
+"       هنگامی که موقعیت پرسیده می‌شود، کلیدی برای رفتن به نزدیک‌ترین در یا"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6088
+msgid ""
+"     getpos.mon.next\n"
+"       When asked for a location, the key to go to  next  closest  monster.\n"
+"       Default is `m'."
+msgstr ""
+"     getpos.mon.next\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به نزدیک‌ترین هیولای بعدی.\n"
+"       پیش‌فرض `m' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6092
+msgid ""
+"     getpos.mon.prev\n"
+"       When  asked  for  a location, the key to go to previous closest mon-\n"
+"       ster.  Default is `M'."
+msgstr ""
+"     getpos.mon.prev\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به نزدیک‌ترین هیولای قبلی.\n"
+"       پیش‌فرض `M' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6096
+msgid ""
+"     getpos.obj.next\n"
+"       When asked for a location, the key to go  to  next  closest  object.\n"
+"       Default is `o'."
+msgstr ""
+"     getpos.obj.next\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به نزدیک‌ترین شیء بعدی.\n"
+"       پیش‌فرض `o' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6104
+msgid ""
+"     getpos.menu\n"
+"       When asked for a location, and using one of  the  next  or  previous\n"
+"       keys  to  cycle  through  targets,  toggle  showing  a menu instead.\n"
+"       Default is `!'."
+msgstr ""
+"     getpos.menu\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود و از یکی از کلیدهای بعدی یا قبلی برای\n"
+"       چرخش بین اهداف استفاده می‌کنی، نمایش یک فهرست را به جای آن تغییر وضعیت می‌دهد.\n"
+"       پیش‌فرض `!' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6109
+msgid ""
+"     getpos.moveskip\n"
+"       When asked for a location, and using the shifted  movement  keys  or\n"
+"       meta-digit  keys  to  fast-move  around,  move  by skipping the same\n"
+"       glyphs instead of by 8 units.  Default is `*'."
+msgstr ""
+"     getpos.moveskip\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود و از کلیدهای حرکتی شیفت‌دار یا کلیدهای\n"
+"       متا-عدد برای حرکت سریع استفاده می‌کنی، به جای ۸ واحد، با نادیده گرفتن همان\n"
+"       گلیف‌ها حرکت کن. پیش‌فرض `*' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6114
+msgid ""
+"     getpos.filter\n"
+"       When asked for a location, change the filtering mode when using  one\n"
+"       of  the  next  or  previous  keys to cycle through targets.  Toggles\n"
+"       between no filtering, in view only,  and  in  the  same  area  only.\n"
+"       Default is `\"'."
+msgstr ""
+"     getpos.filter\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، حالت فیلتر کردن را هنگام استفاده از یکی\n"
+"       از کلیدهای بعدی یا قبلی برای چرخش بین اهداف تغییر بده. بین حالت‌های بدون فیلتر،\n"
+"       فقط در دید، و فقط در همان ناحیه تغییر وضعیت می‌دهد. پیش‌فرض `\"' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6120
+msgid ""
+"     getpos.pick\n"
+"       When  asked for a location, the key to choose the location, and pos-\n"
+"       sibly ask for more info.  When simulating a mouse click after  being\n"
+"       asked  for  a  direction (see getdir.mouse above), the key to use to\n"
+"       respond as right click.  Default is `.'."
+msgstr ""
+"     getpos.pick\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای انتخاب مکان و احتمالاً پرسیدن\n"
+"       اطلاعات بیشتر. هنگام شبیه‌سازی کلیک ماوس پس از درخواست جهت (getdir.mouse را در بالا ببین)،\n"
+"       کلیدی برای پاسخ به عنوان کلیک راست. پیش‌فرض `.' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6126
+msgid ""
+"     getpos.pick.once\n"
+"       When asked for a location, the key to choose the location, and  skip\n"
+"       asking  for  more  info.   When simulating a mouse click after being\n"
+"       asked for a direction, the key to respond as left click.  Default is\n"
+"       `,'."
+msgstr ""
+"     getpos.pick.once\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای انتخاب مکان و صرف‌نظر از پرسیدن\n"
+"       اطلاعات بیشتر. هنگام شبیه‌سازی کلیک ماوس پس از درخواست جهت، کلیدی برای پاسخ به عنوان\n"
+"       کلیک چپ. پیش‌فرض `,' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6145
+msgid ""
+"     getpos.pick.quick\n"
+"       When asked for a location, the key to choose the location, skip ask-\n"
+"       ing for more info, and exit the location asking  loop.   Default  is\n"
+"       `;'."
+msgstr ""
+"     getpos.pick.quick\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای انتخاب مکان، صرف‌نظر از پرسیدن\n"
+"       اطلاعات بیشتر و خروج از حلقه درخواست مکان. پیش‌فرض `;' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6150
+msgid ""
+"     getpos.pick.verbose\n"
+"       When  asked for a location, the key to choose the location, and show\n"
+"       more info without asking.  Default is `:'."
+msgstr ""
+"     getpos.pick.verbose\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای انتخاب مکان و نمایش اطلاعات بیشتر\n"
+"       بدون پرسیدن. پیش‌فرض `:' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6154
+msgid ""
+"     getpos.self\n"
+"       When asked for a location, the key to go to your location.   Default\n"
+"       is `@'."
+msgstr ""
+"     getpos.self\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به مکان خودت. پیش‌فرض `@' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6158
+msgid ""
+"     getpos.unexplored.next\n"
+"       When  asked for a location, the key to go to next closest unexplored\n"
+"       location.  Default is `x'."
+msgstr ""
+"     getpos.unexplored.next\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به نزدیک‌ترین مکان کشف‌نشده بعدی.\n"
+"       پیش‌فرض `x' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6162
+msgid ""
+"     getpos.unexplored.prev\n"
+"       When asked for a location, the key to go to previous  closest  unex-\n"
+"       plored location.  Default is `X'."
+msgstr ""
+"     getpos.unexplored.prev\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به نزدیک‌ترین مکان کشف‌نشده قبلی.\n"
+"       پیش‌فرض `X' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6166
+msgid ""
+"     getpos.valid\n"
+"       When  asked for a location, the key to go to show valid target loca-\n"
+"       tions.  Default is `$'."
+msgstr ""
+"     getpos.valid\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای نمایش مکان‌های هدف معتبر.\n"
+"       پیش‌فرض `$' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6174
+msgid ""
+"     getpos.valid.prev\n"
+"       When  asked  for a location, the key to go to previous closest valid\n"
+"       location.  Default is `Z'."
+msgstr ""
+"     getpos.valid.prev\n"
+"       هنگامی که از تو یک مکان خواسته می‌شود، کلیدی برای رفتن به نزدیک‌ترین مکان معتبر قبلی.\n"
+"       پیش‌فرض `Z' است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6180
+msgid ""
+"          You can change the way the messages  are  shown  in  the  message\n"
+"     area, when the message matches a user-defined pattern."
+msgstr ""
+"          تو می‌توانی نحوه نمایش پیام‌ها در ناحیه پیام را هنگامی که پیام با یک الگوی\n"
+"     تعریف‌شده توسط کاربر مطابقت دارد، تغییر دهی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6183
+msgid ""
+"          In  general,  the configuration file entries to describe the mes-\n"
+"     sage types look like this: MSGTYPE=type \"pattern\""
+msgstr ""
+"          به طور کلی، ورودی‌های فایل پیکربندی برای توصیف انواع پیام به این شکل هستند:\n"
+"     MSGTYPE=type \"pattern\""
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6193
+msgid ""
+"       show  - show message normally;\n"
+"       hide  - never show the message;\n"
+"       stop  - wait for user with more-prompt;\n"
+"       norep - show the message once, but not again if no other message  is\n"
+"               shown in between."
+msgstr ""
+"       show  - نمایش عادی پیام؛\n"
+"       hide  - هرگز پیام را نمایش نده؛\n"
+"       stop  - منتظر کاربر با اعلان more بمان؛\n"
+"       norep - پیام را یک بار نمایش بده، اما اگر پیام دیگری در این بین نمایش داده نشد،\n"
+"               دوباره نمایش نده."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6211
+msgid ""
+"       Here's  an example of message types using NetHack's internal pattern\n"
+"       matching facility:"
+msgstr "       در اینجا مثالی از انواع پیام با استفاده از امکان تطبیق الگوی داخلی NetHack آمده است:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6217
+msgid ""
+"       specifies that whenever a message \"You feel hungry\"  is  shown,  the\n"
+"       user  is prompted with more-prompt, and a message matching \"You dis-\n"
+"       placed <something>.\" is not shown at all."
+msgstr ""
+"       مشخص می‌کند که هرگاه پیام \"You feel hungry\" نمایش داده شود، کاربر با اعلان\n"
+"       more مواجه شود، و پیامی که با \"You displaced <something>.\" مطابقت دارد، اصلاً\n"
+"       نمایش داده نشود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6226
+msgid ""
+"          Some platforms allow you to define colors used in menu lines when\n"
+"     the line matches a  user-defined  pattern.   At  this  time  the  tty,\n"
+"     curses, win32tty and win32gui interfaces support this."
+msgstr ""
+"          برخی پلتفرم‌ها به تو اجازه می‌دهند رنگ‌های استفاده‌شده در خطوط فهرست را هنگامی که\n"
+"     خط با یک الگوی تعریف‌شده توسط کاربر مطابقت دارد، تعریف کنی. در حال حاضر رابط‌های\n"
+"     tty، curses، win32tty و win32gui از این قابلیت پشتیبانی می‌کنند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6230
+msgid ""
+"          In  general,  the configuration file entries to describe the menu\n"
+"     color mappings look like this:"
+msgstr "          به طور کلی، ورودی‌های فایل پیکربندی برای توصیف نگاشت‌های رنگ فهرست به این شکل هستند:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6235
+msgid ""
+"            pattern    - the pattern to match;\n"
+"            color      - the color to use for lines matching the pattern;\n"
+"            attribute  - the attribute to use for lines matching  the  pat-\n"
+"                         tern.  The attribute is optional, and if left out,\n"
+"                         you must also leave out the  preceding  ampersand.\n"
+"                         If no attribute is defined, no attribute is used."
+msgstr ""
+"            pattern    - الگویی که باید مطابقت داده شود؛\n"
+"            color      - رنگی که برای خطوط منطبق با الگو استفاده می‌شود؛\n"
+"            attribute  - ویژگی‌ای که برای خطوط منطبق با الگو استفاده می‌شود.\n"
+"                         ویژگی اختیاری است و اگر آن را نادیده بگیری، باید\n"
+"                         علامت & پیش از آن را نیز حذف کنی.\n"
+"                         اگر هیچ ویژگی‌ای تعریف نشود، از هیچ ویژگی‌ای استفاده نخواهد شد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6244
+msgid ""
+"       Allowed  colors  are  black, red, green, brown, blue, magenta, cyan,\n"
+"       gray, orange, light-green, yellow, light-blue, light-magenta, light-\n"
+"       cyan,  and white.  And no-color, the default foreground color, which\n"
+"       isn't necessarily the same as any of the other colors."
+msgstr ""
+"       رنگ‌های مجاز عبارتند از black، red، green، brown، blue، magenta، cyan،\n"
+"       gray، orange، light-green، yellow، light-blue، light-magenta، light-\n"
+"       cyan و white. همچنین no-color، که رنگ پیش‌فرض پیش‌زمینه است و\n"
+"       لزوماً با هیچ‌یک از رنگ‌های دیگر یکسان نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6249
+msgid ""
+"       Allowed attributes are none, bold, dim,  italic,  underline,  blink,\n"
+"       and inverse.  \"Normal\" is a synonym for \"none\".  Note that the plat-\n"
+"       form used may interpret the attributes any way it wants."
+msgstr ""
+"       ویژگی‌های مجاز عبارتند از none، bold، dim، italic، underline، blink\n"
+"       و inverse. عبارت \"Normal\" مترادفی برای \"none\" است. توجه کن که\n"
+"       پلتفرم مورد استفاده ممکن است ویژگی‌ها را به هر شکلی که می‌خواهد تفسیر کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6253
+msgid ""
+"       Here's an example of menu colors using  NetHack's  internal  pattern\n"
+"       matching facility:"
+msgstr "       در اینجا مثالی از رنگ‌های فهرست با استفاده از امکان تطبیق الگوی داخلی NetHack آمده است:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6260
+msgid ""
+"       specifies  that  any menu line with \" blessed \" contained in it will\n"
+"       be shown in green color, lines with \" cursed \" will be shown in red,\n"
+"       and  lines  with  \" cursed \"  followed by \"(being worn)\" on the same\n"
+"       line will be shown in red color and underlined.  You can have multi-\n"
+"       ple MENUCOLOR entries in your configuration file, and the last MENU-"
+msgstr ""
+"       مشخص می‌کند که هر خط از فهرست که شامل \" blessed \" باشد به رنگ سبز\n"
+"       نمایش داده می‌شود، خطوط شامل \" cursed \" به رنگ قرمز نمایش داده می‌شوند،\n"
+"       و خطوطی که شامل \" cursed \" و به دنبال آن \"(being worn)\" در همان\n"
+"       خط باشند به رنگ قرمز و با خط زیرین نمایش داده می‌شوند. شما می‌توانید چندین\n"
+"       ورودی MENUCOLOR در فایل پیکربندی خود داشته باشید، و آخرین MENU-"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6279
+msgid ""
+"          Note that if you intend to have one or more color  specifications\n"
+"     match   \" uncursed \",   you   will   probably   want   to   turn   the\n"
+"     implicit_uncursed option off so that all items known  to  be  uncursed\n"
+"     are actually displayed with the \"uncursed\" description."
+msgstr ""
+"          توجه داشته باشید که اگر قصد دارید یک یا چند مشخصه رنگ با\n"
+"     \" uncursed \" مطابقت داشته باشد، احتمالاً می‌خواهید گزینه\n"
+"     implicit_uncursed را خاموش کنید تا تمام آیتم‌هایی که مشخص است بی‌نفرین هستند\n"
+"     در واقع با توصیف \"uncursed\" نمایش داده شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6286
+msgid ""
+"          Some  platforms allow you to define sound files to be played when\n"
+"     a message that matches a user-defined pattern is delivered to the mes-\n"
+"     sage  window.   At this time the Qt port and the win32tty and win32gui\n"
+"     ports support the use of user sounds."
+msgstr ""
+"          برخی پلتفرم‌ها به شما اجازه می‌دهند فایل‌های صوتی را تعریف کنید تا زمانی که\n"
+"     پیامی منطبق با الگوی تعریف‌شده توسط کاربر به پنجره پیام ارسال می‌شود، پخش شوند.\n"
+"     در حال حاضر پورت Qt و پورت‌های win32tty و win32gui از استفاده از صداهای کاربر پشتیبانی می‌کنند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6291
+msgid ""
+"          The following configuration file entries are relevant to  mapping\n"
+"     user sounds to messages:"
+msgstr "          ورودی‌های فایل پیکربندی زیر برای نگاشت صداهای کاربر به پیام‌ها مرتبط هستند:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6322
+msgid ""
+"          Your copy of NetHack may have  been  compiled  with  support  for\n"
+"     \"Status  Hilites\".  If so, you can customize your game display by set-\n"
+"     ting thresholds to change the color or appearance  of  fields  in  the\n"
+"     status display."
+msgstr ""
+"          نسخه NetHack شما ممکن است با پشتیبانی از \"برجسته‌سازی وضعیت\" کامپایل شده باشد.\n"
+"     اگر چنین است، می‌توانید با تنظیم آستانه‌ها برای تغییر رنگ یا ظاهر فیلدها در\n"
+"     نمایش وضعیت، نمایش بازی خود را شخصی‌سازی کنید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6343
+msgid ""
+"          For  example,  the following line in your configuration file will\n"
+"     cause the hitpoints field to display in the color  red  if  your  hit-\n"
+"     points drop to or below a threshold of 30%:"
+msgstr ""
+"          برای نمونه، خط زیر در فایل پیکربندی شما باعث می‌شود که\n"
+"     فیلد امتیاز سلامتی (hitpoints) به رنگ قرمز نمایش داده شود، اگر\n"
+"     امتیاز سلامتی شما به آستانه‌ی ۳۰٪ یا کمتر برسد:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6349
+msgid ""
+"     (That  example  is  actually  specifying  red&normal for <=30% and no-\n"
+"     color&normal for >30%.)"
+msgstr ""
+"     (این نمونه در واقع red&normal را برای <=30% و\n"
+"     no-color&normal را برای >30% مشخص می‌کند.)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6352
+msgid ""
+"          For another example, the following  line  in  your  configuration\n"
+"     file will cause wisdom to be displayed red if it drops and green if it\n"
+"     rises:"
+msgstr ""
+"          برای نمونه‌ای دیگر، خط زیر در فایل پیکربندی شما باعث\n"
+"     می‌شود که خرد (wisdom) اگر کاهش یابد قرمز و اگر افزایش یابد\n"
+"     سبز نمایش داده شود:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6358
+msgid ""
+"          Allowed colors are black, red, green, brown, blue, magenta, cyan,\n"
+"     gray,  orange,  light-green, yellow, light-blue, light-magenta, light-\n"
+"     cyan, and white.  And \"no-color\", the default foreground color on  the\n"
+"     display, which is not necessarily the same as black or white or any of\n"
+"     the other colors."
+msgstr ""
+"          رنگ‌های مجاز عبارتند از black، red، green، brown، blue، magenta، cyan،\n"
+"     gray، orange، light-green، yellow، light-blue، light-magenta، light-\n"
+"     cyan و white. همچنین \"no-color\"، رنگ پیش‌فرض پیش‌زمینه در صفحه نمایش، که\n"
+"     لزوماً با سیاه یا سفید یا هر یک از رنگ‌های دیگر یکسان نیست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6364
+msgid ""
+"          Allowed attributes are none, bold, dim, underline, italic, blink,\n"
+"     and  inverse.   \"Normal\"  is  a synonym for \"none\"; they should not be\n"
+"     used in combination with any of the other attributes."
+msgstr ""
+"          ویژگی‌های مجاز عبارتند از none، bold، dim، underline، italic، blink\n"
+"     و inverse. عبارت \"Normal\" مترادفی برای \"none\" است؛ آن‌ها نباید\n"
+"     در ترکیب با هیچ‌یک از ویژگی‌های دیگر استفاده شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6368
+msgid ""
+"          To specify both a color and an  attribute,  use  `&'  to  combine\n"
+"     them.   To specify multiple attributes, use `+' to combine those.  For\n"
+"     example: \"magenta&inverse+dim\"."
+msgstr ""
+"          برای مشخص کردن همزمان رنگ و ویژگی، از `&' برای ترکیب آن‌ها استفاده کنید.\n"
+"     برای مشخص کردن چندین ویژگی، از `+' برای ترکیب آن‌ها استفاده کنید. برای\n"
+"     مثال: \"magenta&inverse+dim\"."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6372
+msgid ""
+"          Note  that  the  display  may  substitute  or  ignore  particular\n"
+"     attributes  depending upon its capabilities, and in general may inter-\n"
+"     pret the attributes any way it wants.  For example,  on  some  display\n"
+"     systems  a  request for bold might yield blink or vice versa.  On oth-\n"
+"     ers, issuing an attribute request while another is already set up will\n"
+"     replace  the  earlier  attribute  rather  than combine with it.  Since\n"
+"     NetHack issues attribute requests sequentially (at least with the  tty\n"
+"     interface) rather than all at once, the only way a situation like that\n"
+"     can be controlled is to specify just one attribute."
+msgstr "          توجه داشته باش که نمایشگر ممکن است بسته به قابلیت‌هایش، ویژگی‌های خاصی را جایگزین یا نادیده بگیرد و به‌طور کلی ممکن است ویژگی‌ها را هرطور که می‌خواهد تفسیر کند. برای مثال، در برخی سیستم‌های نمایش، درخواست برای «پررنگ» ممکن است منجر به «چشمک‌زن» شود یا برعکس. در برخی دیگر، صدور یک درخواست ویژگی در حالی که دیگری از قبل تنظیم شده است، جایگزین ویژگی قبلی می‌شود نه اینکه با آن ترکیب شود. از آنجایی که NetHack درخواست‌های ویژگی را به‌صورت متوالی (حداقل در رابط tty) صادر می‌کند نه همه با هم، تنها راه کنترل چنین وضعیتی، مشخص کردن فقط یک ویژگی است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6392
+msgid ""
+"       The pseudo-field \"characteristics\" can be used to  set  all  six  of\n"
+"       Str,  Dex,  Con,  Int, Wis, and Cha at once.  \"HD\" is \"hit dice\", an\n"
+"       approximation  of  experience  level  displayed  when   polymorphed.\n"
+"       \"experience\",   \"time\",  and  \"score\"  are  conditionally  displayed\n"
+"       depending upon your other option settings."
+msgstr "       شبه‌فیلد \"characteristics\" می‌تواند برای تنظیم همزمان هر شش مورد قدرت، چابکی، بنیه، هوش، خرد و جذابیت استفاده شود. \"HD\" مخفف \"hit dice\" است، تخمینی از سطح تجربه که هنگام تغییر شکل (polymorph) نمایش داده می‌شود. \"experience\"، \"time\" و \"score\" بسته به تنظیمات دیگر گزینه‌های تو، به‌صورت شرطی نمایش داده می‌شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6409
+msgid ""
+"       Instead of a behavior, \"condition\"  takes  the  following  condition\n"
+"       flags:  stone,  slime, strngl, foodpois, termill, blind, deaf, stun,\n"
+"       conf, hallu, lev, fly, and ride.  You can use \"major_troubles\" as an\n"
+"       alias  for stone through termill, \"minor_troubles\" for blind through\n"
+"       hallu, \"movement\" for lev, fly, and ride, and \"all\" for every condi-\n"
+"       tion."
+msgstr "       به‌جای یک رفتار، \"condition\" پرچم‌های وضعیت زیر را می‌پذیرد: stone، slime، strngl، foodpois، termill، blind (کور)، deaf (ناشنوا)، stun، conf، hallu، lev، fly و ride (سوار شدن). تو می‌توانی از \"major_troubles\" به‌عنوان نام مستعار برای stone تا termill، از \"minor_troubles\" برای blind تا hallu، از \"movement\" برای lev، fly و ride، و از \"all\" برای هر وضعیتی استفاده کنی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6416
+msgid ""
+"       Allowed  behaviors are \"always\", \"up\", \"down\", \"changed\", a percent-\n"
+"       age or absolute number threshold, or text to match against.  For the\n"
+"       hitpoints  field, the additional behavior \"criticalhp\" is available.\n"
+"       It overrides other behavior rules if hit points are at or below  the\n"
+"       major  problem  threshold  (which  varies depending upon maximum hit\n"
+"       points and experience level)."
+msgstr "       رفتارهای مجاز عبارتند از \"always\"، \"up\"، \"down\"، \"changed\"، یک درصد یا حد آستانه عددی مطلق، یا متنی برای مطابقت. برای فیلد hitpoints، رفتار اضافی \"criticalhp\" در دسترس است. اگر جان در حد آستانه مشکل اصلی یا کمتر از آن باشد (که بسته به حداکثر جان و سطح تجربه متفاوت است)، این رفتار بر سایر قوانین رفتاری اولویت دارد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6425
+msgid ""
+"          * \"up\", \"down\" set the field attributes for when the field  value\n"
+"            changes  upwards  or downwards.  This attribute times out after\n"
+"            statushilites turns."
+msgstr "          * \"up\" و \"down\" ویژگی‌های فیلد را برای زمانی که مقدار فیلد به سمت بالا یا پایین تغییر می‌کند، تنظیم می‌کنند. این ویژگی پس از گذشت statushilites نوبت منقضی می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6429
+msgid ""
+"          * \"changed\" sets the field attribute for  when  the  field  value\n"
+"            changes.   This  attribute times out after statushilites turns.\n"
+"            (If a field has both a \"changed\" rule and  an  \"up\"  or  \"down\"\n"
+"            rule  which  matches a change in the field's value, the \"up\" or\n"
+"            \"down\" one takes precedence.)"
+msgstr "          * \"changed\" ویژگی فیلد را برای زمانی که مقدار فیلد تغییر می‌کند، تنظیم می‌کند. این ویژگی پس از گذشت statushilites نوبت منقضی می‌شود. (اگر یک فیلد هم قانون \"changed\" داشته باشد و هم قانون \"up\" یا \"down\" که با تغییر مقدار فیلد مطابقت داشته باشد، قانون \"up\" یا \"down\" اولویت دارد.)"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6435
+msgid ""
+"          * percentage sets  the  field  attribute  when  the  field  value\n"
+"            matches  the percentage.  It is specified as a number between 0\n"
+"            and 100, followed by `%' (percent sign).  If the percentage  is\n"
+"            prefixed with `<=' or `>=', it also matches when value is below\n"
+"            or above the percentage.  Use prefix `<' or `>' to  match  when\n"
+"            strictly  below  or  above.   (The  numeric  limit  is  relaxed\n"
+"            slightly for those: >-1% and <101%  are  allowed.)   Only  four\n"
+"            fields  support  percentage rules.  Percentages for \"hitpoints\"\n"
+"            and \"power\" are straightforward; they're based  on  the  corre-\n"
+"            sponding  maximum  field.   Percentage highlight rules are also\n"
+"            allowed for \"experience level\" and \"experience  points\"  (valid\n"
+"            when the showexp option is enabled).  For those, the percentage\n"
+"            is based on the progress from the start of the current  experi-\n"
+"            ence  level  to  the  start  of  the next level.  So if level 2\n"
+"            starts at 20 points and level 3 starts at 40 points, having  30\n"
+"            points  is  50% and 35 points is 75%.  100% is unattainable for\n"
+"            experience because you'll gain a  level  and  the  calculations\n"
+"            will  be  reset  for  that  new  level, but a rule for =100% is\n"
+"            allowed and matches the special case of being exactly 1 experi-\n"
+"            ence point short of the next level."
+msgstr ""
+"          * percentage ویژگی نمایش فیلد را وقتی تنظیم می‌کند که مقدار فیلد\n"
+"            با درصد جور باشد. این مقدار به صورت عددی بین 0 و 100 و به دنبال\n"
+"            آن `%' (علامت درصد) مشخص می‌شود. اگر پیش از درصد `<=' یا `>='\n"
+"            بیاید، وقتی مقدار کمتر یا بیشتر از درصد باشد هم جور می‌شود. برای\n"
+"            جور شدن فقط در حالت کاملاً کمتر یا بیشتر، از پیشوند `<' یا `>'\n"
+"            استفاده کنید. (برای این دو، حد عددی کمی آزادتر است: >-1% و\n"
+"            <101% هم مجازند.) فقط چهار فیلد از قاعده‌های درصدی پشتیبانی\n"
+"            می‌کنند. درصدهای «hitpoints» و «power» ساده‌اند؛ بر پایه‌ی فیلد\n"
+"            بیشینه‌ی متناظر خود حساب می‌شوند. قاعده‌های رنگ‌آمیزی درصدی برای\n"
+"            «experience level» و «experience points» هم مجازند (وقتی گزینه‌ی\n"
+"            showexp فعال باشد). برای این دو، درصد بر پایه‌ی پیشرفت از آغاز\n"
+"            سطح تجربه‌ی کنونی تا آغاز سطح بعدی حساب می‌شود. پس اگر سطح 2\n"
+"            از 20 امتیاز و سطح 3 از 40 امتیاز آغاز شود، داشتن 30 امتیاز\n"
+"            برابر 50% و 35 امتیاز برابر 75% است. 100% برای تجربه\n"
+"            دست‌نیافتنی است، چون یک سطح بالا می‌روید و محاسبه برای سطح تازه\n"
+"            از نو آغاز می‌شود، اما قاعده‌ای برای =100% مجاز است و با حالت\n"
+"            ویژه‌ای جور می‌شود که دقیقاً 1 امتیاز تجربه تا سطح بعدی کم\n"
+"            دارید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6456
+msgid ""
+"          * absolute  value sets the attribute when the field value matches\n"
+"            that number.  The number  must  be  0  or  higher,  except  for\n"
+"            \"armor-class'  which allows negative values, and may optionally\n"
+"            be preceded by `='.  If the number is preceded by `<=' or  `>='\n"
+"            instead,  it also matches when value is below or above.  If the\n"
+"            prefix is `<' or `>', only match when strictly above or below."
+msgstr "          * مقدار مطلق، ویژگی را زمانی که مقدار فیلد با آن عدد مطابقت داشته باشد، تنظیم می‌کند. عدد باید 0 یا بیشتر باشد، به‌جز برای \"armor-class\" که مقادیر منفی را می‌پذیرد و می‌تواند به‌صورت اختیاری با '=' پیشوند شود. اگر عدد به‌جای آن با '<=' یا '>=' پیشوند شده باشد، زمانی که مقدار کمتر یا بیشتر از آن باشد نیز مطابقت دارد. اگر پیشوند '<' یا '>' باشد، فقط زمانی مطابقت دارد که دقیقاً بیشتر یا کمتر باشد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6475
+msgid ""
+"          * criticalhp only applies to the hitpoints field  and  only  when\n"
+"            current hit points are below a threshold (which varies by maxi-\n"
+"            mum hit points and experience level).  When  the  threshold  is\n"
+"            met,  a  criticalhp  rule  takes precedence over all other hit-\n"
+"            points rules."
+msgstr ""
+"          * criticalhp فقط برای فیلد جان اعمال می‌شود و تنها زمانی که\n"
+"            جان فعلی کمتر از حد آستانه باشد (که بر اساس حداکثر جان و\n"
+"            سطح تجربه تغییر می‌کند). وقتی به حد آستانه رسید، قانون criticalhp\n"
+"            بر تمام قوانین دیگر جان اولویت پیدا می‌کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6481
+msgid ""
+"          * text match sets the attribute when the field value matches  the\n"
+"            text.   Text  matches can only be used for \"alignment\", \"carry-\n"
+"            ing-capacity\", \"hunger\",  \"dungeon-level\",  and  \"title\".   For\n"
+"            title,  only  the  role's rank title is tested; the character's\n"
+"            name is ignored."
+msgstr ""
+"          * تطبیق متن (text match) زمانی ویژگی را تنظیم می‌کند که مقدار فیلد با\n"
+"            متن مطابقت داشته باشد. تطبیق متن فقط برای \"گرایش\"، \"ظرفیت حمل\"،\n"
+"            \"گرسنگی\"، \"طبقه سیاه‌چال\" و \"عنوان\" قابل استفاده است. برای عنوان،\n"
+"            فقط عنوان رتبه حرفه بررسی می‌شود؛ نام شخصیت نادیده گرفته می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6487
+msgid ""
+"          The in-game options menu can help you determine the correct  syn-\n"
+"     tax for a configuration file."
+msgstr ""
+"          فهرست گزینه‌های درون بازی می‌تواند به تو کمک کند تا نحو صحیح\n"
+"     برای یک فایل پیکربندی را تعیین کنی."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6512
+msgid ""
+"          The options that are used to select a particular symbol set  from\n"
+"     the symbol file are:"
+msgstr ""
+"          گزینه‌هایی که برای انتخاب یک مجموعه نماد خاص از فایل نماد\n"
+"     استفاده می‌شوند عبارتند از:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6518
+msgid ""
+"     roguesymset\n"
+"       Set  the name of the symbol set that you want to load for display on\n"
+"       the rogue level."
+msgstr ""
+"     roguesymset\n"
+"       نام مجموعه نمادی که می‌خواهی برای نمایش در طبقه دزد بارگذاری کنی را تنظیم کن."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6522
+msgid ""
+"          You can also override one or more symbols using the  SYMBOLS  and\n"
+"     ROGUESYMBOLS  configuration  file  options.   Symbols are specified as\n"
+"     name:value pairs.  Note that NetHack escape-processes the value string\n"
+"     in  conventional C fashion.  This means that \\ is a prefix to take the\n"
+"     following character literally.  Thus \\ needs to be represented as  \\\\.\n"
+"     The  special  prefix  form  \\m  switches on the meta bit in the symbol\n"
+"     value, and the ^ prefix causes the following character to  be  treated"
+msgstr ""
+"          تو همچنین می‌توانی یک یا چند نماد را با استفاده از گزینه‌های فایل\n"
+"     پیکربندی SYMBOLS و ROGUESYMBOLS بازنویسی کنی. نمادها به‌صورت جفت‌های\n"
+"     نام:مقدار مشخص می‌شوند. توجه کن که NetHack رشته مقدار را به شیوه مرسوم C\n"
+"     پردازش می‌کند. این یعنی \\ پیشوندی است که کاراکتر بعدی را به‌صورت تحت‌اللفظی\n"
+"     در نظر می‌گیرد. بنابراین \\ باید به‌صورت \\\\ نمایش داده شود. پیشوند ویژه \\m\n"
+"     بیت متا را در مقدار نماد روشن می‌کند و پیشوند ^ باعث می‌شود کاراکتر بعدی"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6772
+msgid ""
+"     * Several  symbols  in  this  table  appear to be blank.  They are the\n"
+"       space character, except for S_pet_override and S_hero_override which\n"
+"       don't  have any default value and can only be used if enabled in the\n"
+"       \"sysconf\" file."
+msgstr "     * چندین نماد در این جدول خالی به نظر می‌رسند. آن‌ها کاراکتر فاصله هستند، به جز S_pet_override و S_hero_override که هیچ مقدار پیش‌فرضی ندارند و تنها در صورتی قابل استفاده هستند که در فایل \"sysconf\" فعال شده باشند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6777
+msgid ""
+"     * S_rock is misleadingly named; rocks and stones use  S_gem.   Statues\n"
+"       and  boulders  are  the  rock  being  referred to, but since version\n"
+"       3.6.0, statues are displayed as the monster they depict.  So  S_rock\n"
+"       is  only  used for boulders and not used at all if overridden by the\n"
+"       more specific S_boulder."
+msgstr "     * نام S_rock گمراه‌کننده است؛ سنگ‌ها و سنگ‌ریزه‌ها از S_gem استفاده می‌کنند. مجسمه‌ها و تخته‌سنگ‌ها همان سنگی هستند که به آن اشاره شده، اما از نسخه ۳.۶.۰، مجسمه‌ها به شکل هیولایی که نشان می‌دهند نمایش داده می‌شوند. بنابراین S_rock فقط برای تخته‌سنگ‌ها استفاده می‌شود و اگر با S_boulder که اختصاصی‌تر است جایگزین شود، اصلاً استفاده نمی‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6785
+msgid ""
+"          If your platform or terminal supports the display of UTF-8  char-\n"
+"     acter sequences, you can customize your game display by assigning Uni-\n"
+"     code codepoint values and red-green-blue colors to  glyph  representa-\n"
+"     tions.  The customizations can be specified for use with a symset that\n"
+"     has a UTF8 handler within the symbols file such as the enhanced1  set,\n"
+"     or individually within your nethack.rc file."
+msgstr "          اگر پلتفرم یا ترمینال تو از نمایش دنباله‌های نویسه‌ای UTF-8 پشتیبانی می‌کند، می‌توانی با اختصاص مقادیر کدپوینت یونیکد و رنگ‌های قرمز-سبز-آبی به نمایش‌های گلیف، نمایش بازی‌ات را شخصی‌سازی کنی. این شخصی‌سازی‌ها را می‌توان برای استفاده با یک مجموعه نماد (symset) که دارای یک پردازشگر UTF8 در فایل نمادها است (مانند مجموعه enhanced1)، یا به‌صورت جداگانه در فایل nethack.rc خود مشخص کرد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6824
+msgid ""
+"          You will need to select a symset with a UTF8  handler  to  enable\n"
+"     the display of the customizations, such as the Enhanced symset."
+msgstr "          برای فعال کردن نمایش شخصی‌سازی‌ها، باید یک مجموعه نماد (symset) با پردازشگر UTF8 انتخاب کنی، مانند مجموعه Enhanced."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6829
+msgid ""
+"          NetHack  can  be set up to use only standard ASCII characters for\n"
+"     making maps of the dungeons. This makes even the  MS-DOS  versions  of\n"
+"     NetHack  (which  use  special line-drawing characters by default) com-\n"
+"     pletely accessible to the blind who use speech and/or  Braille  access\n"
+"     technologies.   Players will require a good working knowledge of their\n"
+"     screen-reader's review features, and will have to know how to navigate\n"
+"     horizontally  and  vertically  character  by character. They will also\n"
+"     find the search capabilities of their screen-readers to be quite valu-\n"
+"     able.  Be certain to examine this Guidebook before playing so you have\n"
+"     an idea what the screen layout is like. You'll also need to be able to\n"
+"     locate  the  PC  cursor. It is always where your character is located.\n"
+"     Merely searching for an @-sign will not  always  find  your  character\n"
+"     since  there  are  other  humanoids represented by the same sign. Your\n"
+"     screen-reader should also have a function which gives you the row  and\n"
+"     column  of  your  review cursor and the PC cursor.  These co-ordinates\n"
+"     are often useful in giving players a better sense of the overall loca-\n"
+"     tion of items on the screen."
+msgstr "          NetHack را می‌توان طوری تنظیم کرد که فقط از نویسه‌های استاندارد ASCII برای ترسیم نقشه‌های سیاه‌چال استفاده کند. این کار حتی نسخه‌های MS-DOS بازی NetHack (که به‌طور پیش‌فرض از نویسه‌های ویژه ترسیم خط استفاده می‌کنند) را برای بازیکنان کوری که از فناوری‌های گفتار و/یا بریل استفاده می‌کنند، کاملاً قابل دسترس می‌سازد. بازیکنان به دانش کاری خوبی از ویژگی‌های مرور صفحه‌خوان خود نیاز دارند و باید بدانند چگونه نویسه به نویسه در جهت افقی و عمودی حرکت کنند. آن‌ها همچنین قابلیت‌های جست‌وجوی صفحه‌خوان‌های خود را بسیار ارزشمند خواهند یافت. حتماً قبل از بازی این کتاب راهنما را مطالعه کن تا تصوری از چیدمان صفحه داشته باشی. همچنین باید بتوانی مکان‌نمای PC را پیدا کنی. این مکان‌نما همیشه در جایی است که شخصیت تو قرار دارد. صرفاً جست‌وجو برای علامت @ همیشه شخصیت تو را پیدا نمی‌کند، زیرا انسان‌نماهای دیگری نیز با همان علامت نشان داده می‌شوند. صفحه‌خوان تو همچنین باید تابعی داشته باشد که سطر و ستون مکان‌نمای مرور و مکان‌نمای PC را به تو بدهد. این مختصات اغلب برای درک بهتر مکان کلی آیتم‌ها در صفحه برای بازیکنان مفید هستند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6847
+msgid ""
+"          NetHack  can  also  be compiled with support for sending the game\n"
+"     messages to an external program, such as a text-to-speech synthesizer.\n"
+"     If  the  \"#version\" extended command shows \"external program as a mes-\n"
+"     sage handler\", your NetHack has been  compiled  with  the  capability.\n"
+"     When  compiling  NetHack from source on Linux and other POSIX systems,\n"
+"     define MSGHANDLER to enable it.  To use the capability, set the  envi-\n"
+"     ronment  variable  NETHACK_MSGHANDLER  to an executable, which will be\n"
+"     executed with the game message as the program's only parameter."
+msgstr "          NetHack همچنین می‌تواند با پشتیبانی از ارسال پیام‌های بازی به یک برنامه خارجی، مانند یک سنتزکننده متن به گفتار، کامپایل شود. اگر دستور توسعه‌یافته \"#version\" عبارت \"external program as a message handler\" را نشان می‌دهد، NetHack تو با این قابلیت کامپایل شده است. هنگام کامپایل NetHack از سورس در لینوکس و سایر سیستم‌های POSIX، برای فعال کردن آن MSGHANDLER را تعریف کن. برای استفاده از این قابلیت، متغیر محیطی NETHACK_MSGHANDLER را روی یک فایل اجرایی تنظیم کن که با پیام بازی به عنوان تنها پارامتر برنامه اجرا خواهد شد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6880
+msgid ""
+"     number_pad\n"
+"       A lot of speech access programs use the  number-pad  to  review  the\n"
+"       screen.   If this is the case, disable the number_pad option and use\n"
+"       the traditional Rogue-like commands."
+msgstr ""
+"     number_pad\n"
+"       بسیاری از برنامه‌های دسترسی گفتاری از صفحه کلید عددی برای مرور صفحه استفاده می‌کنند. اگر چنین است، گزینه number_pad را غیرفعال کن و از دستورات سنتی به سبک دزد (Rogue-like) استفاده کن."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6891
+msgid ""
+"     spot_monsters\n"
+"       Shows a message when hero notices a monster; combine  with  accessi-\n"
+"       blemsg."
+msgstr ""
+"     spot_monsters\n"
+"       نمایش پیام هنگام متوجه شدن قهرمان از یک هیولا؛ این گزینه را با accessiblemsg ترکیب کن."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6895
+msgid ""
+"     mon_movement\n"
+"       Shows  a  message when hero notices a monster movement; combine with\n"
+"       spot_monsters and accessiblemsg."
+msgstr ""
+"     mon_movement\n"
+"       نمایش پیام هنگام متوجه شدن قهرمان از حرکت یک هیولا؛ این گزینه را با spot_monsters و accessiblemsg ترکیب کن."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6905
+msgid ""
+"     mention_walls\n"
+"       Give feedback messages when walking towards a wall  or  when  travel\n"
+"       command was interrupted."
+msgstr ""
+"     mention_walls\n"
+"       ارائه پیام‌های بازخورد هنگام راه رفتن به سمت دیوار یا زمانی که دستور سفر قطع شده است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6909
+msgid ""
+"     whatis_coord:compass\n"
+"       When  targeting with cursor, describe the cursor position with coor-\n"
+"       dinates relative to your character."
+msgstr ""
+"     whatis_coord:compass\n"
+"       هنگام هدف‌گیری با مکان‌نما، موقعیت مکان‌نما را با مختصات نسبت به شخصیت تو توصیف کن."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6913
+msgid ""
+"     whatis_filter:area\n"
+"       When targeting with cursor, filter possible locations so only  those\n"
+"       in the same area (eg. same room, or same corridor) are considered."
+msgstr ""
+"     whatis_filter:area\n"
+"       هنگام هدف‌گیری با مکان‌نما، مکان‌های ممکن را فیلتر کن تا فقط مواردی که در همان ناحیه (مثلاً همان اتاق یا همان راهرو) هستند در نظر گرفته شوند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6921
+msgid ""
+"     nostatus_updates\n"
+"       Prevent updates to the status lines at the bottom of the screen,  if\n"
+"       your  screen-reader  reads  those lines. The same information can be\n"
+"       seen via the \"#attributes\" command."
+msgstr ""
+"     nostatus_updates\n"
+"       اگر صفحه‌خوان تو این خطوط را می‌خواند، از به‌روزرسانی خطوط وضعیت در پایین صفحه جلوگیری کن. همان اطلاعات را می‌توان از طریق دستور \"#attributes\" مشاهده کرد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6942
+msgid ""
+"          If NetHack is compiled with the SYSCF option, a  system  adminis-\n"
+"     trator  should  set  up  a global configuration; this is a file in the\n"
+"     same format  as  the  traditional  per-user  configuration  file  (see\n"
+"     above).   This  file  should  be  named sysconf and placed in the same\n"
+"     directory as the other NetHack support files.  The options  recognized\n"
+"     in  this file are listed below.  Any option not set uses a compiled-in\n"
+"     default (which may not be appropriate for your system)."
+msgstr "          اگر NetHack با گزینه SYSCF کامپایل شده باشد، مدیر سیستم باید یک پیکربندی سراسری تنظیم کند؛ این فایلی با همان فرمت فایل پیکربندی سنتی هر کاربر است (به بالا مراجعه کن). این فایل باید sysconf نام‌گذاری شده و در همان پوشه‌ای قرار گیرد که سایر فایل‌های پشتیبان NetHack قرار دارند. گزینه‌های شناخته شده در این فایل در زیر فهرست شده‌اند. هر گزینه‌ای که تنظیم نشود از پیش‌فرض کامپایل‌شده استفاده می‌کند (که ممکن است برای سیستم تو مناسب نباشد)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6950
+msgid ""
+"       WIZARDS = A space-separated list of user names who  are  allowed  to\n"
+"       play  in  debug mode (commonly referred to as wizard mode).  A value\n"
+"       of a single asterisk (*) allows anyone to  start  a  game  in  debug\n"
+"       mode."
+msgstr "       WIZARDS = فهرستی با جداکننده فاصله از نام‌های کاربری که اجازه دارند در حالت اشکال‌زدایی (که معمولاً حالت جادوگر نامیده می‌شود) بازی کنند. مقدار یک ستاره (*) به هر کسی اجازه می‌دهد بازی را در حالت اشکال‌زدایی شروع کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:6955
+msgid ""
+"       SHELLERS = A  list  of users who are allowed to use the shell escape\n"
+"       command (!).  The syntax is the same as WIZARDS."
+msgstr "       SHELLERS = فهرستی از کاربرانی که اجازه دارند از دستور خروج به پوسته (!) استفاده کنند. نحو آن مشابه WIZARDS است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7032
+msgid ""
+"           %% - literal `%'\n"
+"           %v - version (eg. \"5.0.1-0\")\n"
+"           %u - game UID\n"
+"           %t - game start time, UNIX timestamp format\n"
+"           %T - current time, UNIX timestamp format\n"
+"           %d - game start time, YYYYMMDDhhmmss format\n"
+"           %D - current time, YYYYMMDDhhmmss format\n"
+"           %n - player name\n"
+"           %N - first character of player name"
+msgstr ""
+"           %% - خودِ `%'\n"
+"           %v - نسخه (مثلاً «5.0.1-0»)\n"
+"           %u - شناسه‌ی کاربری (UID) بازی\n"
+"           %t - زمان شروع بازی، در قالب برچسب زمانی یونیکس\n"
+"           %T - زمان کنونی، در قالب برچسب زمانی یونیکس\n"
+"           %d - زمان شروع بازی، در قالب YYYYMMDDhhmmss\n"
+"           %D - زمان کنونی، در قالب YYYYMMDDhhmmss\n"
+"           %n - نام بازیکن\n"
+"           %N - نخستین حرف نام بازیکن"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7430
+msgid ""
+"          In January 2015, preparation began for  the  release  of  NetHack\n"
+"     3.6."
+msgstr "          در ژانویه ۲۰۱۵، مقدمات انتشار NetHack 3.6 آغاز شد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7433
+msgid ""
+"          At  the  beginning  of  development for what would eventually get\n"
+"     released as 3.6.0, the NetHack Development Team consisted  of  Warwick\n"
+"     Allison,  Michael  Allison,  Ken Arromdee, David Cohrs, Jessie Collet,\n"
+"     Ken Lorber, Dean Luick, Pat Rankin, Mike Stephenson, Janet  Walz,  and\n"
+"     Paul  Winner.   In early 2015, ahead of the release of 3.6.0, new mem-\n"
+"     bers Sean Hunt, Pasi Kallinen, and Derek S.  Ray  joined  the  NetHack\n"
+"     Development Team."
+msgstr "          در آغاز توسعه آنچه که در نهایت به عنوان ۳.۶.۰ منتشر شد، تیم توسعه NetHack شامل وارویک آلیسون، مایکل آلیسون، کن آرومدی، دیوید کورز، جسی کولت، کن لوربر، دین لوئیک، پت رنکین، مایک استفنسون، جنت والز و پل وینر بود. در اوایل سال ۲۰۱۵، پیش از انتشار ۳.۶.۰، اعضای جدید شان هانت، پاسی کالینن و درک اس. ری به تیم توسعه NetHack پیوستند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7441
+msgid ""
+"          Near  the end of the development of 3.6.0, one of the significant\n"
+"     inspirations for many of the humorous and fun features  found  in  the\n"
+"     game, author Terry Pratchett, passed away.  NetHack 3.6.0 introduced a\n"
+"     tribute to him."
+msgstr "          نزدیک به پایان توسعه ۳.۶.۰، یکی از الهام‌بخش‌های مهم برای بسیاری از ویژگی‌های طنزآمیز و سرگرم‌کننده موجود در بازی، نویسنده تری پرچت، درگذشت. NetHack 3.6.0 ادای احترامی به او را معرفی کرد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7467
+msgid ""
+"          Ken  Lorber,  Haoyang Wang, Pat Rankin, and Dean Luick maintained\n"
+"     the port of NetHack 3.6 for MacOS."
+msgstr "          کن لوربر، هائویانگ وانگ، پت رنکین و دین لوئیک، پورت NetHack 3.6 برای MacOS را نگهداری کردند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7470
+msgid ""
+"          Michael Allison, David Cohrs, Bart  House,  Pasi  Kallinen,  Alex\n"
+"     Kompel,  Dion  Nicolaas, Derek S. Ray and Yitzhak Sapir maintained the\n"
+"     port of NetHack 3.6 for Microsoft Windows."
+msgstr "مایکل آلیسون، دیوید کورز، بارت هاوس، پاسی کالینن، الکس کومپل، دیون نیکولاس، درک اس. ری و اسحاق ساپیر پورت NetHack ۳.۶ برای مایکروسافت ویندوز را نگهداری کردند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7474
+msgid ""
+"          Pat Rankin attempted to keep the VMS  port  running  for  NetHack\n"
+"     3.6,  hindered  by  limited  access.  Kevin Smolkowski has updated and\n"
+"     tested it for the most recent version of  OpenVMS  (V8.4  as  of  this\n"
+"     writing) on Alpha and Integrity (aka Itanium aka IA64) but not VAX."
+msgstr "          پت رنکین تلاش کرد تا پورت VMS را برای NetHack 3.6 فعال نگه دارد، که با دسترسی محدود مواجه بود. کوین اسمولکوفسکی آن را برای جدیدترین نسخه OpenVMS (نسخه V8.4 در زمان نگارش این متن) بر روی Alpha و Integrity (معروف به Itanium یا IA64) به‌روزرسانی و تست کرده است، اما نه برای VAX."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7479
+msgid ""
+"          Ray  Chason  resurrected  the MS-DOS port for 3.6 and contributed\n"
+"     the necessary updates to the community at large."
+msgstr "          ری چیسون پورت MS-DOS را برای نسخه 3.6 احیا کرد و به‌روزرسانی‌های لازم را به جامعه کاربری ارائه داد."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7482
+msgid ""
+"          In late April 2018, several hundred bug fixes for 3.6.0 and  some\n"
+"     new  features  were  assembled  and  released  as  NetHack 3.6.1.  The\n"
+"     NetHack Development Team at the time of release of 3.6.1 consisted  of\n"
+"     Warwick  Allison,  Michael  Allison, Ken Arromdee, David Cohrs, Jessie\n"
+"     Collet, Pasi Kallinen, Ken Lorber, Dean  Luick,  Patric  Mueller,  Pat\n"
+"     Rankin,  Derek  S.  Ray,  Alex Smith, Mike Stephenson, Janet Walz, and\n"
+"     Paul Winner."
+msgstr "          در اواخر آوریل 2018، چندین صد رفع اشکال برای 3.6.0 و برخی ویژگی‌های جدید جمع‌آوری و به عنوان NetHack 3.6.1 منتشر شد. تیم توسعه NetHack در زمان انتشار 3.6.1 متشکل بود از وارویک آلیسون، مایکل آلیسون، کن آرومدی، دیوید کورز، جسی کولت، پاسی کالینن، کن لوربر، دین لوئیک، پاتریک مولر، پت رنکین، درک اس. ری، الکس اسمیت، مایک استفنسون، جنت والتز و پل وینر."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7493
+msgid ""
+"          Bart  House,  who  had  contributed to the game as a porting team\n"
+"     participant for decades, joined the NetHack Development Team  in  late\n"
+"     May 2019."
+msgstr "          بارت هاوس، که دهه‌ها به عنوان عضوی از تیم پورت‌سازی به بازی کمک کرده بود، در اواخر مه 2019 به تیم توسعه NetHack پیوست."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7497
+msgid ""
+"          NetHack  3.6.3  was  released on December 5, 2019 containing over\n"
+"     190 bug fixes to NetHack 3.6.2."
+msgstr "          NetHack 3.6.3 در 5 دسامبر 2019 منتشر شد که شامل بیش از 190 رفع اشکال برای NetHack 3.6.2 بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7500
+msgid ""
+"          NetHack 3.6.4 was released on  December  18,  2019  containing  a\n"
+"     security fix and a few bug fixes."
+msgstr "          NetHack 3.6.4 در 18 دسامبر 2019 منتشر شد که شامل یک اصلاح امنیتی و چند رفع اشکال بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7503
+msgid ""
+"          NetHack  3.6.5  was  released on January 27, 2020 containing some\n"
+"     security fixes and a small number of bug fixes."
+msgstr "          NetHack 3.6.5 در 27 ژانویه 2020 منتشر شد که شامل برخی اصلاحات امنیتی و تعداد کمی رفع اشکال بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7509
+msgid ""
+"          NetHack  3.6.7  was  released  on  February 16, 2023 containing a\n"
+"     security fix and some bug fixes."
+msgstr "          NetHack 3.6.7 در 16 فوریه 2023 منتشر شد که شامل یک اصلاح امنیتی و برخی رفع اشکال‌ها بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7540
+msgid ""
+"          In early 2026, with the game development getting stable enough to\n"
+"     consider  initiating  an  official  release,  the devteam reviewed the\n"
+"     nature and number of changes in the game. It was clear that there  was\n"
+"     sufficient  depth  and  breadth to warrant a major release and version\n"
+"     5.0 was decided on.  That's a new  major  release  over  3.x,  without\n"
+"     opening  up  any  ambiguity  or  confusion with existing variants that\n"
+"     there might have been had it been released as version 4.0."
+msgstr "          در اوایل سال 2026، با رسیدن توسعه بازی به ثبات کافی برای در نظر گرفتن آغاز یک انتشار رسمی، تیم توسعه ماهیت و تعداد تغییرات در بازی را بررسی کرد. واضح بود که عمق و گستردگی کافی برای توجیه یک انتشار اصلی وجود دارد و نسخه 5.0 انتخاب شد. این یک انتشار اصلی جدید نسبت به 3.x است، بدون اینکه ابهام یا سردرگمی با نسخه‌های موجود ایجاد کند که ممکن بود در صورت انتشار به عنوان نسخه 4.0 پیش بیاید."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7550
+msgid ""
+"          The source code for NetHack 5.0.0 was modified and modernized  to\n"
+"     be  compliant  with the C99 standard. The 5.0.0 release contained over\n"
+"     3100 fixes, changes, and updated features."
+msgstr "          کد منبع NetHack 5.0.1 اصلاح و مدرن‌سازی شد تا با استاندارد C99 مطابقت داشته باشد. نسخه 5.0.1 شامل بیش از 3100 اصلاح، تغییر و ویژگی به‌روزرسانی شده بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7554
+msgid ""
+"          NetHack 5.0 was the first version to replace  the  lex  and  yacc\n"
+"     level  and  dungeon  compilers of past versions, with a new Lua inter-\n"
+"     preter-based approach to provide those elements. Lua is also used  for\n"
+"     the quest texts in NetHack 5.0.0. The entire development team acknowl-\n"
+"     edges the work done by Pasi Kallinen to make that happen."
+msgstr "          NetHack 5.0 اولین نسخه‌ای بود که کامپایلرهای طبقه و سیاه‌چال lex و yacc نسخه‌های گذشته را با رویکرد جدید مبتنی بر مفسر Lua جایگزین کرد تا آن عناصر را فراهم کند. Lua همچنین برای متن‌های مأموریت در NetHack 5.0.1 استفاده می‌شود. کل تیم توسعه از تلاش‌های پاسی کالینن برای تحقق این امر قدردانی می‌کند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7560
+msgid ""
+"          At the time of the NetHack  5.0  release,  the  core  development\n"
+"     team, active and erstwhile, included Warwick Allison, Michael Allison,\n"
+"     Ken Arromdee, David Cohrs, Jessie Collet, Bart House, Kevin Hugo, Pasi\n"
+"     Kallinen,  Ken  Lorber,  Dean  Luick,  Pat  Rankin, Derek S. Ray, Alex\n"
+"     Smith, Patric Mueller, Mike Stephenson, Janet Walz, Paul Winner."
+msgstr "          در زمان انتشار NetHack 5.0، تیم توسعه اصلی، فعال و سابق، شامل وارویک آلیسون، مایکل آلیسون، کن آرومدی، دیوید کورز، جسی کولت، بارت هاوس، کوین هوگو، پاسی کالینن، کن لوربر، دین لوئیک، پت رنکین، درک اس. ری، الکس اسمیت، پاتریک مولر، مایک استفنسون، جنت والتز و پل وینر بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7566
+msgid ""
+"          Ken Lorber, Pat  Rankin,  Patrick  Mueller  and  Michael  Allison\n"
+"     helped ensure that NetHack 5.0 would run on macOS."
+msgstr ""
+"          کن لوربر، پت رنکین، پاتریک مولر و مایکل آلیسون\n"
+"     کمک کردند تا اطمینان حاصل شود که NetHack 5.0 روی macOS اجرا می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7569
+msgid ""
+"          Ingo Paschke somehow managed to revive a NetHack 5.0 port for the\n"
+"     Amiga, using a cross-compiler on a modern platform to do so. His  work\n"
+"     was shared so others can straightforwardly produce NetHack 5.0 for the\n"
+"     Amiga thanks to his efforts."
+msgstr ""
+"          اینگو پاشکه به نحوی موفق شد پورت NetHack 5.0 برای\n"
+"     Amiga را با استفاده از یک کامپایلر متقاطع روی یک پلتفرم مدرن احیا کند. کار او\n"
+"     به اشتراک گذاشته شد تا دیگران بتوانند به لطف تلاش‌های او، NetHack 5.0 را برای\n"
+"     Amiga تولید کنند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7574
+msgid ""
+"          Ray Chason contributed the majority of maintenance work  for  the\n"
+"     NetHack 5.0 MS-DOS port, including porting the curses interface to it.\n"
+"     Michael Allison ensured that NetHack 5.0  core  changes  continued  to\n"
+"     work  with  the msdos port and keep it alive.  Cross-compiling the MS-\n"
+"     DOS port has helped make that possible and mostly painless."
+msgstr ""
+"          ری چیسون بخش عمده‌ای از کارهای نگهداری پورت MS-DOS برای\n"
+"     NetHack 5.0، از جمله پورت کردن رابط curses به آن را انجام داد.\n"
+"     مایکل آلیسون اطمینان حاصل کرد که تغییرات هسته NetHack 5.0 همچنان با\n"
+"     پورت msdos کار می‌کند و آن را زنده نگه داشت. کامپایل متقاطع پورت MS-\n"
+"     DOS به ممکن ساختن این امر و تا حد زیادی بی‌دردسر کردن آن کمک کرده است."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7580
+msgid ""
+"          People that contributed to the Windows port of NetHack 5.0  since\n"
+"     the  development  of NetHack 5.0 began over eleven years ago, included\n"
+"     Michael Allison, David Cohrs, Bart House, Pasi Kallinen, Alex  Kompel,\n"
+"     Dion Nicolaas, Derek S. Ray and Yitzhak Sapir."
+msgstr ""
+"          افرادی که از زمان آغاز توسعه NetHack 5.0 در بیش از یازده سال پیش،\n"
+"     در پورت ویندوز NetHack 5.0 مشارکت داشتند، شامل\n"
+"     مایکل آلیسون، دیوید کورز، بارت هاوس، پاسی کالینن، الکس کومپل،\n"
+"     دیون نیکولاس، درک اس. ری و اسحاق ساپیر بودند."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7597
+msgid ""
+"          With  sadness, the devteam would like to acknowledge and remember\n"
+"     the past contributions from the late Ron Van  Iwaarden,  who  was  the\n"
+"     sole maintainer of NetHack for OS/2 for several past NetHack releases.\n"
+"     Ron will be missed."
+msgstr ""
+"          تیم توسعه با اندوه می‌خواهد از مشارکت‌های گذشته\n"
+"     ران ون ایواردن فقید، که تنها نگهدارنده NetHack برای OS/2 در چندین نسخه گذشته NetHack بود، یاد کند.\n"
+"     جای ران خالی خواهد بود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7608
+msgid ""
+"          The official NetHack web site is  maintained  by  Ken  Lorber  at\n"
+"     https://www.nethack.org/."
+msgstr ""
+"          وب‌سایت رسمی NetHack توسط کن لوربر در\n"
+"     https://www.nethack.org/ نگهداری می‌شود."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7665
+msgid ""
+"          On  behalf  of  the  NetHack  community, thank you very much once\n"
+"     again to M. Drew Streib and  Pasi  Kallinen  for  providing  a  public\n"
+"     NetHack  server  at  nethack.alt.org. Thanks to Keith Simpson and Andy\n"
+"     Thomson for hardfought.org. Thanks to all  those  unnamed  dungeoneers\n"
+"     who  invest their time and effort into annual NetHack tournaments such\n"
+"     as Junethack, The November  NetHack  Tournament,  and  in  days  past,\n"
+"     devnull.net (gone for now, but not forgotten)."
+msgstr ""
+"          به نمایندگی از جامعه NetHack، بار دیگر از\n"
+"     ام. درو استریب و پاسی کالینن برای فراهم کردن یک سرور عمومی\n"
+"     NetHack در nethack.alt.org بسیار سپاسگزاریم. با تشکر از کیت سیمپسون و اندی\n"
+"     تامسون برای hardfought.org. با تشکر از تمام آن سیاه‌چال‌نوردان بی‌نامی که وقت و تلاش خود را صرف تورنمنت‌های سالانه NetHack می‌کنند، مانند\n"
+"     Junethack، تورنمنت NetHack نوامبر، و در روزهای گذشته،\n"
+"     devnull.net (که فعلاً رفته، اما فراموش نشده است)."
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7715
+msgid ""
+"          From  time to time, some depraved individual out there in netland\n"
+"     sends a particularly intriguing modification  to  help  out  with  the\n"
+"     game.   The NetHack Development Team sometimes makes note of the names\n"
+"     of the worst of these miscreants in this, the list of Dungeoneers:"
+msgstr "هر از گاهی، برخی افراد منحرف در دنیای شبکه، تغییرات بسیار جالبی را برای کمک به بازی ارسال می‌کنند. تیم توسعه نت‌هک گاهی اوقات نام بدترین این افراد شرور را در این فهرست، یعنی فهرست سیاه‌چال‌نوردان، یادداشت می‌کند:"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7720
+msgid ""
+"           Adam Aronow       Irina Rempt-Drijfhout       Mike Gallop\n"
+"           Alex Kompel           Izchak Miller         Mike Passaretti\n"
+"           Alex Smith            J. Ali Harlow         Mike Stephenson\n"
+"          Andreas Dorn             Janet Walz            Mikko Juola\n"
+"           Andy Church          Janne Salmijarvi         Nathan Eady\n"
+"          Andy Swanson       Jean-Christophe Collet      Norm Meluch\n"
+"          Andy Thomson            Jeff Bailey            Olaf Seibert\n"
+"          Ari Huttunen           Jochen Erwied          Pasi Kallinen\n"
+"           Bart House             John Kallen             Pat Rankin\n"
+"       Benson I. Margulies        John Rupley           Patric Mueller\n"
+"            Bill Dyer             John S. Bien           Paul Winner\n"
+"        Boudewijn Waijers          Johnny Lee          Pierre Martineau\n"
+"            Bruce Cox              Jon W{tte              Ralf Brown\n"
+"         Bruce Holloway         Jonathan Handler          Ray Chason\n"
+"         Bruce Mewborne         Joshua Delahunty       Richard Addison\n"
+"          Cameron Root           Karl Garrison          Richard Beigel\n"
+"          Carl Schelin           Keizo Yamamoto       Richard P. Hughey\n"
+"           Chris Russo           Keith Simpson            Rob Menke\n"
+"           David Cohrs             Ken Arnold            Robin Bandy\n"
+"         David Damerell           Ken Arromdee          Robin Johnson\n"
+"          David Gentzel            Ken Lorber         Roderick Schertler\n"
+"         David Hairston          Ken Washikita          Roland McGrath\n"
+"           Dean Luick       Kestrel Gregorich-Trevor   Ron Van Iwaarden\n"
+"            Del Lamb              Kevin Darcy           Ronnen Miller\n"
+"          Derek S. Ray             Kevin Hugo             Ross Brown\n"
+"          Deron Meranda           Kevin Sitze          Sascha Wostmann\n"
+"          Dion Nicolaas         Kevin Smolkowski         Scott Bigham\n"
+"         Dylan O'Donnell          Kevin Sweet          Scott R. Turner\n"
+"           Eric Backus            Lars Huttar             Sean Hunt\n"
+"        Eric Hendrickson          Leon Arnott          Stephen Spackman\n"
+"          Eric R. Smith          M. Drew Streib       Stefan Thielscher\n"
+"         Eric S. Raymond          Malcolm Ryan          Stephen White\n"
+"          Erik Andersen          Mark Gooderum           Steve Creps\n"
+"        Fredrik Ljungdahl         Mark Modrall          Steve Linhart\n"
+"        Frederick Roeber        Marvin Bressler       Steve VanDevender\n"
+"       G. Branden Robinson        Matthew Day            Teemu Suikki\n"
+"           Gil Neiger             Merlyn LeRoy            Tim Lennan\n"
+"           Greg Laskin          Michael Allison         Timo Hakulinen\n"
+"           Greg Olson             Michael Feir             Tom Almy\n"
+"         Gregg Wonderly          Michael Hamel             Tom West\n"
+"          Hao-yang Wang          Michael Meyer          Warren Cheung\n"
+"          Helge Hafting         Michael Sokolov        Warwick Allison\n"
+"          Ingo Paschke            Mike Engber           Yitzhak Sapir"
+msgstr ""
+"    Adam Aronow               Irina Rempt-Drijfhout     Mike Gallop\n"
+"    Alex Kompel               Izchak Miller             Mike Passaretti\n"
+"    Alex Smith                J. Ali Harlow             Mike Stephenson\n"
+"    Andreas Dorn              Janet Walz                Mikko Juola\n"
+"    Andy Church               Janne Salmijarvi          Nathan Eady\n"
+"    Andy Swanson              Jean-Christophe Collet    Norm Meluch\n"
+"    Andy Thomson              Jeff Bailey               Olaf Seibert\n"
+"    Ari Huttunen              Jochen Erwied             Pasi Kallinen\n"
+"    Bart House                John Kallen               Pat Rankin\n"
+"    Benson I. Margulies       John Rupley               Patric Mueller\n"
+"    Bill Dyer                 John S. Bien              Paul Winner\n"
+"    Boudewijn Waijers         Johnny Lee                Pierre Martineau\n"
+"    Bruce Cox                 Jon W{tte                 Ralf Brown\n"
+"    Bruce Holloway            Jonathan Handler          Ray Chason\n"
+"    Bruce Mewborne            Joshua Delahunty          Richard Addison\n"
+"    Cameron Root              Karl Garrison             Richard Beigel\n"
+"    Carl Schelin              Keizo Yamamoto            Richard P. Hughey\n"
+"    Chris Russo               Keith Simpson             Rob Menke\n"
+"    David Cohrs               Ken Arnold                Robin Bandy\n"
+"    David Damerell            Ken Arromdee              Robin Johnson\n"
+"    David Gentzel             Ken Lorber                Roderick Schertler\n"
+"    David Hairston            Ken Washikita             Roland McGrath\n"
+"    Dean Luick                Kestrel Gregorich-Trevor  Ron Van Iwaarden\n"
+"    Del Lamb                  Kevin Darcy               Ronnen Miller\n"
+"    Derek S. Ray              Kevin Hugo                Ross Brown\n"
+"    Deron Meranda             Kevin Sitze               Sascha Wostmann\n"
+"    Dion Nicolaas             Kevin Smolkowski          Scott Bigham\n"
+"    Dylan O'Donnell           Kevin Sweet               Scott R. Turner\n"
+"    Eric Backus               Lars Huttar               Sean Hunt\n"
+"    Eric Hendrickson          Leon Arnott               Stephen Spackman\n"
+"    Eric R. Smith             M. Drew Streib            Stefan Thielscher\n"
+"    Eric S. Raymond           Malcolm Ryan              Stephen White\n"
+"    Erik Andersen             Mark Gooderum             Steve Creps\n"
+"    Fredrik Ljungdahl         Mark Modrall              Steve Linhart\n"
+"    Frederick Roeber          Marvin Bressler           Steve VanDevender\n"
+"    G. Branden Robinson       Matthew Day               Teemu Suikki\n"
+"    Gil Neiger                Merlyn LeRoy              تیم لنان\n"
+"    گرگ لاسکین               مایکل آلیسون           تیمو هاکولینن\n"
+"    گرگ اولسون                مایکل فیر              تام آلمی\n"
+"    گرگ واندرلی            مایکل هامل             تام وست\n"
+"    هائو-یانگ وانگ             مایکل مایر             وارن چونگ\n"
+"    هلگه هافتیگ             مایکل سوکولوف           وارویک آلیسون\n"
+"    اینگو پاشکه              مایک انگبر               ییتزهاک ساپیر"
+
+# 5.0.1: reflowed/updated upstream text, translation carried over
+#: doc/Guidebook.txt:7769
+msgid ""
+"          Brand and product names are trademarks or  registered  trademarks\n"
 "     of their respective holders."
 msgstr ""
 "          نام‌های تجاری و محصولات، علائم تجاری یا علائم تجاری ثبت‌شده\n"
