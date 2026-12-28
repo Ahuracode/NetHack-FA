@@ -3035,7 +3035,7 @@ msgstr ""
 #: src/botl.c:4509
 #, c-format
 msgid "OPTIONS=hilite_status: %.*s\n"
-msgstr "OPTIONS=hilite_status: %.*s\\n"
+msgstr "OPTIONS=hilite_status: %.*s\n"
 
 #. fragment: Sprintf()
 #: src/botl.c:4565
@@ -3348,7 +3348,7 @@ msgstr "پیشوند:"
 msgid ""
 "movement prefix: move without autopickup and without attacking\n"
 "non-movement prefix:"
-msgstr "پیشوند حرکت: حرکت بدون برداشتن خودکار و بدون حمله\\nپیشوند غیرحرکتی:"
+msgstr "پیشوند حرکت: حرکت بدون برداشتن خودکار و بدون حمله\nپیشوند غیرحرکتی:"
 
 #. other-call: bind_mousebtn()
 #: src/cmd.c:2756
@@ -3503,13 +3503,13 @@ msgstr ""
 #: src/cmd.c:3301
 #, c-format
 msgid "AUTOCOMPLETE=%s\n"
-msgstr "AUTOCOMPLETE=%s\\n"
+msgstr "AUTOCOMPLETE=%s\n"
 
 #. fragment: Sprintf()
 #: src/cmd.c:3301
 #, c-format
 msgid "AUTOCOMPLETE=!%s\n"
-msgstr "AUTOCOMPLETE=!%s\\n"
+msgstr "AUTOCOMPLETE=!%s\n"
 
 #. expression: <expr>()
 #: src/cmd.c:3343
@@ -10155,7 +10155,7 @@ msgstr ""
 #. other-call: raw_print()
 #: src/earlyarg.c:326
 msgid "Player name expected after -u\n"
-msgstr "بعد از -u نام بازیکن لازم است\\n"
+msgstr "بعد از -u نام بازیکن لازم است\n"
 
 #. other-call: lopt()
 #: src/earlyarg.c:341
@@ -11326,7 +11326,7 @@ msgstr "غش‌کرده"
 msgid ""
 "\r\n"
 "Oops..."
-msgstr "\\r\\nاوه..."
+msgstr "\r\nاوه..."
 
 #. other-call: raw_print()
 #: src/end.c:414
@@ -11348,14 +11348,14 @@ msgstr "ناگهان سیاه‌چال فرو می‌ریزه."
 msgid ""
 "\n"
 "Error save file being written.\n"
-msgstr "\\nخطا در نوشتن فایل ذخیره.\\n"
+msgstr "\nخطا در نوشتن فایل ذخیره.\n"
 
 #. expression: <expr>()
 #: src/end.c:429
 msgid ""
 "\n"
 "and it may be possible to rebuild."
-msgstr "\\nو شاید بشه بازسازیش کرد."
+msgstr "\nو شاید بشه بازسازیش کرد."
 
 #. fragment: Sprintf()
 #: src/end.c:564
@@ -19323,7 +19323,7 @@ msgstr "و ویژگی‌های پایهٔ نت‌هک"
 #: src/mdlib.c:692
 #, c-format
 msgid "%sNetHack version %d.%d.%d%s\n"
-msgstr "%sنسخهٔ نت‌هک %d.%d.%d%s\\n"
+msgstr "%sنسخهٔ نت‌هک %d.%d.%d%s\n"
 
 #. fragment: Sprintf()
 #: src/mdlib.c:695
@@ -41587,7 +41587,7 @@ msgstr "[پیکربندی '%s' در دسترس نیست؟]"
 #. fragment: raw_printf()
 #: src/version.c:309
 msgid "Paste buffer copy is not available.\n"
-msgstr "کپی بافر چسباندن در دسترس نیست.\\n"
+msgstr "کپی بافر چسباندن در دسترس نیست.\n"
 
 #. table: initializer()
 #: src/version.c:327
