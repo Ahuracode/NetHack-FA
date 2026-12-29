@@ -155,7 +155,7 @@ msgstr ""
 #. fragment: Snprintf()
 #: src/apply.c:278 src/do_wear.c:16 src/eat.c:3136 src/invent.c:2141
 #: src/invent.c:5538 src/lock.c:498 src/lock.c:635 src/mkobj.c:798
-#: src/pager.c:1704 src/shk.c:2319 src/shk.c:4129 src/shk.c:4225
+#: src/pager.c:1704 src/shk.c:2322 src/shk.c:4132 src/shk.c:4228
 #: src/wield.c:751
 msgid "that"
 msgstr ""
@@ -163,7 +163,7 @@ msgstr ""
 #. table: initializer()
 #. expression: <expr>()
 #. fragment: Sprintf()
-#: src/apply.c:278 src/iactions.c:296 src/iactions.c:362 src/shk.c:2484
+#: src/apply.c:278 src/iactions.c:296 src/iactions.c:362 src/shk.c:2487
 msgid "these"
 msgstr ""
 
@@ -171,8 +171,8 @@ msgstr ""
 #. fragment: pline()
 #. expression: <expr>()
 #. other-call: safe_qbuf()
-#: src/apply.c:278 src/invent.c:2141 src/mkobj.c:800 src/shk.c:2319
-#: src/shk.c:4129 src/shk.c:4225 src/wield.c:751
+#: src/apply.c:278 src/invent.c:2141 src/mkobj.c:800 src/shk.c:2322
+#: src/shk.c:4132 src/shk.c:4228 src/wield.c:751
 msgid "those"
 msgstr ""
 
@@ -195,11 +195,11 @@ msgstr ""
 #: src/eat.c:3728 src/engrave.c:845 src/insight.c:1353 src/insight.c:1663
 #: src/insight.c:1722 src/insight.c:2356 src/invent.c:3827 src/invent.c:4300
 #: src/invent.c:4358 src/light.c:289 src/mon.c:5860 src/pickup.c:1717
-#: src/pickup.c:2612 src/pickup.c:3022 src/pickup.c:3720 src/potion.c:2704
+#: src/pickup.c:2612 src/pickup.c:3022 src/pickup.c:3724 src/potion.c:2704
 #: src/potion.c:2735 src/read.c:1157 src/read.c:1687 src/steal.c:799
 #: src/timeout.c:342 src/timeout.c:1643 src/trap.c:259 src/trap.c:268
 #: src/trap.c:374 src/trap.c:377 src/trap.c:379 src/uhitm.c:1944
-#: src/weapon.c:869 src/wield.c:817 src/wield.c:1116 src/worn.c:427
+#: src/weapon.c:869 src/wield.c:817 src/wield.c:1121 src/worn.c:427
 #: src/worn.c:985 src/zap.c:2273 src/zap.c:2278
 msgid "are"
 msgstr ""
@@ -257,7 +257,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. other-call: safe_qbuf()
-#: src/apply.c:408 src/do_name.c:662 src/objnam.c:1947 src/shk.c:6095
+#: src/apply.c:408 src/do_name.c:662 src/objnam.c:1947 src/shk.c:6233
 msgid "thing"
 msgstr ""
 
@@ -272,7 +272,7 @@ msgstr ""
 #: src/apply.c:456 src/detect.c:1763 src/dig.c:535 src/dig.c:547
 #: src/dig.c:1392 src/dokick.c:938 src/dokick.c:987 src/hack.c:695
 #: src/hack.c:709 src/hack.c:796 src/lock.c:120 src/lock.c:141 src/lock.c:926
-#: src/objnam.c:3980 src/objnam.c:4053 src/objnam.c:4058 src/shk.c:5217
+#: src/objnam.c:3980 src/objnam.c:4053 src/objnam.c:4058 src/shk.c:5341
 #: src/sp_lev.c:6452 src/trap.c:6088
 msgid "door"
 msgstr ""
@@ -337,13 +337,13 @@ msgstr ""
 
 #. expression: <expr>()
 #. fragment: pline()
-#: src/apply.c:524 src/shk.c:5421
+#: src/apply.c:524 src/shk.c:5559
 msgid "shifts location"
 msgstr ""
 
 #. expression: <expr>()
 #. fragment: pline()
-#: src/apply.c:525 src/shk.c:5420 src/teleport.c:1737 src/uhitm.c:289
+#: src/apply.c:525 src/shk.c:5558 src/teleport.c:1737 src/uhitm.c:289
 msgid "appears"
 msgstr ""
 
@@ -351,8 +351,8 @@ msgstr ""
 #. fragment: pline()
 #. fragment: pline_mon()
 #. fragment: Norep()
-#: src/apply.c:526 src/do.c:2198 src/mcastu.c:506 src/shk.c:2650
-#: src/shk.c:5422 src/timeout.c:660 src/trap.c:819
+#: src/apply.c:526 src/do.c:2198 src/mcastu.c:506 src/shk.c:2653
+#: src/shk.c:5560 src/timeout.c:660 src/trap.c:819
 msgid "disappears"
 msgstr ""
 
@@ -447,8 +447,8 @@ msgstr ""
 #. fragment: pline()
 #. fragment: Strcpy()
 #: src/apply.c:913 src/decl.c:50 src/iactions.c:63 src/mhitm.c:233
-#: src/mhitm.c:261 src/mondata.c:1100 src/muse.c:3189 src/shk.c:4213
-#: src/shk.c:5985 src/shk.c:6001 src/trap.c:266 src/uhitm.c:1214
+#: src/mhitm.c:261 src/mondata.c:1100 src/muse.c:3189 src/shk.c:4216
+#: src/shk.c:6123 src/shk.c:6139 src/trap.c:266 src/uhitm.c:1214
 msgid "the"
 msgstr ""
 
@@ -602,7 +602,7 @@ msgstr ""
 #: src/apply.c:1383 src/apply.c:4328 src/engrave.c:1233 src/read.c:678
 #: src/read.c:684 src/read.c:692 src/read.c:1160 src/read.c:1197
 #: src/read.c:1279 src/read.c:1627 src/read.c:1690 src/sit.c:623
-#: src/wield.c:969 src/wield.c:1058 src/worn.c:952
+#: src/wield.c:974 src/wield.c:1063 src/worn.c:952
 msgid "glow"
 msgstr ""
 
@@ -614,7 +614,7 @@ msgstr ""
 #. fragment: You()
 #. fragment: There()
 #. fragment: verbalize()
-#: src/apply.c:1440 src/invent.c:4326 src/shk.c:3169
+#: src/apply.c:1440 src/invent.c:4326 src/shk.c:3172
 msgid " more"
 msgstr ""
 
@@ -633,7 +633,7 @@ msgstr ""
 #. fragment: You_cant()
 #: src/apply.c:1455 src/apply.c:1456 src/apply.c:1689 src/do_name.c:757
 #: src/iactions.c:368 src/iactions.c:579 src/mkobj.c:800 src/pickup.c:1876
-#: src/potion.c:2325 src/questpgr.c:220 src/shk.c:3492 src/shk.c:4222
+#: src/potion.c:2325 src/questpgr.c:220 src/shk.c:3495 src/shk.c:4225
 #: src/steal.c:792 src/timeout.c:1274 src/wield.c:472 src/wield.c:637
 #: src/wield.c:673 src/wield.c:738
 msgid "them"
@@ -741,7 +741,7 @@ msgstr ""
 #. table: initializer()
 #. fragment: vtense()
 #. fragment: You()
-#: src/apply.c:1686 src/mkobj.c:755 src/pickup.c:3708 src/sp_lev.c:3915
+#: src/apply.c:1686 src/mkobj.c:755 src/pickup.c:3712 src/sp_lev.c:3915
 #: src/trap.c:991 src/trap.c:4611
 msgid "burn"
 msgstr ""
@@ -864,8 +864,8 @@ msgstr ""
 #. table: initializer()
 #: src/apply.c:2464 src/apply.c:2467 src/apply.c:2496 src/do.c:714
 #: src/do.c:823 src/do.c:932 src/do.c:1023 src/mkobj.c:2981 src/mthrowu.c:804
-#: src/mthrowu.c:941 src/pickup.c:3867 src/pray.c:802 src/timeout.c:1115
-#: src/weapon.c:771 src/wield.c:863 src/zap.c:6487
+#: src/mthrowu.c:941 src/pickup.c:3871 src/pray.c:802 src/timeout.c:1115
+#: src/weapon.c:771 src/wield.c:851 src/zap.c:6487
 msgid "drop"
 msgstr ""
 
@@ -920,17 +920,16 @@ msgstr ""
 #. fragment: otense()
 #. fragment: aobjnam()
 #. fragment: vtense()
-#. fragment: Yobjnam2()
 #. table: initializer()
 #: src/apply.c:2620 src/apply.c:2632 src/do_wear.c:2575 src/do_wear.c:2613
 #: src/dothrow.c:1622 src/mkobj.c:2960 src/mthrowu.c:623 src/timeout.c:1305
-#: src/wield.c:859 src/write.c:92 src/write.c:383 src/zap.c:6484
+#: src/write.c:92 src/write.c:383 src/zap.c:6484
 msgid "slip"
 msgstr ""
 
 #. other-call: inaccessible_equipment()
 #. expression: <expr>()
-#: src/apply.c:2640 src/pickup.c:3695
+#: src/apply.c:2640 src/pickup.c:3699
 msgid "grease"
 msgstr ""
 
@@ -1353,8 +1352,7 @@ msgid "touching %s"
 msgstr ""
 
 #. fragment: Tobjnam()
-#. fragment: Yobjnam2()
-#: src/artifact.c:967 src/wield.c:863
+#: src/artifact.c:967
 msgid "evade"
 msgstr ""
 
@@ -4864,7 +4862,7 @@ msgstr ""
 #. fragment: Strcpy()
 #. fragment: pline()
 #: src/decl.c:45 src/decl.c:150 src/decl.c:152 src/do_name.c:898
-#: src/mhitm.c:772 src/shk.c:4640
+#: src/mhitm.c:772 src/shk.c:4643
 msgid "something"
 msgstr ""
 
@@ -4893,7 +4891,7 @@ msgstr ""
 #. fragment: pline()
 #. fragment: Sprintf()
 #. expression: <expr>()
-#: src/decl.c:50 src/hack.c:516 src/shk.c:4213 src/steal.c:83 src/trap.c:81
+#: src/decl.c:50 src/hack.c:516 src/shk.c:4216 src/steal.c:83 src/trap.c:81
 #: src/trap.c:265 src/zap.c:3212
 msgid "your"
 msgstr ""
@@ -4975,7 +4973,7 @@ msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/decl.c:90 src/eat.c:2508 src/pickup.c:3687
+#: src/decl.c:90 src/eat.c:2508 src/pickup.c:3691
 msgid "wax"
 msgstr ""
 
@@ -5883,7 +5881,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. other-call: losehp()
-#: src/display.c:1976 src/pickup.c:2717 src/pickup.c:3854 src/trap.c:2314
+#: src/display.c:1976 src/pickup.c:2717 src/pickup.c:3858 src/trap.c:2314
 msgid "magical explosion"
 msgstr ""
 
@@ -6361,7 +6359,7 @@ msgstr ""
 
 #. fragment: Tobjnam()
 #. fragment: otense()
-#: src/do.c:294 src/pickup.c:3832
+#: src/do.c:294 src/pickup.c:3836
 msgid "tumble"
 msgstr ""
 
@@ -7494,7 +7492,7 @@ msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/do_name.c:1512 src/mthrowu.c:42 src/pickup.c:3691
+#: src/do_name.c:1512 src/mthrowu.c:42 src/pickup.c:3695
 msgid "oil"
 msgstr ""
 
@@ -8062,7 +8060,7 @@ msgstr ""
 #. table: initializer()
 #. fragment: otense()
 #: src/do_wear.c:922 src/do_wear.c:952 src/options.c:7733 src/weapon.c:1831
-#: src/wield.c:119 src/wield.c:917
+#: src/wield.c:119 src/wield.c:922
 msgid "stop"
 msgstr ""
 
@@ -8303,7 +8301,7 @@ msgstr ""
 
 #. fragment: pline_mon()
 #. fragment: pline()
-#: src/dog.c:1333 src/shk.c:909 src/shk.c:922
+#: src/dog.c:1333 src/shk.c:912 src/shk.c:925
 msgid "refuses"
 msgstr ""
 
@@ -9663,7 +9661,7 @@ msgstr ""
 #. other-call: ADDNTOBUF()
 #. expression: <expr>()
 #. table: initializer()
-#: src/dungeon.c:3635 src/shk.c:5217 src/sp_lev.c:4006
+#: src/dungeon.c:3635 src/shk.c:5341 src/sp_lev.c:4006
 msgid "shop"
 msgstr ""
 
@@ -14787,7 +14785,7 @@ msgstr ""
 
 #. other-call: enl_msg()
 #. fragment: pline()
-#: src/insight.c:1026 src/shk.c:2705
+#: src/insight.c:1026 src/shk.c:2708
 msgid "you "
 msgstr ""
 
@@ -18112,7 +18110,7 @@ msgid "its lock"
 msgstr ""
 
 #. other-call: safe_qbuf()
-#: src/lock.c:505 src/lock.c:748 src/pickup.c:3658 src/trap.c:6020
+#: src/lock.c:505 src/lock.c:748 src/pickup.c:3662 src/trap.c:6020
 msgid "There is "
 msgstr ""
 
@@ -19477,7 +19475,7 @@ msgstr ""
 #. expression: <expr>()
 #. fragment: verbalize()
 #. fragment: You()
-#: src/mhitu.c:77 src/shk.c:863 src/shk.c:869
+#: src/mhitu.c:77 src/shk.c:866 src/shk.c:872
 msgid " again"
 msgstr ""
 
@@ -20183,7 +20181,7 @@ msgid "Some food"
 msgstr ""
 
 #. fragment: vtense()
-#: src/mkobj.c:2939 src/pickup.c:3710
+#: src/mkobj.c:2939 src/pickup.c:3714
 msgid "spill"
 msgstr ""
 
@@ -21414,7 +21412,7 @@ msgid "a prayer"
 msgstr ""
 
 #. fragment: pline()
-#: src/monmove.c:154 src/shk.c:4640
+#: src/monmove.c:154 src/shk.c:4643
 msgid "an incantation"
 msgstr ""
 
@@ -21748,7 +21746,7 @@ msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/mthrowu.c:34 src/pickup.c:3698
+#: src/mthrowu.c:34 src/pickup.c:3702
 msgid "crumbs"
 msgstr ""
 
@@ -22183,7 +22181,7 @@ msgstr ""
 #. fragment: the()
 #. table: initializer()
 #. expression: <expr>()
-#: src/mthrowu.c:476 src/objnam.c:3599 src/pickup.c:3700
+#: src/mthrowu.c:476 src/objnam.c:3599 src/pickup.c:3704
 msgid "venom"
 msgstr ""
 
@@ -22520,7 +22518,7 @@ msgstr ""
 
 #. table: initializer()
 #. other-call: safe_qbuf()
-#: src/nhlobj.c:637 src/pickup.c:3660
+#: src/nhlobj.c:637 src/pickup.c:3664
 msgid "container"
 msgstr ""
 
@@ -24167,7 +24165,7 @@ msgid "right %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/objnam.c:1662 src/wield.c:856
+#: src/objnam.c:1662
 #, c-format
 msgid "left %s"
 msgstr ""
@@ -24269,7 +24267,7 @@ msgstr ""
 
 #. expression: <expr>()
 #. table: initializer()
-#: src/objnam.c:2487 src/shk.c:64
+#: src/objnam.c:2487 src/shk.c:67
 msgid " and its contents"
 msgstr ""
 
@@ -24280,7 +24278,7 @@ msgstr ""
 
 #. other-call: strprepend()
 #. table: initializer()
-#: src/objnam.c:2538 src/shk.c:65
+#: src/objnam.c:2538 src/shk.c:68
 msgid "the contents of "
 msgstr ""
 
@@ -25249,7 +25247,7 @@ msgstr ""
 
 #. table: initializer()
 #. expression: <expr>()
-#: src/objnam.c:3621 src/shk.c:892 src/weapon.c:136
+#: src/objnam.c:3621 src/shk.c:895 src/weapon.c:136
 msgid "mattock"
 msgstr ""
 
@@ -28603,47 +28601,47 @@ msgid "a container"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/pickup.c:3654
+#: src/pickup.c:3658
 #, c-format
-msgid " here, tip it%s%s?"
+msgid " here, tip it onto the %s?"
+msgstr ""
+
+#. fragment: Strcpy()
+#: src/pickup.c:3661
+msgid " here, tip it?"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/pickup.c:3655
-msgid " onto the "
-msgstr ""
-
-#. fragment: Sprintf()
-#: src/pickup.c:3705
+#: src/pickup.c:3709
 #, c-format
 msgid " and gradually %s"
 msgstr ""
 
 #. fragment: vtense()
-#: src/pickup.c:3705
+#: src/pickup.c:3709
 msgid "dissipate"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/pickup.c:3707
+#: src/pickup.c:3711
 #, c-format
 msgid " and immediately %s away"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/pickup.c:3974
+#: src/pickup.c:3978
 #, c-format
 msgid "on the %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/pickup.c:4011
+#: src/pickup.c:4015
 #, c-format
 msgid "Where to tip the contents of %s"
 msgstr ""
 
 #. expression: <expr>()
-#: src/pickup.c:4073
+#: src/pickup.c:4077
 msgid "tipping a container"
 msgstr ""
 
@@ -29765,7 +29763,7 @@ msgstr ""
 
 #. fragment: pline()
 #. table: initializer()
-#: src/potion.c:668 src/shk.c:3659
+#: src/potion.c:668 src/shk.c:3662
 msgid "good"
 msgstr ""
 
@@ -31616,7 +31614,7 @@ msgid "layer"
 msgstr ""
 
 #. fragment: otense()
-#: src/read.c:1201 src/wield.c:1047
+#: src/read.c:1201 src/wield.c:1052
 msgid "evaporate"
 msgstr ""
 
@@ -31627,18 +31625,18 @@ msgstr ""
 
 #. fragment: pline()
 #. expression: <expr>()
-#: src/read.c:1283 src/wield.c:1056
+#: src/read.c:1283 src/wield.c:1061
 msgid "while"
 msgstr ""
 
 #. fragment: pline()
 #. expression: <expr>()
-#: src/read.c:1283 src/wield.c:1056
+#: src/read.c:1283 src/wield.c:1061
 msgid "moment"
 msgstr ""
 
 #. fragment: Yobjnam2()
-#: src/read.c:1327 src/wield.c:1089
+#: src/read.c:1327 src/wield.c:1094
 msgid "suddenly vibrate"
 msgstr ""
 
@@ -32991,326 +32989,326 @@ msgid "Error restoring old game."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:144
+#: src/shk.c:147
 msgid "quite upset"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:144
+#: src/shk.c:147
 msgid "ticked off"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:144
+#: src/shk.c:147
 msgid "furious"
-msgstr ""
-
-#. other-call: NHL_SNPRINTF()
-#: src/shk.c:473
-#, c-format
-msgid "buy %lu-%lu"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
 #: src/shk.c:476
 #, c-format
-msgid "buy %lu"
+msgid "buy %lu-%lu"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:485
+#: src/shk.c:479
 #, c-format
-msgid "sell %lu-%lu"
+msgid "buy %lu"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
 #: src/shk.c:488
 #, c-format
+msgid "sell %lu-%lu"
+msgstr ""
+
+#. other-call: NHL_SNPRINTF()
+#: src/shk.c:491
+#, c-format
 msgid "sell %lu"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:634 src/shk.c:2494
+#: src/shk.c:637 src/shk.c:2497
 msgid "points out"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:634
+#: src/shk.c:637
 msgid "makes it clear"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:665
+#: src/shk.c:668
 msgid "debt has increased"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:669
+#: src/shk.c:672
 msgid "credit has been reduced"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:764
+#: src/shk.c:767
 msgid "deserted"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:764
+#: src/shk.c:767
 msgid "untended"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:883
+#: src/shk.c:886
 msgid "digging tool"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:886
+#: src/shk.c:889
 msgid "pick-axe"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:909
+#: src/shk.c:912
 msgid "is hesitant"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:922
+#: src/shk.c:925
 msgid "doesn't want"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:965
+#: src/shk.c:968
 msgid "glares at"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:966
+#: src/shk.c:969
 msgid "is dismayed because of"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1431
+#: src/shk.c:1434
 msgid "wakes up"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1431
+#: src/shk.c:1434
 msgid "can move again"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1531
+#: src/shk.c:1534
 msgid "gets angry"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1531
+#: src/shk.c:1534
 msgid "is furious"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:1536
+#: src/shk.c:1539
 #, c-format
 msgid "Moreover, you%s have no gold."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:1537
+#: src/shk.c:1540
 #, c-format
 msgid "Besides, you don't have enough to interest %s."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:1742
+#: src/shk.c:1745
 msgid "Used up items:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:1742
+#: src/shk.c:1745
 msgid "Used up item:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:1750
+#: src/shk.c:1753
 msgid "Unpaid items:"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:1750
+#: src/shk.c:1753
 msgid "Unpaid item:"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1911
+#: src/shk.c:1914
 msgid "seems to be napping"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1911
+#: src/shk.c:1914
 msgid "doesn't respond"
 msgstr ""
 
 #. fragment: You()
-#: src/shk.c:1930
+#: src/shk.c:1933
 msgid " openly kept"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:1950 src/shk.c:1955 src/shk.c:1972
+#: src/shk.c:1953 src/shk.c:1958 src/shk.c:1975
 msgid " seem to"
 msgstr ""
 
 #. other-call: x_monnam()
-#: src/shk.c:1979 src/vault.c:884
+#: src/shk.c:1982 src/vault.c:884
 msgid "angry"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:2003
+#: src/shk.c:2006
 #, c-format
 msgid "You owe %s %ld %s "
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:2007
+#: src/shk.c:2010
 msgid "you picked up in the store."
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:2010
+#: src/shk.c:2013
 msgid "for gold picked up and the use of merchandise."
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:2012
+#: src/shk.c:2015
 msgid "for the use of merchandise."
 msgstr ""
 
 #. fragment: pline()
 #. fragment: You()
-#: src/shk.c:2017 src/shk.c:2521
+#: src/shk.c:2020 src/shk.c:2524
 msgid " or credit"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:2064
+#: src/shk.c:2067
 msgid " appreciatively"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:2084
+#: src/shk.c:2087
 msgid "signs"
 msgstr ""
 
 #. expression: <expr>()
 #. fragment: pline()
-#: src/shk.c:2084 src/shk.c:5676 src/shk.c:5701
+#: src/shk.c:2087 src/shk.c:5814 src/shk.c:5839
 msgid "says"
 msgstr ""
 
 #. fragment: You()
-#: src/shk.c:2112
+#: src/shk.c:2115
 msgid " left"
 msgstr ""
 
 #. fragment: You()
-#: src/shk.c:2124
+#: src/shk.c:2127
 msgid "you've picked"
 msgstr ""
 
 #. fragment: You()
-#: src/shk.c:2124
+#: src/shk.c:2127
 msgid "on your bill"
 msgstr ""
 
 #. fragment: yn_function()
-#: src/shk.c:2149
+#: src/shk.c:2152
 msgid "ynq m"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:2316
+#: src/shk.c:2319
 #, c-format
 msgid " for %ld %s.  Pay?"
 msgstr ""
 
 #. other-call: shk_names_obj()
-#: src/shk.c:2340
+#: src/shk.c:2343
 #, c-format
 msgid "paid for %s at a cost of %ld gold piece%s.%s"
 msgstr ""
 
 #. other-call: shk_names_obj()
-#: src/shk.c:2341 src/shk.c:2453
+#: src/shk.c:2344 src/shk.c:2456
 #, c-format
 msgid "bought %s for %ld gold piece%s.%s"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/shk.c:2481
+#: src/shk.c:2484
 #, c-format
 msgid "the one%s in %s"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:2484
+#: src/shk.c:2487
 msgid "this one"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:2493
+#: src/shk.c:2496
 msgid "angrily "
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:2494
+#: src/shk.c:2497
 msgid "motions to"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:2646
+#: src/shk.c:2649
 #, c-format
 msgid ", shakes %s %s,"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:2649
+#: src/shk.c:2652
 msgid "wakes up, "
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:2650
+#: src/shk.c:2653
 msgid "sighs"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:2682
+#: src/shk.c:2685
 msgid "wakes up and "
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:2684
+#: src/shk.c:2687
 msgid "comes and "
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:2685
+#: src/shk.c:2688
 msgid "takes"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:3161
+#: src/shk.c:3164
 msgid "horrified"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:3161
+#: src/shk.c:3164
 msgid "concerned"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:3490
+#: src/shk.c:3493
 #, c-format
 msgid "%%s; you %s"
 msgstr ""
@@ -33318,609 +33316,609 @@ msgstr ""
 #. fragment: pline()
 #. fragment: pline_The()
 #. fragment: verbalize()
-#: src/shk.c:3616 src/shk.c:3646 src/shk.c:5568
+#: src/shk.c:3619 src/shk.c:3649 src/shk.c:5706
 msgid " each"
 msgstr ""
 
 #. fragment: Strcpy()
-#: src/shk.c:3620
+#: src/shk.c:3623
 msgid "\"For you,"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3622
+#: src/shk.c:3625
 msgid " scum;"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3626
+#: src/shk.c:3629
 msgid "; only"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:3631
+#: src/shk.c:3634
 msgid "per"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:3633
+#: src/shk.c:3636
 msgid "for the contents of this"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:3634
+#: src/shk.c:3637
 msgid "for this"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:3659
+#: src/shk.c:3662
 msgid "honored"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:3659
+#: src/shk.c:3662
 msgid "most gracious"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:3659
+#: src/shk.c:3662
 msgid "esteemed"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:3660
+#: src/shk.c:3663
 msgid "most renowned and sacred"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3665
+#: src/shk.c:3668
 msgid " dark lady"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3665
+#: src/shk.c:3668
 msgid " dark lord"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3667
+#: src/shk.c:3670
 msgid " hiril"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3667
+#: src/shk.c:3670
 msgid " hir"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3669
+#: src/shk.c:3672
 msgid " creature"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3670
+#: src/shk.c:3673
 msgid " lady"
 msgstr ""
 
 #. fragment: Strcat()
-#: src/shk.c:3671
+#: src/shk.c:3674
 msgid " sir"
-msgstr ""
-
-#. table: initializer()
-#: src/shk.c:3886
-#, c-format
-msgid "owe %s %ld %s!"
-msgstr ""
-
-#. table: initializer()
-#: src/shk.c:3887
-#, c-format
-msgid "owe %s %ld %s for it!"
-msgstr ""
-
-#. table: initializer()
-#: src/shk.c:3888
-#, c-format
-msgid "owe %s %ld %s for them!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3889
 #, c-format
-msgid "owe %s %ld %s for its contents!"
+msgid "owe %s %ld %s!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3890
 #, c-format
-msgid "owe %s %ld %s for some of its contents!"
+msgid "owe %s %ld %s for it!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3891
 #, c-format
-msgid "owe %s %ld %s for it and its contents!"
+msgid "owe %s %ld %s for them!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3892
 #, c-format
-msgid "owe %s %ld %s for it and some of its contents!"
+msgid "owe %s %ld %s for its contents!"
+msgstr ""
+
+#. table: initializer()
+#: src/shk.c:3893
+#, c-format
+msgid "owe %s %ld %s for some of its contents!"
+msgstr ""
+
+#. table: initializer()
+#: src/shk.c:3894
+#, c-format
+msgid "owe %s %ld %s for it and its contents!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3895
 #, c-format
-msgid "still owe %s %ld %s!"
-msgstr ""
-
-#. table: initializer()
-#: src/shk.c:3896
-#, c-format
-msgid "still owe %s %ld %s for it!"
-msgstr ""
-
-#. table: initializer()
-#: src/shk.c:3897
-#, c-format
-msgid "still owe %s %ld %s for them!"
+msgid "owe %s %ld %s for it and some of its contents!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3898
 #, c-format
-msgid "still owe %s %ld %s for its contents!"
+msgid "still owe %s %ld %s!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3899
 #, c-format
-msgid "still owe %s %ld %s for some of its contents!"
+msgid "still owe %s %ld %s for it!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3900
 #, c-format
-msgid "still owe %s %ld %s for it and its contents!"
+msgid "still owe %s %ld %s for them!"
 msgstr ""
 
 #. table: initializer()
 #: src/shk.c:3901
 #, c-format
+msgid "still owe %s %ld %s for its contents!"
+msgstr ""
+
+#. table: initializer()
+#: src/shk.c:3902
+#, c-format
+msgid "still owe %s %ld %s for some of its contents!"
+msgstr ""
+
+#. table: initializer()
+#: src/shk.c:3903
+#, c-format
+msgid "still owe %s %ld %s for it and its contents!"
+msgstr ""
+
+#. table: initializer()
+#: src/shk.c:3904
+#, c-format
 msgid "still owe %s %ld %s for it and some of its contents!"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:3977
+#: src/shk.c:3980
 msgid " back"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:4109
+#: src/shk.c:4112
 msgid " in the rest"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:4125
+#: src/shk.c:4128
 #, c-format
 msgid "Will you accept %ld %s in credit for "
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4140
+#: src/shk.c:4143
 #, c-format
 msgid "traded %s for %ld zorkmid%s in %scredit."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4141
+#: src/shk.c:4144
 #, c-format
 msgid "relinquish %s and acquire %ld zorkmid%s in %scredit."
 msgstr ""
 
 #. other-call: shk_names_obj()
-#: src/shk.c:4142
+#: src/shk.c:4145
 msgid "additional "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:4207
+#: src/shk.c:4210
 #, c-format
 msgid "%s offers%s %ld gold piece%s for %s%s "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:4208
+#: src/shk.c:4211
 msgid " only"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4211
+#: src/shk.c:4214
 msgid "your item in "
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4211
+#: src/shk.c:4214
 msgid "your items in "
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:4215
+#: src/shk.c:4218
 #, c-format
 msgid "%s.  Sell %s?"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4218
+#: src/shk.c:4221
 msgid " and item inside"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4219
+#: src/shk.c:4222
 msgid " and items inside"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4255
+#: src/shk.c:4258
 #, c-format
 msgid "sold some items inside %s for %ld gold piece%s.%s"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:4256
+#: src/shk.c:4259
 #, c-format
 msgid "sold %s for %ld gold piece%s.%s"
 msgstr ""
 
 #. other-call: shk_names_obj()
-#: src/shk.c:4257
+#: src/shk.c:4260
 #, c-format
 msgid "relinquish %s and receive %ld gold piece%s in compensation.%s"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:4456
+#: src/shk.c:4459
 msgid " reaches over and"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5095
+#: src/shk.c:5098
 msgid "grabs"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5136
+#: src/shk.c:5139
 msgid "knocks off"
 msgstr ""
 
 #. other-call: locomotion()
-#: src/shk.c:5161
+#: src/shk.c:5164
 msgid "leap"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:5226
+#: src/shk.c:5351
 #, c-format
 msgid "How dare you %s my %s?"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:5229
+#: src/shk.c:5360
 #, c-format
 msgid "%%s is %%s that you decided to %s %%s %s!"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:5238
+#: src/shk.c:5370
 #, c-format
 msgid "Who dared %s my %s?"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:5241
+#: src/shk.c:5379
 #, c-format
 msgid "%%s is %%s that someone decided to %s %%s %s!"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5385
+#: src/shk.c:5523
 #, c-format
 msgid "You did %ld %s worth of damage!  Pay?"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5392
+#: src/shk.c:5530
 #, c-format
 msgid "\"Cad!  You did %ld %s worth of damage!\"  Pay?"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5394
+#: src/shk.c:5532
 #, c-format
 msgid "\"Minx!  You did %ld %s worth of damage!\"  Pay?"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5396
+#: src/shk.c:5534
 #, c-format
 msgid "\"Beast!  You did %ld %s worth of damage!\"  Pay?"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5397
+#: src/shk.c:5535
 #, c-format
 msgid "\"Fiend!  You did %ld %s worth of damage!\"  Pay?"
 msgstr ""
 
 #. fragment: Snprintf()
-#: src/shk.c:5507
+#: src/shk.c:5645
 #, c-format
 msgid "the contents of %s"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5543
+#: src/shk.c:5681
 msgid "no charge"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/shk.c:5547
+#: src/shk.c:5685
 #, c-format
 msgid "%ld %s each"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5590
+#: src/shk.c:5728
 msgid ", gourmets' delight!"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5596
+#: src/shk.c:5734
 msgid ", painstakingly developed!"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5597
+#: src/shk.c:5735
 msgid ", superb craftsmanship!"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5599
+#: src/shk.c:5737
 msgid ", finest quality."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5601
+#: src/shk.c:5739
 msgid ", an excellent choice."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5603
+#: src/shk.c:5741
 msgid ", a real bargain."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5608
+#: src/shk.c:5746
 msgid ", one of a kind!"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5617
+#: src/shk.c:5755
 #, c-format
 msgid "%s says: 'These shopping malls give me a headache.'"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5618
+#: src/shk.c:5756
 #, c-format
 msgid "%s says: 'Slow down.  Think clearly.'"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5619
+#: src/shk.c:5757
 #, c-format
 msgid "%s says: 'You need to take things one at a time.'"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5620
+#: src/shk.c:5758
 #, c-format
 msgid "%s says: 'I don't like poofy coffee... give me Colombian Supremo.'"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5621
+#: src/shk.c:5759
 #, c-format
 msgid ""
 "%s says that getting the devteam's agreement on anything is difficult."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5622
+#: src/shk.c:5760
 #, c-format
 msgid ""
 "%s says that he has noticed those who serve their deity will prosper."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5623
+#: src/shk.c:5761
 #, c-format
 msgid ""
 "%s says: 'Don't try to steal from me - I have friends in high places!'"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5624
+#: src/shk.c:5762
 #, c-format
 msgid "%s says: 'You may well need something from this shop in the future.'"
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5625
+#: src/shk.c:5763
 #, c-format
 msgid "%s comments about the Valley of the Dead as being a gateway."
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5651
+#: src/shk.c:5789
 msgid "mentions"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5651 src/shk.c:5676 src/shk.c:5681 src/shk.c:5692 src/shk.c:5697
-#: src/shk.c:5701
+#: src/shk.c:5789 src/shk.c:5814 src/shk.c:5819 src/shk.c:5830 src/shk.c:5835
+#: src/shk.c:5839
 msgid "indicates"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5652
+#: src/shk.c:5790
 msgid "non-paying"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5652
+#: src/shk.c:5790
 msgid "rude"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5681
+#: src/shk.c:5819
 msgid "reminds you"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5689 src/shk.c:5697
+#: src/shk.c:5827 src/shk.c:5835
 msgid "complains"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5689
+#: src/shk.c:5827
 msgid "indicates concern"
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5692
+#: src/shk.c:5830
 msgid "warns you"
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:5817
+#: src/shk.c:5955
 #, c-format
 msgid "This is no free library, %s!  You owe%s %%ld %%s."
 msgstr ""
 
 #. fragment: Sprintf()
-#: src/shk.c:5818
+#: src/shk.c:5956
 msgid " an additional"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5821
+#: src/shk.c:5959
 #, c-format
 msgid "You owe an additional %ld %s."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5822
+#: src/shk.c:5960
 #, c-format
 msgid "You owe %ld %s."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5825
+#: src/shk.c:5963
 #, c-format
 msgid "That will cost you %ld %s (Yendorian Fuel Tax)."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5828
+#: src/shk.c:5966
 #, c-format
 msgid "Emptying that will cost you %ld %s."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5830
+#: src/shk.c:5968
 #, c-format
 msgid "Whoa!  Emptying that will cost you %ld %s."
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:5832
+#: src/shk.c:5970
 #, c-format
 msgid "Watch it!  Emptying that will cost you %ld %s."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5836
+#: src/shk.c:5974
 #, c-format
 msgid "Hey!  Ahem.  Usage fee, %ld %s."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5837
+#: src/shk.c:5975
 #, c-format
 msgid "Hey!  Usage fee, %ld %s."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5838
+#: src/shk.c:5976
 #, c-format
 msgid "Ahem.  Usage fee, %ld %s."
 msgstr ""
 
 #. table: initializer()
-#: src/shk.c:5839
+#: src/shk.c:5977
 #, c-format
 msgid "Usage fee, %ld %s."
 msgstr ""
 
 #. fragment: pline()
-#: src/shk.c:5932 src/shk.c:5969
+#: src/shk.c:6070 src/shk.c:6107
 msgid " senses your motion and"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:6082
+#: src/shk.c:6220
 msgid "cad"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:6085
+#: src/shk.c:6223
 msgid "minx"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:6088
+#: src/shk.c:6226
 msgid "beast"
 msgstr ""
 
 #. expression: <expr>()
-#: src/shk.c:6091
+#: src/shk.c:6229
 msgid "fiend"
 msgstr ""
 
 #. fragment: pline_The()
-#: src/shk.c:6208
+#: src/shk.c:6346
 msgid "partially "
 msgstr ""
 
 #. fragment: pline_The()
-#: src/shk.c:6226
+#: src/shk.c:6364
 msgid "to your credit; total is now"
 msgstr ""
 
 #. fragment: verbalize()
-#: src/shk.c:6246
+#: src/shk.c:6384
 msgid "had the audacity to mix"
 msgstr ""
 
 #. fragment: verbalize()
-#: src/shk.c:6246
+#: src/shk.c:6384
 msgid "just mixed"
 msgstr ""
 
 #. fragment: verbalize()
-#: src/shk.c:6247
+#: src/shk.c:6385
 msgid " stinking batch!"
 msgstr ""
 
@@ -42345,46 +42343,46 @@ msgid "secondary"
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/wield.c:968
+#: src/wield.c:973
 #, c-format
 msgid "%s with %s aura."
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/wield.c:975
+#: src/wield.c:980
 #, c-format
 msgid "Your right %s tingles."
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/wield.c:982
+#: src/wield.c:987
 #, c-format
 msgid "Your %s twitch."
 msgstr ""
 
 #. other-call: NHL_SNPRINTF()
-#: src/wield.c:983
+#: src/wield.c:988
 #, c-format
 msgid "Your %s itch."
 msgstr ""
 
 #. fragment: Your()
-#: src/wield.c:998 src/wield.c:1019
+#: src/wield.c:1003 src/wield.c:1024
 msgid "fuse, and become"
 msgstr ""
 
 #. fragment: Yobjnam2()
-#: src/wield.c:1038
+#: src/wield.c:1043
 msgid "faintly glow"
 msgstr ""
 
 #. fragment: Yobjnam2()
-#: src/wield.c:1046 src/wield.c:1058
+#: src/wield.c:1051 src/wield.c:1063
 msgid "violently glow"
 msgstr ""
 
 #. table: initializer()
-#: src/wield.c:1082
+#: src/wield.c:1087
 msgid "flin"
 msgstr ""
 

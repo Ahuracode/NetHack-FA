@@ -846,25 +846,30 @@ can_twoweapon(void)
 void
 drop_uswapwep(void)
 {
-    char left_hand[QBUFSZ];
     struct obj *obj = uswapwep;
+    /* one verb form tells whether the object takes a plural verb */
+    boolean plural = !strcmp(otense(obj, "drop"), "drop");
 
     /* this used to use makeplural(body_part(HAND)) but in order to be
        dual-wielded, or to get this far attempting to achieve that,
        uswapwep must be one-handed; since it's secondary, the hand must
-       be the left one */
-    Sprintf(left_hand, "left %s", body_part(HAND));
+       be the left one; whole sentences for a translation, with the
+       verbs in the format (the English text is unchanged) */
     if (!obj->cursed)
         /* attempting to two-weapon while Glib */
-        pline("%s from your %s!", Yobjnam2(obj, "slip"), left_hand);
+        pline(plural ? "%s slip from your left %s!"
+                     : "%s slips from your left %s!",
+              Yobjnam2(obj, (char *) 0), body_part(HAND));
     else if (!u.twoweap)
         /* attempting to two-weapon when uswapwep is cursed */
-        pline("%s your grasp and %s from your %s!",
-              Yobjnam2(obj, "evade"), otense(obj, "drop"), left_hand);
+        pline(plural ? "%s evade your grasp and drop from your left %s!"
+                     : "%s evades your grasp and drops from your left %s!",
+              Yobjnam2(obj, (char *) 0), body_part(HAND));
     else
         /* already two-weaponing but can't anymore because uswapwep has
            become cursed */
-        Your("%s spasms and drops %s!", left_hand, yobjnam(obj, (char *) 0));
+        Your("left %s spasms and drops %s!", body_part(HAND),
+             yobjnam(obj, (char *) 0));
     dropx(obj);
 }
 

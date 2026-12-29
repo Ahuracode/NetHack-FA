@@ -27508,3 +27508,179 @@ msgstr "%s طوری رفتار می‌کند که انگار سردرد شدید
 #, c-format
 msgid "%s acts as though he has got a headache."
 msgstr "%s طوری رفتار می‌کند که انگار سردرد دارد."
+
+#. verbalize()
+#: src/shk.c:5218
+msgid "\"How dare you dig into my shop?\""
+msgstr "«چطور جرأت کردی به مغازه‌ام نقب بزنی؟»"
+
+#. verbalize()
+#: src/shk.c:5220
+msgid "\"Who dared dig into my shop?\""
+msgstr "«چه کسی جرأت کرد به مغازه‌ام نقب بزند؟»"
+
+#. verbalize()
+#: src/shk.c:5223
+msgid "\"How dare you damage my shop?\""
+msgstr "«چطور جرأت کردی به مغازه‌ام آسیب بزنی؟»"
+
+#. verbalize()
+#: src/shk.c:5225
+msgid "\"Who dared damage my shop?\""
+msgstr "«چه کسی جرأت کرد به مغازه‌ام آسیب بزند؟»"
+
+#. verbalize()
+#: src/shk.c:5228
+msgid "\"How dare you ruin my door?\""
+msgstr "«چطور جرأت کردی درِ مغازه‌ام را خراب کنی؟»"
+
+#. verbalize()
+#: src/shk.c:5230
+msgid "\"Who dared ruin my door?\""
+msgstr "«چه کسی جرأت کرد درِ مغازه‌ام را خراب کند؟»"
+
+#. verbalize()
+#: src/shk.c:5233
+msgid "\"How dare you destroy my door?\""
+msgstr "«چطور جرأت کردی درِ مغازه‌ام را نابود کنی؟»"
+
+#. verbalize()
+#: src/shk.c:5235
+msgid "\"Who dared destroy my door?\""
+msgstr "«چه کسی جرأت کرد درِ مغازه‌ام را نابود کند؟»"
+
+#. verbalize()
+#: src/shk.c:5238
+msgid "\"How dare you break my door?\""
+msgstr "«چطور جرأت کردی درِ مغازه‌ام را بشکنی؟»"
+
+#. verbalize()
+#: src/shk.c:5240
+msgid "\"Who dared break my door?\""
+msgstr "«چه کسی جرأت کرد درِ مغازه‌ام را بشکند؟»"
+
+#. verbalize()
+#: src/shk.c:5243
+msgid "\"How dare you burn away my door?\""
+msgstr "«چطور جرأت کردی درِ مغازه‌ام را بسوزانی؟»"
+
+#. verbalize()
+#: src/shk.c:5245
+msgid "\"Who dared burn away my door?\""
+msgstr "«چه کسی جرأت کرد درِ مغازه‌ام را بسوزاند؟»"
+
+#. verbalize()
+#: src/shk.c:5248
+msgid "\"How dare you shatter my door?\""
+msgstr "«چطور جرأت کردی درِ مغازه‌ام را خرد کنی؟»"
+
+#. verbalize()
+#: src/shk.c:5250
+msgid "\"Who dared shatter my door?\""
+msgstr "«چه کسی جرأت کرد درِ مغازه‌ام را خرد کند؟»"
+
+#. verbalize()
+#: src/shk.c:5253
+msgid "\"How dare you disintegrate my door?\""
+msgstr "«چطور جرأت کردی درِ مغازه‌ام را متلاشی کنی؟»"
+
+#. verbalize()
+#: src/shk.c:5255
+msgid "\"Who dared disintegrate my door?\""
+msgstr "«چه کسی جرأت کرد درِ مغازه‌ام را متلاشی کند؟»"
+
+#: src/shk.c:5270
+#, c-format
+msgid "%s is %s that you decided to dig into %s shop!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی به مغازهٔ %3$s نقب بزنی!"
+
+#: src/shk.c:5273
+#, c-format
+msgid "%s is %s that someone decided to dig into %s shop!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت به مغازهٔ %3$s نقب بزند!"
+
+#: src/shk.c:5277
+#, c-format
+msgid "%s is %s that you decided to damage %s shop!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی به مغازهٔ %3$s آسیب بزنی!"
+
+#: src/shk.c:5280
+#, c-format
+msgid "%s is %s that someone decided to damage %s shop!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت به مغازهٔ %3$s آسیب بزند!"
+
+#: src/shk.c:5284
+#, c-format
+msgid "%s is %s that you decided to ruin %s door!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی درِ %3$s را خراب کنی!"
+
+#: src/shk.c:5287
+#, c-format
+msgid "%s is %s that someone decided to ruin %s door!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت درِ %3$s را خراب کند!"
+
+#: src/shk.c:5291
+#, c-format
+msgid "%s is %s that you decided to destroy %s door!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی درِ %3$s را نابود کنی!"
+
+#: src/shk.c:5294
+#, c-format
+msgid "%s is %s that someone decided to destroy %s door!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت درِ %3$s را نابود کند!"
+
+#: src/shk.c:5298
+#, c-format
+msgid "%s is %s that you decided to break %s door!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی درِ %3$s را بشکنی!"
+
+#: src/shk.c:5301
+#, c-format
+msgid "%s is %s that someone decided to break %s door!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت درِ %3$s را بشکند!"
+
+#: src/shk.c:5312
+#, c-format
+msgid "%s is %s that you decided to shatter %s door!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی درِ %3$s را خرد کنی!"
+
+#: src/shk.c:5315
+#, c-format
+msgid "%s is %s that someone decided to shatter %s door!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت درِ %3$s را خرد کند!"
+
+#: src/shk.c:5319
+#, c-format
+msgid "%s is %s that you decided to disintegrate %s door!"
+msgstr "%1$s %2$s است چون تصمیم گرفتی درِ %3$s را متلاشی کنی!"
+
+#: src/shk.c:5322
+#, c-format
+msgid "%s is %s that someone decided to disintegrate %s door!"
+msgstr "%1$s %2$s است چون کسی تصمیم گرفت درِ %3$s را متلاشی کند!"
+
+#: src/wield.c:860
+#, c-format
+msgid "%s slip from your left %s!"
+msgstr "%1$s از %2$s چپ تو لیز می‌خورند!"
+
+#: src/wield.c:861
+#, c-format
+msgid "%s slips from your left %s!"
+msgstr "%1$s از %2$s چپ تو لیز می‌خورد!"
+
+#: src/wield.c:865
+#, c-format
+msgid "%s evade your grasp and drop from your left %s!"
+msgstr "%1$s از چنگت می‌گریزند و از %2$s چپ تو می‌افتند!"
+
+#: src/wield.c:866
+#, c-format
+msgid "%s evades your grasp and drops from your left %s!"
+msgstr "%1$s از چنگت می‌گریزد و از %2$s چپ تو می‌افتد!"
+
+#. Your()
+#: src/wield.c:871
+#, c-format
+msgid "Your left %s spasms and drops %s!"
+msgstr "%1$s چپ تو منقبض می‌شود و %2$s را می‌اندازد!"

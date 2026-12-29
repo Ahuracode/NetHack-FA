@@ -2,12 +2,12 @@
  "c": {
   "totals": {
    "include": 503,
-   "message": 5226,
-   "debug": 2834,
+   "message": 5260,
+   "debug": 2851,
    "other-call": 2370,
    "prompt": 302,
-   "nonword": 3150,
-   "fragment": 3410,
+   "nonword": 3148,
+   "fragment": 3407,
    "table": 5566,
    "l10n": 158,
    "macro": 147,
@@ -745,7 +745,7 @@
     "include": 1,
     "table": 14,
     "debug": 17,
-    "nonword": 45,
+    "nonword": 43,
     "fragment": 61,
     "expression": 25,
     "message": 91,
@@ -949,9 +949,9 @@
    "src/shk.c": {
     "include": 3,
     "table": 47,
-    "debug": 54,
+    "debug": 70,
     "nonword": 62,
-    "message": 192,
+    "message": 224,
     "other-call": 25,
     "fragment": 125,
     "expression": 29,
@@ -1175,11 +1175,11 @@
    "src/wield.c": {
     "include": 2,
     "table": 8,
-    "message": 67,
-    "fragment": 61,
+    "message": 69,
+    "fragment": 58,
     "expression": 7,
     "nonword": 4,
-    "debug": 7,
+    "debug": 8,
     "prompt": 1,
     "other-call": 6
    },
@@ -1570,9 +1570,9 @@
    "c_format": 98
   },
   "messages": {
-   "entries": 5286,
-   "words": 32091,
-   "c_format": 2772
+   "entries": 5320,
+   "words": 32368,
+   "c_format": 2790
   },
   "messages-dat": {
    "entries": 1841,
@@ -1616,7 +1616,7 @@
   },
   "fragments": {
    "entries": 8291,
-   "words": 21614,
+   "words": 21616,
    "c_format": 1101
   }
  }

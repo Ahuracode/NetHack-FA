@@ -48,6 +48,9 @@ struct sortbill_item {
 typedef struct sortbill_item Bill;
 
 staticfn void makekops(coord *);
+staticfn boolean cad_verbalize(const char *, boolean);
+staticfn boolean cad_deafmsg(const char *, boolean, const char *, const char *,
+                             const char *);
 staticfn void getcad(struct monst *, const char *, coordxy, coordxy, boolean,
                      boolean, boolean);
 staticfn void call_kops(struct monst *, boolean);
@@ -5203,6 +5206,127 @@ makekops(coord *mm)
     }
 }
 
+/* The shopkeeper's complaint about damage, one whole sentence for each
+   verb that pay_for_damage()'s callers pass, so that a translation gets
+   the complete sentence; FALSE for any other verb (the caller then
+   composes the sentence).  The English text is unchanged. */
+staticfn boolean
+cad_verbalize(const char *dmgstr, boolean you)
+{
+    if (!strcmp(dmgstr, "dig into")) {
+        if (you)
+            verbalize("How dare you dig into my shop?");
+        else
+            verbalize("Who dared dig into my shop?");
+    } else if (!strcmp(dmgstr, "damage")) {
+        if (you)
+            verbalize("How dare you damage my shop?");
+        else
+            verbalize("Who dared damage my shop?");
+    } else if (!strcmp(dmgstr, "ruin")) {
+        if (you)
+            verbalize("How dare you ruin my door?");
+        else
+            verbalize("Who dared ruin my door?");
+    } else if (!strcmp(dmgstr, "destroy")) {
+        if (you)
+            verbalize("How dare you destroy my door?");
+        else
+            verbalize("Who dared destroy my door?");
+    } else if (!strcmp(dmgstr, "break")) {
+        if (you)
+            verbalize("How dare you break my door?");
+        else
+            verbalize("Who dared break my door?");
+    } else if (!strcmp(dmgstr, "burn away")) {
+        if (you)
+            verbalize("How dare you burn away my door?");
+        else
+            verbalize("Who dared burn away my door?");
+    } else if (!strcmp(dmgstr, "shatter")) {
+        if (you)
+            verbalize("How dare you shatter my door?");
+        else
+            verbalize("Who dared shatter my door?");
+    } else if (!strcmp(dmgstr, "disintegrate")) {
+        if (you)
+            verbalize("How dare you disintegrate my door?");
+        else
+            verbalize("Who dared disintegrate my door?");
+    } else {
+        return FALSE;
+    }
+    return TRUE;
+}
+
+/* the same for a deaf hero, who sees how the shopkeeper takes it */
+staticfn boolean
+cad_deafmsg(
+    const char *dmgstr, boolean you,
+    const char *shk, const char *angry, const char *his)
+{
+    if (!strcmp(dmgstr, "dig into")) {
+        if (you)
+            pline("%s is %s that you decided to dig into %s shop!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to dig into %s shop!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "damage")) {
+        if (you)
+            pline("%s is %s that you decided to damage %s shop!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to damage %s shop!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "ruin")) {
+        if (you)
+            pline("%s is %s that you decided to ruin %s door!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to ruin %s door!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "destroy")) {
+        if (you)
+            pline("%s is %s that you decided to destroy %s door!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to destroy %s door!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "break")) {
+        if (you)
+            pline("%s is %s that you decided to break %s door!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to break %s door!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "burn away")) {
+        if (you)
+            pline("%s is %s that you decided to burn away %s door!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to burn away %s door!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "shatter")) {
+        if (you)
+            pline("%s is %s that you decided to shatter %s door!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to shatter %s door!",
+                  shk, angry, his);
+    } else if (!strcmp(dmgstr, "disintegrate")) {
+        if (you)
+            pline("%s is %s that you decided to disintegrate %s door!",
+                  shk, angry, his);
+        else
+            pline("%s is %s that someone decided to disintegrate %s door!",
+                  shk, angry, his);
+    } else {
+        return FALSE;
+    }
+    return TRUE;
+}
+
 DISABLE_WARNING_FORMAT_NONLITERAL
 
 /* 'dmgstr' is a verb from pay_for_damage()'s callers; it goes into the
@@ -5223,25 +5347,39 @@ getcad(
     } else if (pursue || uinshp || !um_dist(x, y, 1)) {
         if (!Deaf) {
             SetVoice(shkp, 0, 80, 0);
-            Sprintf(line, "How dare you %s my %s?", dmgstr, what);
-            verbalize1(line);
+            if (!cad_verbalize(dmgstr, TRUE)) {
+                Sprintf(line, "How dare you %s my %s?", dmgstr, what);
+                verbalize1(line);
+            }
         } else {
-            Sprintf(line, "%%s is %%s that you decided to %s %%s %s!",
-                    dmgstr, what);
-            pline(line, Shknam(shkp), NHL_(ROLL_FROM(angrytexts)),
-                  noit_mhis(shkp));
+            const char *shk = Shknam(shkp),
+                       *angry = NHL_(ROLL_FROM(angrytexts)),
+                       *his = noit_mhis(shkp);
+
+            if (!cad_deafmsg(dmgstr, TRUE, shk, angry, his)) {
+                Sprintf(line, "%%s is %%s that you decided to %s %%s %s!",
+                        dmgstr, what);
+                pline(line, shk, angry, his);
+            }
         }
     } else {
         if (!Deaf) {
             pline("%s shouts:", Shknam(shkp));
             SetVoice(shkp, 0, 80, 0);
-            Sprintf(line, "Who dared %s my %s?", dmgstr, what);
-            verbalize1(line);
+            if (!cad_verbalize(dmgstr, FALSE)) {
+                Sprintf(line, "Who dared %s my %s?", dmgstr, what);
+                verbalize1(line);
+            }
         } else {
-            Sprintf(line, "%%s is %%s that someone decided to %s %%s %s!",
-                    dmgstr, what);
-            pline(line, Shknam(shkp), NHL_(ROLL_FROM(angrytexts)),
-                  noit_mhis(shkp));
+            const char *shk = Shknam(shkp),
+                       *angry = NHL_(ROLL_FROM(angrytexts)),
+                       *his = noit_mhis(shkp);
+
+            if (!cad_deafmsg(dmgstr, FALSE, shk, angry, his)) {
+                Sprintf(line, "%%s is %%s that someone decided to %s %%s %s!",
+                        dmgstr, what);
+                pline(line, shk, angry, his);
+            }
         }
     }
     hot_pursuit(shkp);

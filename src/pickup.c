@@ -3651,10 +3651,14 @@ dotip(void)
                      * is carried out.
                      */
                     (void) tipcontainer_gettarget(cobj, &dum, &target_count);
-                    Sprintf(prompt_part2, " here, tip it%s%s?",
-                            (target_count == 0) ? " onto the " : "",
-                            (target_count == 0) ? surface(cobj->ox, cobj->oy)
-                                                : "");
+                    /* whole phrases, so that the composed question
+                       ("There is <box> here, tip it onto the floor?")
+                       matches a whole-sentence translation */
+                    if (target_count == 0)
+                        Sprintf(prompt_part2, " here, tip it onto the %s?",
+                                surface(cobj->ox, cobj->oy));
+                    else
+                        Strcpy(prompt_part2, " here, tip it?");
                     c = ynq(safe_qbuf(qbuf, "There is ", prompt_part2,
                                       cobj,
                                       doname, ansimpleoname, "container"));

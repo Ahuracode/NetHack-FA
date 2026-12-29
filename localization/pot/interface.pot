@@ -4559,7 +4559,7 @@ msgid "Tip which container?"
 msgstr ""
 
 #. getobj() prompt
-#: src/pickup.c:3675
+#: src/pickup.c:3679
 msgid "tip"
 msgstr ""
 
@@ -6024,27 +6024,27 @@ msgid "Saving:"
 msgstr ""
 
 #. end_menu() menu
-#: src/shk.c:1769
+#: src/shk.c:1772
 msgid "Pay for which items?"
 msgstr ""
 
 #. getpos() prompt
-#: src/shk.c:1865
+#: src/shk.c:1868
 msgid "the creature you want to pay"
 msgstr ""
 
 #. yn_function() prompt
-#: src/shk.c:2149
+#: src/shk.c:2152
 msgid "Itemized billing?"
 msgstr ""
 
 #. putstr() menu
-#: src/shk.c:4300
+#: src/shk.c:4303
 msgid "Unpaid articles already used up:"
 msgstr ""
 
 #. putstr() menu
-#: src/shk.c:5530
+#: src/shk.c:5668
 msgid "Fine goods for sale:"
 msgstr ""
 

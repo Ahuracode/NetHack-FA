@@ -10,7 +10,7 @@
 نقشه، کاشی‌ها و کلیدهای فرمان دقیقاً همان نسخهٔ اصلی‌اند؛ فقط متن بازی فارسی
 شده و رابط گرافیکی ویندوز راست‌به‌چپ واقعی دارد.
 
-نسخهٔ فعلی: **5.0.1-fa.1** (بر پایهٔ NetHack 5.0.1، منتشرشده در ۲۳ دسامبر ۲۰۲۶ با بیش از ۲۰۰ رفع اشکال و رفع مشکل امنیتی).
+نسخهٔ فعلی: **5.0.1-fa.2** (بر پایهٔ NetHack 5.0.1، منتشرشده در ۲۳ دسامبر ۲۰۲۶ با بیش از ۲۰۰ رفع اشکال و رفع مشکل امنیتی).
 
 ### ویژگی‌ها
 
@@ -123,7 +123,7 @@ NetHack © Stichting Mathematisch Centrum و M. Stephenson و دیگر دارن�
 and command keys are exactly upstream's; what changes is the language of the
 text and a true right-to-left Windows GUI.
 
-Current version: **5.0.1-fa.1** (based on NetHack 5.0.1, released 2026-12-23 with 200+ bug and security fixes).
+Current version: **5.0.1-fa.2** (based on NetHack 5.0.1, released 2026-12-23 with 200+ bug and security fixes).
 
 ### Features
 

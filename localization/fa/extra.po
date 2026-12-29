@@ -8380,3 +8380,39 @@ msgstr "%s تو %s را می‌سوزانند!"
 
 msgid "You fly down to the ground."
 msgstr "به سمت زمین پرواز می‌کنی و فرود می‌آیی."
+
+#, c-format
+msgid "There is %s here, tip it onto the %s?"
+msgstr "اینجا %1$s هست؛ آن را روی %2$s واژگون کنی؟"
+
+#, c-format
+msgid "There is %s here, tip it?"
+msgstr "اینجا %s هست؛ آن را واژگون کنی؟"
+
+# hatchling cries (ing_suffix(cry_sound())), argument of "Its %s sounds like ..."
+msgid "chittering"
+msgstr "جیک‌جیک"
+
+msgid "gurgling"
+msgstr "قل‌قل"
+
+msgid "hissing"
+msgstr "هیس‌هیس"
+
+msgid "growling"
+msgstr "غرش"
+
+msgid "chirping"
+msgstr "جیرجیر"
+
+msgid "buzzing"
+msgstr "وزوز"
+
+msgid "screeching"
+msgstr "جیغ"
+
+msgid "grunting"
+msgstr "خرخر"
+
+msgid "mumbling"
+msgstr "زمزمه"

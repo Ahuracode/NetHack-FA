@@ -44354,3 +44354,45 @@ msgstr "اهم.  هزینهٔ استفاده، %ld %s."
 #, c-format
 msgid "Usage fee, %ld %s."
 msgstr "هزینهٔ استفاده، %ld %s."
+
+#. fragment: Sprintf()
+#: src/explode.c:1148
+#, c-format
+msgid "explosion of %s morphed into %s"
+msgstr "انفجار %1$s تغییرشکل‌یافته به %2$s"
+
+#. table: initializer()
+#: src/getpos.c:594
+#, c-format
+msgid "%dnorth"
+msgstr "%d شمال"
+
+#. table: initializer()
+#: src/getpos.c:595
+#, c-format
+msgid "%dsouth"
+msgstr "%d جنوب"
+
+#. table: initializer()
+#: src/getpos.c:596
+#, c-format
+msgid "%dwest"
+msgstr "%d غرب"
+
+#. table: initializer()
+#: src/getpos.c:597
+#, c-format
+msgid "%deast"
+msgstr "%d شرق"
+
+#. fragment: Sprintf()
+#: src/pickup.c:3658
+#, c-format
+msgid " here, tip it onto the %s?"
+msgstr " اینجا، آن را روی %s واژگون کنی؟"
+
+#. fragment: Snprintf()
+#: src/trap.c:6430
+#, c-format
+msgid "an exploding %s"
+msgstr "انفجار %s"

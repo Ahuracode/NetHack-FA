@@ -11,8 +11,8 @@ permissions:
 
 env:
   # NetHack-FA release version (upstream NetHack 5.0.1 + Persian l10n)
-  FA_VERSION: 5.0.1-fa.1
-  FA_ZIP: NetHack-FA-5.0.1-win-x64.zip
+  FA_VERSION: 5.0.1-fa.2
+  FA_ZIP: NetHack-FA-5.0.1-fa.2-win-x64.zip
 
 jobs:
   windows-x64:
