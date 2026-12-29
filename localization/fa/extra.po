@@ -8184,3 +8184,199 @@ msgstr "طعمش خنده‌دار است."
 
 msgid "This tastes remarkable!"
 msgstr "طعمش فوق‌العاده است!"
+
+# NetHack-FA 5.0.1: conduct lines for "attempted N wishes" (insight.c), present and past
+msgid "You have attempted no wishes."
+msgstr "هیچ آرزویی نکرده‌ای."
+
+msgid "You attempted no wishes."
+msgstr "هیچ آرزویی نکردی."
+
+#, c-format
+msgid "You have attempted %d wish."
+msgstr "%d بار آرزو کرده‌ای."
+
+#, c-format
+msgid "You attempted %d wish."
+msgstr "%d بار آرزو کردی."
+
+#, c-format
+msgid "You have attempted %d wish, %d failed wish."
+msgstr "%d بار آرزو کرده‌ای، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wish, %d failed wish."
+msgstr "%d بار آرزو کردی، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wish (for an artifact)."
+msgstr "%d بار آرزو کرده‌ای (برای یک آرتیفکت)."
+
+#, c-format
+msgid "You attempted %d wish (for an artifact)."
+msgstr "%d بار آرزو کردی (برای یک آرتیفکت)."
+
+#, c-format
+msgid "You have attempted %d wish (for an artifact), %d failed wish."
+msgstr "%d بار آرزو کرده‌ای (برای یک آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wish (for an artifact), %d failed wish."
+msgstr "%d بار آرزو کردی (برای یک آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes."
+msgstr "%d بار آرزو کرده‌ای."
+
+#, c-format
+msgid "You attempted %d wishes."
+msgstr "%d بار آرزو کردی."
+
+#, c-format
+msgid "You have attempted %d wishes, %d failed wish."
+msgstr "%d بار آرزو کرده‌ای، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes, %d failed wish."
+msgstr "%d بار آرزو کردی، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes, %d failed wishes."
+msgstr "%d بار آرزو کرده‌ای، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes, %d failed wishes."
+msgstr "%d بار آرزو کردی، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (both for artifacts)."
+msgstr "%d بار آرزو کرده‌ای (هر دو برای آرتیفکت)."
+
+#, c-format
+msgid "You attempted %d wishes (both for artifacts)."
+msgstr "%d بار آرزو کردی (هر دو برای آرتیفکت)."
+
+#, c-format
+msgid "You have attempted %d wishes (both for artifacts), %d failed wish."
+msgstr "%d بار آرزو کرده‌ای (هر دو برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (both for artifacts), %d failed wish."
+msgstr "%d بار آرزو کردی (هر دو برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (both for artifacts), %d failed wishes."
+msgstr "%d بار آرزو کرده‌ای (هر دو برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (both for artifacts), %d failed wishes."
+msgstr "%d بار آرزو کردی (هر دو برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (all for artifacts)."
+msgstr "%d بار آرزو کرده‌ای (همه برای آرتیفکت)."
+
+#, c-format
+msgid "You attempted %d wishes (all for artifacts)."
+msgstr "%d بار آرزو کردی (همه برای آرتیفکت)."
+
+#, c-format
+msgid "You have attempted %d wishes (all for artifacts), %d failed wish."
+msgstr "%d بار آرزو کرده‌ای (همه برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (all for artifacts), %d failed wish."
+msgstr "%d بار آرزو کردی (همه برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (all for artifacts), %d failed wishes."
+msgstr "%d بار آرزو کرده‌ای (همه برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (all for artifacts), %d failed wishes."
+msgstr "%d بار آرزو کردی (همه برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (%d for an artifact)."
+msgstr "%d بار آرزو کرده‌ای (%d بار برای یک آرتیفکت)."
+
+#, c-format
+msgid "You attempted %d wishes (%d for an artifact)."
+msgstr "%d بار آرزو کردی (%d بار برای یک آرتیفکت)."
+
+#, c-format
+msgid "You have attempted %d wishes (%d for an artifact), %d failed wish."
+msgstr "%d بار آرزو کرده‌ای (%d بار برای یک آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (%d for an artifact), %d failed wish."
+msgstr "%d بار آرزو کردی (%d بار برای یک آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (%d for an artifact), %d failed wishes."
+msgstr "%d بار آرزو کرده‌ای (%d بار برای یک آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (%d for an artifact), %d failed wishes."
+msgstr "%d بار آرزو کردی (%d بار برای یک آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (%d for artifacts)."
+msgstr "%d بار آرزو کرده‌ای (%d بار برای آرتیفکت)."
+
+#, c-format
+msgid "You attempted %d wishes (%d for artifacts)."
+msgstr "%d بار آرزو کردی (%d بار برای آرتیفکت)."
+
+#, c-format
+msgid "You have attempted %d wishes (%d for artifacts), %d failed wish."
+msgstr "%d بار آرزو کرده‌ای (%d بار برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (%d for artifacts), %d failed wish."
+msgstr "%d بار آرزو کردی (%d بار برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You have attempted %d wishes (%d for artifacts), %d failed wishes."
+msgstr "%d بار آرزو کرده‌ای (%d بار برای آرتیفکت)، %d آرزوی ناموفق."
+
+#, c-format
+msgid "You attempted %d wishes (%d for artifacts), %d failed wishes."
+msgstr "%d بار آرزو کردی (%d بار برای آرتیفکت)، %d آرزوی ناموفق."
+
+# pronoun passed as an argument (mhe(), mhis(), genders[]); Persian has one pronoun for all genders
+msgid "He"
+msgstr "او"
+
+msgid "he"
+msgstr "او"
+
+msgid "she"
+msgstr "او"
+
+msgid "It"
+msgstr "آن"
+
+msgid "his"
+msgstr "او"
+
+msgid "her"
+msgstr "او"
+
+msgid "him"
+msgstr "او"
+
+msgid "it"
+msgstr "آن"
+
+# NetHack-FA 5.0.1: whole sentences for composed messages
+#, c-format
+msgid "Your %s sear %s flesh!"
+msgstr "%s تو گوشت %s را می‌سوزانند!"
+
+#, c-format
+msgid "Your %s sear %s!"
+msgstr "%s تو %s را می‌سوزانند!"
+
+msgid "You fly down to the ground."
+msgstr "به سمت زمین پرواز می‌کنی و فرود می‌آیی."

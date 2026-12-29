@@ -2618,7 +2618,7 @@ msgstr ""
 #: src/mkobj.c:3599 src/muse.c:2809 src/muse.c:2847 src/objnam.c:2692
 #: src/polyself.c:1326 src/wield.c:189 src/wield.c:721 src/worn.c:27
 msgid "weapon"
-msgstr ""
+msgstr "سلاح"
 
 #. other-call: INIT_BLSTAT()
 #. table: initializer()
@@ -6834,7 +6834,7 @@ msgstr "راست "
 #. fragment: pline()
 #: src/do_name.c:169
 msgid "its"
-msgstr "مالش"
+msgstr "آن"
 
 #. fragment: Sprintf()
 #. fragment: Snprintf()
@@ -26810,7 +26810,7 @@ msgstr ""
 #. fragment: Sprintf()
 #: src/options.c:4736
 msgid "full compass"
-msgstr ""
+msgstr "قطب‌نمای کامل"
 
 #. fragment: Sprintf()
 #: src/options.c:4737
@@ -31391,9 +31391,9 @@ msgstr "سلامممم، پرستار!"
 
 #. table: initializer()
 #: src/read.c:121
-#, c-format
+#, no-c-format
 msgid "100% goblin hair - do not wash"
-msgstr ""
+msgstr "۱۰۰٪ موی گابلین - نشویید"
 
 #. table: initializer()
 #: src/read.c:122
@@ -44251,3 +44251,106 @@ msgstr "با اشاره می‌گوید"
 #: src/sounds.c:709
 msgid "makes no sound."
 msgstr "صدایی درنمی‌آورد."
+
+#. expression: <expr>()
+#: src/mcastu.c:667
+msgid "insect"
+msgstr "حشره"
+
+#. table: initializer()
+#: src/invent.c:1532
+msgid "Flainian Pobble Bead"
+msgstr "مهرهٔ پابل فلینیایی"
+
+#. expression: <expr>()
+#: src/sounds.c:824
+msgid "Fool!  Your silver sheen does not frighten me!"
+msgstr "احمق!  درخشش نقره‌ای‌ات مرا نمی‌ترساند!"
+
+#. expression: <expr>()
+#: src/sounds.c:825
+msgid "Young Fool!  Your silver sheen does not frighten me!"
+msgstr "احمق جوان!  درخشش نقره‌ای‌ات مرا نمی‌ترساند!"
+
+#. table: initializer()
+#: src/uhitm.c:1702
+#, c-format
+msgid "%s sear %s flesh!"
+msgstr "%s گوشت %s را می‌سوزانند!"
+
+#. table: initializer()
+#: src/uhitm.c:1702
+#, c-format
+msgid "%s sear %s!"
+msgstr "%s %s را می‌سوزانند!"
+
+#. expression: <expr>()
+#: src/teleport.c:1361
+msgid "fly down to the ground."
+msgstr "به سمت زمین پرواز می‌کنی و فرود می‌آیی."
+
+#. expression: <expr>()
+#: src/uhitm.c:6294
+#, c-format
+msgid "That %s is really %s!"
+msgstr "آن %s در واقع %s است!"
+
+#. expression: <expr>()
+#: src/shk.c:5821
+#, c-format
+msgid "You owe an additional %ld %s."
+msgstr "%ld %s دیگر بدهکاری."
+
+#. expression: <expr>()
+#: src/shk.c:5822
+#, c-format
+msgid "You owe %ld %s."
+msgstr "%ld %s بدهکاری."
+
+#. expression: <expr>()
+#: src/shk.c:5825
+#, c-format
+msgid "That will cost you %ld %s (Yendorian Fuel Tax)."
+msgstr "این برایت %ld %s هزینه دارد (مالیات سوخت یندوری)."
+
+#. expression: <expr>()
+#: src/shk.c:5828
+#, c-format
+msgid "Emptying that will cost you %ld %s."
+msgstr "خالی کردن آن برایت %ld %s هزینه دارد."
+
+#. expression: <expr>()
+#: src/shk.c:5830
+#, c-format
+msgid "Whoa!  Emptying that will cost you %ld %s."
+msgstr "اوه!  خالی کردن آن برایت %ld %s هزینه دارد."
+
+#. expression: <expr>()
+#: src/shk.c:5832
+#, c-format
+msgid "Watch it!  Emptying that will cost you %ld %s."
+msgstr "مواظب باش!  خالی کردن آن برایت %ld %s هزینه دارد."
+
+#. table: initializer()
+#: src/shk.c:5836
+#, c-format
+msgid "Hey!  Ahem.  Usage fee, %ld %s."
+msgstr "هی!  اهم.  هزینهٔ استفاده، %ld %s."
+
+#. table: initializer()
+#: src/shk.c:5837
+#, c-format
+msgid "Hey!  Usage fee, %ld %s."
+msgstr "هی!  هزینهٔ استفاده، %ld %s."
+
+#. table: initializer()
+#: src/shk.c:5838
+#, c-format
+msgid "Ahem.  Usage fee, %ld %s."
+msgstr "اهم.  هزینهٔ استفاده، %ld %s."
+
+#. table: initializer()
+#: src/shk.c:5839
+#, c-format
+msgid "Usage fee, %ld %s."
+msgstr "هزینهٔ استفاده، %ld %s."

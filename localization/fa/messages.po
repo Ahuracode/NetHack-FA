@@ -27054,3 +27054,457 @@ msgstr "%s %s: «با %s من با احتیاط رفتار کن!»"
 #: src/wizcmds.c:458 src/wizcmds.c:485
 msgid "That file name is too long."
 msgstr "آن نام فایل خیلی بلند است."
+
+#. You()
+#: src/apply.c:1724
+#, c-format
+msgid "You snuff the %ld lit potions."
+msgstr "تو %ld معجون روشن را خاموش می‌کنی."
+
+#. You_see()
+#: src/apply.c:2817
+#, c-format
+msgid "You see %s streaks on the stone."
+msgstr "روی سنگ رگه‌های %s می‌بینی."
+
+#. You_see()
+#: src/apply.c:2817
+#, c-format
+msgid "You dream that you see %s streaks on the stone."
+msgstr "خواب می‌بینی که روی سنگ رگه‌های %s می‌بینی."
+
+#. You()
+#: src/cmd.c:1320
+#, c-format
+msgid "You guess this to be %s room."
+msgstr "حدس می‌زنی اینجا اتاقی %s باشد."
+
+#. You()
+#: src/cmd.c:1321
+#, c-format
+msgid "You guess this to be %s area."
+msgstr "حدس می‌زنی اینجا محوطه‌ای %s باشد."
+
+#. You()
+#: src/cmd.c:1324
+#, c-format
+msgid "You guess that to be %s room."
+msgstr "حدس می‌زنی آنجا اتاقی %s باشد."
+
+#. You()
+#: src/cmd.c:1325
+#, c-format
+msgid "You guess that to be %s area."
+msgstr "حدس می‌زنی آنجا محوطه‌ای %s باشد."
+
+#. You()
+#: src/detect.c:1878
+msgid "You detect another unseen monster!"
+msgstr "یک هیولای نادیدهٔ دیگر را شناسایی می‌کنی!"
+
+#. You()
+#: src/detect.c:1879
+msgid "You detect an unseen monster!"
+msgstr "یک هیولای نادیده را شناسایی می‌کنی!"
+
+#: src/explode.c:570
+#, c-format
+msgid "%s is caught in the %s explosion!"
+msgstr "%s در انفجار %s گرفتار شد!"
+
+#: src/explode.c:605
+#, c-format
+msgid "%s resists the %s explosion!"
+msgstr "%s در برابر انفجار %s مقاومت می‌کند!"
+
+#. You()
+#: src/explode.c:678
+#, c-format
+msgid "You are caught in the %s explosion!"
+msgstr "در انفجار %s گرفتار شدی!"
+
+#. raw_printf()
+#: src/files.c:3221
+#, c-format
+msgid "NetHack Git Secure Hash: %s"
+msgstr "هش امن گیت نت‌هک: %s"
+
+#. You_hear()
+#: src/mcastu.c:710
+#, c-format
+msgid "You hear someone summoning something, and %s appears."
+msgstr "می‌شنوی که کسی چیزی احضار می‌کند، و %s ظاهر می‌شود."
+
+#. You_hear()
+#: src/mcastu.c:710
+#, c-format
+msgid "You barely hear someone summoning something, and %s appears."
+msgstr "به‌سختی می‌شنوی که کسی چیزی احضار می‌کند، و %s ظاهر می‌شود."
+
+#. You_hear()
+#: src/mcastu.c:710
+#, c-format
+msgid "You dream that you hear someone summoning something, and %s appears."
+msgstr "در خواب می‌شنوی که کسی چیزی احضار می‌کند، و %s ظاهر می‌شود."
+
+#. You_hear()
+#: src/mcastu.c:711
+#, c-format
+msgid "You hear someone summoning something, and %s appear."
+msgstr "می‌شنوی که کسی چیزی احضار می‌کند، و %s ظاهر می‌شوند."
+
+#. You_hear()
+#: src/mcastu.c:711
+#, c-format
+msgid "You barely hear someone summoning something, and %s appear."
+msgstr "به‌سختی می‌شنوی که کسی چیزی احضار می‌کند، و %s ظاهر می‌شوند."
+
+#. You_hear()
+#: src/mcastu.c:711
+#, c-format
+msgid "You dream that you hear someone summoning something, and %s appear."
+msgstr "در خواب می‌شنوی که کسی چیزی احضار می‌کند، و %s ظاهر می‌شوند."
+
+#. Your()
+#: src/mhitm.c:632
+#, c-format
+msgid "Your %s attempt fails to hold %.94s tail!"
+msgstr "تلاش تو برای %s نمی‌تواند دم %.94s را نگه دارد!"
+
+#. pline_mon()
+#: src/mhitu.c:1906
+#, c-format
+msgid "%s looks %s."
+msgstr "%1$s %2$s به نظر می‌رسد."
+
+#. pline_The()
+#: src/mkobj.c:3896
+#, c-format
+msgid "The %s coalesce inside your pack."
+msgstr "%s درون کوله‌پشتی‌ات به هم می‌پیوندند."
+
+#. pline_The()
+#: src/mkobj.c:3899
+#, c-format
+msgid "The adjacent %s coalesce."
+msgstr "%s مجاور به هم می‌پیوندند."
+
+#. pline_The()
+#: src/mkobj.c:3899
+#, c-format
+msgid "The %s coalesce."
+msgstr "%s به هم می‌پیوندند."
+
+#. Your()
+#: src/mthrowu.c:773
+#, c-format
+msgid "Your %s stings."
+msgstr "%s تو می‌سوزد."
+
+#. You_hear()
+#: src/muse.c:292
+#, c-format
+msgid "You hear %s attempting to incant %s."
+msgstr "می‌شنوی که %1$s تلاش می‌کند %2$s را وردخوانی کند."
+
+#. You_hear()
+#: src/muse.c:293
+#, c-format
+msgid "You hear %s incant %s."
+msgstr "می‌شنوی که %1$s %2$s را وردخوانی می‌کند."
+
+#. You_feel()
+#: src/music.c:604
+#, c-format
+msgid "You dream that you feel %s trill."
+msgstr "خواب می‌بینی که حس می‌کنی %s چهچهه می‌زند."
+
+#. You_feel()
+#: src/music.c:604
+#, c-format
+msgid "You dream that you feel %s toot."
+msgstr "خواب می‌بینی که حس می‌کنی %s صدا می‌دهد."
+
+#. You()
+#: src/polyself.c:1417
+#, c-format
+msgid "You find you must drop the %s!"
+msgstr "می‌بینی که باید %s را بیندازی!"
+
+#. You()
+#: src/polyself.c:1418
+#, c-format
+msgid "You find you must drop your %s!"
+msgstr "می‌بینی که باید %s خودت را بیندازی!"
+
+#. You()
+#: src/polyself.c:1420
+#, c-format
+msgid "You find you must release the %s!"
+msgstr "می‌بینی که باید %s را رها کنی!"
+
+#. You()
+#: src/polyself.c:1421
+#, c-format
+msgid "You find you must release your %s!"
+msgstr "می‌بینی که باید %s خودت را رها کنی!"
+
+#: src/potion.c:1570
+#, c-format
+msgid "%s glow %s."
+msgstr "%1$s به رنگ %2$s می‌درخشند."
+
+#: src/potion.c:1570
+#, c-format
+msgid "%s glows %s."
+msgstr "%1$s به رنگ %2$s می‌درخشد."
+
+#: src/potion.c:1745
+#, c-format
+msgid "%s gets wet."
+msgstr "%s خیس می‌شود."
+
+#. pline_The()
+#: src/potion.c:2794
+#, c-format
+msgid "The %s potion clears."
+msgstr "معجون %s شفاف می‌شود."
+
+#. pline_The()
+#: src/potion.c:2802
+msgid "The potion clears."
+msgstr "معجون شفاف می‌شود."
+
+#: src/pray.c:1193
+#, c-format
+msgid "%s softly glow %s."
+msgstr "%1$s به آرامی به رنگ %2$s می‌درخشند."
+
+#: src/pray.c:1194
+#, c-format
+msgid "%s softly glows %s."
+msgstr "%1$s به آرامی به رنگ %2$s می‌درخشد."
+
+#. You_feel()
+#: src/pray.c:1512
+msgid "You feel homesick."
+msgstr "احساس دلتنگی برای خانه می‌کنی."
+
+#. You_feel()
+#: src/pray.c:1512
+msgid "You dream that you feel homesick."
+msgstr "خواب می‌بینی که دلتنگ خانه‌ای."
+
+#. verbalize()
+#: src/shk.c:956
+msgid "\"You sneaky cad!  Get out of here with that pick!\""
+msgstr "\"ای پست‌فطرت موذی! با آن کلنگ از اینجا گم شو!\""
+
+#. verbalize()
+#: src/shk.c:958
+msgid "\"You sneaky minx!  Get out of here with that pick!\""
+msgstr "\"ای ناقلای موذی! با آن کلنگ از اینجا گم شو!\""
+
+#. verbalize()
+#: src/shk.c:960
+msgid "\"You sneaky beast!  Get out of here with that pick!\""
+msgstr "\"ای جانور موذی! با آن کلنگ از اینجا گم شو!\""
+
+#. verbalize()
+#: src/shk.c:961
+msgid "\"You sneaky fiend!  Get out of here with that pick!\""
+msgstr "\"ای دیو موذی! با آن کلنگ از اینجا گم شو!\""
+
+#. pline_The()
+#: src/shk.c:5730
+msgid "The Kop (disappointed) vanishes into thin air."
+msgstr "پلیس (ناامید) در هوا محو می‌شود."
+
+#. pline_The()
+#: src/shk.c:5731
+msgid "The Kops (disappointed) vanish into thin air."
+msgstr "پلیس‌ها (ناامید) در هوا محو می‌شوند."
+
+#: src/steed.c:432
+#, c-format
+msgid "%s rouse %s!"
+msgstr "%1$s تکانی به %2$s می‌دهند!"
+
+#. You()
+#: src/steed.c:610
+#, c-format
+msgid "You are thrown off of %s!"
+msgstr "از روی %s به بیرون پرت می‌شوی!"
+
+#. You_feel()
+#: src/timeout.c:1137
+msgid "You dream that you feel something drop from your pack!"
+msgstr "خواب می‌بینی که حس می‌کنی چیزی از کوله‌پشتی‌ات بیرون می‌افتد!"
+
+#. You_see()
+#: src/timeout.c:1141
+#, c-format
+msgid "You dream that you see %s drop out of your pack!"
+msgstr "خواب می‌بینی که %s از کوله‌پشتی‌ات بیرون می‌افتد!"
+
+#. You_see()
+#: src/timeout.c:1173
+#, c-format
+msgid "You dream that you see %s drop out of %s pack!"
+msgstr "خواب می‌بینی که %1$s از کوله‌پشتی %2$s بیرون می‌افتد!"
+
+#. You_see()
+#: src/timeout.c:1178
+#, c-format
+msgid "You dream that you see %s drop out of empty water!"
+msgstr "خواب می‌بینی که %s از دل آب بیرون می‌افتد!"
+
+#. You_see()
+#: src/timeout.c:1182
+#, c-format
+msgid "You dream that you see %s drop out of thin air!"
+msgstr "خواب می‌بینی که %s از هوا بیرون می‌افتد!"
+
+#. Your()
+#: src/trap.c:4651
+#, c-format
+msgid "Your %s fade."
+msgstr "%s تو کم‌رنگ می‌شوند."
+
+#. Your()
+#: src/trap.c:4651
+#, c-format
+msgid "Your %s fades."
+msgstr "%s تو کم‌رنگ می‌شود."
+
+#: src/trap.c:4654
+#, c-format
+msgid "%s %s fade."
+msgstr "%2$s %1$s کم‌رنگ می‌شوند."
+
+#: src/trap.c:4654
+#, c-format
+msgid "%s %s fades."
+msgstr "%2$s %1$s کم‌رنگ می‌شود."
+
+#. Your()
+#: src/uhitm.c:2070
+#, c-format
+msgid "Your attack passes harmlessly through %s."
+msgstr "حملهٔ تو بی‌حاصل از میان %s می‌گذرد."
+
+#. Your()
+#: src/uhitm.c:2073
+#, c-format
+msgid "Your %s pass harmlessly through %s."
+msgstr "%1$s تو بی‌حاصل از میان %2$s می‌گذرند."
+
+#. You_hear()
+#: src/vault.c:447
+#, c-format
+msgid "You hear %s shatter."
+msgstr "صدای خرد شدن %s را می‌شنوی."
+
+#: src/wield.c:221
+#, c-format
+msgid "The %s weld themselves to your %s!"
+msgstr "%s به %s تو جوش می‌خورند!"
+
+#: src/wield.c:222
+#, c-format
+msgid "%s weld themselves to your %s!"
+msgstr "%s به %s تو جوش می‌خورند!"
+
+#: src/wield.c:226
+#, c-format
+msgid "The %s weld themselves to your dominant right %s!"
+msgstr "%s به %s راست تو، که دست اصلی‌ات است، جوش می‌خورند!"
+
+#: src/wield.c:227
+#, c-format
+msgid "%s weld themselves to your dominant right %s!"
+msgstr "%s به %s راست تو، که دست اصلی‌ات است، جوش می‌خورند!"
+
+#: src/wield.c:231
+#, c-format
+msgid "The %s weld themselves to your dominant left %s!"
+msgstr "%s به %s چپ تو، که دست اصلی‌ات است، جوش می‌خورند!"
+
+#: src/wield.c:232
+#, c-format
+msgid "%s weld themselves to your dominant left %s!"
+msgstr "%s به %s چپ تو، که دست اصلی‌ات است، جوش می‌خورند!"
+
+#: src/wield.c:300
+#, c-format
+msgid "%s looks apprehensive about your wielding her %s."
+msgstr "%s از اینکه %s او را به دست گرفته‌ای نگران به نظر می‌رسد."
+
+#: src/wield.c:302
+#, c-format
+msgid "%s looks apprehensive about your wielding its %s."
+msgstr "%s از اینکه %s او را به دست گرفته‌ای نگران به نظر می‌رسد."
+
+#: src/wield.c:304
+#, c-format
+msgid "%s looks apprehensive about your wielding their %s."
+msgstr "%s از اینکه %s آن‌ها را به دست گرفته‌ای نگران به نظر می‌رسد."
+
+#: src/wield.c:305
+#, c-format
+msgid "%s looks apprehensive about your wielding his %s."
+msgstr "%s از اینکه %s او را به دست گرفته‌ای نگران به نظر می‌رسد."
+
+#. You()
+#: src/zap.c:2291
+#, c-format
+msgid "You aren't sure whether %s has a cat or its corpse inside."
+msgstr "مطمئن نیستی که %s یک گربه یا جسدش را در درون خود دارد."
+
+#. pline_mon()
+#: src/mhitu.c:2015
+#, c-format
+msgid "%s acts as though she has got a severe headache."
+msgstr "%s طوری رفتار می‌کند که انگار سردرد شدیدی دارد."
+
+#. pline_mon()
+#: src/mhitu.c:2016
+#, c-format
+msgid "%s acts as though she has got a headache."
+msgstr "%s طوری رفتار می‌کند که انگار سردرد دارد."
+
+#. pline_mon()
+#: src/mhitu.c:2020
+#, c-format
+msgid "%s acts as though it has got a severe headache."
+msgstr "%s طوری رفتار می‌کند که انگار سردرد شدیدی دارد."
+
+#. pline_mon()
+#: src/mhitu.c:2021
+#, c-format
+msgid "%s acts as though it has got a headache."
+msgstr "%s طوری رفتار می‌کند که انگار سردرد دارد."
+
+#. pline_mon()
+#: src/mhitu.c:2025
+#, c-format
+msgid "%s acts as though they has got a severe headache."
+msgstr "%s طوری رفتار می‌کنند که انگار سردرد شدیدی دارند."
+
+#. pline_mon()
+#: src/mhitu.c:2026
+#, c-format
+msgid "%s acts as though they has got a headache."
+msgstr "%s طوری رفتار می‌کنند که انگار سردرد دارند."
+
+#. pline_mon()
+#: src/mhitu.c:2030
+#, c-format
+msgid "%s acts as though he has got a severe headache."
+msgstr "%s طوری رفتار می‌کند که انگار سردرد شدیدی دارد."
+
+#. pline_mon()
+#: src/mhitu.c:2031
+#, c-format
+msgid "%s acts as though he has got a headache."
+msgstr "%s طوری رفتار می‌کند که انگار سردرد دارد."

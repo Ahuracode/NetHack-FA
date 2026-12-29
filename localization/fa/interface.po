@@ -7740,3 +7740,89 @@ msgstr "%s=%s: مقدار (%zu نویسه) خیلی بلند است"
 msgctxt "option description"
 msgid "treat ALT+c as M-c (Meta+c, 8th bit set)"
 msgstr "ALT+c را M-c در نظر بگیر (Meta+c، بیت هشتم روشن)"
+
+#. getobj() prompt
+#: src/apply.c:2707
+msgid "rub on the stones"
+msgstr "روی سنگ‌ها بمال"
+
+#. getobj() prompt
+#: src/apply.c:2707
+msgid "rub on the stone"
+msgstr "روی سنگ بمال"
+
+#. getpos() prompt
+#: src/do_name.c:703
+msgid "object on map (or '.' for one over you)"
+msgstr "شیء روی نقشه (یا '.' برای شیئی بالای سرت)"
+
+#. getpos() prompt
+#: src/do_name.c:704
+msgid "object on map (or '.' for one under you)"
+msgstr "شیء روی نقشه (یا '.' برای شیئی زیر پایت)"
+
+#. yn_function() prompt
+#: src/end.c:702
+msgid "Do you want to see your conduct and achievements?"
+msgstr "می‌خواهی کارنامهٔ رفتار و دستاوردهایت را ببینی؟"
+
+#. yn_function() prompt
+#: src/end.c:703
+msgid "Do you want to see your conduct?"
+msgstr "می‌خواهی کارنامهٔ رفتارت را ببینی؟"
+
+#. getlin() prompt
+#: src/read.c:2688
+msgid ""
+"What class of monsters do you want to genocide? [enter the symbol or name "
+"representing a class, or '?']"
+msgstr ""
+"می‌خواهی کدام ردهٔ هیولاها را نسل‌کشی کنی؟ [نماد یا نام نمایندهٔ یک رده را "
+"وارد کن، یا '?']"
+
+#. getlin() prompt
+#: src/read.c:2690
+msgid ""
+"What class of monsters do you want to genocide? [enter '?' to see previous "
+"genocides]"
+msgstr ""
+"می‌خواهی کدام ردهٔ هیولاها را نسل‌کشی کنی؟ [برای دیدن نسل‌کشی‌های قبلی '?' "
+"را وارد کن]"
+
+#. getlin() prompt
+#: src/read.c:2889
+msgid ""
+"What type of monster do you want to genocide? [enter the name of a type of "
+"monster, or '?']"
+msgstr ""
+"می‌خواهی چه نوع هیولایی را نسل‌کشی کنی؟ [نام یک نوع هیولا را وارد کن، یا "
+"'?']"
+
+#. getlin() prompt
+#: src/read.c:2891
+msgid ""
+"What type of monster do you want to genocide? [enter '?' to see previous "
+"genocides]"
+msgstr ""
+"می‌خواهی چه نوع هیولایی را نسل‌کشی کنی؟ [برای دیدن نسل‌کشی‌های قبلی '?' را "
+"وارد کن]"
+
+#. getlin() prompt
+#: src/write.c:128
+msgid "What type of spellbook do you want to write?"
+msgstr "چه نوع کتاب افسونی می‌خواهی بنویسی؟"
+
+#. getlin() prompt
+#: src/write.c:129
+msgid "What type of scroll do you want to write?"
+msgstr "چه نوع طوماری می‌خواهی بنویسی؟"
+
+#. table
+#: src/cmd.c:2025
+msgid "throw/hurtle range calc"
+msgstr "محاسبهٔ برد پرتاب/پرت شدن"
+
+#. table
+#: src/cmd.c:2025
+msgid "wizthrowranges"
+msgstr "برد پرتاب جادویی"
