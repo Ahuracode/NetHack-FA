@@ -14,8 +14,8 @@ Translated = non-empty, non-fuzzy `msgstr`. Fuzzy = glossary suggestions awaitin
 | Spells | 169 | 169 | 100.0% | 663 | 663 | 100.0% | 0 |
 | Quests | 489 | 489 | 100.0% | 13423 | 13423 | 100.0% | 0 |
 | Help | 939 | 939 | 100.0% | 59789 | 59789 | 100.0% | 0 |
-| Documentation | 1420 | 1375 | 96.8% | 41064 | 39290 | 95.7% | 0 |
-| **Total** | **13608** | **13480** | **99.1%** | **223484** | **221130** | **98.9%** | **0** |
+| Documentation | 1420 | 1420 | 100.0% | 41064 | 41064 | 100.0% | 0 |
+| **Total** | **13608** | **13525** | **99.4%** | **223484** | **222904** | **99.7%** | **0** |
 
 Not included in the total (triaged separately; remainder is internal/non-visible):
 
