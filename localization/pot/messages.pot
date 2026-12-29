@@ -837,902 +837,907 @@ msgid "%s flame%s %s%s"
 msgstr ""
 
 #. You()
-#: src/apply.c:1726
+#: src/apply.c:1724
 #, c-format
-msgid "You snuff the %slit potion%s."
+msgid "You snuff the %ld lit potions."
+msgstr ""
+
+#. You()
+#: src/apply.c:1726
+msgid "You snuff the lit potion."
 msgstr ""
 
 #. There()
-#: src/apply.c:1743
+#: src/apply.c:1741
 msgid "There is not enough oxygen to sustain a fire."
 msgstr ""
 
 #. You()
-#: src/apply.c:1751
+#: src/apply.c:1749
 #, c-format
 msgid "You light %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:1751
+#: src/apply.c:1749
 #, c-format
 msgid "You light %s.  It gives off a dim light."
 msgstr ""
 
 #. verbalize()
-#: src/apply.c:1763
+#: src/apply.c:1761
 msgid "\"That's in addition to the cost of the potion, of course.\""
 msgstr ""
 
 #. You()
-#: src/apply.c:1803
+#: src/apply.c:1801
 msgid "You aren't able to rub anything without hands."
 msgstr ""
 
-#: src/apply.c:1815 src/apply.c:4428
+#: src/apply.c:1813 src/apply.c:4426
 msgid "Sorry, I don't know how to use that."
 msgstr ""
 
 #. You()
-#: src/apply.c:1846 src/zap.c:5579
+#: src/apply.c:1844 src/zap.c:5579
 msgid "You see a puff of smoke."
 msgstr ""
 
 #. You()
-#: src/apply.c:1846 src/trap.c:1819 src/trap.c:4578
+#: src/apply.c:1844 src/trap.c:1819 src/trap.c:4578
 msgid "You smell smoke."
 msgstr ""
 
-#: src/apply.c:1851
+#: src/apply.c:1849
 msgid "Rubbing the electric lamp is not particularly rewarding."
 msgstr ""
 
-#: src/apply.c:1852
+#: src/apply.c:1850
 msgid "Anyway, nothing exciting happens."
 msgstr ""
 
-#: src/apply.c:1913
+#: src/apply.c:1911
 msgid "Illegal move!"
 msgstr ""
 
-#: src/apply.c:1917 src/apply.c:3486 src/apply.c:3776
+#: src/apply.c:1915 src/apply.c:3484 src/apply.c:3774
 msgid "Too far!"
 msgstr ""
 
 #. You()
-#: src/apply.c:1921
+#: src/apply.c:1919
 msgid "You cannot jump there!"
 msgstr ""
 
 #. You()
-#: src/apply.c:1925
+#: src/apply.c:1923
 msgid "You cannot see where to land!"
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:1957
+#: src/apply.c:1955
 msgid "You can't jump diagonally out of a doorway."
 msgstr ""
 
 #. There()
-#: src/apply.c:1964
+#: src/apply.c:1962
 msgid "There is an obstacle preventing that jump."
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:2012
+#: src/apply.c:2010
 msgid "You can't jump; you have no legs!"
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:2015
+#: src/apply.c:2013
 msgid "You can't jump very far."
 msgstr ""
 
 #. You()
-#: src/apply.c:2024
+#: src/apply.c:2022
 msgid "You bounce around a little."
 msgstr ""
 
-#: src/apply.c:2027
+#: src/apply.c:2025
 msgid "You've got to be kidding!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2031
+#: src/apply.c:2029
 msgid "You swish around a little."
 msgstr ""
 
-#: src/apply.c:2034
+#: src/apply.c:2032
 msgid "This calls for swimming, not jumping!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2041 src/hack.c:2681
+#: src/apply.c:2039 src/hack.c:2681
 #, c-format
 msgid "You pull free from %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2045
+#: src/apply.c:2043
 #, c-format
 msgid "You writhe a little in the grasp of %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2048 src/hack.c:2670
+#: src/apply.c:2046 src/hack.c:2670
 #, c-format
 msgid "You cannot escape from %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2052
+#: src/apply.c:2050
 msgid "You flail around a little."
 msgstr ""
 
 #. You()
-#: src/apply.c:2055
+#: src/apply.c:2053
 msgid "You don't have enough traction to jump."
 msgstr ""
 
 #. You()
-#: src/apply.c:2058
+#: src/apply.c:2056
 msgid "You are carrying too much to jump!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2061
+#: src/apply.c:2059
 msgid "You lack the strength to jump!"
 msgstr ""
 
-#: src/apply.c:2067
+#: src/apply.c:2065
 #, c-format
 msgid "%s is stuck in a trap."
 msgstr ""
 
-#: src/apply.c:2071
+#: src/apply.c:2069
 msgid "Where do you want to jump?"
 msgstr ""
 
-#: src/apply.c:2081
+#: src/apply.c:2079
 #, c-format
 msgid "%s isn't capable of jumping in place."
 msgstr ""
 
 #. You()
-#: src/apply.c:2094
+#: src/apply.c:2092
 msgid "You rip yourself free of the bear trap!  Ouch!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2100
+#: src/apply.c:2098
 msgid "You leap from the pit!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2103
+#: src/apply.c:2101
 msgid "You tear the web apart as you pull yourself free!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2107
+#: src/apply.c:2105
 #, c-format
 msgid "You pull yourself above the %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2112
+#: src/apply.c:2110
 #, c-format
 msgid "You strain your %s, but you're still %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2139
+#: src/apply.c:2137
 msgid "You jump up and come back down."
 msgstr ""
 
 #. You()
-#: src/apply.c:2139
+#: src/apply.c:2137
 msgid "You jump up and fly back down."
 msgstr ""
 
 #. You()
-#: src/apply.c:2144
+#: src/apply.c:2142
 msgid "You hop up and down a bit."
 msgstr ""
 
 #. You()
-#: src/apply.c:2144
+#: src/apply.c:2142
 msgid "You decide not to jump after all."
 msgstr ""
 
 #. You()
-#: src/apply.c:2198
+#: src/apply.c:2196
 msgid "You seem to be out of tins."
 msgstr ""
 
 #. You()
-#: src/apply.c:2204
+#: src/apply.c:2202
 #, c-format
 msgid "You cannot tin %s which is partly eaten."
 msgstr ""
 
 #. You()
-#: src/apply.c:2213
+#: src/apply.c:2211
 #, c-format
 msgid "You tin %s without wearing gloves."
 msgstr ""
 
-#: src/apply.c:2216
+#: src/apply.c:2214
 #, c-format
 msgid "Tinning %s without wearing gloves is a fatal mistake..."
 msgstr ""
 
 #. verbalize()
-#: src/apply.c:2224
+#: src/apply.c:2222
 msgid "\"Yes...  But War does not preserve its enemies...\""
 msgstr ""
 
 #. pline_The()
-#: src/apply.c:2226
+#: src/apply.c:2224
 msgid "The corpse evades your grasp."
 msgstr ""
 
-#: src/apply.c:2230
+#: src/apply.c:2228
 msgid "That's too insubstantial to tin."
 msgstr ""
 
 #. You()
-#: src/apply.c:2292
+#: src/apply.c:2290
 msgid "You suddenly feel trippy."
 msgstr ""
 
 #. You()
-#: src/apply.c:2292
+#: src/apply.c:2290
 msgid "You suddenly feel confused."
 msgstr ""
 
 #. You_feel()
-#: src/apply.c:2465 src/timeout.c:1139
+#: src/apply.c:2463 src/timeout.c:1139
 #, c-format
 msgid "You feel %s %s from your pack!"
 msgstr ""
 
 #. You_feel()
-#: src/apply.c:2465 src/timeout.c:1139
+#: src/apply.c:2463 src/timeout.c:1139
 #, c-format
 msgid "You dream that you feel %s %s from your pack!"
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2468
+#: src/apply.c:2466
 #, c-format
 msgid "You see %s %s out of your pack%s!"
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2468
+#: src/apply.c:2466
 #, c-format
 msgid "You dream that you see %s %s out of your pack%s!"
 msgstr ""
 
-#: src/apply.c:2476
+#: src/apply.c:2474
 #, c-format
 msgid "%s suddenly vanishes!"
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2478
+#: src/apply.c:2476
 #, c-format
 msgid "You see a figurine transform into %s%s!"
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2478
+#: src/apply.c:2476
 #, c-format
 msgid "You dream that you see a figurine transform into %s%s!"
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2497
+#: src/apply.c:2495
 #, c-format
 msgid "You see %s %s out of %s%s!"
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2497
+#: src/apply.c:2495
 #, c-format
 msgid "You dream that you see %s %s out of %s%s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2531
+#: src/apply.c:2529
 msgid "You don't have enough room in here."
 msgstr ""
 
 #. You()
-#: src/apply.c:2538
+#: src/apply.c:2536
 msgid "You cannot put the figurine there."
 msgstr ""
 
 #. You()
-#: src/apply.c:2544
+#: src/apply.c:2542
 msgid "You cannot place a figurine in a tree!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2544
+#: src/apply.c:2542
 msgid "You cannot place a figurine in solid rock!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2550
+#: src/apply.c:2548
 msgid "You cannot fit the figurine on the boulder."
 msgstr ""
 
 #. You()
-#: src/apply.c:2579
+#: src/apply.c:2577
 #, c-format
 msgid "You %s and it %stransforms."
 msgstr ""
 
-#: src/apply.c:2622 src/apply.c:2634 src/write.c:92
+#: src/apply.c:2620 src/apply.c:2632 src/write.c:92
 #, c-format
 msgid "%s from your %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2648
+#: src/apply.c:2646
 #, c-format
 msgid "You cover %s with a thick layer of grease."
 msgstr ""
 
-#: src/apply.c:2652
+#: src/apply.c:2650
 #, c-format
 msgid "Some of the grease gets all over your %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2657
+#: src/apply.c:2655
 #, c-format
 msgid "You coat your %s with grease."
 msgstr ""
 
-#: src/apply.c:2661 src/zap.c:2278
+#: src/apply.c:2659 src/zap.c:2278
 #, c-format
 msgid "%s empty."
 msgstr ""
 
-#: src/apply.c:2663
+#: src/apply.c:2661
 #, c-format
 msgid "%s to be empty."
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:2715
+#: src/apply.c:2713
 #, c-format
 msgid "You can't rub %s on itself."
 msgstr ""
 
 #. You_feel()
-#: src/apply.c:2723
+#: src/apply.c:2721
 msgid "You feel something shatter."
 msgstr ""
 
 #. You_feel()
-#: src/apply.c:2723
+#: src/apply.c:2721
 msgid "You dream that you feel something shatter."
 msgstr ""
 
-#: src/apply.c:2725
+#: src/apply.c:2723
 msgid "Oh, wow, look at the pretty shards."
 msgstr ""
 
-#: src/apply.c:2727
+#: src/apply.c:2725
 #, c-format
 msgid "A sharp crack shatters one of %s."
 msgstr ""
 
-#: src/apply.c:2727
+#: src/apply.c:2725
 #, c-format
 msgid "A sharp crack shatters %s."
 msgstr ""
 
-#: src/apply.c:2736
+#: src/apply.c:2734
 msgid "Oh wow, man: Fractals!"
 msgstr ""
 
-#: src/apply.c:2776
+#: src/apply.c:2774
 #, c-format
 msgid "%s a little more polished now."
 msgstr ""
 
 #. You()
-#: src/apply.c:2780
+#: src/apply.c:2778
 msgid "You must think this is a wetstone, do you?"
 msgstr ""
 
-#: src/apply.c:2782
+#: src/apply.c:2780
 #, c-format
 msgid "%s a little wetter now."
 msgstr ""
 
 #. You()
-#: src/apply.c:2812
+#: src/apply.c:2810
 msgid "You make scratch marks on the stones."
 msgstr ""
 
 #. You()
-#: src/apply.c:2813
+#: src/apply.c:2811
 msgid "You make scratch marks on the stone."
 msgstr ""
 
 #. You()
-#: src/apply.c:2815
+#: src/apply.c:2813
 #, c-format
 msgid "You make %s scratch marks on the stones."
 msgstr ""
 
 #. You()
-#: src/apply.c:2816
+#: src/apply.c:2814
 #, c-format
 msgid "You make %s scratch marks on the stone."
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2818
+#: src/apply.c:2816
 #, c-format
 msgid "You see %s streaks on the stones."
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2818
+#: src/apply.c:2816
 #, c-format
 msgid "You dream that you see %s streaks on the stones."
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2819
+#: src/apply.c:2817
 #, c-format
 msgid "You see %s streaks on the stone."
 msgstr ""
 
 #. You_see()
-#: src/apply.c:2819
+#: src/apply.c:2817
 #, c-format
 msgid "You dream that you see %s streaks on the stone."
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:2869
+#: src/apply.c:2867
 #, c-format
 msgid "You can't set a trap %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2875
+#: src/apply.c:2873
 #, c-format
 msgid "You resume setting %s%s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2899
+#: src/apply.c:2897
 #, c-format
 msgid "You aren't very skilled at reaching from %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2912
+#: src/apply.c:2910
 #, c-format
 msgid "You drop %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:2922
+#: src/apply.c:2920
 #, c-format
 msgid "You begin setting %s%s."
 msgstr ""
 
 #. You()
-#: src/apply.c:2954
+#: src/apply.c:2952
 #, c-format
 msgid "You finish arming %s."
 msgstr ""
 
 #. Your()
-#: src/apply.c:2961
+#: src/apply.c:2959
 msgid "Your trap setting attempt fails."
 msgstr ""
 
 #. You()
-#: src/apply.c:2998
+#: src/apply.c:2996
 msgid "You miss."
 msgstr ""
 
 #. There()
-#: src/apply.c:3020
+#: src/apply.c:3018
 msgid "There is not enough room to flick your bullwhip."
 msgstr ""
 
 #. There()
-#: src/apply.c:3023
+#: src/apply.c:3021
 msgid "There is too much resistance to flick your bullwhip."
 msgstr ""
 
 #. You()
-#: src/apply.c:3026
+#: src/apply.c:3024
 #, c-format
 msgid "You flick a bug off of the %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3030 src/apply.c:3046
+#: src/apply.c:3028 src/apply.c:3044
 msgid "You cause a small splash."
 msgstr ""
 
 #. You()
-#: src/apply.c:3039
+#: src/apply.c:3037
 #, c-format
 msgid "You whip %s!"
 msgstr ""
 
-#: src/apply.c:3060
+#: src/apply.c:3058
 msgid "Why beat a dead horse?"
 msgstr ""
 
 #. You()
-#: src/apply.c:3064
+#: src/apply.c:3062
 #, c-format
 msgid "You wrap your bullwhip around %s on the %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3074
+#: src/apply.c:3072
 #, c-format
 msgid "You hit your %s with your bullwhip."
 msgstr ""
 
 #. pline_The()
-#: src/apply.c:3080
+#: src/apply.c:3078
 #, c-format
 msgid "The bullwhip slips out of your %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3123 src/apply.c:3180
+#: src/apply.c:3121 src/apply.c:3178
 #, c-format
 msgid "You wrap your bullwhip around %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3126
+#: src/apply.c:3124
 msgid "You yank yourself out of the pit!"
 msgstr ""
 
-#: src/apply.c:3153
+#: src/apply.c:3151
 #, c-format
 msgid "%s is there that you %s."
 msgstr ""
 
-#: src/apply.c:3182
+#: src/apply.c:3180
 #, c-format
 msgid "It is welded to %s %s%c"
 msgstr ""
 
-#: src/apply.c:3182
+#: src/apply.c:3180
 #, c-format
 msgid "They are welded to %s %s%c"
 msgstr ""
 
 #. You()
-#: src/apply.c:3195
+#: src/apply.c:3193
 #, c-format
 msgid "You yank %s to the %s!"
 msgstr ""
 
 #. pline_The()
-#: src/apply.c:3213
+#: src/apply.c:3211
 #, c-format
 msgid "The %s hits you as you try to snatch it!"
 msgstr ""
 
 #. You()
-#: src/apply.c:3222
+#: src/apply.c:3220
 #, c-format
 msgid "You snatch %s!"
 msgstr ""
 
-#: src/apply.c:3232
+#: src/apply.c:3230
 #, c-format
 msgid "Snatching %s is a fatal mistake."
 msgstr ""
 
 #. You()
-#: src/apply.c:3248
+#: src/apply.c:3246
 #, c-format
 msgid "You yank %s from %s %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:3266
+#: src/apply.c:3264
 #, c-format
 msgid "You flick your bullwhip towards %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3278
+#: src/apply.c:3276
 msgid "You snap your whip through thin air."
 msgstr ""
 
-#: src/apply.c:3490
+#: src/apply.c:3488
 msgid "Don't know what to hit."
 msgstr ""
 
-#: src/apply.c:3492
+#: src/apply.c:3490
 msgid "Too close!"
 msgstr ""
 
 #. pline_The()
-#: src/apply.c:3517
+#: src/apply.c:3515
 msgid "The blade doesn't reach there!"
 msgstr ""
 
-#: src/apply.c:3529
+#: src/apply.c:3527
 msgid "Shkinng!"
 msgstr ""
 
 #. You()
-#: src/apply.c:3562
+#: src/apply.c:3560
 #, c-format
 msgid "You uselessly attack %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3570
+#: src/apply.c:3568
 msgid "You miss; there is no one there to hit."
 msgstr ""
 
 #. You()
-#: src/apply.c:3591
+#: src/apply.c:3589
 msgid "You give yourself a facial."
 msgstr ""
 
 #. You()
-#: src/apply.c:3593
+#: src/apply.c:3591
 #, c-format
 msgid "You immerse your %s in %s%s."
 msgstr ""
 
-#: src/apply.c:3602
+#: src/apply.c:3600
 #, c-format
 msgid "There's more sticky goop all over your %s."
 msgstr ""
 
-#: src/apply.c:3602
+#: src/apply.c:3600
 #, c-format
 msgid "There's sticky goop all over your %s."
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:3604
+#: src/apply.c:3602
 #, c-format
 msgid "You can't see through all the sticky goop on your %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3653
+#: src/apply.c:3651
 #, c-format
 msgid "You smear royal jelly all over %s."
 msgstr ""
 
-#: src/apply.c:3665
+#: src/apply.c:3663
 #, c-format
 msgid "The %s %s feebly."
 msgstr ""
 
-#: src/apply.c:3684
+#: src/apply.c:3682
 #, c-format
 msgid "The %s %s briefly."
 msgstr ""
 
 #. You()
-#: src/apply.c:3831
+#: src/apply.c:3829
 #, c-format
 msgid "You snag an object from the %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:3850
+#: src/apply.c:3848
 #, c-format
 msgid "You pull in %s!"
 msgstr ""
 
 #. pline_The()
-#: src/apply.c:3866
+#: src/apply.c:3864
 #, c-format
 msgid "The hook slices through the %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:3868
+#: src/apply.c:3866
 #, c-format
 msgid "You are yanked toward the %s!"
 msgstr ""
 
 #. You()
-#: src/apply.c:3875
+#: src/apply.c:3873
 msgid "You hook yourself!"
 msgstr ""
 
 #. You_cant()
-#: src/apply.c:3936
+#: src/apply.c:3934
 #, c-format
 msgid "You can't break %s without hands!"
 msgstr ""
 
 #. Your()
-#: src/apply.c:3939
+#: src/apply.c:3937
 #, c-format
 msgid "Your %s are occupied!"
 msgstr ""
 
 #. You()
-#: src/apply.c:3942
+#: src/apply.c:3940
 #, c-format
 msgid "You don't have the strength to break %s!"
 msgstr ""
 
-#: src/apply.c:3950
+#: src/apply.c:3948
 #, c-format
 msgid "Raising %s high above your %s, you %s it in two!"
 msgstr ""
 
-#: src/apply.c:4022
+#: src/apply.c:4020
 msgid "A wall of force smashes down around you!"
 msgstr ""
 
 #. You()
-#: src/apply.c:4232
+#: src/apply.c:4230
 msgid "You aren't able to use or apply tools in your current form."
 msgstr ""
 
 #. You()
-#: src/apply.c:4264 src/insight.c:2313 src/wield.c:183
+#: src/apply.c:4262 src/insight.c:2313 src/wield.c:183
 #, c-format
 msgid "You are already %s."
 msgstr ""
 
-#: src/apply.c:4414
+#: src/apply.c:4412
 msgid "It rings! ... But no-one answers."
 msgstr ""
 
 #. You()
-#: src/apply.c:4488
+#: src/apply.c:4486
 msgid "You don't want to get the pages even more soggy, do you?"
 msgstr ""
 
 #. You()
-#: src/apply.c:4492
+#: src/apply.c:4490
 #, c-format
 msgid "You flip through the pages of %s."
 msgstr ""
 
 #. You_hear()
-#: src/apply.c:4499
+#: src/apply.c:4497
 msgid "You hear the pages make an unpleasant chuckling sound."
 msgstr ""
 
 #. You_hear()
-#: src/apply.c:4499
+#: src/apply.c:4497
 msgid "You barely hear the pages make an unpleasant chuckling sound."
 msgstr ""
 
 #. You_hear()
-#: src/apply.c:4499
+#: src/apply.c:4497
 msgid ""
 "You dream that you hear the pages make an unpleasant chuckling sound."
 msgstr ""
 
 #. You_hear()
-#: src/apply.c:4499
+#: src/apply.c:4497
 msgid "You hear the pages make an unpleasant rustling sound."
 msgstr ""
 
 #. You_hear()
-#: src/apply.c:4499
+#: src/apply.c:4497
 msgid "You barely hear the pages make an unpleasant rustling sound."
 msgstr ""
 
 #. You_hear()
-#: src/apply.c:4499
+#: src/apply.c:4497
 msgid "You dream that you hear the pages make an unpleasant rustling sound."
 msgstr ""
 
 #. You_see()
-#: src/apply.c:4501
+#: src/apply.c:4499
 #, c-format
 msgid "You see the pages glow faintly %s."
 msgstr ""
 
 #. You_see()
-#: src/apply.c:4501
+#: src/apply.c:4499
 #, c-format
 msgid "You dream that you see the pages glow faintly %s."
 msgstr ""
 
 #. You_feel()
-#: src/apply.c:4503
+#: src/apply.c:4501
 msgid "You feel the pages tremble."
 msgstr ""
 
 #. You_feel()
-#: src/apply.c:4503
+#: src/apply.c:4501
 msgid "You dream that you feel the pages tremble."
 msgstr ""
 
-#: src/apply.c:4506
+#: src/apply.c:4504
 msgid "The pages feel freshly picked."
 msgstr ""
 
-#: src/apply.c:4506
+#: src/apply.c:4504
 msgid "The pages feel rough and dry."
 msgstr ""
 
-#: src/apply.c:4508
+#: src/apply.c:4506
 msgid "This spellbook doesn't have much of a plot."
 msgstr ""
 
-#: src/apply.c:4508
+#: src/apply.c:4506
 msgid "This spellbook has nothing written in it."
 msgstr ""
 
 #. You()
-#: src/apply.c:4511
+#: src/apply.c:4509
 msgid "You enjoy the animated initials."
 msgstr ""
 
-#: src/apply.c:4513
+#: src/apply.c:4511
 msgid "This looks like it might be interesting to read."
 msgstr ""
 
-#: src/apply.c:4524
+#: src/apply.c:4522
 #, c-format
 msgid "The magical ink in this spellbook is %s."
 msgstr ""
 
-#: src/apply.c:4524
+#: src/apply.c:4522
 #, c-format
 msgid "The ink in this spellbook is %s."
 msgstr ""
 
 #. You()
-#: src/apply.c:4537
+#: src/apply.c:4535
 #, c-format
 msgid "You flip %s."
 msgstr ""
 
-#: src/apply.c:4539
+#: src/apply.c:4537
 msgid "It tumbles away."
 msgstr ""
 
-#: src/apply.c:4543
+#: src/apply.c:4541
 #, c-format
 msgid "It slips between your %s."
 msgstr ""
 
-#: src/apply.c:4554
+#: src/apply.c:4552
 msgid "Wow, a double header!"
 msgstr ""
 
-#: src/apply.c:4556
+#: src/apply.c:4554
 msgid "The coin miraculously lands on its edge!"
 msgstr ""
 
-#: src/apply.c:4558
+#: src/apply.c:4556
 msgid "It comes up heads."
 msgstr ""
 
-#: src/apply.c:4558
+#: src/apply.c:4556
 msgid "It comes up tails."
 msgstr ""
 
@@ -3905,7 +3910,7 @@ msgid "The boulder %s into the pit%s."
 msgstr ""
 
 #. pline_mon()
-#: src/do.c:216 src/explode.c:594 src/mhitm.c:970 src/mthrowu.c:451
+#: src/do.c:216 src/explode.c:645 src/mhitm.c:970 src/mthrowu.c:451
 #: src/uhitm.c:2573 src/uhitm.c:2632 src/uhitm.c:5156
 #, c-format
 msgid "%s is %s!"
@@ -4956,7 +4961,7 @@ msgstr ""
 msgid "%s %s to shine %s!"
 msgstr ""
 
-#: src/do_wear.c:922 src/do_wear.c:952 src/wield.c:119 src/wield.c:898
+#: src/do_wear.c:922 src/do_wear.c:952 src/wield.c:119 src/wield.c:917
 #, c-format
 msgid "%s shining."
 msgstr ""
@@ -6688,7 +6693,7 @@ msgid "%s brain is eaten!"
 msgstr ""
 
 #. pline_mon()
-#: src/eat.c:650 src/mhitm.c:235 src/mhitm.c:1066 src/mhitu.c:2518
+#: src/eat.c:650 src/mhitm.c:235 src/mhitm.c:1066 src/mhitu.c:2537
 #: src/mon.c:1448 src/uhitm.c:4001
 #, c-format
 msgid "%s turns to stone!"
@@ -7218,8 +7223,11 @@ msgid "You peck the eyeball with delight."
 msgstr ""
 
 #: src/eat.c:1991
-#, c-format
-msgid "This tastes %s"
+msgid "This tastes funny."
+msgstr ""
+
+#: src/eat.c:1991
+msgid "This tastes remarkable!"
 msgstr ""
 
 #: src/eat.c:2130
@@ -7523,7 +7531,7 @@ msgstr ""
 
 #. You()
 #. urgent_pline()
-#: src/end.c:207 src/mhitu.c:1767 src/polyself.c:1838 src/trap.c:3863
+#: src/end.c:207 src/mhitu.c:1767 src/polyself.c:1844 src/trap.c:3863
 msgid "You turn to stone..."
 msgstr ""
 
@@ -7951,113 +7959,129 @@ msgstr ""
 msgid "Welcome back to experience level %d."
 msgstr ""
 
-#: src/explode.c:150
+#: src/explode.c:191
 #, c-format
 msgid "%s gets %s!"
 msgstr ""
 
-#: src/explode.c:178
+#: src/explode.c:219
 #, c-format
 msgid "%s gets slightly %s!"
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:463
+#: src/explode.c:505
 msgid "You hear a blast."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:463
+#: src/explode.c:505
 msgid "You barely hear a blast."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:463
+#: src/explode.c:505
 msgid "You dream that you hear a blast."
 msgstr ""
 
-#: src/explode.c:469
+#: src/explode.c:511
 msgid "Boom!"
 msgstr ""
 
-#: src/explode.c:525
+#: src/explode.c:570
 #, c-format
-msgid "%s is caught in the %s%s!"
+msgid "%s is caught in the %s explosion!"
 msgstr ""
 
-#: src/explode.c:556
+#: src/explode.c:573
 #, c-format
-msgid "%s resists the %s%s!"
+msgid "%s is caught in the %s!"
+msgstr ""
+
+#: src/explode.c:605
+#, c-format
+msgid "%s resists the %s explosion!"
+msgstr ""
+
+#: src/explode.c:608
+#, c-format
+msgid "%s resists the %s!"
 msgstr ""
 
 #. You()
-#: src/explode.c:623
+#: src/explode.c:678
 #, c-format
-msgid "You are caught in the %s%s!"
+msgid "You are caught in the %s explosion!"
 msgstr ""
 
 #. You()
-#: src/explode.c:633
+#: src/explode.c:680
+#, c-format
+msgid "You are caught in the %s!"
+msgstr ""
+
+#. You()
+#: src/explode.c:688
 msgid "You are unharmed!"
 msgstr ""
 
-#: src/explode.c:697
+#: src/explode.c:752
 msgid "It is fatal."
 msgstr ""
 
 #. pline_The()
-#: src/explode.c:699
+#: src/explode.c:754
 #, c-format
 msgid "The %s is fatal."
 msgstr ""
 
 #. pline_The()
-#: src/explode.c:782
+#: src/explode.c:837
 msgid "The chain shatters!"
 msgstr ""
 
-#: src/explode.c:805
+#: src/explode.c:860
 #, c-format
 msgid "%s apart."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:808
+#: src/explode.c:863
 msgid "You hear stone breaking."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:808
+#: src/explode.c:863
 msgid "You barely hear stone breaking."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:808
+#: src/explode.c:863
 msgid "You dream that you hear stone breaking."
 msgstr ""
 
-#: src/explode.c:823
+#: src/explode.c:878
 #, c-format
 msgid "%s crumble."
 msgstr ""
 
-#: src/explode.c:823
+#: src/explode.c:878
 #, c-format
 msgid "%s crumbles."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:827
+#: src/explode.c:882
 msgid "You hear stone crumbling."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:827
+#: src/explode.c:882
 msgid "You barely hear stone crumbling."
 msgstr ""
 
 #. You_hear()
-#: src/explode.c:827
+#: src/explode.c:882
 msgid "You dream that you hear stone crumbling."
 msgstr ""
 
@@ -9856,7 +9880,7 @@ msgid "int all_weights[] = {"
 msgstr ""
 
 #. You()
-#: src/insight.c:2313 src/wield.c:691
+#: src/insight.c:2313 src/wield.c:710
 #, c-format
 msgid "You are now %s."
 msgstr ""
@@ -11329,7 +11353,7 @@ msgid "%s is splashed by %s %s!"
 msgstr ""
 
 #. pline_mon()
-#: src/mhitm.c:1359 src/mhitu.c:2491 src/uhitm.c:2906 src/uhitm.c:2972
+#: src/mhitm.c:1359 src/mhitu.c:2510 src/uhitm.c:2906 src/uhitm.c:2972
 #, c-format
 msgid "%s is not affected."
 msgstr ""
@@ -11345,13 +11369,13 @@ msgid "%s is frozen by %s."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitm.c:1414 src/mhitu.c:2583
+#: src/mhitm.c:1414 src/mhitu.c:2602
 #, c-format
 msgid "%s is mildly chilly."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitm.c:1421 src/mhitu.c:2588
+#: src/mhitm.c:1421 src/mhitu.c:2607
 #, c-format
 msgid "%s is suddenly very cold!"
 msgstr ""
@@ -11363,7 +11387,7 @@ msgid "%s is mildly warmed."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitm.c:1445 src/mhitu.c:2611
+#: src/mhitm.c:1445 src/mhitu.c:2630
 #, c-format
 msgid "%s is suddenly very hot!"
 msgstr ""
@@ -11906,282 +11930,318 @@ msgid "%s looks somewhat %s."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2011
+#: src/mhitu.c:2015
 #, c-format
-msgid "%s acts as though %s has got a severe headache."
+msgid "%s acts as though she has got a severe headache."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2012
+#: src/mhitu.c:2016
 #, c-format
-msgid "%s acts as though %s has got a headache."
+msgid "%s acts as though she has got a headache."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2017
+#: src/mhitu.c:2020
+#, c-format
+msgid "%s acts as though it has got a severe headache."
+msgstr ""
+
+#. pline_mon()
+#: src/mhitu.c:2021
+#, c-format
+msgid "%s acts as though it has got a headache."
+msgstr ""
+
+#. pline_mon()
+#: src/mhitu.c:2025
+#, c-format
+msgid "%s acts as though they has got a severe headache."
+msgstr ""
+
+#. pline_mon()
+#: src/mhitu.c:2026
+#, c-format
+msgid "%s acts as though they has got a headache."
+msgstr ""
+
+#. pline_mon()
+#: src/mhitu.c:2030
+#, c-format
+msgid "%s acts as though he has got a severe headache."
+msgstr ""
+
+#. pline_mon()
+#: src/mhitu.c:2031
+#, c-format
+msgid "%s acts as though he has got a headache."
+msgstr ""
+
+#. pline_mon()
+#: src/mhitu.c:2036
 #, c-format
 msgid "%s seems dismayed at your lack of response."
 msgstr ""
 
-#: src/mhitu.c:2023
+#: src/mhitu.c:2042
 msgid "Someone caresses you..."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2025
+#: src/mhitu.c:2044
 #, c-format
 msgid "You feel very attracted to %s."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2025
+#: src/mhitu.c:2044
 #, c-format
 msgid "You dream that you feel very attracted to %s."
 msgstr ""
 
-#: src/mhitu.c:2058
+#: src/mhitu.c:2077
 #, c-format
 msgid "%s decides she'd like %s, and takes it."
 msgstr ""
 
-#: src/mhitu.c:2089
+#: src/mhitu.c:2108
 #, c-format
 msgid "%s decides you'd look prettier wearing %s,"
 msgstr ""
 
-#: src/mhitu.c:2091
+#: src/mhitu.c:2110
 msgid "and puts it on your finger."
 msgstr ""
 
-#: src/mhitu.c:2095
+#: src/mhitu.c:2114
 #, c-format
 msgid "%s puts %s on your right %s."
 msgstr ""
 
-#: src/mhitu.c:2099
+#: src/mhitu.c:2118
 #, c-format
 msgid "%s puts %s on your left %s."
 msgstr ""
 
-#: src/mhitu.c:2107 src/mhitu.c:2117
+#: src/mhitu.c:2126 src/mhitu.c:2136
 #, c-format
 msgid "%s replaces %s with %s."
 msgstr ""
 
 #. verbalize()
-#: src/mhitu.c:2160
+#: src/mhitu.c:2179
 msgid "\"You're such a sweet lady; I wish...\""
 msgstr ""
 
 #. verbalize()
-#: src/mhitu.c:2160
+#: src/mhitu.c:2179
 msgid "\"You're such a nice guy; I wish...\""
 msgstr ""
 
 #. verbalize()
-#: src/mhitu.c:2169
+#: src/mhitu.c:2188
 #, c-format
 msgid "\"Well, then you owe me %s and eleven more pairs of gloves!\""
 msgstr ""
 
 #. verbalize()
-#: src/mhitu.c:2173
+#: src/mhitu.c:2192
 msgid "\"Well, then you owe me twelve pairs of gloves!\""
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2177
+#: src/mhitu.c:2196
 #, c-format
 msgid "%s appears to sigh."
 msgstr ""
 
 #. urgent_pline()
-#: src/mhitu.c:2189
+#: src/mhitu.c:2208
 #, c-format
 msgid "Time stands still while you and %s lie in each other's arms..."
 msgstr ""
 
-#: src/mhitu.c:2198
+#: src/mhitu.c:2217
 #, c-format
 msgid "%s seems to have enjoyed it more than you..."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2202
+#: src/mhitu.c:2221
 msgid "You feel drained of energy."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2202
+#: src/mhitu.c:2221
 msgid "You dream that you feel drained of energy."
 msgstr ""
 
 #. You()
-#: src/mhitu.c:2210
+#: src/mhitu.c:2229
 msgid "You are down in the dumps."
 msgstr ""
 
 #. Your()
-#: src/mhitu.c:2216
+#: src/mhitu.c:2235
 msgid "Your senses are dulled."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2223
+#: src/mhitu.c:2242
 msgid "You feel out of shape."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2223
+#: src/mhitu.c:2242
 msgid "You dream that you feel out of shape."
 msgstr ""
 
 #. You()
-#: src/mhitu.c:2226
+#: src/mhitu.c:2245
 msgid "You have a curious feeling..."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2235
+#: src/mhitu.c:2254
 msgid "You feel exhausted."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2235
+#: src/mhitu.c:2254
 msgid "You dream that you feel exhausted."
 msgstr ""
 
 #. You()
-#: src/mhitu.c:2245
+#: src/mhitu.c:2264
 #, c-format
 msgid "You seem to have enjoyed it more than %s..."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2248
+#: src/mhitu.c:2267
 msgid "You feel raised to your full potential."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2248
+#: src/mhitu.c:2267
 msgid "You dream that you feel raised to your full potential."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2255
+#: src/mhitu.c:2274
 msgid "You feel good enough to do it again."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2255
+#: src/mhitu.c:2274
 msgid "You dream that you feel good enough to do it again."
 msgstr ""
 
 #. You()
-#: src/mhitu.c:2261
+#: src/mhitu.c:2280
 #, c-format
 msgid "You will always remember %s..."
 msgstr ""
 
-#: src/mhitu.c:2267
+#: src/mhitu.c:2286
 msgid "That was a very educational experience."
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2272
+#: src/mhitu.c:2291
 msgid "You feel restored to health!"
 msgstr ""
 
 #. You_feel()
-#: src/mhitu.c:2272
+#: src/mhitu.c:2291
 msgid "You dream that you feel restored to health!"
 msgstr ""
 
-#: src/mhitu.c:2285
+#: src/mhitu.c:2304
 #, c-format
 msgid "%s demands that you pay %s, but you refuse..."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2288
+#: src/mhitu.c:2307
 #, c-format
 msgid "%s tries to take your gold, but fails..."
 msgstr ""
 
 #. verbalize()
-#: src/mhitu.c:2308
+#: src/mhitu.c:2327
 msgid "\"It's on the house!\""
 msgstr ""
 
-#: src/mhitu.c:2310
+#: src/mhitu.c:2329
 msgid "No charge."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2313
+#: src/mhitu.c:2332
 #, c-format
 msgid "%s takes %ld %s for services rendered!"
 msgstr ""
 
-#: src/mhitu.c:2343
+#: src/mhitu.c:2362
 #, c-format
 msgid "%s takes off your %s."
 msgstr ""
 
 #. verbalize()
-#: src/mhitu.c:2356
+#: src/mhitu.c:2375
 #, c-format
 msgid "\"Take off your %s; %s.\""
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2377 src/muse.c:3009
+#: src/mhitu.c:2396 src/muse.c:3009
 #, c-format
 msgid "%s dies!"
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2485
+#: src/mhitu.c:2504
 #, c-format
 msgid "%s is splashed by %s%s!"
 msgstr ""
 
 #. You()
-#: src/mhitu.c:2546 src/uhitm.c:5806
+#: src/mhitu.c:2565 src/uhitm.c:5806
 msgid "You explode!"
 msgstr ""
 
-#: src/mhitu.c:2561
+#: src/mhitu.c:2580
 #, c-format
 msgid "As a blind %s, you cannot defend yourself."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2568
+#: src/mhitu.c:2587
 #, c-format
 msgid "%s is frozen by your gaze!"
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2575
+#: src/mhitu.c:2594
 #, c-format
 msgid "%s is frozen by you."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2606
+#: src/mhitu.c:2625
 #, c-format
 msgid "%s is mildly warm."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2616
+#: src/mhitu.c:2635
 #, c-format
 msgid "%s is slightly tingled."
 msgstr ""
 
 #. pline_mon()
-#: src/mhitu.c:2621
+#: src/mhitu.c:2640
 #, c-format
 msgid "%s is jolted with your electricity!"
 msgstr ""
@@ -15854,314 +15914,314 @@ msgid "Your %s %s off!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1411
+#: src/polyself.c:1417
 #, c-format
 msgid "You find you must drop the %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1412
+#: src/polyself.c:1418
 #, c-format
 msgid "You find you must drop your %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1414
+#: src/polyself.c:1420
 #, c-format
 msgid "You find you must release the %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1415
+#: src/polyself.c:1421
 #, c-format
 msgid "You find you must release your %s!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1481
+#: src/polyself.c:1487
 msgid "Your old form was not healthy enough to survive."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1494
+#: src/polyself.c:1500
 #, c-format
 msgid "You and %s return gently to the %s."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1507
+#: src/polyself.c:1513
 msgid "You can't breathe.  Sorry."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1511
+#: src/polyself.c:1517
 msgid "You don't have enough energy to breathe!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1566
+#: src/polyself.c:1572
 #, c-format
 msgid "The ball and chain are buried firmly in the %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1570
+#: src/polyself.c:1576
 msgid "You are not chained to anything!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1589
+#: src/polyself.c:1595
 msgid "You must be on solid ground to spin a web."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1589
+#: src/polyself.c:1595
 msgid "You must be on the ground to spin a web."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1593
+#: src/polyself.c:1599
 #, c-format
 msgid "You release web fluid inside %s."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1621
+#: src/polyself.c:1627
 #, c-format
 msgid "The web %sis swept away!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1625
+#: src/polyself.c:1631
 #, c-format
 msgid "The web dissolves into %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1629
+#: src/polyself.c:1635
 msgid "You cannot spin webs while stuck in a trap."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1637
+#: src/polyself.c:1643
 msgid "You spin a web, covering up the pit."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1643
+#: src/polyself.c:1649
 msgid "The squeaky board is muffled."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1651
+#: src/polyself.c:1657
 msgid "Your webbing vanishes!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1654
+#: src/polyself.c:1660
 msgid "You make the web thicker."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1658
+#: src/polyself.c:1664
 msgid "You web over the trap door."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1658
+#: src/polyself.c:1664
 msgid "You web over the hole."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1663
+#: src/polyself.c:1669
 msgid "You spin a web, jamming the trigger."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1678
+#: src/polyself.c:1684
 msgid "You have triggered a trap!"
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1687
+#: src/polyself.c:1693
 msgid "Your web fails to impede access to the stairs."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1687
+#: src/polyself.c:1693
 msgid "Your web fails to impede access to the ladder."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1692
+#: src/polyself.c:1698
 msgid "You spin a web."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1706
+#: src/polyself.c:1712
 msgid "You lack the energy to send forth a call for help!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1712
+#: src/polyself.c:1718
 msgid "You call upon your brethren for help!"
 msgstr ""
 
-#: src/polyself.c:1715
+#: src/polyself.c:1721
 msgid "But none arrive."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1740
+#: src/polyself.c:1746
 msgid "You can't see anything to gaze at."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1743
+#: src/polyself.c:1749
 msgid "You can't gaze at anything you can see."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1747
+#: src/polyself.c:1753
 msgid "You lack the energy to use your special gaze!"
 msgstr ""
 
-#: src/polyself.c:1759
+#: src/polyself.c:1765
 #, c-format
 msgid "%s seems not to notice your gaze."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1761
+#: src/polyself.c:1767
 #, c-format
 msgid "You can't see where to gaze at %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1767
+#: src/polyself.c:1773
 #, c-format
 msgid "You avoid gazing at %s."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:1786
+#: src/polyself.c:1792
 #, c-format
 msgid "Your gaze confuses %s!"
 msgstr ""
 
-#: src/polyself.c:1788
+#: src/polyself.c:1794
 #, c-format
 msgid "%s is getting more and more confused."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1794
+#: src/polyself.c:1800
 #, c-format
 msgid "You attack %s with a fiery gaze!"
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1796
+#: src/polyself.c:1802
 #, c-format
 msgid "The fire doesn't burn %s!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1816 src/uhitm.c:6086
+#: src/polyself.c:1822 src/uhitm.c:6086
 #, c-format
 msgid "You are frozen by %s gaze!"
 msgstr ""
 
 #. You()
-#: src/polyself.c:1826
+#: src/polyself.c:1832
 #, c-format
 msgid "You stiffen momentarily under %s gaze."
 msgstr ""
 
-#: src/polyself.c:1835
+#: src/polyself.c:1841
 #, c-format
 msgid "Gazing at the awake %s is not a very good idea."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1848
+#: src/polyself.c:1854
 msgid "You gaze at no place in particular."
 msgstr ""
 
 #. You_cant()
-#: src/polyself.c:1862
+#: src/polyself.c:1868
 #, c-format
 msgid "You can't hide while you're %s."
 msgstr ""
 
 #. pline_The()
-#: src/polyself.c:1880
+#: src/polyself.c:1886
 msgid "The fountain is not deep enough to hide in."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1882
+#: src/polyself.c:1888
 #, c-format
 msgid "There is no %s to hide in here."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1891
+#: src/polyself.c:1897
 msgid "There is nothing to hide under here."
 msgstr ""
 
-#: src/polyself.c:1912
+#: src/polyself.c:1918
 #, c-format
 msgid "Hiding under %s%s is a fatal mistake..."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1923
+#: src/polyself.c:1929
 msgid "There is nowhere to hide above you."
 msgstr ""
 
 #. There()
-#: src/polyself.c:1929
+#: src/polyself.c:1935
 msgid "There is nowhere to hide beneath you."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1961
+#: src/polyself.c:1967
 #, c-format
 msgid "You transform into %s."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1977
+#: src/polyself.c:1983
 msgid "You concentrate but lack the energy to maintain doing so."
 msgstr ""
 
 #. You()
-#: src/polyself.c:1983
+#: src/polyself.c:1989
 msgid "You concentrate."
 msgstr ""
 
-#: src/polyself.c:1984
+#: src/polyself.c:1990
 msgid "A wave of psychic energy pours out."
 msgstr ""
 
 #. You()
-#: src/polyself.c:2005
+#: src/polyself.c:2011
 #, c-format
 msgid "You lock in on %s %s."
 msgstr ""
 
-#: src/polyself.c:2027
+#: src/polyself.c:2033
 #, c-format
 msgid "%s is no longer in your clutches."
 msgstr ""
 
 #. Your()
-#: src/polyself.c:2037
+#: src/polyself.c:2043
 msgid "Your skin returns to its original form."
 msgstr ""
 
-#: src/polyself.c:2280
+#: src/polyself.c:2286
 msgid "Strangely, you feel better than before."
 msgstr ""
 
@@ -16710,12 +16770,12 @@ msgstr ""
 msgid "The %s crashes on %s and breaks into shards."
 msgstr ""
 
-#: src/potion.c:1695 src/wield.c:1030
+#: src/potion.c:1695 src/wield.c:1049
 #, c-format
 msgid "%s evaporate."
 msgstr ""
 
-#: src/potion.c:1695 src/wield.c:1030
+#: src/potion.c:1695 src/wield.c:1049
 #, c-format
 msgid "%s evaporates."
 msgstr ""
@@ -25748,239 +25808,279 @@ msgstr ""
 msgid "%s itself to your dominant left %s!"
 msgstr ""
 
-#: src/wield.c:218
+#: src/wield.c:221
 #, c-format
-msgid "%s%s themselves to your %s%s!"
+msgid "The %s weld themselves to your %s!"
+msgstr ""
+
+#: src/wield.c:222
+#, c-format
+msgid "%s weld themselves to your %s!"
+msgstr ""
+
+#: src/wield.c:226
+#, c-format
+msgid "The %s weld themselves to your dominant right %s!"
+msgstr ""
+
+#: src/wield.c:227
+#, c-format
+msgid "%s weld themselves to your dominant right %s!"
+msgstr ""
+
+#: src/wield.c:231
+#, c-format
+msgid "The %s weld themselves to your dominant left %s!"
+msgstr ""
+
+#: src/wield.c:232
+#, c-format
+msgid "%s weld themselves to your dominant left %s!"
 msgstr ""
 
 #. You()
-#: src/wield.c:242
+#: src/wield.c:251
 msgid "You secure the tether."
 msgstr ""
 
-#: src/wield.c:265
+#: src/wield.c:274
 #, c-format
 msgid "%s to shine %s!"
 msgstr ""
 
 #. You()
-#: src/wield.c:273
+#: src/wield.c:282
 msgid "You have an uneasy feeling about wielding cold iron."
 msgstr ""
 
-#: src/wield.c:284
+#: src/wield.c:293
 #, c-format
 msgid "%s %s \"You be careful with my %s!\""
 msgstr ""
 
-#: src/wield.c:287
+#: src/wield.c:300
 #, c-format
-msgid "%s looks apprehensive about your wielding %s %s."
+msgid "%s looks apprehensive about your wielding her %s."
 msgstr ""
 
-#: src/wield.c:386 src/wield.c:490
+#: src/wield.c:302
+#, c-format
+msgid "%s looks apprehensive about your wielding its %s."
+msgstr ""
+
+#: src/wield.c:304
+#, c-format
+msgid "%s looks apprehensive about your wielding their %s."
+msgstr ""
+
+#: src/wield.c:305
+#, c-format
+msgid "%s looks apprehensive about your wielding his %s."
+msgstr ""
+
+#: src/wield.c:405 src/wield.c:509
 msgid "Don't be ridiculous!"
 msgstr ""
 
 #. You()
-#: src/wield.c:400
+#: src/wield.c:419
 msgid "You are already wielding that!"
 msgstr ""
 
-#: src/wield.c:457
+#: src/wield.c:476
 #, c-format
 msgid "%s remain readied."
 msgstr ""
 
-#: src/wield.c:458
+#: src/wield.c:477
 #, c-format
 msgid "%s remains readied."
 msgstr ""
 
 #. You()
-#: src/wield.c:465
+#: src/wield.c:484
 msgid "You cannot wield that!"
 msgstr ""
 
 #. You()
-#: src/wield.c:515
+#: src/wield.c:534
 msgid "You have no secondary weapon readied."
 msgstr ""
 
 #. You()
-#: src/wield.c:546
+#: src/wield.c:565
 msgid "You have nothing to ready for firing."
 msgstr ""
 
 #. You()
-#: src/wield.c:561
+#: src/wield.c:580
 msgid "You now have no ammunition readied."
 msgstr ""
 
 #. You()
-#: src/wield.c:565
+#: src/wield.c:584
 msgid "You already have no ammunition readied!"
 msgstr ""
 
 #. You()
-#: src/wield.c:577
+#: src/wield.c:596
 msgid "You can't ready only part of your gold."
 msgstr ""
 
-#: src/wield.c:584
+#: src/wield.c:603
 msgid "That ammunition is already readied!"
 msgstr ""
 
 #. You()
-#: src/wield.c:587
+#: src/wield.c:606
 #, c-format
 msgid "You cannot %s that!"
 msgstr ""
 
-#: src/wield.c:622
+#: src/wield.c:641
 #, c-format
 msgid "%s remain wielded."
 msgstr ""
 
-#: src/wield.c:623
+#: src/wield.c:642
 #, c-format
 msgid "%s remains wielded."
 msgstr ""
 
 #. You_cant()
-#: src/wield.c:718
+#: src/wield.c:737
 #, c-format
 msgid "You can't %s %s while wearing %s."
 msgstr ""
 
-#: src/wield.c:731
+#: src/wield.c:750
 #, c-format
 msgid "Since your weapon is welded to your %s, you cannot %s %s %s."
 msgstr ""
 
 #. You_cant()
-#: src/wield.c:734
+#: src/wield.c:753
 msgid "You can't do that."
 msgstr ""
 
 #. You_cant()
-#: src/wield.c:739
+#: src/wield.c:758
 msgid "You can't hold them strongly enough."
 msgstr ""
 
 #. You_cant()
-#: src/wield.c:739
+#: src/wield.c:758
 msgid "You can't hold it strongly enough."
-msgstr ""
-
-#. You()
-#: src/wield.c:744
-#, c-format
-msgid "You cannot %s a two-handed %s while wearing a shield."
 msgstr ""
 
 #. You()
 #: src/wield.c:763
 #, c-format
+msgid "You cannot %s a two-handed %s while wearing a shield."
+msgstr ""
+
+#. You()
+#: src/wield.c:782
+#, c-format
 msgid "You now wield %s."
 msgstr ""
 
 #. You_cant()
-#: src/wield.c:786
+#: src/wield.c:805
 msgid "You can't use two weapons in your current form."
 msgstr ""
 
-#: src/wield.c:788
+#: src/wield.c:807
 #, c-format
 msgid "%s aren't able to use two weapons at once."
 msgstr ""
 
 #. Your()
-#: src/wield.c:797
+#: src/wield.c:816
 #, c-format
 msgid "Your %s%s %s empty."
 msgstr ""
 
-#: src/wield.c:801
+#: src/wield.c:820
 #, c-format
 msgid "%s %s suitable %s weapon%s."
 msgstr ""
 
-#: src/wield.c:807
+#: src/wield.c:826
 #, c-format
 msgid "%s isn't one-handed."
 msgstr ""
 
 #. You_cant()
-#: src/wield.c:809
+#: src/wield.c:828
 msgid "You can't use two weapons while wearing a shield."
 msgstr ""
 
-#: src/wield.c:811
+#: src/wield.c:830
 #, c-format
 msgid "%s being held second to another weapon!"
 msgstr ""
 
-#: src/wield.c:840
+#: src/wield.c:859
 #, c-format
 msgid "%s from your %s!"
 msgstr ""
 
-#: src/wield.c:843
+#: src/wield.c:862
 #, c-format
 msgid "%s your grasp and %s from your %s!"
 msgstr ""
 
 #. Your()
-#: src/wield.c:848
+#: src/wield.c:867
 #, c-format
 msgid "Your %s spasms and drops %s!"
 msgstr ""
 
 #. You()
-#: src/wield.c:868
+#: src/wield.c:887
 msgid "You switch to your primary weapon."
 msgstr ""
 
 #. You()
-#: src/wield.c:877
+#: src/wield.c:896
 msgid "You begin two-weapon combat."
 msgstr ""
 
 #. Your()
-#: src/wield.c:978
+#: src/wield.c:997
 #, c-format
 msgid "Your %s %s much sharper now."
 msgstr ""
 
 #. Your()
-#: src/wield.c:999
+#: src/wield.c:1018
 #, c-format
 msgid "Your %s %s much duller now."
 msgstr ""
 
-#: src/wield.c:1026
+#: src/wield.c:1045
 #, c-format
 msgid "%s %s for a while and then %s."
 msgstr ""
 
-#: src/wield.c:1038
+#: src/wield.c:1057
 #, c-format
 msgid "%s %s for a %s."
 msgstr ""
 
 #. Your()
-#: src/wield.c:1062
+#: src/wield.c:1081
 #, c-format
 msgid "Your right %s %sches!"
 msgstr ""
 
-#: src/wield.c:1070
+#: src/wield.c:1089
 #, c-format
 msgid "%s unexpectedly."
 msgstr ""
 
-#: src/wield.c:1097
+#: src/wield.c:1116
 #, c-format
 msgid "%s welded to your %s!"
 msgstr ""

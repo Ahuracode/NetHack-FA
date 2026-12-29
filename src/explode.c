@@ -7,6 +7,7 @@
 
 staticfn int explosionmask(struct monst *, uchar, char) NONNULLARG1;
 staticfn void engulfer_explosion_msg(uchar, char);
+staticfn const char *expl_whose(const char *, const char *, char *, size_t);
 
 /* Note: Arrays are column first, while the screen is row first */
 static const int explosion[3][3] = {
@@ -21,6 +22,46 @@ enum explode_action {
     EXPL_HERO = 2, /* hero is affected */
     EXPL_SKIP = 4  /* don't apply shield effect (out of bounds) */
 };
+
+/* Who owns an exploding-monster explosion, as a possessive ("gas
+   spore's"), or NULL when the explosion is not a monster's.  The
+   message then has "explosion" in its own format rather than in an
+   argument, so a translation can put the words in its own order; the
+   English text is unchanged.  With NH_L10N the monster's name is
+   translated here (s_suffix() leaves a translated name alone). */
+staticfn const char *
+expl_whose(
+    const char *str,           /* "gas spore's explosion", "fireball" */
+    const char *unmorphed_str, /* "gas spore" (shapeshifter) or NULL */
+    char *buf, size_t bufsz)
+{
+    const char *nm = (const char *) 0;
+    size_t l = str ? strlen(str) : 0;
+
+    if (unmorphed_str) {
+        nm = unmorphed_str;
+        l = strlen(nm);
+    } else if (l > 12 && !strcmp(str + l - 12, "'s explosion")) {
+        nm = str;
+        l -= 12;
+    } else if (l > 12 && !strcmp(str + l - 12, "s' explosion")) {
+        nm = str;
+        l -= 11; /* keep the final 's' */
+    }
+    if (!nm || !l || l >= bufsz)
+        return (const char *) 0;
+    (void) memcpy(buf, nm, l);
+    buf[l] = '\0';
+#ifdef NH_L10N
+    {
+        const char *t = nhl10n_pgettext_opt("monster name", buf);
+
+        if (t && *t && strlen(t) < bufsz)
+            Strcpy(buf, t);
+    }
+#endif
+    return s_suffix(buf);
+}
 
 /* check if shield effects are needed for location affected by explosion */
 staticfn int
@@ -210,7 +251,8 @@ explode(
     boolean visible, any_shield;
     int uhurt = 0, /* 0=unhurt, 1=items damaged, 2=you and items damaged */
         do_hallu = 0;
-    const char *str = (const char *) 0, *unmorphed_str = (const char *) 0;
+    const char *str = (const char *) 0, *unmorphed_str = (const char *) 0,
+               *whose;
     struct monst *mtmp, *mdef = 0;
     uchar adtyp;
     int explmask[3][3]; /* 0=normal explosion, 1=do shieldeff, 2=do nothing */
@@ -218,7 +260,7 @@ explode(
     boolean shopdamage = FALSE, generic = FALSE,
             inside_engulfer, grabbed, grabbing;
     coord grabxy;
-    char hallu_buf[BUFSZ], killr_buf[BUFSZ];
+    char hallu_buf[BUFSZ], killr_buf[BUFSZ], whose_buf[BUFSZ];
     short exploding_wand_typ = 0;
     boolean you_exploding = (olet == MON_EXPLODE && type >= 0);
     boolean didmsg = FALSE;
@@ -522,9 +564,13 @@ explode(
                 } else if (cansee(xx, yy)) {
                     if (mtmp->m_ap_type)
                         seemimic(mtmp);
-                    pline("%s is caught in the %s%s!", Monnam(mtmp), 
-                          unmorphed_str ? s_suffix(unmorphed_str) : str,
-                          unmorphed_str ? " explosion" : "");
+                    /* whole sentences for a translation */
+                    if ((whose = expl_whose(str, unmorphed_str, whose_buf,
+                                            sizeof whose_buf)) != 0)
+                        pline("%s is caught in the %s explosion!",
+                              Monnam(mtmp), whose);
+                    else
+                        pline("%s is caught in the %s!", Monnam(mtmp), str);
                 }
 
                 itemdmg = destroy_items(mtmp, (int) adtyp, dam);
@@ -552,11 +598,16 @@ explode(
 
                     if (resist(mtmp, olet, 0, FALSE)) {
                         /* inside_engulfer: <xx,yy> == <u.ux,u.uy> */
-                        if (cansee(xx, yy) || inside_engulfer)
-                            pline("%s resists the %s%s!", Monnam(mtmp),
-                                  unmorphed_str ? s_suffix(unmorphed_str)
-                                                : str,
-                                  unmorphed_str ? " explosion" : "");
+                        if (cansee(xx, yy) || inside_engulfer) {
+                            whose = expl_whose(str, unmorphed_str, whose_buf,
+                                               sizeof whose_buf);
+                            if (whose)
+                                pline("%s resists the %s explosion!",
+                                      Monnam(mtmp), whose);
+                            else
+                                pline("%s resists the %s!", Monnam(mtmp),
+                                      str);
+                        }
                         mdam = (dam + 1) / 2;
                     }
                     /* if grabber is reaching into hero's spot and
@@ -620,9 +671,13 @@ explode(
                 } while (*hallu_buf != lowc(*hallu_buf));
                 str = hallu_buf;
             }
-            You("are caught in the %s%s!",
-                unmorphed_str ? s_suffix(unmorphed_str) : str,
-                unmorphed_str ? " explosion" : "");
+            /* whole sentences for a translation */
+            whose = expl_whose(str, unmorphed_str, whose_buf,
+                               sizeof whose_buf);
+            if (whose)
+                You("are caught in the %s explosion!", whose);
+            else
+                You("are caught in the %s!", str);
             iflags.last_msg = PLNMSG_CAUGHT_IN_EXPLOSION;
         }
         /* do property damage first, in case we end up leaving bones */

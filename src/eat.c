@@ -1988,7 +1988,7 @@ eatcorpse(struct obj *otmp)
     } else if (noncorporeal(&mons[mnum])) {
         /* wraith should be the only noncorporeal corpse (traditional);
            avoid "stringy","fatty",&c for it */
-        pline("This tastes %s", Hallucination ? "funny." : "remarkable!");
+        pline(Hallucination ? "This tastes funny." : "This tastes remarkable!");
     } else {
         /* yummy is always False for omnivores, palatable always True */
         boolean yummy = (vegan(&mons[mnum])

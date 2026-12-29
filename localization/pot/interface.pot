@@ -23,54 +23,54 @@ msgid "Continue rerolling?"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:1806
+#: src/apply.c:1804
 msgid "rub"
 msgstr ""
 
 #. getpos() prompt
-#: src/apply.c:2076 src/read.c:1936 src/read.c:3120 src/teleport.c:894
+#: src/apply.c:2074 src/read.c:1936 src/read.c:3120 src/teleport.c:894
 msgid "the desired position"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:2639
+#: src/apply.c:2637
 msgid "grease"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:2709
+#: src/apply.c:2707
 msgid "rub on the stones"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:2709
+#: src/apply.c:2707
 msgid "rub on the stone"
 msgstr ""
 
 #. getpos() prompt
-#: src/apply.c:3479 src/apply.c:3769
+#: src/apply.c:3477 src/apply.c:3767
 msgid "the spot to hit"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:3641
+#: src/apply.c:3639
 msgid "rub the royal jelly on"
 msgstr ""
 
 #. add_menu() menu
 #. getpos() prompt
-#: src/apply.c:3805 src/do_name.c:535 src/wizcmds.c:346 src/wizcmds.c:608
+#: src/apply.c:3803 src/do_name.c:535 src/wizcmds.c:346 src/wizcmds.c:608
 #: src/wizcmds.c:1006
 msgid "a monster"
 msgstr ""
 
 #. end_menu() menu
-#: src/apply.c:3810
+#: src/apply.c:3808
 msgid "Aim for what?"
 msgstr ""
 
 #. getobj() prompt
-#: src/apply.c:4238
+#: src/apply.c:4236
 msgid "use or apply"
 msgstr ""
 
@@ -2337,7 +2337,7 @@ msgstr ""
 
 #. table
 #. getobj() prompt
-#: src/cmd.c:1965 src/wield.c:395
+#: src/cmd.c:1965 src/wield.c:414
 msgid "wield"
 msgstr ""
 

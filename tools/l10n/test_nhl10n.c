@@ -7,6 +7,7 @@
 #define NH_L10N
 #include <stdio.h>
 #include <string.h>
+#include <stdarg.h>
 #include "nhl10n.h"
 
 static int failures = 0;
@@ -20,6 +21,19 @@ static int failures = 0;
             printf("ok:   %s\n", what);                                    \
         }                                                                  \
     } while (0)
+
+/* nhl10n_vformat_tr() with a variable argument list */
+static int
+vtr(char *out, size_t outsz, const char *orig, const char *trans, ...)
+{
+    va_list ap;
+    int r;
+
+    va_start(ap, trans);
+    r = nhl10n_vformat_tr(out, outsz, orig, trans, ap);
+    va_end(ap);
+    return r;
+}
 
 int
 main(int argc, char **argv)
@@ -154,6 +168,17 @@ main(int argc, char **argv)
         CHECK(r && nhl10n_utf8_valid(nb, strlen(nb)) && strlen(nb) < 12,
               "numtr truncates on a character boundary");
     }
+
+    /* an English plural ending ("potion%s") is dropped from a translation;
+       the same letters elsewhere are kept */
+    CHECK(vtr(buf, sizeof buf, "You see %ld potion%s.", "%ld معجون%s می‌بینی.",
+              3L, "s") > 0 && !strcmp(buf, "3 معجون می‌بینی."),
+          "plural ending argument dropped");
+    CHECK(vtr(buf, sizeof buf, "You see %ld box%s.", "%ld جعبه%s می‌بینی.",
+              2L, "es") > 0 && !strcmp(buf, "2 جعبه می‌بینی."),
+          "plural ending 'es' dropped");
+    CHECK(vtr(buf, sizeof buf, "Letter %s.", "حرف %s.", "s") > 0
+          && !strcmp(buf, "حرف s."), "lone 's' after a space kept");
 
     nhl10n_unload();
     CHECK(!strcmp(nhl10n_gettext("Hello"), "Hello"), "identity after unload");

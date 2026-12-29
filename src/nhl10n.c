@@ -408,6 +408,11 @@ nhl10n_vformat_tr(char *out, size_t outsz, const char *orig,
         return -1;
     /* collect the arguments in the English order */
     for (f = orig; *f; ) {
+        /* "%s" right after a letter ("potion%s") takes an English plural
+           ending; Persian forms its plurals in the translation itself */
+        int glued = (f > orig && ((f[-1] >= 'a' && f[-1] <= 'z')
+                                  || (f[-1] >= 'A' && f[-1] <= 'Z')));
+
         if (*f++ != '%')
             continue;
         if (*f == '%') {
@@ -421,7 +426,10 @@ nhl10n_vformat_tr(char *out, size_t outsz, const char *orig,
         case 's':
             args[n].s = va_arg(ap, const char *);
             kinds[n] = 's';
-            if (nhl_ascii_word(args[n].s)) {
+            if (glued && trans != orig && args[n].s
+                && (!strcmp(args[n].s, "s") || !strcmp(args[n].s, "es"))) {
+                args[n].s = ""; /* English plural ending */
+            } else if (nhl_ascii_word(args[n].s)) {
                 const char *t = nhl10n_lookup(args[n].s);
 
                 if (t && *t)

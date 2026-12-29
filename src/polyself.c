@@ -1404,7 +1404,13 @@ drop_weapon(int alone)
                         which = "weapon";
                 }
                 corpse = !strncmp(which, "corpse", 6);
-                if (uwep->quan != 1L || u.twoweap)
+                if ((uwep->quan != 1L || u.twoweap)
+#ifdef NH_L10N
+                    /* NetHack-FA: the catalog translates the singular
+                       noun; Persian needs no plural here */
+                    && !nhfa_on()
+#endif
+                    )
                     which = makeplural(which);
 
                 if (candropwep && candropswapwep)

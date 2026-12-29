@@ -213,15 +213,24 @@ ready_weapon(struct obj *wep)
                     pline("%s itself to your dominant left %s!",
                           Tobjnam(wep, "weld"), body_part(HAND));
             } else {
-                /* a stack keeps the count, which Tobjnam() leaves out, so
-                   this sentence stays composed */
-                pline("%s%s themselves to your %s%s!", tmp,
-                      aobjnam(wep, "weld"),
-                      bimanual(wep) ? "" :
-                          (URIGHTY ? "dominant right " : "dominant left "),
-                      bimanual(wep)
-                          ? (const char *) makeplural(body_part(HAND))
-                          : body_part(HAND));
+                /* a stack keeps the count, which Tobjnam() leaves out;
+                   whole sentences with the count in the name */
+                const char *stack = aobjnam(wep, (char *) 0);
+
+                if (bimanual(wep))
+                    pline(*tmp ? "The %s weld themselves to your %s!"
+                               : "%s weld themselves to your %s!",
+                          stack, (const char *) makeplural(body_part(HAND)));
+                else if (URIGHTY)
+                    pline(*tmp
+                            ? "The %s weld themselves to your dominant right %s!"
+                            : "%s weld themselves to your dominant right %s!",
+                          stack, body_part(HAND));
+                else
+                    pline(*tmp
+                            ? "The %s weld themselves to your dominant left %s!"
+                            : "%s weld themselves to your dominant left %s!",
+                          stack, body_part(HAND));
             }
             set_bknown(wep, 1);
         } else {
@@ -283,9 +292,19 @@ ready_weapon(struct obj *wep)
                 if (!Deaf && this_shkp->data->msound > MS_ANIMAL)
                     pline("%s %s \"You be careful with my %s!\"",
                           shkname(this_shkp), says(), xname(wep));
-                else
-                    pline("%s looks apprehensive about your wielding %s %s.",
-                          shkname(this_shkp), mhis(this_shkp), xname(wep));
+                else {
+                    /* whole sentences for a translation */
+                    const char *his = mhis(this_shkp);
+
+                    pline(!strcmp(his, "her")
+                            ? "%s looks apprehensive about your wielding her %s."
+                          : !strcmp(his, "its")
+                            ? "%s looks apprehensive about your wielding its %s."
+                          : !strcmp(his, "their")
+                            ? "%s looks apprehensive about your wielding their %s."
+                            : "%s looks apprehensive about your wielding his %s.",
+                          shkname(this_shkp), xname(wep));
+                }
             }
         }
     }

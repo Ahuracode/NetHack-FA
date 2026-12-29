@@ -2007,10 +2007,29 @@ doseduce(struct monst *mon)
     char qbuf[QBUFSZ], Who[QBUFSZ];
 
     if (mon->mcan || mon->mspec_used) {
-        pline_mon(mon, mon->mcan
-                       ? "%s acts as though %s has got a severe headache."
-                       : "%s acts as though %s has got a headache.",
-                  Monnam(mon), mhe(mon));
+        /* whole sentences for a translation */
+        const char *he = mhe(mon);
+
+        if (!strcmp(he, "she"))
+            pline_mon(mon, mon->mcan
+                      ? "%s acts as though she has got a severe headache."
+                      : "%s acts as though she has got a headache.",
+                      Monnam(mon));
+        else if (!strcmp(he, "it"))
+            pline_mon(mon, mon->mcan
+                      ? "%s acts as though it has got a severe headache."
+                      : "%s acts as though it has got a headache.",
+                      Monnam(mon));
+        else if (!strcmp(he, "they")) /* hallucination */
+            pline_mon(mon, mon->mcan
+                      ? "%s acts as though they has got a severe headache."
+                      : "%s acts as though they has got a headache.",
+                      Monnam(mon));
+        else
+            pline_mon(mon, mon->mcan
+                      ? "%s acts as though he has got a severe headache."
+                      : "%s acts as though he has got a headache.",
+                      Monnam(mon));
         return 0;
     }
     if (unresponsive()) {
